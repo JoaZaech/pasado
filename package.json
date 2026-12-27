@@ -12,7 +12,7 @@
     "typecheck": "tsc -b",
     "preview": "vite preview",
     "content": "node tools/build.cjs",
-    "test": "node tools/test-conj.cjs && node tools/test-core.cjs && node tools/test-recommend.cjs"
+    "test": "node tools/test-conj.cjs && node tools/test-core.cjs && node tools/test-recommend.cjs && node tools/test-fit.cjs"
   },
   "dependencies": {
     "@base-ui/react": "^1.10.0",

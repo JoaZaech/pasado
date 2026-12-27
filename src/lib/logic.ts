@@ -2,6 +2,7 @@
 import "../../js/conj.js"
 import "../../js/core.js"
 import "../../js/recommend.js"
+import "../../js/fit.js"
 import type { CardState, Tense } from "@/lib/types"
 
 type ConjApi = {
@@ -25,7 +26,10 @@ type RecApi = {
   learn(taste: Taste, channel: string, watched: number, duration: number, liked: boolean): Taste
   pick(videos: [string, number][], channels: { name: string; kind: string }[], taste: Taste, skip: Set<string>, recent: number[], kind: string): number
 }
-const g = globalThis as unknown as { Conj: ConjApi; Core: CoreApi; Rec: RecApi }
+type Word = { es: string; de: string; w?: string }
+type FitApi = { fit(target: Word, other: Word): string; isVerb(v: Word): boolean; known(v: Word): boolean }
+const g = globalThis as unknown as { Conj: ConjApi; Core: CoreApi; Rec: RecApi; Fit: FitApi }
+export const Fit = g.Fit
 export const Rec = g.Rec
 export const Conj = g.Conj
 export const Core = g.Core

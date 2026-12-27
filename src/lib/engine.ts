@@ -4,7 +4,7 @@
 import { useSyncExternalStore } from "react"
 import { toast } from "sonner"
 import DATA from "@/data/data.js"
-import { Conj, Core } from "@/lib/logic"
+import { Fit, Conj, Core } from "@/lib/logic"
 import type {
   CardState, CItem, CtxEntry, ExKind, Feedback, Group, Item, QueueEntry, SentEntry, Session, SItem, Store, Task, Tense, Tile, Unit, VItem, VocabEntry,
 } from "@/lib/types"
@@ -390,14 +390,23 @@ function pickEx(it: Item): ExKind {
   if (r <= 1) return it.form ? "cloze" : weighted([["type", 2], ["listen", 2, ttsOn()]])
   return weighted([["cloze", 3, !!it.form], ["type", 2], ["listen", 2, ttsOn()], ["speak", 3, micOn()]])
 }
-const others = (it: Item, same: (o: Item) => boolean) =>
-  shuffle(group(it.g)!.ids.map(id => ITEMS.get(id)!).filter(o => o.id !== it.id && !same(o))).slice(0, 3)
-
+const VERB_WORDS = [...ITEMS.values()].filter((o): o is VItem => o.k === "v" && Fit.known(o as VItem))
 // Everything random about a task is decided once, here, so re-renders never reshuffle it.
 function prepare(c: Task) {
   const it = c.it
   c.opts = undefined; c.pool = undefined; c.chosen = undefined; c.picked = undefined
-  if (c.ex === "mc" || c.ex === "mcRev") { const v = it as VItem; c.opts = shuffle([it as Item].concat(others(it, o => (o as VItem).de === v.de))) }
+  if (c.ex === "mc" || c.ex === "mcRev") {
+    const v = it as VItem
+    // In a sentence gap the wrong choices should be the same kind of word, so each can take the form the gap needs.
+    const pool = group(it.g)!.ids.map(id => ITEMS.get(id) as VItem).filter(o => o.id !== it.id && o.de !== v.de)
+    const kind = (o: VItem) => (Fit.isVerb(o) ? 2 : /^(el|la|los|las) /.test(o.es) ? 1 : 0)
+    let alike = c.ex === "mc" ? shuffle(pool.filter(o => kind(o) === kind(v))) : []
+    if (c.ex === "mc" && kind(v) === 2) { // verbs: only ones that can be conjugated reliably, from other topics too if needed
+      alike = alike.filter(Fit.known)
+      if (alike.length < 3) alike = alike.concat(shuffle(VERB_WORDS.filter(o => o.id !== it.id && o.de !== v.de && !alike.includes(o)))).slice(0, 3)
+    }
+    c.opts = shuffle([it as Item].concat(alike.concat(shuffle(pool.filter(o => !alike.includes(o)))).slice(0, 3)))
+  }
   if (c.ex === "choice") c.opts = shuffle((it as CItem).options)
   if (c.ex === "tiles") {
     const words = tokens((it as SItem).es)

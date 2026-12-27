@@ -19,7 +19,7 @@ window.autoplay = async function (max) {
     if (!q('[data-tag]')) { log.push('NOTASK'); break; }
     const tag = txt('[data-tag]'), sent = flat(txt('[data-sent]').replace('Lücke', ' ')), cur = E.S.cur; // the gap carries a screen-reader label
     log.push(tag);
-    if (tag === 'Welches Wort passt?') opt(allV.filter(v => v.de === txt('[data-pron]')).map(v => v.es));
+    if (tag === 'Welches Wort passt?') opt(allV.filter(v => v.de === txt('[data-pron]')).flatMap(v => [v.w, v.es]));
     else if (tag === 'Was bedeutet das Wort?') opt([allV.find(v => v.es === txt('[data-es]')).de]);
     else if (tag === 'Ergänze das Wort' || tag === 'Hör zu und ergänze') { const it = allV.find(v => v.ex && gapped(v.ex, v.w) === sent) || allX.find(x => gapped(x.es, x.form) === sent); await type(it.w || it.form); }
     else if (tag === 'Welche Form passt?') opt([DATA.contrast.find(c => flat(c.es.replace('___', '')) === sent).answer]);

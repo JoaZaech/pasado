@@ -13,7 +13,7 @@ import { Field, FieldLabel } from "@/components/ui/field"
 import { Input } from "@/components/ui/input"
 import { Progress } from "@/components/ui/progress"
 import { E, ITEMS, TENSES, actions, back, estimate, goalMin, isIrregular, minToday, remaining, session, speak, speakSoon, state, ttsOn } from "@/lib/engine"
-import { Core } from "@/lib/logic"
+import { Core, Fit } from "@/lib/logic"
 import type { CItem, Item, KItem, SItem, Task, VItem } from "@/lib/types"
 import { cn } from "@/lib/utils"
 
@@ -156,7 +156,7 @@ function Exercise({ c }: { c: Task }) {
       <Prompt><span lang="es"><GapSentence text={v.ex!} form={v.w} /></span></Prompt>
       <German>{v.exDe}</German>
       <Hint>Gesucht: <b data-pron="">{v.de}</b></Hint>
-      <Options c={c} label={o => (o as VItem).es} />
+      <Options c={c} label={o => Fit.fit(v, o as VItem)} />
     </>)
     case "mcRev": return (<>
       <Tag>Was bedeutet das Wort?</Tag>
