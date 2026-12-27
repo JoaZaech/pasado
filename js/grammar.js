@@ -97,5 +97,6 @@ window.GRAMMAR = [
 <p>Die App mischt beides, mit Schwerpunkt Lateinamerika.</p>
 <p><b>ustedes statt vosotros:</b> In Lateinamerika gibt es kein vosotros. „Ihr“ ist immer <i>ustedes</i> mit der Form von ellos. Du kannst vosotros in den Einstellungen zuschalten.</p>
 <p><b>Vergangenheit:</b> Lateinamerika nutzt fast immer Indefinido (<i>hoy comí</i>), Spanien für heute das Perfecto (<i>hoy he comido</i>).</p>
+<p><b>vos (Argentinien, Uruguay):</b> Statt <i>tú</i> sagt man dort <i>vos</i>. Nur Präsens und Imperativ ändern sich: <i>vos tenés, querés, podés, hablás, vivís, sos</i>; Imperativ <i>vení, decime, sentate, mirá</i>. Alle anderen Zeiten sind wie bei tú. Dazu hörst du oft <i>che</i> (he, du), <i>dale</i> (okay, los) und <i>re</i> + Adjektiv (sehr): <i>re lindo</i>. Die App fragt tú ab, wie in der Prüfung, erkennt aber deine vos-Formen.</p>
 <p><b>Wörter:</b> el carro / el coche, la computadora / el ordenador, el celular / el móvil, manejar / conducir, el jugo / el zumo, la papa / la patata.</p>` }
 ];

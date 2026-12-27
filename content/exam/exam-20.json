@@ -1,0 +1,417 @@
+[
+  {
+    "unit": 20,
+    "read": {
+      "title": "Un correo de Daniela",
+      "text": "Hola, Jonas:\n\n¿Cómo estás? Te escribo porque por fin tengo buenas noticias. La semana pasada abrí una cuenta de ahorros en un banco de mi barrio. Hasta ahora guardaba el dinero en efectivo en mi casa, pero mi hermana me dijo que eso no era seguro. Además, el banco me da una tarjeta para que pueda pagar en las tiendas y sacar dinero del cajero automático sin pagar comisión.\n\nComo sabes, quiero viajar a Alemania para visitarte. El boleto de avión cuesta más o menos novecientos dólares, y todavía me faltan trescientos. Por eso hice un presupuesto: cada mes voy a gastar menos en ropa y en restaurantes, y voy a ahorrar el veinte por ciento de mi sueldo. En cuanto tenga todo el dinero, compraré el boleto. No quiero pedir un préstamo, porque los intereses son muy altos y no me gusta tener deudas.\n\nTambién tengo que pagar la factura de la luz antes de que termine el mes. Este año subió mucho y es mi gasto más grande después de la renta.\n\nCuando sepa la fecha exacta del viaje, te aviso para que puedas pedir vacaciones en tu trabajo. ¿Qué te parece si viajo en julio? Dicen que en verano hace buen tiempo allá.\n\nEscríbeme pronto y cuéntame cómo va todo.\n\nUn abrazo,\nDaniela",
+      "questions": [
+        {
+          "q": "¿Por qué abrió Daniela una cuenta en el banco?",
+          "options": [
+            "Porque el banco le ofreció un préstamo barato.",
+            "Porque su hermana le dijo que guardar el dinero en casa no era seguro.",
+            "Porque en su trabajo le pidieron una cuenta para pagarle el sueldo."
+          ],
+          "answer": 1,
+          "why": "Im ersten Absatz steht, dass ihre Schwester sagte, Bargeld zu Hause sei nicht sicher."
+        },
+        {
+          "q": "¿Cuánto dinero le falta a Daniela para comprar el boleto?",
+          "options": [
+            "Trescientos dólares.",
+            "Novecientos dólares.",
+            "El veinte por ciento de su sueldo."
+          ],
+          "answer": 0,
+          "why": "Im zweiten Absatz heißt es „todavía me faltan trescientos“; neunhundert ist der ganze Preis."
+        },
+        {
+          "q": "¿Qué piensa Daniela de los préstamos?",
+          "options": [
+            "Cree que son la forma más rápida de pagar el viaje.",
+            "Va a pedir uno en cuanto termine el mes.",
+            "No quiere pedir uno porque los intereses son muy altos."
+          ],
+          "answer": 2,
+          "why": "Am Ende des zweiten Absatzes sagt sie, dass sie wegen der hohen Zinsen kein Darlehen aufnehmen will."
+        },
+        {
+          "q": "¿Para qué le va a avisar Daniela a Jonas la fecha del viaje?",
+          "options": [
+            "Para que él le compre el boleto de avión.",
+            "Para que él pueda pedir vacaciones en su trabajo.",
+            "Para que él le preste el dinero que falta."
+          ],
+          "answer": 1,
+          "why": "Im vierten Absatz steht „te aviso para que puedas pedir vacaciones en tu trabajo“."
+        }
+      ]
+    },
+    "write": {
+      "task": "Un amigo te prestó dinero el mes pasado. Escríbele un correo para darle las gracias y explicarle cómo se lo vas a devolver.",
+      "points": [
+        "Saluda y agradece el préstamo.",
+        "Explica para qué usaste el dinero.",
+        "Di cuándo y cómo vas a devolverlo.",
+        "Propón verse pronto y despídete."
+      ],
+      "words": "80-100",
+      "model": "Hola, Andrés:\n\n¿Cómo estás? Te escribo para darte las gracias por el dinero que me prestaste el mes pasado. Me ayudaste muchísimo. Lo usé para pagar la reparación del carro, porque sin él no podía ir al trabajo.\n\nNo me olvidé de mi deuda. En cuanto me paguen el sueldo, el día treinta, te haré una transferencia a tu cuenta bancaria. Si prefieres el dinero en efectivo, dímelo.\n\nAdemás, quiero invitarte a cenar para agradecerte tu ayuda. ¿Te parece bien el sábado?\n\nUn abrazo,\nLukas",
+      "check": [
+        "Hast du gegrüßt und dich verabschiedet?",
+        "Hast du gesagt, wofür du das Geld gebraucht hast (para + Infinitiv)?",
+        "Steht nach cuando oder en cuanto der Subjuntivo, wenn du über die Zukunft sprichst?",
+        "Hast du por (Dank, Grund) und para (Zweck) richtig benutzt?"
+      ]
+    },
+    "speak": {
+      "task": "Habla de cómo usas tu dinero y de tus planes para el futuro.",
+      "points": [
+        "¿En qué gastas más dinero cada mes?",
+        "¿Cómo prefieres pagar: en efectivo o con tarjeta?",
+        "¿Ahorras? ¿Para qué?",
+        "¿Qué harás cuando tengas más dinero?"
+      ],
+      "phrases": [
+        { "es": "Mi gasto más grande es...", "de": "Meine größte Ausgabe ist ..." },
+        { "es": "Trato de ahorrar un poco cada mes.", "de": "Ich versuche, jeden Monat ein bisschen zu sparen." },
+        { "es": "Estoy ahorrando para...", "de": "Ich spare, um ... / Ich spare für ..." },
+        { "es": "Cuando tenga suficiente dinero, ...", "de": "Wenn ich genug Geld habe, ..." },
+        { "es": "No me gusta tener deudas.", "de": "Ich habe nicht gern Schulden." }
+      ],
+      "model": "Voy a hablar de cómo uso mi dinero. Mi gasto más grande es la renta: pago casi la mitad de mi sueldo por el departamento. También gasto bastante en comida y en transporte. Casi siempre pago con tarjeta, porque es más rápido, pero en el mercado prefiero pagar en efectivo. Cada mes trato de ahorrar un poco, más o menos el diez por ciento de mis ingresos. Estoy ahorrando para viajar a Latinoamérica y practicar mi español. Cuando tenga suficiente dinero, compraré un boleto a Colombia. Y en cuanto termine mis estudios, quiero buscar un trabajo mejor. No me gusta pedir préstamos, porque después hay que pagar intereses. En mi opinión, es importante hacer un presupuesto para no tener deudas."
+    }
+  },
+  {
+    "unit": 21,
+    "read": {
+      "title": "Reparar en vez de tirar",
+      "text": "El sábado pasado visité por primera vez el «Taller de todos», un lugar del barrio donde los vecinos reparan sus cosas en vez de tirarlas. Funciona en una sala del centro cultural, y lo que más me gustó es que no hay que pagar nada: solo se pide una pequeña donación para comprar tornillos, pegamento y otras cosas que se necesitan.\n\nLlevé una lámpara vieja que era de mi abuela. Es de metal, tiene una base redonda y pesada, y hacía meses que no prendía. Don Ernesto, un señor jubilado que trabajó cuarenta años como electricista, la abrió con un destornillador y descubrió que el cable estaba roto. Lo cambió en veinte minutos y, además, me enseñó cómo hacerlo. Ahora la lámpara funciona perfectamente.\n\nA mi lado, una chica arreglaba una mochila de tela con aguja e hilo, y un niño esperaba con un juguete de plástico al que le faltaba una rueda. No todo se puede reparar: a un señor le dijeron que su radio ya no servía, porque no existen piezas para ese modelo.\n\nEl taller abre todos los sábados de diez a dos. Los organizadores buscan voluntarios que sepan de computadoras y celulares, porque muchas personas llegan con esos aparatos y casi nadie sabe arreglarlos. Si conoces a alguien que pueda ayudar, pásale esta información.",
+      "questions": [
+        {
+          "q": "¿Cuánto cuesta reparar algo en el taller?",
+          "options": [
+            "No hay un precio; solo se pide una pequeña donación.",
+            "Se paga según el tiempo que trabaja el voluntario.",
+            "Hay que comprar los tornillos y el pegamento en el taller."
+          ],
+          "answer": 0,
+          "why": "Im ersten Absatz steht, dass man nichts bezahlen muss und nur um eine kleine Spende gebeten wird."
+        },
+        {
+          "q": "¿Qué problema tenía la lámpara?",
+          "options": [
+            "La base de metal estaba rota.",
+            "Le faltaba un tornillo.",
+            "El cable estaba roto."
+          ],
+          "answer": 2,
+          "why": "Im zweiten Absatz entdeckt Don Ernesto, dass das Kabel kaputt war („el cable estaba roto“)."
+        },
+        {
+          "q": "¿Por qué no pudieron arreglar la radio del señor?",
+          "options": [
+            "Porque nadie en el taller sabe de aparatos eléctricos.",
+            "Porque ya no hay piezas para ese modelo.",
+            "Porque la reparación costaba demasiado."
+          ],
+          "answer": 1,
+          "why": "Im dritten Absatz heißt es, dass es für dieses Modell keine Ersatzteile mehr gibt."
+        },
+        {
+          "q": "¿A quién buscan los organizadores?",
+          "options": [
+            "A vecinos que quieran donar computadoras viejas.",
+            "A un electricista que pueda trabajar los sábados.",
+            "A personas que sepan reparar computadoras y celulares."
+          ],
+          "answer": 2,
+          "why": "Im letzten Absatz steht „buscan voluntarios que sepan de computadoras y celulares“."
+        }
+      ]
+    },
+    "write": {
+      "task": "Ayer olvidaste un objeto en un café. Escribe un correo al café para preguntar si lo encontraron.",
+      "points": [
+        "Explica cuándo estuviste allí y dónde estabas sentado.",
+        "Describe el objeto: tamaño, color, material y lo que hay adentro.",
+        "Di por qué lo necesitas.",
+        "Indica cómo pueden comunicarse contigo."
+      ],
+      "words": "80-100",
+      "model": "Estimados señores:\n\nLes escribo porque ayer por la tarde estuve en su café y creo que olvidé mi mochila allí. Estaba sentado en la mesa que está al lado de la ventana.\n\nEs una mochila mediana, de tela gris, con un cierre negro y dos bolsillos pequeños. Adentro hay un cuaderno, un cargador y unos lentes que están en una caja de plástico azul. La necesito pronto, porque en el cuaderno tengo todos mis apuntes del curso de español.\n\nSi la encuentran, por favor escríbanme a este correo. Puedo pasar a recogerla mañana.\n\nMuchas gracias y saludos cordiales,\nJonas Weber",
+      "check": [
+        "Hast du eine höfliche Anrede und einen Schlussgruß benutzt?",
+        "Hast du den Gegenstand nach Größe, Farbe und Material beschrieben (ser de ...)?",
+        "Hast du mindestens einen Relativsatz mit que oder donde verwendet?",
+        "Hast du gesagt, wie man dich erreichen kann?"
+      ]
+    },
+    "speak": {
+      "task": "Describe un objeto que es muy importante para ti.",
+      "points": [
+        "¿Cómo es? (forma, tamaño, color, material)",
+        "¿Para qué sirve y cuándo lo usas?",
+        "¿Desde cuándo lo tienes y quién te lo dio?",
+        "¿Por qué es tan importante para ti?"
+      ],
+      "phrases": [
+        { "es": "Es un objeto que sirve para...", "de": "Es ist ein Gegenstand, der dazu dient, ..." },
+        { "es": "Es de metal / de madera / de tela.", "de": "Er ist aus Metall / aus Holz / aus Stoff." },
+        { "es": "Lo que más me gusta es...", "de": "Was mir am besten gefällt, ist ..." },
+        { "es": "Me lo regaló mi mamá cuando...", "de": "Meine Mutter hat ihn mir geschenkt, als ..." },
+        { "es": "Es algo que me recuerda a...", "de": "Es ist etwas, das mich an ... erinnert." }
+      ],
+      "model": "Quiero hablar de un objeto que es muy importante para mí: mi reloj. Es un reloj pequeño y redondo, de metal, con una correa de cuero café. No es moderno ni caro, pero funciona muy bien. Era de mi abuelo, que lo usó durante más de treinta años, y mi mamá me lo regaló cuando terminé la escuela. Sirve para ver la hora, claro, pero para mí es mucho más que eso: es algo que me recuerda a mi familia. Lo que más me gusta es el sonido que hace. Una vez se rompió el vidrio y lo llevé a una tienda donde reparan relojes antiguos. Lo uso todos los días y lo cuido mucho. Si un día lo pierdo, me pondré muy triste."
+    }
+  },
+  {
+    "unit": 22,
+    "read": {
+      "title": "Biblioteca Municipal: nuevas normas de uso",
+      "text": "A partir del lunes 3 de marzo cambian algunas reglas de la Biblioteca Municipal Gabriela Mistral. Les pedimos a todos los usuarios que lean este aviso con atención.\n\nPara sacar libros es obligatorio presentar el carné de la biblioteca. El carné se solicita en la ventanilla de la entrada: hay que llenar un formulario y traer una copia de un documento de identidad y una foto. El trámite es gratuito y el carné se entrega el mismo día. Los menores de dieciséis años deben venir con su padre o su madre para que firme la solicitud.\n\nSe pueden sacar hasta cuatro libros por un plazo de tres semanas. Si nadie más ha pedido el libro, el plazo se puede renovar una vez por internet o por teléfono. Quien devuelva un libro tarde no podrá sacar otros durante un mes. Ya no se cobran multas en dinero.\n\nEn la sala de lectura está prohibido comer y hablar por celular. Se permite entrar con botellas de agua cerradas. Las computadoras se usan por turnos de una hora; es necesario anotarse en la lista que está al lado de la puerta.\n\nLes recordamos que la biblioteca abre de lunes a viernes de nueve a siete y los sábados hasta la una. Durante las vacaciones de verano el horario será diferente y se anunciará en nuestra página web.\n\nGracias por su colaboración.\nLa dirección",
+      "questions": [
+        {
+          "q": "¿Qué hay que llevar para solicitar el carné?",
+          "options": [
+            "Un formulario firmado por un funcionario y dinero para el trámite.",
+            "El pasaporte original y dos fotos.",
+            "Una copia de un documento de identidad y una foto."
+          ],
+          "answer": 2,
+          "why": "Im zweiten Absatz steht, dass man ein Formular ausfüllt und eine Ausweiskopie und ein Foto mitbringt; der Vorgang ist kostenlos."
+        },
+        {
+          "q": "¿Qué pasa si una persona devuelve un libro tarde?",
+          "options": [
+            "No puede sacar libros durante un mes.",
+            "Tiene que pagar una multa.",
+            "Pierde el carné y debe solicitarlo otra vez."
+          ],
+          "answer": 0,
+          "why": "Im dritten Absatz heißt es, dass man einen Monat lang nichts ausleihen kann und keine Geldstrafen mehr verlangt werden."
+        },
+        {
+          "q": "¿Qué se puede hacer en la sala de lectura?",
+          "options": [
+            "Hablar por celular en voz baja.",
+            "Entrar con una botella de agua cerrada.",
+            "Comer algo pequeño."
+          ],
+          "answer": 1,
+          "why": "Im vierten Absatz sind Essen und Telefonieren verboten, geschlossene Wasserflaschen aber erlaubt."
+        },
+        {
+          "q": "¿Qué hay que hacer para usar una computadora?",
+          "options": [
+            "Pedir un turno por teléfono.",
+            "Presentar el carné en la ventanilla.",
+            "Anotarse en una lista que está junto a la puerta."
+          ],
+          "answer": 2,
+          "why": "Im vierten Absatz steht, dass man sich in die Liste neben der Tür eintragen muss."
+        }
+      ]
+    },
+    "write": {
+      "task": "Un amigo colombiano va a vivir unos meses en tu ciudad. Escríbele un correo para explicarle qué trámites tiene que hacer y qué reglas hay.",
+      "points": [
+        "Explica qué trámite hay que hacer primero y dónde.",
+        "Di qué documentos se necesitan.",
+        "Menciona dos reglas: algo obligatorio y algo prohibido.",
+        "Ofrece tu ayuda y despídete."
+      ],
+      "words": "80-100",
+      "model": "Hola, Mateo:\n\n¡Qué bueno que vienes a vivir a Hamburgo! Primero hay que registrarse en una oficina del ayuntamiento en las dos primeras semanas. Se necesitan el pasaporte, el contrato de renta y un formulario que se puede bajar de internet. Es mejor pedir una cita, porque siempre hay mucha fila.\n\nTambién te cuento algunas reglas: aquí es obligatorio separar la basura y está prohibido hacer ruido después de las diez de la noche. Además, no se debe cruzar la calle con el semáforo en rojo.\n\nSi quieres, te acompaño a hacer el trámite.\n\nUn abrazo,\nLena",
+      "check": [
+        "Hast du gegrüßt und dich verabschiedet?",
+        "Hast du unpersönliche Formen benutzt (hay que, se necesita/n, se puede)?",
+        "Hast du eine Pflicht und ein Verbot genannt (es obligatorio, está prohibido)?",
+        "Stimmt das Verb nach se mit dem Nomen überein (se necesitan documentos)?"
+      ]
+    },
+    "speak": {
+      "task": "Habla de las reglas que hay en tu país o en tu ciudad.",
+      "points": [
+        "¿Qué está prohibido en los lugares públicos?",
+        "¿Qué es obligatorio?",
+        "¿Qué regla te parece buena y cuál no te gusta?",
+        "¿Cómo era antes o cómo es en otro país que conoces?"
+      ],
+      "phrases": [
+        { "es": "En mi país está prohibido...", "de": "In meinem Land ist es verboten, ..." },
+        { "es": "Es obligatorio... / Hay que...", "de": "Es ist Pflicht, ... / Man muss ..." },
+        { "es": "Antes se podía..., pero ahora no.", "de": "Früher durfte man ..., aber jetzt nicht mehr." },
+        { "es": "Me parece una buena regla, porque...", "de": "Ich finde, das ist eine gute Regel, weil ..." },
+        { "es": "En cambio, en otros países...", "de": "In anderen Ländern dagegen ..." }
+      ],
+      "model": "Voy a hablar de las reglas que hay en Alemania. En mi país hay muchas normas y la gente normalmente las respeta. Por ejemplo, está prohibido fumar en los restaurantes y en el transporte público. Antes se podía fumar en casi todos los bares, pero eso cambió hace años. También es obligatorio separar la basura: hay que usar un contenedor diferente para el papel, el plástico y el vidrio. Me parece una buena regla, porque así se protege el medio ambiente. Otra norma es que los domingos las tiendas están cerradas. Eso no me gusta tanto, porque uno trabaja toda la semana y no tiene tiempo para comprar. Cuando viajé a México, vi que allá se puede comprar todos los días."
+    }
+  },
+  {
+    "unit": 23,
+    "read": {
+      "title": "Un pueblo de la sierra pasó tres días sin internet",
+      "text": "Los vecinos de San Andrés, un pueblo de unos dos mil habitantes, estuvieron sin internet ni señal de celular desde el lunes hasta el miércoles pasado. Según explicó la empresa telefónica, una tormenta había dañado la antena principal y los técnicos no pudieron llegar antes porque la carretera estaba cerrada.\n\nLa alcaldesa, Rosa Medina, dijo ayer en la radio local que la situación había sido difícil, sobre todo para los comercios. «Mucha gente ya no usa efectivo y no podía pagar con tarjeta», contó. También explicó que los estudiantes no habían podido enviar sus tareas y que el centro de salud había tenido que atender sin acceso a los datos de los pacientes.\n\nSin embargo, no todos se quejaron. Don Julio Paredes, dueño de la única librería del pueblo, aseguró que en esos tres días había vendido más periódicos y revistas que en todo el mes anterior. «Los vecinos venían a preguntar qué estaba pasando en el mundo y se quedaban a conversar», dijo. Una maestra comentó que sus alumnos habían jugado en la plaza toda la tarde, algo que no veía desde hacía años.\n\nLa empresa prometió que instalaría una segunda antena antes de fin de año para que el problema no se repita. Además, anunció que no cobraría el servicio de este mes a los clientes de San Andrés. La alcaldesa les pide ahora a los vecinos que guarden sus facturas.",
+      "questions": [
+        {
+          "q": "¿Por qué tardaron tres días en reparar la antena?",
+          "options": [
+            "Porque la empresa no sabía que había un problema.",
+            "Porque los técnicos no podían llegar: la carretera estaba cerrada.",
+            "Porque no había piezas para la antena."
+          ],
+          "answer": 1,
+          "why": "Im ersten Absatz steht, dass die Techniker nicht früher kommen konnten, weil die Straße gesperrt war."
+        },
+        {
+          "q": "Según la alcaldesa, ¿qué problema tuvieron los comercios?",
+          "options": [
+            "Los clientes no podían pagar con tarjeta.",
+            "No recibieron productos durante tres días.",
+            "Tuvieron que cerrar por la tormenta."
+          ],
+          "answer": 0,
+          "why": "Im zweiten Absatz erzählt die Bürgermeisterin, dass viele kein Bargeld mehr benutzen und nicht mit Karte zahlen konnten."
+        },
+        {
+          "q": "¿Qué dijo el dueño de la librería?",
+          "options": [
+            "Que había perdido muchos clientes en esos días.",
+            "Que los vecinos se habían quejado de las noticias.",
+            "Que había vendido más periódicos y revistas que en todo el mes anterior."
+          ],
+          "answer": 2,
+          "why": "Im dritten Absatz versichert Don Julio, dass er mehr Zeitungen und Zeitschriften verkauft hatte als im ganzen Vormonat."
+        },
+        {
+          "q": "¿Qué anunció la empresa telefónica?",
+          "options": [
+            "Que los clientes de San Andrés no pagarían el servicio de este mes.",
+            "Que repararía la carretera antes de fin de año.",
+            "Que mandaría las facturas a la alcaldesa."
+          ],
+          "answer": 0,
+          "why": "Im letzten Absatz kündigt die Firma an, dass sie den Kunden von San Andrés diesen Monat nichts berechnet."
+        }
+      ]
+    },
+    "write": {
+      "task": "Ayer no pudiste ir a la clase de español. Una compañera te contó lo que dijo la profesora. Escribe un correo a otro compañero que tampoco fue.",
+      "points": [
+        "Explica por qué no fuiste a clase.",
+        "Cuenta qué dijo la profesora sobre el examen.",
+        "Transmite lo que la profesora pide que hagan.",
+        "Propón estudiar juntos y despídete."
+      ],
+      "words": "80-100",
+      "model": "Hola, Tim:\n\nAyer no pude ir a clase porque mi computadora no funcionaba y tuve que llevarla a reparar. Por suerte, Sara me llamó y me contó todo.\n\nMe dijo que la profesora había explicado el estilo indirecto y que el examen sería el próximo jueves, no el martes. También comentó que habría una parte de lectura sobre las noticias. La profesora dice que leamos un artículo de un periódico en español y que escribamos un resumen corto para el lunes.\n\n¿Quieres que estudiemos juntos este fin de semana? Podemos conectarnos por videollamada el sábado.\n\nSaludos,\nJonas",
+      "check": [
+        "Hast du gegrüßt und dich verabschiedet?",
+        "Hast du nach dijo que die Zeit verschoben (imperfecto, pluscuamperfecto, condicional)?",
+        "Hast du die Aufforderung mit que + Subjuntivo wiedergegeben (dice que leamos)?",
+        "Hast du einen Vorschlag für ein Treffen gemacht?"
+      ]
+    },
+    "speak": {
+      "task": "Habla de cómo te informas y de los medios que usas.",
+      "points": [
+        "¿Qué medios usas para informarte?",
+        "¿Cuánto tiempo pasas en internet y en las redes sociales?",
+        "Cuenta una noticia que leíste o escuchaste hace poco.",
+        "¿Qué ventajas y desventajas tienen las redes sociales?"
+      ],
+      "phrases": [
+        { "es": "Me informo sobre todo por...", "de": "Ich informiere mich vor allem über ..." },
+        { "es": "Hace poco leí un artículo sobre...", "de": "Vor Kurzem habe ich einen Artikel über ... gelesen." },
+        { "es": "El artículo decía que...", "de": "In dem Artikel stand, dass ..." },
+        { "es": "Un periodista explicaba que...", "de": "Ein Journalist erklärte, dass ..." },
+        { "es": "Lo malo es que hay muchas noticias falsas.", "de": "Das Schlechte ist, dass es viele Falschmeldungen gibt." }
+      ],
+      "model": "Voy a hablar de los medios que uso. Casi nunca veo televisión; me informo sobre todo por internet. Por la mañana leo los titulares en la aplicación de un periódico y, cuando voy al trabajo, escucho un pódcast de noticias. También uso las redes sociales, tal vez una hora al día, aunque sé que es demasiado. La semana pasada leí un artículo sobre el transporte en mi ciudad. Decía que los boletos de autobús serían más baratos a partir de enero, y un periodista explicaba que el gobierno quería reducir el tráfico. Me pareció una buena noticia. Creo que las redes sociales son útiles para comunicarse con los amigos, pero lo malo es que hay muchas noticias falsas. Por eso prefiero leer periódicos serios."
+    }
+  },
+  {
+    "unit": 24,
+    "read": {
+      "title": "Blog de Lucía: «La casa vacía», una obra que hay que ver",
+      "text": "Anoche fui con mi prima al Teatro Central para ver «La casa vacía», la nueva obra de la directora chilena Paula Rivas. Habíamos comprado los boletos un mes antes, porque nos dijeron que se estaban agotando, y era verdad: la sala estaba llena.\n\nEl argumento es sencillo. Tres hermanos vuelven a la casa de su infancia después de la muerte de su madre y descubren que alguien ha vivido allí durante los últimos meses. ¿Quién habrá sido? ¿Un vecino, un ladrón, o tal vez la madre tenía un secreto? No voy a contar el final, pero les aseguro que nadie en la sala lo esperaba.\n\nLo mejor de la obra son los actores. La protagonista, que hace el papel de la hermana mayor, es una actriz joven que yo no conocía; tendrá unos veinticinco años, pero actúa como alguien con mucha experiencia. El escenario, en cambio, me pareció demasiado oscuro, y la primera parte es un poco lenta. Mi prima incluso miró el reloj dos veces.\n\nA pesar de eso, salimos encantadas. La obra dura casi dos horas sin pausa, así que les recomiendo cenar antes. Estará en la ciudad hasta el 30 de junio; supongo que para entonces la habrán visto miles de personas. Dicen que el próximo año harán una película. Si pueden, vayan a verla: vale la pena.",
+      "questions": [
+        {
+          "q": "¿Por qué compraron Lucía y su prima los boletos un mes antes?",
+          "options": [
+            "Porque eran más baratos.",
+            "Porque les dijeron que se estaban agotando.",
+            "Porque la obra solo se presentaba una noche."
+          ],
+          "answer": 1,
+          "why": "Im ersten Absatz steht, dass man ihnen gesagt hatte, die Karten seien fast ausverkauft."
+        },
+        {
+          "q": "¿De qué trata la obra?",
+          "options": [
+            "De una madre que busca a sus tres hijos.",
+            "De un ladrón que entra en la casa de sus vecinos.",
+            "De tres hermanos que descubren que alguien ha vivido en la casa de su madre."
+          ],
+          "answer": 2,
+          "why": "Im zweiten Absatz wird die Handlung erzählt: Drei Geschwister kehren zurück und merken, dass jemand dort gewohnt hat."
+        },
+        {
+          "q": "¿Qué no le gustó a Lucía?",
+          "options": [
+            "El escenario era demasiado oscuro y el principio, lento.",
+            "La protagonista no tenía suficiente experiencia.",
+            "El final era fácil de adivinar."
+          ],
+          "answer": 0,
+          "why": "Im dritten Absatz findet sie die Bühne zu dunkel und den ersten Teil etwas langsam."
+        },
+        {
+          "q": "¿Qué les recomienda Lucía a sus lectores?",
+          "options": [
+            "Esperar a que salga la película.",
+            "Cenar antes de ir, porque la obra es larga y no tiene pausa.",
+            "Comprar los boletos después del 30 de junio."
+          ],
+          "answer": 1,
+          "why": "Im letzten Absatz steht, dass das Stück fast zwei Stunden ohne Pause dauert und sie deshalb empfiehlt, vorher zu essen."
+        }
+      ]
+    },
+    "write": {
+      "task": "Escribe una reseña para el blog de tu escuela de idiomas sobre una película o un libro que conoces bien.",
+      "points": [
+        "Di el título y de qué trata.",
+        "Explica qué te gustó.",
+        "Menciona algo que no te gustó.",
+        "Di a quién se lo recomiendas."
+      ],
+      "words": "80-100",
+      "model": "«Coco», una película para toda la familia\n\nEl fin de semana pasado vi «Coco», una película de animación que se desarrolla en México. El protagonista es Miguel, un niño que sueña con ser músico, aunque su familia se lo prohíbe. Un día llega por accidente al mundo de los muertos y allí descubre un secreto familiar.\n\nLo que más me gustó fue la música y los colores. El argumento es emocionante y el final me hizo llorar. Lo único que no me gustó es que el principio es un poco lento.\n\nSe la recomiendo a todos los que estudian español.",
+      "check": [
+        "Hast du den Titel genannt und die Handlung kurz zusammengefasst?",
+        "Hast du gesagt, was dir gefallen hat und was nicht?",
+        "Hast du die Vergangenheitszeiten bewusst gewählt (indefinido für Ereignisse, imperfecto für Beschreibungen)?",
+        "Hast du am Ende eine Empfehlung gegeben?"
+      ]
+    },
+    "speak": {
+      "task": "Habla de un libro, una película o una serie que te gustó mucho.",
+      "points": [
+        "¿De qué trata y quién es el protagonista?",
+        "¿Por qué te gustó?",
+        "¿Hubo algo difícil o algo que no te gustó?",
+        "¿Qué quieres leer o ver en los próximos meses?"
+      ],
+      "phrases": [
+        { "es": "Quiero hablar de una novela que...", "de": "Ich möchte über einen Roman sprechen, der ..." },
+        { "es": "La historia trata de...", "de": "Die Geschichte handelt von ..." },
+        { "es": "Lo que más me gustó fue...", "de": "Am besten hat mir ... gefallen." },
+        { "es": "Supongo que la película también será buena.", "de": "Ich vermute, dass der Film auch gut ist." },
+        { "es": "Para diciembre habré terminado...", "de": "Bis Dezember werde ich ... beendet haben." }
+      ],
+      "model": "Quiero hablar de una novela que leí el año pasado: «Como agua para chocolate», de la escritora mexicana Laura Esquivel. La protagonista es Tita, una joven que no puede casarse con el hombre que ama porque tiene que cuidar a su madre. Tita cocina muy bien, y las personas que comen sus platos sienten lo mismo que ella sentía mientras cocinaba. Me gustó porque mezcla el amor, la comida y la historia de México. Al principio me costó entender algunas palabras, pero la historia era tan interesante que no podía dejar de leer. Supongo que la película también será buena; todavía no la he visto, pero quiero verla pronto. Ahora estoy leyendo otra novela en español y creo que para diciembre habré terminado tres libros. Les recomiendo la novela de Laura Esquivel a todos."
+    }
+  }
+]

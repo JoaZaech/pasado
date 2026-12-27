@@ -12,7 +12,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Field, FieldLabel } from "@/components/ui/field"
 import { Input } from "@/components/ui/input"
 import { Progress } from "@/components/ui/progress"
-import { E, ITEMS, TENSES, actions, back, estimate, goalMin, isIrregular, minToday, remaining, session, speak, speakSoon, state, ttsOn } from "@/lib/engine"
+import { E, UNITS, go, ITEMS, TENSES, actions, back, estimate, goalMin, course, currentUnit, isIrregular, minToday, remaining, unitPct, session, speak, speakSoon, state, ttsOn } from "@/lib/engine"
 import { Core, Fit } from "@/lib/logic"
 import type { CItem, Item, KItem, SItem, Task, VItem } from "@/lib/types"
 import { cn } from "@/lib/utils"
@@ -143,6 +143,7 @@ function Intro({ c }: { c: Task }) {
         </>
       ) : null}
       <Button data-a="intro" className={big} onClick={session.introDone}>Verstanden, üben</Button>
+      <Button variant="ghost" data-a="known" className="w-full" onClick={session.known}>Kenne ich schon · überspringen</Button>
     </>
   )
 }
@@ -194,7 +195,8 @@ function Exercise({ c }: { c: Task }) {
       <Tag>Setz das Verb ein</Tag>
       <Prompt><span lang="es"><GapSentence text={c.ctx!.es} form={c.ctx!.form} /></span></Prompt>
       <German>{c.ctx!.de}</German>
-      <Hint><b lang="es">{k.inf}</b> ({k.de}) · {TENSES[k.tense].es}</Hint>
+      {/* Once the form sits, the tense is no longer given away: you read it from the sentence. */}
+      <Hint><b lang="es">{k.inf}</b> ({k.de}){(state(k.id)?.r ?? 0) < 3 && <> · {TENSES[k.tense].es}</>}</Hint>
       <AnswerInput label="Verbform" disabled={done} />
     </>)
     case "cloze": return (<>
@@ -316,6 +318,7 @@ export function SummaryView() {
   const pct = S.total ? Math.round((S.right / S.total) * 100) : 0
   const t = Core.today(), streak = E.store.streak.count
   const tomorrow = [...ITEMS.keys()].filter(id => state(id)?.d === t + 1).length
+  const unit = currentUnit(), cs = course(), prev = unit ? UNITS.find(u => u.n === unit.n - 1) : UNITS[UNITS.length - 1]
   const Big = pct === 100 ? TrophyIcon : PartyPopperIcon
   return (
     <Page className="items-stretch pt-10 text-center" >
@@ -358,7 +361,13 @@ export function SummaryView() {
           <AlertDescription>{S.ach.join(" · ")}</AlertDescription>
         </Alert>
       )}
-      <p className="text-sm text-muted-foreground">Morgen warten {tomorrow} Wiederholungen und der nächste Abschnitt auf dich.{E.store.streak.count % 7 === 6 && E.store.streak.freeze < 2 && " Morgen gibt es außerdem einen Serienschutz."}</p>
+      {unit && unitPct(unit) >= 0.6 && !E.store.done["d:" + unit.n] && (
+        <Button variant="secondary" className={big} data-a="toDialog" onClick={() => actions.openDialog(unit.n)}>Jetzt hören: Dialog der Lektion {unit.n}</Button>
+      )}
+      {prev && prev.n >= 5 && !["r", "w", "s"].every(p => E.store.done[`x:${prev.n}:${p}`]) && (
+        <Button variant="secondary" className={big} data-a="toExam" onClick={() => go("exam", prev.n)}>Prüfungstraining zu Lektion {prev.n}</Button>
+      )}
+      <p className="text-sm text-muted-foreground">Kurs bis B1: {Math.round(cs.met * 100)} % kennengelernt, {Math.round(cs.solid * 100)} % sitzen. Morgen {tomorrow === 1 ? "wartet 1 Wiederholung" : `warten ${tomorrow} Wiederholungen`}{unit ? ` und es geht weiter in Lektion ${unit.n}` : ""}.{E.store.streak.count % 7 === 6 && E.store.streak.freeze < 2 && " Morgen gibt es außerdem einen Serienschutz."}</p>
       <Button className={big} data-a="done" onClick={back}>Fertig</Button>
       <Button variant="outline" className={big} data-a="again" onClick={() => actions.daily(true)}>Noch eine Runde</Button>
     </Page>

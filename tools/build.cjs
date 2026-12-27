@@ -124,4 +124,25 @@ if (errors.length) { console.error(errors.join('\n')); console.error(`\n${errors
 fs.mkdirSync(path.join(__dirname, '..', 'src', 'data'), { recursive: true });
 fs.writeFileSync(path.join(__dirname, '..', 'src', 'data', 'data.js'), 'export default ' + JSON.stringify(data) + ';\n');
 const n = a => a.reduce((s, g) => s + g.items.length, 0);
+// Exam practice (content/exam/*.json): one entry per unit with a reading text, a writing task and a speaking
+// task. Written to public/exam.json, which the app loads when the page is opened.
+{
+  const xdir = path.join(dir, 'exam'), exam = {};
+  const str = (v, what) => { if (typeof v !== 'string' || !v.trim()) throw new Error(what + ' missing'); };
+  for (const f of fs.existsSync(xdir) ? fs.readdirSync(xdir).filter(f => f.endsWith('.json')).sort() : []) {
+    try {
+      for (const e of JSON.parse(fs.readFileSync(path.join(xdir, f), 'utf8'))) {
+        if (!data.units.some(u => u.n === e.unit)) throw new Error('unknown unit ' + e.unit);
+        str(e.read.title, 'read.title'); str(e.read.text, 'read.text'); str(e.write.task, 'write.task'); str(e.write.model, 'write.model'); str(e.speak.task, 'speak.task'); str(e.speak.model, 'speak.model');
+        for (const q of e.read.questions) { str(q.q, 'question'); if (!Array.isArray(q.options) || q.options.length < 2 || !Number.isInteger(q.answer) || !q.options[q.answer]) throw new Error(`unit ${e.unit}: question without a valid answer`); }
+        for (const l of [e.write.points, e.write.check, e.speak.points]) if (!Array.isArray(l) || !l.length) throw new Error(`unit ${e.unit}: empty list`);
+        for (const ph of e.speak.phrases) { str(ph.es, 'phrase'); str(ph.de, 'phrase'); }
+        exam[e.unit] = e;
+      }
+    } catch (e) { errors.push(`exam/${f}: ${e.message}`); }
+  }
+  if (errors.length) { console.error(errors.join('\n')); process.exit(1); }
+  fs.writeFileSync(path.join(__dirname, '..', 'public', 'exam.json'), JSON.stringify(exam));
+  console.log(`exam practice for ${Object.keys(exam).length} units`);
+}
 console.log(`ok: ${n(data.vocab)} vocab, ${n(data.sent)} sentences, ${data.ctx.length} verb contexts, ${data.contrast.length} contrast, ${data.units.length} units` + (warnings.length ? `, ${warnings.length} duplicate words dropped (--warnings lists them)` : ''));

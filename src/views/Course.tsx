@@ -1,5 +1,5 @@
-import { useEffect, useRef } from "react"
-import { BlocksIcon, CheckIcon, CogIcon, FlameIcon, LightbulbIcon, LinkIcon, MessageCircleIcon, MessagesSquareIcon, PaletteIcon, PlayIcon, ShieldIcon, SquareIcon, StarIcon, XIcon, ZapIcon } from "lucide-react"
+import { useEffect, useRef, useState } from "react"
+import { GraduationCapIcon, BlocksIcon, CheckIcon, CogIcon, FlameIcon, LightbulbIcon, LinkIcon, MessageCircleIcon, MessagesSquareIcon, PaletteIcon, PlayIcon, ShieldIcon, SquareIcon, StarIcon, XIcon, ZapIcon } from "lucide-react"
 
 import { NavRow, Page, Ring, SectionTitle, SpeakButton, TabBar, TopBar } from "@/components/app/common"
 import { Badge } from "@/components/ui/badge"
@@ -11,14 +11,14 @@ import { FieldLegend, FieldSet } from "@/components/ui/field"
 import { Item, ItemContent, ItemDescription, ItemMedia, ItemTitle } from "@/components/ui/item"
 import { Message, MessageContent, MessageGroup, MessageHeader } from "@/components/ui/message"
 import { Progress, ProgressLabel, ProgressValue } from "@/components/ui/progress"
-import { E, UNITS, actions, buildDaily, dailyPlan, canSpeak, dueIds, estimate, go, goalMin, group, minToday, learned, level, levelFloor, streakAtRisk, streakNow, todayHist, week, unitOf, unitPct } from "@/lib/engine"
+import { E, UNITS, actions, buildDaily, course, dailyPlan, canSpeak, solid, state, dueIds, estimate, go, goalMin, group, minToday, learned, level, streakAtRisk, streakNow, todayHist, week, unitOf, unitPct } from "@/lib/engine"
 import { cn } from "@/lib/utils"
 
 export function HomeView() {
   const { store } = E
   const todo = buildDaily(false), doneToday = !todo.length, plan = dailyPlan(todo)
-  const h = todayHist(), goal = goalMin(), mins = minToday(), left = Math.max(0, goal - mins), lv = level(store.xp), lo = levelFloor(lv), hi = levelFloor(lv + 1)
-  const cur = UNITS.find(u => unitPct(u) < 0.8) || UNITS[UNITS.length - 1]
+  const h = todayHist(), goal = goalMin(), mins = minToday(), left = Math.max(0, goal - mins), lv = level(store.xp)
+  const cur = UNITS.find(u => unitPct(u) < 0.8) || UNITS[UNITS.length - 1], cs = course()
   return (
     <>
       <Page tabs>
@@ -35,7 +35,7 @@ export function HomeView() {
         <Card>
           <CardHeader>
             <CardTitle>Tagesziel: {goal} Minuten</CardTitle>
-            <CardDescription>{dueIds().length} Wiederholungen fällig · {store.xp - lo} / {hi - lo} XP bis Level {lv + 1}</CardDescription>
+            <CardDescription data-course="">{dueIds().length === 1 ? "1 Wiederholung" : `${dueIds().length} Wiederholungen`} fällig · Kurs bis B1: {Math.round(cs.met * 100)} % kennengelernt, {Math.round(cs.solid * 100)} % sitzen</CardDescription>
           </CardHeader>
           <CardContent className="flex items-center gap-4">
             <Ring pct={mins / goal} className="size-16 text-base">{mins >= goal ? <><CheckIcon className="size-6 text-success" /><span className="sr-only">Tagesziel erreicht</span></> : `${left}′`}</Ring>
@@ -117,6 +117,8 @@ export function UnitView() {
   const u = unitOf(E.param as number)!
   const { done } = E.store
   const kg = u.tenses.map(t => group("k:" + t)).filter(g => !!g)
+  const [sure, setSure] = useState(false)
+  const fresh = u.cards.filter(id => !state(id)).length
   return (
     <>
       <TopBar title={`Lektion ${u.n}`} right={<Badge variant="secondary" className="mr-2">{u.level}</Badge>} />
@@ -126,13 +128,19 @@ export function UnitView() {
           <h2 className="font-heading text-2xl font-semibold tracking-tight">{u.title}</h2>
         </div>
         <Progress value={Math.round(unitPct(u) * 100)}>
-          <ProgressLabel>Gelernt</ProgressLabel>
-          <ProgressValue>{() => `${learned(u.ids)} / ${u.ids.length} Karten`}</ProgressValue>
+          <ProgressLabel>Kennengelernt</ProgressLabel>
+          <ProgressValue>{() => `${learned(u.cards)} / ${u.cards.length} Karten · ${solid(u.cards)} sitzen`}</ProgressValue>
         </Progress>
         <ul className="flex list-disc flex-col gap-1 pl-5 text-sm text-muted-foreground">
           {u.goals.map(g => <li key={g}>{g}</li>)}
         </ul>
         <Button data-a="unitMix" className="h-12 w-full text-base" onClick={() => actions.unitMix(u.n)}>Lektion lernen</Button>
+        {fresh > 0 && (
+          <Button variant="outline" data-a="skipUnit" className="h-auto min-h-11 w-full py-2 whitespace-normal" onClick={() => (sure ? (actions.skipUnit(u.n), setSure(false)) : setSure(true))}>
+            {sure ? `Sicher? ${fresh} Karten als bekannt markieren` : "Das kann ich schon · Lektion überspringen"}
+          </Button>
+        )}
+        {sure && <p className="text-sm text-muted-foreground">Die Karten kommen in den nächsten Wochen als Wiederholung zur Kontrolle. Was du doch nicht kannst, bleibt so im Kurs.</p>}
 
         <SectionTitle>Grammatik</SectionTitle>
         {u.grammar.map((g, i) => (
@@ -151,6 +159,10 @@ export function UnitView() {
           <NavRow icon={MessageCircleIcon} title="Sätze der Lektion" sub={`${learned(u.sg.ids)} / ${u.sg.ids.length} Sätze`} done={learned(u.sg.ids) === u.sg.ids.length} onClick={() => go("group", u.sg!.id)} />
         )}
         <NavRow icon={MessagesSquareIcon} title={u.dialog.title} sub="Dialog hören, lesen und verstehen" done={!!done["d:" + u.n]} data-a="dialog" onClick={() => actions.openDialog(u.n)} />
+        {u.n >= 5 && <>
+          <SectionTitle>Für die B1-Prüfung</SectionTitle>
+          <NavRow icon={GraduationCapIcon} title="Prüfungstraining" sub={`Lesen, Schreiben, Sprechen wie im DELE B1 · ${["r", "w", "s"].filter(p => done[`x:${u.n}:${p}`]).length} / 3 erledigt`} done={["r", "w", "s"].every(p => done[`x:${u.n}:${p}`])} data-a="exam" onClick={() => go("exam", u.n)} />
+        </>}
       </Page>
     </>
   )

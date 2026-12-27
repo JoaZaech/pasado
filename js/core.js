@@ -9,7 +9,8 @@
   // SM-2 style. q: 0 = wrong, 1 = right with a slip, 2 = right. State: i interval(days), e ease, r streak, l lapses, d due day.
   function grade(s, q, t) {
     s = s ? Object.assign({}, s) : { i: 0, e: 2.5, r: 0, l: 0 };
-    if (q === 0) { s.r = 0; s.i = 1; s.e = Math.max(1.3, s.e - 0.2); s.l++; }
+    if (q === 0) { s.r = s.i >= 7 ? 1 : 0; s.i = 1; // a card that sat well does not start from zero
+      s.e = Math.max(1.3, s.e - 0.2); s.l++; }
     else {
       s.r++;
       if (q === 1) s.e = Math.max(1.3, s.e - 0.15);
@@ -20,7 +21,7 @@
     return s;
   }
 
-  const norm = s => String(s).toLowerCase().replace(/[¿¡?!.,;:"“”«»…()]/g, ' ').replace(/\s+/g, ' ').trim();
+  const norm = s => String(s).toLowerCase().replace(/[¿¡?!.,;:"“”«»…()—–]/g, ' ').replace(/\s+/g, ' ').trim();
   // Drop accents but keep ñ (año/ano are different words).
   const stripAcc = s => s.replace(/ñ/g, '\u0001').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/\u0001/g, 'ñ');
   function lev(a, b) {

@@ -1,0 +1,337 @@
+[
+  {
+    "unit": 15,
+    "read": {
+      "title": "La sopa de tortilla de mi abuela",
+      "text": "Hola a todos. Hoy les traigo una receta fácil y barata: la sopa de tortilla que preparaba mi abuela en Puebla. Cuando yo era niña, la comíamos casi todos los domingos, y todavía es mi plato favorito cuando hace frío.\n\nPara cuatro porciones necesitan seis tomates, media cebolla, dos dientes de ajo, un litro de caldo de pollo, ocho tortillas de maíz, un aguacate y un poco de queso fresco.\n\nPrimero, corten las tortillas en tiras y fríanlas en aceite caliente durante dos minutos. Tengan cuidado, porque el aceite salta. Después, pónganlas sobre una servilleta de papel. A continuación, asen los tomates, la cebolla y el ajo en una sartén sin aceite y licúenlos con una taza de caldo. Pongan la salsa en una olla, añadan el resto del caldo y hiérvanlo todo a fuego lento durante quince minutos. Prueben la sopa y agreguen sal al gusto.\n\nPor último, sirvan la sopa bien caliente y pongan encima las tiras de tortilla, el aguacate picado y el queso. Un consejo: echen las tortillas justo antes de comer, porque se ponen blandas rápidamente.\n\nLa semana pasada preparé esta sopa para unos amigos alemanes y les encantó, pero me pidieron una versión menos picante. Por eso hoy no usé chile. Si a ustedes les gusta la comida picante, tuesten un chile seco y agréguenlo a la salsa.\n\nEscríbanme un comentario y cuéntenme cómo les quedó. ¡Buen provecho!",
+      "questions": [
+        {
+          "q": "¿Cuándo comía la autora esta sopa de niña?",
+          "options": ["Solo cuando estaba enferma.", "Casi todos los domingos.", "En las fiestas de Navidad."],
+          "answer": 1,
+          "why": "Im ersten Absatz steht: «la comíamos casi todos los domingos»."
+        },
+        {
+          "q": "¿Qué hay que hacer con los tomates, la cebolla y el ajo?",
+          "options": ["Asarlos en una sartén sin aceite y después licuarlos.", "Freírlos en aceite caliente durante dos minutos.", "Hervirlos por separado en un litro de agua."],
+          "answer": 0,
+          "why": "Im dritten Absatz heißt es: «asen los tomates, la cebolla y el ajo en una sartén sin aceite y licúenlos»."
+        },
+        {
+          "q": "¿Por qué recomienda echar las tortillas justo antes de comer?",
+          "options": ["Porque se enfrían muy rápido.", "Porque el aceite puede saltar.", "Porque se ponen blandas rápidamente."],
+          "answer": 2,
+          "why": "Der Tipp im vierten Absatz wird begründet mit «porque se ponen blandas rápidamente»."
+        },
+        {
+          "q": "¿Por qué la receta de hoy no lleva chile?",
+          "options": ["Porque a la autora no le gusta la comida picante.", "Porque sus amigos alemanes le pidieron una versión menos picante.", "Porque su abuela nunca usaba chile."],
+          "answer": 1,
+          "why": "Im fünften Absatz steht, dass die deutschen Freunde «una versión menos picante» wollten und sie deshalb keinen Chile benutzt hat."
+        }
+      ]
+    },
+    "write": {
+      "task": "Unos amigos van a quedarse en tu departamento mientras estás de viaje y quieren preparar tu plato favorito. Escríbeles un correo con las instrucciones.",
+      "points": [
+        "Saluda y di qué plato es.",
+        "Explica qué ingredientes tienen que comprar y dónde.",
+        "Explica paso a paso cómo se prepara.",
+        "Recomienda un restaurante cercano y un plato, por si no quieren cocinar."
+      ],
+      "words": "80-100",
+      "model": "Hola, Marta y Luis:\n\n¡Bienvenidos a mi departamento! Aquí va la receta de mi plato favorito, los tacos de pollo. Compren en el mercado de la esquina medio kilo de pollo, tortillas, dos tomates, una cebolla y un aguacate. Primero, corten el pollo en tiras y fríanlo con aceite. A continuación, piquen la cebolla y el tomate y mézclenlos con sal y limón. Por último, calienten las tortillas en la sartén y sírvanlas con todo. Si no tienen ganas de cocinar, vayan al restaurante La Casona, a dos cuadras, y pidan la sopa de tortilla.\n\n¡Buen provecho!\nAlex",
+      "check": [
+        "Hast du gegrüßt und dich verabschiedet?",
+        "Hast du die Anweisungen im Imperativ der ustedes-Form gegeben (compren, corten, sirvan)?",
+        "Hast du die Schritte mit primero, a continuación, por último gegliedert?",
+        "Stehen die angehängten Pronomen richtig und mit Akzent (fríanlo, mézclenlos)?"
+      ]
+    },
+    "speak": {
+      "task": "Habla de un plato que sabes preparar bien.",
+      "points": [
+        "¿Qué plato es y cuándo aprendiste a prepararlo?",
+        "¿Qué ingredientes lleva y cómo se prepara?",
+        "¿Cuándo y para quién lo cocinas?",
+        "¿Qué consejo das a alguien que quiere prepararlo?"
+      ],
+      "phrases": [
+        { "es": "Voy a hablar de un plato que preparo muchas veces.", "de": "Ich spreche über ein Gericht, das ich oft zubereite." },
+        { "es": "Lleva papas, cebolla y un poco de caldo.", "de": "Es enthält Kartoffeln, Zwiebeln und etwas Brühe." },
+        { "es": "Primero se cuecen las papas y después se pelan.", "de": "Zuerst kocht man die Kartoffeln und dann schält man sie." },
+        { "es": "Lo preparo cuando vienen amigos a comer.", "de": "Ich mache es, wenn Freunde zum Essen kommen." },
+        { "es": "Si quieren probarlo, háganlo un día antes.", "de": "Wenn ihr es probieren wollt, macht es einen Tag vorher." }
+      ],
+      "model": "Voy a hablar de un plato que preparo muchas veces: la ensalada de papa de mi abuela. Aprendí a prepararla a los quince años, porque ella la hacía en todas las fiestas de la familia. Es muy fácil. Primero se cuecen las papas con sal y se pelan. A continuación se cortan y se mezclan con cebolla picada, caldo caliente, aceite y vinagre. Por último se deja enfriar una hora. La preparo cuando vienen amigos a comer o cuando asamos carne en el jardín. Una vez les cociné esta ensalada a unos amigos mexicanos y les gustó mucho, pero le añadieron chile. Si quieren probarla, háganla un día antes: así tiene más sabor."
+    }
+  },
+  {
+    "unit": 16,
+    "read": {
+      "title": "Aviso del Centro de Salud San Martín: temporada de gripe",
+      "text": "Estimados pacientes:\n\nEn las últimas semanas han aumentado mucho los casos de gripe en nuestro barrio. Solo el lunes pasado atendimos a más de ochenta personas con fiebre, tos y dolor de garganta, y la sala de espera estuvo llena todo el día. Por eso les pedimos su ayuda.\n\nSi usted tiene síntomas leves, no venga de inmediato al consultorio. Quédese en casa, descanse y tome mucha agua. No vaya al trabajo ni mande a sus hijos a la escuela con fiebre, porque la gripe es muy contagiosa. No tome antibióticos sin receta médica: no curan la gripe y pueden ser dañinos. Para la tos puede comprar un jarabe en la farmacia.\n\nPida una cita solo si la fiebre dura más de tres días, si le cuesta respirar o si se marea. Llame por teléfono entre las ocho y las doce; no pida la cita por correo electrónico, porque no podemos contestar todos los mensajes. Las personas mayores de sesenta y cinco años y los pacientes con una enfermedad crónica deben llamar el primer día.\n\nAdemás, todavía tenemos vacunas contra la gripe. Puede vacunarse sin cita los martes y jueves por la tarde, de cuatro a siete. La vacuna es gratis para niños, mujeres embarazadas y personas mayores; los demás pacientes pagan una pequeña cantidad. Traiga su tarjeta del seguro médico.\n\nPor último, lávese las manos con frecuencia y no olvide cubrirse la boca al toser o estornudar.\n\nGracias por su colaboración.\nEl equipo del centro de salud",
+      "questions": [
+        {
+          "q": "¿Por qué escribe el centro de salud este aviso?",
+          "options": ["Porque hay muchos casos de gripe y el consultorio está lleno.", "Porque el centro va a cerrar durante unas semanas.", "Porque ya no quedan vacunas contra la gripe."],
+          "answer": 0,
+          "why": "Im ersten Absatz steht, dass die Grippefälle stark zugenommen haben und das Wartezimmer den ganzen Tag voll war."
+        },
+        {
+          "q": "¿Qué debe hacer una persona joven con síntomas leves?",
+          "options": ["Pedir una cita por correo electrónico.", "Tomar antibióticos durante tres días.", "Quedarse en casa, descansar y tomar mucha agua."],
+          "answer": 2,
+          "why": "Im zweiten Absatz heißt es: «Quédese en casa, descanse y tome mucha agua»."
+        },
+        {
+          "q": "¿Quiénes deben llamar el primer día?",
+          "options": ["Todos los pacientes con tos.", "Las personas mayores de 65 años y los pacientes con una enfermedad crónica.", "Los padres de niños que van a la escuela."],
+          "answer": 1,
+          "why": "Am Ende des dritten Absatzes steht, dass Menschen über 65 und chronisch Kranke am ersten Tag anrufen sollen."
+        },
+        {
+          "q": "¿Qué dice el aviso sobre la vacuna?",
+          "options": ["Es posible vacunarse sin cita dos tardes por semana.", "Es gratis para todos los pacientes.", "Solo se pone por la mañana, de ocho a doce."],
+          "answer": 0,
+          "why": "Im vierten Absatz steht: «Puede vacunarse sin cita los martes y jueves por la tarde»; gratis ist sie nur für bestimmte Gruppen."
+        }
+      ]
+    },
+    "write": {
+      "task": "Tu amigo Andrés te escribió un mensaje: tiene mucho estrés en el trabajo, duerme mal y le duele la espalda. Escríbele un correo.",
+      "points": [
+        "Saluda y reacciona a su mensaje.",
+        "Cuenta una experiencia parecida que tuviste tú.",
+        "Dale consejos: qué debe hacer y qué no debe hacer.",
+        "Proponle hacer algo juntos."
+      ],
+      "words": "80-100",
+      "model": "Hola, Andrés:\n\nGracias por tu mensaje. Siento mucho lo que me cuentas. El año pasado a mí me pasó algo parecido: trabajaba demasiado, dormía cinco horas y siempre me dolía la espalda. Fui al médico y me recetó ejercicios y una pomada. Te doy unos consejos: no te lleves trabajo a casa y no tomes café por la tarde. Deberías hacer ejercicio dos veces por semana y acostarte más temprano. Si el dolor sigue, pide una cita con un especialista; no esperes demasiado. ¿Por qué no salimos a caminar el sábado? Así hablamos con calma.\n\nUn abrazo y cuídate,\nAlex",
+      "check": [
+        "Hast du gegrüßt und dich verabschiedet?",
+        "Hast du deine eigene Erfahrung in der Vergangenheit erzählt (imperfecto und indefinido)?",
+        "Hast du Verbote mit no + subjuntivo gebildet (no tomes, no esperes)?",
+        "Steht das Pronomen beim verneinten Imperativ vor dem Verb (no te lleves)?"
+      ]
+    },
+    "speak": {
+      "task": "Habla de una vez que estuviste enfermo o enferma.",
+      "points": [
+        "¿Qué te pasó y qué síntomas tenías?",
+        "¿Fuiste al médico? ¿Qué te dijo?",
+        "¿Cuánto tiempo tardaste en mejorarte?",
+        "¿Qué haces ahora para cuidarte y qué consejos das?"
+      ],
+      "phrases": [
+        { "es": "Me desperté con fiebre y dolor de garganta.", "de": "Ich bin mit Fieber und Halsschmerzen aufgewacht." },
+        { "es": "Me sentía muy débil y me mareaba.", "de": "Ich fühlte mich sehr schwach und mir wurde schwindlig." },
+        { "es": "La doctora me recetó un jarabe para la tos.", "de": "Die Ärztin hat mir einen Hustensaft verschrieben." },
+        { "es": "Desde entonces me cuido más.", "de": "Seitdem achte ich mehr auf mich." },
+        { "es": "Mi consejo es: no vayas a trabajar con fiebre.", "de": "Mein Rat ist: Geh nicht mit Fieber zur Arbeit." }
+      ],
+      "model": "Quiero contar lo que me pasó el invierno pasado. Un lunes me desperté con fiebre, tos y dolor de garganta. Me sentía muy débil y me mareaba cuando me levantaba. Al principio pensé que era un resfriado leve y fui al trabajo, pero por la tarde estaba peor. Al día siguiente pedí una cita y fui al consultorio. La doctora me dijo: «Tiene gripe. Quédese en casa una semana, tome mucha agua y no haga ejercicio». También me recetó un jarabe para la tos. Estuve cinco días en cama. Desde entonces me cuido más: duermo ocho horas, como más fruta y me vacuno cada otoño. Mi consejo es: no vayas a trabajar con fiebre y no tomes medicamentos sin preguntarle al médico."
+    }
+  },
+  {
+    "unit": 17,
+    "read": {
+      "title": "Correo de Mariana: ¡Nos casamos!",
+      "text": "Querida Lena:\n\n¿Cómo estás? Espero que todo vaya bien en Hamburgo y que ya tengas menos trabajo que en primavera. Te escribo porque tengo una gran noticia: ¡Diego y yo nos casamos! La boda es el sábado 24 de octubre en Oaxaca, la ciudad de mis abuelos, y queremos que estés con nosotros ese día.\n\nLa ceremonia empieza a las cinco de la tarde en una iglesia pequeña del centro. Después hay una cena en el jardín de mi tía, con música en vivo, baile y fuegos artificiales a medianoche. Mi mamá quiere que todo sea muy tradicional, así que va a haber mole, mezcal y hasta una piñata para los niños. Yo solo quiero que la gente se divierta y que no llueva.\n\nNo quiero que gastes mucho dinero en un regalo; solo esperamos que vengas. Eso sí, te pido un favor: necesito que me confirmes antes del 30 de septiembre, porque tenemos que reservar las habitaciones del hotel. Los invitados que vienen de lejos pueden quedarse allí dos noches y nosotros pagamos la primera.\n\nSi puedes, quédate unos días más. Una semana después es el Día de Muertos y me encantaría enseñarte los altares, las velas y los desfiles. Es mi tradición favorita. Ojalá puedas pedir vacaciones.\n\nDiego te manda saludos. ¡Que tengas una buena semana!\n\nUn abrazo fuerte,\nMariana",
+      "questions": [
+        {
+          "q": "¿Para qué le escribe Mariana a Lena?",
+          "options": ["Para pedirle ayuda con los preparativos.", "Para contarle cómo fue su boda.", "Para invitarla a su boda."],
+          "answer": 2,
+          "why": "Im ersten Absatz kündigt Mariana die Hochzeit an und schreibt: «queremos que estés con nosotros ese día»."
+        },
+        {
+          "q": "¿Qué quiere la mamá de Mariana?",
+          "options": ["Que la fiesta sea muy tradicional.", "Que la cena sea en un hotel.", "Que no haya niños en la fiesta."],
+          "answer": 0,
+          "why": "Im zweiten Absatz steht: «Mi mamá quiere que todo sea muy tradicional»."
+        },
+        {
+          "q": "¿Qué tiene que hacer Lena antes del 30 de septiembre?",
+          "options": ["Pagar las dos noches de hotel.", "Confirmar si va a ir.", "Comprar un regalo para los novios."],
+          "answer": 1,
+          "why": "Im dritten Absatz bittet Mariana: «necesito que me confirmes antes del 30 de septiembre»."
+        },
+        {
+          "q": "¿Qué le propone Mariana al final?",
+          "options": ["Viajar juntas por México antes de la boda.", "Quedarse más tiempo para conocer el Día de Muertos.", "Volver el año próximo para el carnaval."],
+          "answer": 1,
+          "why": "Im vierten Absatz schlägt sie vor, ein paar Tage länger zu bleiben, weil eine Woche später der Día de Muertos ist."
+        }
+      ]
+    },
+    "write": {
+      "task": "Tu amiga Carolina te invitó a su fiesta de cumpleaños, pero no puedes ir. Escríbele un correo.",
+      "points": [
+        "Agradece la invitación y felicítala.",
+        "Explica por qué no puedes ir.",
+        "Expresa tus deseos para la fiesta.",
+        "Propón otro día para verse y celebrar."
+      ],
+      "words": "80-100",
+      "model": "Querida Carolina:\n\n¡Muchas gracias por la invitación y feliz cumpleaños! Me encantaría ir a tu fiesta, pero lamentablemente no puedo: ese sábado es la boda de mi primo en Múnich y mi familia quiere que yo esté allí. Lo siento mucho. Espero que la pases muy bien con tus amigos y que no llueva, porque sé que quieres hacer la fiesta en el jardín. ¡Ojalá alguien saque muchas fotos! ¿Qué te parece si te invito a cenar el viernes siguiente? Quiero que brindemos y que me cuentes todo.\n\n¡Que cumplas muchos más!\nUn abrazo fuerte,\nAlex",
+      "check": [
+        "Hast du dich bedankt und gratuliert?",
+        "Hast du klar und höflich gesagt, warum du nicht kommen kannst?",
+        "Hast du Wünsche mit espero que, ojalá oder que + subjuntivo ausgedrückt?",
+        "Hast du einen konkreten anderen Termin vorgeschlagen?"
+      ]
+    },
+    "speak": {
+      "task": "Habla de una fiesta o tradición importante en tu país o en tu familia.",
+      "points": [
+        "¿Qué fiesta es y cuándo se celebra?",
+        "¿Qué hacen ese día? ¿Qué se come?",
+        "¿Cómo la celebrabas en tu infancia?",
+        "¿En qué es diferente de una fiesta de un país hispanohablante?"
+      ],
+      "phrases": [
+        { "es": "Es la fiesta más importante en mi familia.", "de": "Es ist das wichtigste Fest in meiner Familie." },
+        { "es": "Ese día nos reunimos todos en casa de mis padres.", "de": "An diesem Tag treffen wir uns alle bei meinen Eltern." },
+        { "es": "Lo que más me gusta es que viene toda la familia.", "de": "Am besten gefällt mir, dass die ganze Familie kommt." },
+        { "es": "En México, en cambio, la fiesta es más alegre.", "de": "In Mexiko dagegen ist das Fest fröhlicher." },
+        { "es": "Ojalá este año nieve.", "de": "Hoffentlich schneit es dieses Jahr." }
+      ],
+      "model": "Voy a hablar de la Navidad, que es la fiesta más importante en mi familia. En Alemania la celebramos sobre todo el 24 de diciembre, en Nochebuena. Por la tarde decoramos el árbol con adornos y velas, y por la noche cenamos juntos; en mi casa siempre hay salchichas con ensalada de papa. Después abrimos los regalos y cantamos. En mi infancia la celebrábamos en casa de mis abuelos y yo esperaba ese momento todo el año. Lo que más me gusta es que nos reunimos todos, también mis tíos que viven lejos. En México, en cambio, la fiesta es más alegre y ruidosa: hay piñatas y fuegos artificiales. Me encantaría conocerla algún día. Ojalá este año nieve y espero que venga toda mi familia."
+    }
+  },
+  {
+    "unit": 18,
+    "read": {
+      "title": "Carta de la semana: «Mi mejor amiga ya no tiene tiempo para mí»",
+      "text": "Hola, Elena:\n\nTe escribo porque no sé qué hacer. Paula y yo somos amigas desde la escuela. Antes nos veíamos casi todos los días y nos contábamos todo. Hace seis meses ella empezó a salir con Rodrigo y desde entonces casi no nos vemos. Me alegra que esté enamorada, de verdad, pero me molesta que cancele nuestros planes a última hora y que solo me escriba cuando tiene un problema con él.\n\nEl mes pasado fue mi cumpleaños. Paula me prometió venir, pero llegó dos horas tarde y se fue después de veinte minutos porque Rodrigo la estaba esperando. Me dio mucha rabia y, sobre todo, mucha tristeza. No le dije nada porque me da miedo que se enoje y que perdamos la amistad.\n\nMi hermana dice que es normal que las parejas nuevas quieran estar solas y que debo tener paciencia. Puede ser, pero a mí me parece injusto que siempre sea yo la que espera. Rodrigo me cae bien y no tengo celos de él. Lo que me duele es sentir que ya no soy importante para Paula. Últimamente me he vuelto más callada y mis compañeros del trabajo lo notan.\n\n¿Es mejor que hable con ella o que espere un poco más? No quiero pelearme con Paula, pero tampoco puedo aguantar así mucho tiempo.\n\nGracias por tu consejo.\nSofía, 27 años, Bogotá",
+      "questions": [
+        {
+          "q": "¿Qué le molesta a Sofía?",
+          "options": ["Que Paula esté enamorada de Rodrigo.", "Que Paula cancele los planes a última hora.", "Que Paula le escriba demasiados mensajes."],
+          "answer": 1,
+          "why": "Im ersten Absatz steht: «me molesta que cancele nuestros planes a última hora»; dass Paula verliebt ist, freut sie."
+        },
+        {
+          "q": "¿Qué pasó en el cumpleaños de Sofía?",
+          "options": ["Paula llegó tarde y se fue muy pronto.", "Paula no fue a la fiesta.", "Paula fue con Rodrigo y se pelearon."],
+          "answer": 0,
+          "why": "Im zweiten Absatz steht, dass Paula zwei Stunden zu spät kam und nach zwanzig Minuten wieder ging."
+        },
+        {
+          "q": "¿Por qué Sofía no le dijo nada a Paula?",
+          "options": ["Porque su hermana le pidió paciencia.", "Porque Rodrigo le cae mal.", "Porque tiene miedo de perder la amistad."],
+          "answer": 2,
+          "why": "Am Ende des zweiten Absatzes schreibt sie: «me da miedo que se enoje y que perdamos la amistad»."
+        },
+        {
+          "q": "¿Qué opina la hermana de Sofía?",
+          "options": ["Que Sofía tiene celos de Rodrigo.", "Que la situación es normal y que Sofía debe tener paciencia.", "Que Sofía debe buscar nuevas amigas."],
+          "answer": 1,
+          "why": "Im dritten Absatz sagt die Schwester, es sei normal, dass neue Paare allein sein wollen, und Sofía solle Geduld haben."
+        }
+      ]
+    },
+    "write": {
+      "task": "El fin de semana tuviste una discusión con un buen amigo y quieres arreglar la situación. Escríbele un correo.",
+      "points": [
+        "Discúlpate por la discusión.",
+        "Explica qué pasó y cómo te sentiste.",
+        "Di qué te molesta y qué es importante para ti en la amistad.",
+        "Propón un encuentro para hablar."
+      ],
+      "words": "80-100",
+      "model": "Hola, Daniel:\n\nTe escribo porque quiero disculparme por lo del sábado. Siento mucho mi reacción; me arrepiento de verdad. Tenía mucho estrés por el trabajo y, cuando llegaste una hora tarde sin avisar, me dio rabia y dije cosas feas. No fue justo. Para mí es importante que seamos sinceros: me molesta que no me avises, pero entiendo que tú también tenías un mal día. Me alegra que seamos amigos desde hace tantos años y no quiero que una discusión tonta cambie eso. ¿Nos tomamos un café el jueves para hablar con calma? Espero que me perdones.\n\nUn abrazo,\nAlex",
+      "check": [
+        "Hast du dich klar entschuldigt?",
+        "Hast du erzählt, was passiert ist und wie du dich gefühlt hast (me dio rabia, me puse ...)?",
+        "Steht nach me molesta que, me alegra que und es importante que der Subjuntivo?",
+        "Hast du ein Treffen vorgeschlagen und dich verabschiedet?"
+      ]
+    },
+    "speak": {
+      "task": "Habla de una persona importante en tu vida.",
+      "points": [
+        "¿Quién es y cómo se conocieron?",
+        "¿Qué te gusta de esa persona y qué te molesta?",
+        "¿Tuvieron alguna vez una pelea o un momento difícil?",
+        "¿Cómo ha cambiado su relación con el tiempo?"
+      ],
+      "phrases": [
+        { "es": "Nos conocimos en la escuela y nos llevamos muy bien.", "de": "Wir haben uns in der Schule kennengelernt und verstehen uns sehr gut." },
+        { "es": "Me encanta que siempre me escuche.", "de": "Ich finde es toll, dass sie mir immer zuhört." },
+        { "es": "Lo único que me molesta es que nunca conteste los mensajes.", "de": "Das Einzige, was mich stört, ist, dass sie nie auf Nachrichten antwortet." },
+        { "es": "Nos peleamos, pero al final nos reconciliamos.", "de": "Wir haben uns gestritten, aber am Ende haben wir uns versöhnt." },
+        { "es": "Para mí es fundamental que los amigos se apoyen.", "de": "Für mich ist es grundlegend, dass Freunde einander unterstützen." }
+      ],
+      "model": "Voy a hablar de mi mejor amiga, Hanna. Nos conocimos en la escuela cuando teníamos doce años y desde entonces nos llevamos muy bien. Es una persona alegre, paciente y muy sincera. Me encanta que siempre me escuche y que me diga la verdad. Lo único que me molesta es que casi nunca conteste los mensajes. Hace dos años nos peleamos porque olvidó mi cumpleaños. Me puse muy triste y no hablamos durante un mes. Al final ella se disculpó y nos reconciliamos. Con el tiempo nuestra relación ha cambiado: ahora vivimos en ciudades diferentes y nos vemos poco, pero confío en ella completamente. Para mí es fundamental que los amigos se apoyen en los momentos difíciles."
+    }
+  },
+  {
+    "unit": 19,
+    "read": {
+      "title": "¿Votar a los 16 años? Los jóvenes opinan",
+      "text": "El gobierno presentó esta semana una propuesta polémica: bajar la edad para votar de 18 a 16 años en las elecciones locales. Según la ministra de Educación, los jóvenes de hoy están mejor informados que nunca y tienen derecho a participar en las decisiones sobre su futuro. El Congreso va a discutir la propuesta el próximo mes.\n\nNuestro periódico habló con estudiantes y profesores de un colegio público de la capital, y las opiniones están divididas. «Estoy a favor», dice Camila, de 16 años. «Creo que tenemos ideas claras sobre temas como el medio ambiente o la educación. No es verdad que a los jóvenes no nos interese la política; lo que pasa es que nadie nos pregunta». Su compañero Mateo, en cambio, no está de acuerdo: «Dudo que a mi edad tengamos suficiente experiencia. Muchos de mis amigos solo repiten lo que ven en las redes sociales».\n\nEl profesor de Historia, Julián Rojas, piensa que el problema no es la edad. «Por un lado, es posible que el voto motive a los alumnos a informarse más. Por otro lado, no creo que sirva de mucho sin una buena educación política en las escuelas. En mi opinión, primero hay que cambiar las clases».\n\nUna encuesta reciente muestra que la mayoría de los ciudadanos adultos, el 58 %, está en contra de la propuesta, mientras que entre los menores de 25 años el 64 % está a favor. Sin duda, el debate apenas empieza.",
+      "questions": [
+        {
+          "q": "¿Qué propone el gobierno?",
+          "options": ["Que el voto sea obligatorio para los jóvenes.", "Que los jóvenes de 16 años puedan votar en las elecciones locales.", "Que haya más clases de política en los colegios públicos."],
+          "answer": 1,
+          "why": "Im ersten Absatz steht der Vorschlag: «bajar la edad para votar de 18 a 16 años en las elecciones locales»."
+        },
+        {
+          "q": "Según Camila, los jóvenes...",
+          "options": ["no tienen ideas claras sobre la educación.", "solo repiten lo que ven en las redes sociales.", "se interesan por la política, pero nadie les pregunta."],
+          "answer": 2,
+          "why": "Camila sagt im zweiten Absatz, es stimme nicht, dass Jugendliche sich nicht für Politik interessieren: «nadie nos pregunta»."
+        },
+        {
+          "q": "¿Por qué Mateo está en contra?",
+          "options": ["Porque duda que a los 16 años tengan suficiente experiencia.", "Porque no le interesan las elecciones locales.", "Porque cree que los políticos no escuchan a los jóvenes."],
+          "answer": 0,
+          "why": "Mateo sagt im zweiten Absatz: «Dudo que a mi edad tengamos suficiente experiencia»."
+        },
+        {
+          "q": "¿Qué piensa el profesor Rojas?",
+          "options": ["Que el voto a los 16 años no puede motivar a nadie.", "Que la edad es el problema principal.", "Que primero hay que mejorar la educación política en las escuelas."],
+          "answer": 2,
+          "why": "Im dritten Absatz sagt der Lehrer, ohne gute politische Bildung bringe es wenig: «primero hay que cambiar las clases»."
+        }
+      ]
+    },
+    "write": {
+      "task": "En un foro de internet se discute esta pregunta: «¿Debe ser gratis el transporte público?». Escribe un comentario para el foro.",
+      "points": [
+        "Da tu opinión sobre el tema.",
+        "Explica una ventaja y una desventaja.",
+        "Cuenta cómo es la situación en tu ciudad.",
+        "Propón una solución y termina con una pregunta a los otros lectores."
+      ],
+      "words": "80-100",
+      "model": "Hola a todos:\n\nEn mi opinión, el transporte público gratis es una buena idea, pero no creo que resuelva todos los problemas. Por un lado, es verdad que ayuda a las personas pobres y que hay menos carros en el centro. Por otro lado, alguien tiene que pagarlo, y dudo que los ciudadanos quieran pagar más impuestos. En mi ciudad, Hamburgo, el boleto mensual es barato desde hace dos años y ahora más gente va al trabajo en tren. Sin embargo, los buses están llenos. Por lo tanto, prefiero un precio bajo y más buses. ¿Qué piensan ustedes?\n\nSaludos,\nAlex",
+      "check": [
+        "Hast du deine Meinung klar gesagt (en mi opinión, creo que)?",
+        "Hast du mit por un lado ... por otro lado einen Vorteil und einen Nachteil genannt?",
+        "Steht nach no creo que und dudo que der Subjuntivo, nach creo que und es verdad que der Indikativ?",
+        "Hast du eine Lösung vorgeschlagen und mit einer Frage an die anderen geendet?"
+      ]
+    },
+    "speak": {
+      "task": "Habla de un problema social que te parece importante en tu ciudad o en tu país.",
+      "points": [
+        "¿Qué problema es y a quién afecta?",
+        "¿Cuáles son las causas, en tu opinión?",
+        "¿Qué dicen los políticos? ¿Estás de acuerdo?",
+        "¿Qué soluciones te parecen posibles?"
+      ],
+      "phrases": [
+        { "es": "Voy a hablar de un problema que me parece muy importante.", "de": "Ich spreche über ein Problem, das ich sehr wichtig finde." },
+        { "es": "En mi opinión, es injusto.", "de": "Meiner Meinung nach ist das ungerecht." },
+        { "es": "Yo no estoy de acuerdo con esa idea.", "de": "Ich bin mit dieser Idee nicht einverstanden." },
+        { "es": "Dudo que los precios bajen solos.", "de": "Ich bezweifle, dass die Preise von allein sinken." },
+        { "es": "En resumen, no creo que haya una solución fácil.", "de": "Kurz gesagt, ich glaube nicht, dass es eine einfache Lösung gibt." }
+      ],
+      "model": "Voy a hablar de un problema que me parece muy importante: el precio de la vivienda en las ciudades grandes. En mi ciudad, los alquileres han subido mucho en los últimos años y muchas familias jóvenes ya no pueden vivir en el centro. En mi opinión, es injusto, porque todos tenemos derecho a una vivienda. Creo que la causa principal es que hay pocos departamentos y mucha gente. Algunos políticos dicen que el mercado va a resolver el problema, pero yo no estoy de acuerdo; dudo que los precios bajen solos. Por un lado, el gobierno debe construir más viviendas públicas. Por otro lado, es posible que también ayude limitar los alquileres. En resumen, no creo que haya una solución fácil."
+    }
+  }
+]

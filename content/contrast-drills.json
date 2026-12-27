@@ -443,14 +443,14 @@
     "why": "Indefinido: Eine Jahreszahl in der Vergangenheit verlangt das Indefinido."
    },
    {
-    "es": "Esta semana ___ mucho y todavía no es viernes.",
+    "es": "¿Alguna vez ___ en Argentina?",
     "options": [
-     "trabajé",
-     "he trabajado"
+     "estuviste",
+     "has estado"
     ],
-    "answer": "he trabajado",
-    "de": "Diese Woche habe ich viel gearbeitet, und es ist noch nicht Freitag.",
-    "why": "Perfecto: „esta semana“ ist ein Zeitraum, der noch nicht abgeschlossen ist."
+    "answer": "has estado",
+    "de": "Warst du schon einmal in Argentinien?",
+    "why": "Perfecto: „alguna vez“ fragt nach einer Erfahrung bis heute, ohne festen Zeitpunkt."
    },
    {
     "es": "La semana pasada ___ un carro nuevo.",

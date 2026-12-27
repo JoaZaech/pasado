@@ -38,21 +38,21 @@
     {"es": "lavarse", "de": "sich waschen", "ex": "Me lavo las manos antes de comer.", "exDe": "Ich wasche mir vor dem Essen die Hände.", "w": "Me lavo"},
     {"es": "secarse", "de": "sich abtrocknen", "ex": "Mi hija se seca el pelo con una toalla.", "exDe": "Meine Tochter trocknet sich die Haare mit einem Handtuch.", "w": "se seca"},
     {"es": "vestirse", "de": "sich anziehen", "ex": "Mi hijo ya se viste solo.", "exDe": "Mein Sohn zieht sich schon allein an.", "w": "se viste"},
-    {"es": "peinarse", "de": "sich kämmen", "ex": "Ella se peinó frente al espejo.", "exDe": "Sie hat sich vor dem Spiegel gekämmt.", "w": "se peinó"},
+    {"es": "peinarse", "de": "sich kämmen", "ex": "Mi hija se peina sola.", "exDe": "Meine Tochter kämmt sich allein.", "w": "se peina"},
     {"es": "cepillarse los dientes", "de": "sich die Zähne putzen", "ex": "Me cepillo los dientes después de cada comida.", "exDe": "Ich putze mir nach jeder Mahlzeit die Zähne.", "w": "Me cepillo los dientes", "alt": "In Spanien meist: lavarse los dientes."},
     {"es": "afeitarse", "de": "sich rasieren", "ex": "Mi papá se afeita todas las mañanas.", "exDe": "Mein Papa rasiert sich jeden Morgen.", "w": "se afeita", "alt": "In Mexiko auch: rasurarse."},
-    {"es": "maquillarse", "de": "sich schminken", "ex": "Mi mamá se maquilló en cinco minutos.", "exDe": "Meine Mama hat sich in fünf Minuten geschminkt.", "w": "se maquilló"},
+    {"es": "maquillarse", "de": "sich schminken", "ex": "Mi mamá se maquilla en cinco minutos.", "exDe": "Meine Mama schminkt sich in fünf Minuten.", "w": "se maquilla"},
     {"es": "arreglarse", "de": "sich fertig machen, sich zurechtmachen", "ex": "Tengo que arreglarme para la fiesta.", "exDe": "Ich muss mich für die Party fertig machen.", "w": "arreglarme"},
     {"es": "desayunar", "de": "frühstücken", "ex": "Esta mañana desayuné café con pan.", "exDe": "Heute Morgen habe ich Kaffee mit Brot gefrühstückt.", "w": "desayuné"},
     {"es": "almorzar", "de": "zu Mittag essen", "ex": "¿Dónde almuerzas entre semana?", "exDe": "Wo isst du unter der Woche zu Mittag?", "w": "almuerzas"},
     {"es": "cenar", "de": "zu Abend essen", "ex": "Hoy vamos a cenar en casa.", "exDe": "Heute werden wir zu Hause zu Abend essen.", "w": "cenar"},
     {"es": "acostarse", "de": "ins Bett gehen, sich hinlegen", "ex": "Anoche mis padres se acostaron a las diez.", "exDe": "Gestern Abend sind meine Eltern um zehn ins Bett gegangen.", "w": "se acostaron"},
-    {"es": "dormirse", "de": "einschlafen", "ex": "El bebé se durmió en el carro.", "exDe": "Das Baby ist im Auto eingeschlafen.", "w": "se durmió"},
+    {"es": "dormirse", "de": "einschlafen", "ex": "El bebé siempre se duerme en el carro.", "exDe": "Das Baby schläft im Auto immer ein.", "w": "se duerme"},
     {"es": "quedarse", "de": "bleiben", "ex": "Ayer me quedé en casa todo el día.", "exDe": "Gestern bin ich den ganzen Tag zu Hause geblieben.", "w": "me quedé"},
     {"es": "apurarse", "de": "sich beeilen", "ex": "Tenemos que apurarnos, ya es tarde.", "exDe": "Wir müssen uns beeilen, es ist schon spät.", "w": "apurarnos", "alt": "In Spanien: darse prisa."},
-    {"es": "relajarse", "de": "sich entspannen", "ex": "El domingo me relajé en el parque.", "exDe": "Am Sonntag habe ich mich im Park entspannt.", "w": "me relajé"},
+    {"es": "relajarse", "de": "sich entspannen", "ex": "Los domingos me relajo en el parque.", "exDe": "Sonntags entspanne ich mich im Park.", "w": "me relajo"},
     {"es": "madrugar", "de": "(sehr) früh aufstehen", "ex": "Mañana tengo que madrugar para ir al aeropuerto.", "exDe": "Morgen muss ich früh aufstehen, um zum Flughafen zu fahren.", "w": "madrugar"},
-    {"es": "tardar", "de": "(Zeit) brauchen, dauern", "ex": "Ayer tardé una hora en llegar al trabajo.", "exDe": "Gestern habe ich eine Stunde bis zur Arbeit gebraucht.", "w": "tardé"},
+    {"es": "tardar", "de": "(Zeit) brauchen, dauern", "ex": "Tardo media hora en llegar al trabajo.", "exDe": "Ich brauche eine halbe Stunde bis zur Arbeit.", "w": "Tardo"},
     {"es": "soler", "de": "etwas gewöhnlich tun, pflegen zu", "ex": "Suelo cenar a las ocho.", "exDe": "Ich esse gewöhnlich um acht zu Abend.", "w": "Suelo"},
     {"es": "sentarse", "de": "sich (hin)setzen", "ex": "Ayer me senté cerca de la ventana.", "exDe": "Gestern habe ich mich in die Nähe des Fensters gesetzt.", "w": "me senté"}
    ]
@@ -85,7 +85,7 @@
     {"es": "el título", "de": "der Abschluss, der Titel", "ex": "Necesito el título para ese trabajo.", "exDe": "Ich brauche den Abschluss für diese Stelle.", "w": "título"},
     {"es": "el maestro", "de": "der Lehrer (v. a. Grundschule)", "ex": "El maestro explicó todo con paciencia.", "exDe": "Der Lehrer hat alles mit Geduld erklärt.", "w": "maestro"},
     {"es": "el alumno", "de": "der Schüler", "ex": "Ayer llegaron dos alumnos nuevos a mi clase.", "exDe": "Gestern sind zwei neue Schüler in meine Klasse gekommen.", "w": "alumnos"},
-    {"es": "el salón de clases", "de": "das Klassenzimmer", "ex": "El salón de clases tiene ventanas grandes.", "exDe": "Das Klassenzimmer hat große Fenster.", "w": "salón de clases", "alt": "In Spanien: el aula."}
+    {"es": "el salón de clases", "de": "das Klassenzimmer", "ex": "El salón de clases tiene ventanas grandes.", "exDe": "Das Klassenzimmer hat große Fenster.", "w": "salón de clases", "alt": "auch: el aula (überall, auch in Argentinien)"}
    ]
   },
   {

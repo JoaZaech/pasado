@@ -147,7 +147,7 @@
   {"es": "Al cabo de una hora vinieron los bomberos.", "de": "Nach einer Stunde kam die Feuerwehr.", "form": "vinieron", "verb": "venir", "tense": "indef", "person": 5}
  ],
  "dialog": {
-  "title": "In einer Bar in Buenos Aires: Das gestohlene Handy",
+  "title": "In einer Bar in Lima: Das gestohlene Handy",
   "lines": [
    {"who": "Nico", "es": "¿Sabes qué? No te lo vas a creer: ayer me robaron el celular.", "de": "Weißt du was? Du wirst es nicht glauben: Gestern wurde mir das Handy gestohlen."},
    {"who": "Vera", "es": "¡No me digas! ¿Y qué pasó? ¿Dónde fue?", "de": "Sag bloß! Und was ist passiert? Wo war das?"},

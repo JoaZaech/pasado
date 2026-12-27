@@ -64,7 +64,7 @@ export function save() {
 type DialogState = { n: number; shown: Set<number>; ans: Record<number, number>; playing: number | null }
 type MatchCard = { id: string; t: string; lang: "es" | "de" }
 type MatchState = { cards: MatchCard[]; sel: number | null; gone: Set<number>; miss: number[] | null; t0: number; secs: number; timer: number; won: boolean; record?: boolean }
-export type View = "home" | "practice" | "stats" | "more" | "unit" | "dialog" | "session" | "summary" | "match" | "verbs" | "verb" | "dict" | "grammar" | "page" | "settings" | "help" | "videos" | "podcasts" | "group"
+export type View = "home" | "practice" | "stats" | "more" | "unit" | "dialog" | "session" | "summary" | "match" | "verbs" | "verb" | "dict" | "grammar" | "page" | "settings" | "help" | "videos" | "podcasts" | "group" | "exam"
 export const TABS: View[] = ["home", "practice", "stats", "more"]
 
 // The one mutable state object.
@@ -137,7 +137,7 @@ export const UNITS: Unit[] = DATA.units.map(u => {
   const sg = group("s:u" + String(u.n).padStart(2, "0"))
   if (sg) for (const l of u.dialog.lines) if (tokens(l.es).length >= 3 && tokens(l.es).length <= 12) addSentence({ es: l.es, de: l.de }, sg)
   const vgs = GROUPS.filter(g => g.k === "v" && (g.unit === u.n || u.uses.includes(g.id.slice(2))))
-  return { ...u, vgs, sg, ids: vgs.flatMap(g => g.ids).concat(sg ? sg.ids : []) }
+  return { ...u, vgs, sg, ids: vgs.flatMap(g => g.ids).concat(sg ? sg.ids : []), cards: [] as string[] }
 })
 export const unitOf = (n: number) => UNITS.find(u => u.n === n)
 
@@ -158,13 +158,22 @@ export const NEW_ORDER = (() => {
     for (let i = 0, n = 0; n < total; i++) { const kind = pattern[i % pattern.length]; if (pos[kind] < lists[kind].length) { push(lists[kind][pos[kind]++]); n++ } }
   }
   const kq = Object.fromEntries(TENSE_KEYS.map(t => [t, idsOf("k:" + t).slice()])) as Record<Tense, string[]>
-  const cq = idsOf("c").slice()
+  // Contrast drills come with the unit that teaches them, not in file order.
+  const drillUnit = (c: CItem) => c.unit || (c.options.some(o => /^(por|para)$/i.test(o)) ? 20
+    : c.options.every(o => /^(soy|eres|es|somos|son|estoy|estás|está|estamos|están|era|eran|estaba|estaban|fue|estuvo|ser|estar)$/i.test(o)) ? 3
+    : c.options.some(o => /^(he|has|ha|hemos|han) /i.test(o)) ? 9 : 7)
+  const cq = idsOf("c").slice().sort((x, y) => drillUnit(ITEMS.get(x) as CItem) - drillUnit(ITEMS.get(y) as CItem))
+  const fq = idsOf("frases").slice() // everyday conversation phrases: a few with every unit
   const active: Tense[] = []
   for (const u of UNITS) {
+    const from = out.length
     for (const t of u.tenses) if (!active.includes(t)) active.push(t)
     const own = roundRobin(u.tenses.map(t => kq[t].splice(0, 12)))
     const older = roundRobin(active.filter(t => !u.tenses.includes(t)).map(t => kq[t].splice(0, 6)))
-    mix(roundRobin(u.vgs.map(g => g.ids)), own.concat(older).slice(0, 40), u.sg ? u.sg.ids : [], cq.splice(0, 3))
+    const drills = cq.filter(id => drillUnit(ITEMS.get(id) as CItem) <= u.n).slice(0, 8)
+    for (const id of drills) cq.splice(cq.indexOf(id), 1)
+    mix(roundRobin(u.vgs.map(g => g.ids)), own.concat(older).slice(0, 40), (u.sg ? u.sg.ids : []).concat(fq.splice(0, 3)), drills)
+    u.cards = out.slice(from)
   }
   mix(roundRobin(GROUPS.filter(g => g.k === "v").map(g => g.ids)).filter(id => !used.has(id)),
     roundRobin(TENSE_KEYS.map(t => idsOf("k:" + t))).filter(id => !used.has(id)),
@@ -179,6 +188,13 @@ export function formsOf(inf: string) {
   const m = new Map<string, string>()
   for (const t of TENSE_KEYS) for (const p of Conj.persons(t)) { const f = conjugate(inf, t, p); if (!m.has(f)) m.set(f, `${TENSES[t].es}, ${PRONOUNS[p]}`) }
   return (formCache[inf] = m)
+}
+// The vos form (Argentina, Uruguay) for the two tenses where it differs from tú.
+export function voseo(inf: string, tense: Tense) {
+  if (tense !== "pres" && tense !== "imp") return null
+  const base = inf.replace(/se$/, ""), stem = base.slice(0, -2), end = base.slice(-2).replace("í", "i")
+  if (tense === "pres") return ({ ser: "sos", ir: "vas", haber: "has", estar: "estás", ver: "ves", dar: "das" } as Record<string, string>)[base] || stem + { ar: "ás", er: "és", ir: "ís" }[end]
+  return ({ ir: "andá", ser: "sé" } as Record<string, string>)[base] || stem + { ar: "á", er: "é", ir: "í" }[end]
 }
 export const personsFor = (t: Tense, all?: boolean) => Conj.persons(t).filter(p => all || p !== 4 || E.store.settings.vos)
 
@@ -237,6 +253,15 @@ export function confetti() {
 export const TASKS: Record<number, number> = { 5: 12, 10: 24, 15: 36 }
 export const state = (id: string): CardState | undefined => E.store.items[id]
 export const learned = (ids: string[]) => ids.filter(id => state(id)).length
+// "Sitzt": answered right often enough that the next review is a week or more away.
+export const solid = (ids: string[]) => ids.filter(id => (state(id)?.i ?? 0) >= 7).length
+// The whole course from unit 1 to 24, with verb forms and contrast drills: how much you have met and how much sits.
+export function course() {
+  const ids = UNITS.flatMap(u => u.cards), n = ids.length || 1
+  return { total: ids.length, met: learned(ids) / n, solid: solid(ids) / n }
+}
+// The unit you are working on: the first with cards you have not met.
+export const currentUnit = () => UNITS.find(u => learned(u.cards) < u.cards.length)
 export const dueIds = () => { const t = Core.today(); return [...ITEMS.keys()].filter(id => { const s = state(id); return s && s.d <= t }) }
 const newToday = () => (E.store.newDay.day === Core.today() ? E.store.newDay.count : 0)
 export const goalXp = () => (TASKS[E.store.settings.min] || 24) * 5
@@ -300,7 +325,7 @@ function dailyGift() {
   const bonus = rand([10, 10, 15, 15, 20, 20, 25, 30, 50, 100])
   E.store.gift = t; E.S!.gift = bonus; E.S!.xp += bonus; addXp(bonus)
 }
-export const unitPct = (u: Unit) => (u.ids.length ? learned(u.ids) / u.ids.length : 0)
+export const unitPct = (u: Unit) => (u.cards.length ? learned(u.cards) / u.cards.length : 0)
 const kindCount = (k: string) => [...ITEMS.values()].filter(i => i.k === k && state(i.id)).length
 export type Achievement = { icon: string; name: string; desc: string; test: () => boolean }
 const ach = (icon: string, name: string, desc: string, test: () => boolean): Achievement => ({ icon, name, desc, test })
@@ -323,7 +348,8 @@ export const ACH: Achievement[] = [
   ach("brain", "Langzeitgedächtnis", "100 Karten mit Abstand über 3 Wochen", () => Object.values(E.store.items).filter(s => s.i >= 21).length >= 100),
   ach("check", "Erste Lektion", "Eine Lektion zu 80 % gelernt", () => UNITS.some(u => unitPct(u) >= .8)),
   ach("compass", "A2 gefestigt", "Alle A2-Lektionen zu 80 %", () => UNITS.some(u => u.level === "A2") && UNITS.filter(u => u.level === "A2").every(u => unitPct(u) >= .8)),
-  ach("medal", "B1 erreicht", "Alle Lektionen zu 80 %", () => UNITS.length > 0 && UNITS.every(u => unitPct(u) >= .8)),
+  ach("medal", "Kurs durchgearbeitet", "Alle Lektionen zu 80 % kennengelernt", () => UNITS.length > 0 && UNITS.every(u => unitPct(u) >= .8)),
+  ach("medal", "B1-Stoff sitzt", "80 % des ganzen Kurses sitzen sicher", () => course().solid >= .8),
   ach("drama", "Zuhörer", "5 Dialoge abgeschlossen", () => Object.keys(E.store.done).filter(k => k.startsWith("d:")).length >= 5),
   ach("star", "1000 XP", "Insgesamt 1000 XP", () => E.store.xp >= 1000),
   ach("sparkles", "10 000 XP", "Insgesamt 10 000 XP", () => E.store.xp >= 10000),
@@ -350,6 +376,7 @@ export function buildDaily(extra: boolean) {
   const want = extra ? Math.max(room, 3) : Math.max(0, Math.min(room, Math.ceil(goalTasks() / 2) - newToday()))
   return due.concat(NEW_ORDER.filter(id => !state(id)).slice(0, want))
 }
+const markKnown = (id: string, days: number) => { E.store.items[id] = { i: days, e: 2.5, r: 3, l: 0, d: Core.today() + days } }
 // What today's lesson holds, for the start page.
 export function dailyPlan(ids: string[]) {
   const fresh = ids.filter(id => !state(id))
@@ -484,6 +511,16 @@ let rec: any = null
 // Everything the session screen can do.
 export const session = {
   introDone() { E.S!.cur!.intro = false; emit() },
+  // "Kenne ich schon": file the card far ahead without a task, and take the next new card instead.
+  known() {
+    const S = E.S!, c = S.cur!
+    if (!c.intro || state(c.it.id)) return
+    markKnown(c.it.id, 30)
+    const queued = new Set(S.queue.map(q => q.it.id))
+    const more = NEW_ORDER.find(id => !state(id) && !queued.has(id))
+    if (more && S.kind === "daily") { S.queue.push({ it: ITEMS.get(more)!, retry: 0 }) }
+    save(); S.idx++; next()
+  },
   next() { E.S!.idx++; next() },
   // "I was right": undo the wrong grade, then grade as right without showing the sheet again.
   override() {
@@ -517,6 +554,9 @@ export const session = {
     if (c.ex === "kcloze" || (c.ex === "cloze" && (it as SItem).verb)) {
       const x = (c.ctx || it) as CtxEntry, inf = it.k === "k" ? it.inf : x.verb
       let r = Core.check(val, x.form.toLowerCase(), true)
+      if (r.q < 2 && x.person === 1 && voseo(inf, x.tense) === Core.norm(val)) { // not graded: right in Argentina
+        toast.info(`„${Core.norm(val)}“ ist vos, in Argentinien richtig. Hier ist die tú-Form gefragt.`); return
+      }
       const other = r.q < 2 && formsOf(inf).get(Core.norm(val))
       if (other) r = { q: 0, note: `„${Core.norm(val)}“ ist ${other}.` } // a real form, just not this one
       return finish(r.q, { expected: x.es, de: x.de, note: r.note, table: r.q === 0 ? { inf, tense: x.tense, person: x.person } : undefined })
@@ -603,7 +643,19 @@ history.replaceState(null, "")
 
 // ---------- actions outside a session ----------
 export const actions = {
-  daily: (extra: boolean) => start("daily", buildDaily(extra), "Heute"),
+  // The daily lesson. Before new cards of a unit, its next unread explanation comes first: page 1 at the
+  // start of the unit, page 2 after a third, page 3 after two thirds.
+  daily(extra: boolean) {
+    const ids = buildDaily(extra), u = dailyPlan(ids).unit
+    if (u) {
+      const i = u.grammar.findIndex((_, i) => !E.store.done[`g:${u.n}:${i}`])
+      if (i >= 0 && unitPct(u) >= i / 3 - 0.001) {
+        E.store.done[`g:${u.n}:${i}`] = 1; addXp(10); save()
+        return go("page", { u: u.n, i, then: extra ? "extra" : "daily" })
+      }
+    }
+    start("daily", ids, "Heute")
+  },
   focus: (gid: string) => { const g = group(gid); if (g) start("focus", buildFocus(g.ids, 15), g.title) },
   focusVerb: (inf: string) => start("focus", buildFocus(BY_VERB[inf] || [], 20), inf),
   toggleDone(key: string, value = 1) { if (E.store.done[key]) delete E.store.done[key]; else E.store.done[key] = Math.max(1, value); save(); emit() },
@@ -623,6 +675,15 @@ export const actions = {
   },
   hard: () => start("focus", hardIds().slice(0, 20), "Schwierige Karten"),
   unitMix: (n: number) => { const u = unitOf(n); if (u) start("focus", buildFocus(NEW_ORDER.filter(id => u.ids.includes(id)), 20), u.title) },
+  // "Das kann ich schon": every card of the unit you have not met counts as known. They come back as
+  // reviews spread over the next weeks, so what you do not know after all shows up.
+  skipUnit(n: number) {
+    const u = unitOf(n); if (!u) return
+    const fresh = u.cards.filter(id => !state(id))
+    fresh.forEach((id, i) => markKnown(id, 7 + (i % 28)))
+    for (let i = 0; i < u.grammar.length; i++) E.store.done[`g:${n}:${i}`] = 1
+    save(); emit(); toast.success(`${fresh.length} Karten als bekannt markiert. Sie kommen in den nächsten Wochen zur Kontrolle wieder.`)
+  },
   unitGrammar(n: number, i: number) {
     const k = `g:${n}:${i}`
     if (!E.store.done[k]) { E.store.done[k] = 1; addXp(10); touchStreak(); save() }
@@ -711,7 +772,7 @@ export const actions = {
 export function dictSearch(query: string) {
   const q = Core.stripAcc(query.trim().toLowerCase())
   if (q.length < 2) return null
-  return [...ITEMS.values()].filter((i): i is VItem => i.k === "v" && (Core.stripAcc(i.es.toLowerCase()).includes(q) || i.de.toLowerCase().includes(q))).slice(0, 60)
+  return [...ITEMS.values()].filter((i): i is VItem => i.k === "v" && (Core.stripAcc(i.es.toLowerCase()).includes(q) || i.de.toLowerCase().includes(q) || Core.stripAcc((i.alt || "").toLowerCase()).includes(q))).slice(0, 60)
 }
 
 // Dev only: tools/autoplay.js (a robot that plays sessions) needs the raw content.

@@ -69,7 +69,7 @@
     {"es": "la impresora", "de": "der Drucker", "ex": "La impresora no funcionaba y no pude imprimir nada.", "exDe": "Der Drucker funktionierte nicht und ich konnte nichts ausdrucken.", "w": "impresora"},
     {"es": "el cargador", "de": "das Ladegerät", "ex": "¿Me prestas tu cargador? Olvidé el mío.", "exDe": "Leihst du mir dein Ladegerät? Ich habe meins vergessen.", "w": "cargador"},
     {"es": "la batería", "de": "der Akku", "ex": "Me dijo que se había quedado sin batería.", "exDe": "Sie sagte mir, dass ihr Akku leer war.", "w": "batería"},
-    {"es": "los audífonos", "de": "die Kopfhörer", "ex": "Perdí mis audífonos en el autobús.", "exDe": "Ich habe meine Kopfhörer im Bus verloren.", "w": "audífonos", "alt": "in Spanien: los auriculares"},
+    {"es": "los audífonos", "de": "die Kopfhörer", "ex": "Perdí mis audífonos en el autobús.", "exDe": "Ich habe meine Kopfhörer im Bus verloren.", "w": "audífonos", "alt": "in Spanien und Argentinien: los auriculares"},
     {"es": "la cámara", "de": "die Kamera", "ex": "Enciende la cámara, por favor, no te veo.", "exDe": "Schalte bitte die Kamera ein, ich sehe dich nicht.", "w": "cámara"},
     {"es": "el micrófono", "de": "das Mikrofon", "ex": "Tenías el micrófono apagado y no te oímos.", "exDe": "Du hattest das Mikrofon aus und wir haben dich nicht gehört.", "w": "micrófono"},
     {"es": "la contraseña", "de": "das Passwort", "ex": "Olvidé mi contraseña otra vez.", "exDe": "Ich habe schon wieder mein Passwort vergessen.", "w": "contraseña"},

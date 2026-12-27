@@ -11,6 +11,14 @@ Spanisch lernen von A2 zu B1, als installierbare Web-App (PWA). Jeden Tag ein pa
 - Verb-Trainer, Wörterbuch, Paare-Spiel, Grammatik-Übersicht, Sicherung als Datei.
 - Läuft offline; der Fortschritt liegt nur im Browser des Geräts.
 
+## Auf dem Weg zur B1-Prüfung
+
+- **Überspringen**: „Kenne ich schon" bei jeder neuen Karte, „Das kann ich schon" für eine ganze Lektion. Übersprungene Karten kommen in den nächsten Wochen zur Kontrolle wieder.
+- **Grammatik in der Tageslektion**: Vor neuen Karten einer Lektion kommt ihre nächste ungelesene Erklärung.
+- **Prüfungstraining** (in jeder Lektion ab 5): ein Lesetext mit Fragen, eine Schreibaufgabe mit Muster und Selbstkontrolle, ein Monolog mit Uhr und Musterantwort, im Format des DELE B1 (`content/exam/`).
+- **vos**: Formen wie *tenés* oder *hablás* werden erkannt und nicht als Fehler gewertet; abgefragt wird tú.
+- **Fortschritt**: „kennengelernt" und „sitzt" (nächste Wiederholung frühestens in einer Woche) für den ganzen Kurs.
+
 ## Videos und Podcasts
 
 - **Videos auf Spanisch** (Üben → Videos): ein Hochkant-Feed ohne Ende aus den Kurzvideos der Kanäle in `content/video-channels.json`. Es kommen nur Videos hinein, deren Titel spanisch ist und kein Englisch enthält (`tools/videos.cjs`).

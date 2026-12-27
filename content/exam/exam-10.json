@@ -1,0 +1,337 @@
+[
+  {
+    "unit": 10,
+    "read": {
+      "title": "No te lo vas a creer: mi sábado en el mercado",
+      "text": "El sábado pasado me pasó algo increíble. Eran las once de la mañana y yo estaba comprando fruta en el mercado del centro. Había muchísima gente y hacía calor. Estaba a punto de pagar cuando me di cuenta de que mi bolso estaba abierto: mi cartera ya no estaba.\n\nPrimero busqué en el suelo, pero no la encontré. De repente, una señora gritó: «¡Ese muchacho tiene tu cartera!». Vi a un joven que caminaba rápido hacia la salida. El ladrón oyó el grito y huyó. Corrí detrás de él, pero por poco me caigo en la escalera y lo perdí.\n\nAnduve media hora buscando a un policía. Por fin encontré a dos y les conté todo. Me llevaron a la estación de policía para poner una denuncia y estuve esperando casi dos horas. La señora del mercado vino conmigo como testigo. ¡Qué amable!\n\nLo mejor viene ahora. Mientras estábamos hablando con el policía, entró un señor mayor con mi cartera en la mano. La encontró en un basurero cerca del mercado y la trajo a la policía. Faltaba el dinero, unos veinte dólares, pero estaban mis documentos y mis tarjetas. ¡Qué alivio!\n\nAl final invité a la señora y al señor a tomar un café. Fue un susto enorme, pero también conocí a dos personas muy buenas. Desde ese día llevo el bolso siempre cerrado y delante de mí.",
+      "questions": [
+        {
+          "q": "¿Cuándo notó la autora que ya no tenía la cartera?",
+          "options": ["Cuando iba a pagar la fruta.", "Cuando llegó a su casa.", "Cuando un policía se lo dijo."],
+          "answer": 0,
+          "why": "Im ersten Absatz steht, dass sie kurz vor dem Bezahlen war («estaba a punto de pagar»), als sie die offene Tasche bemerkte."
+        },
+        {
+          "q": "¿Por qué no pudo alcanzar al ladrón?",
+          "options": ["Porque el ladrón subió a un autobús.", "Porque casi se cayó en la escalera.", "Porque había demasiada gente en la salida."],
+          "answer": 1,
+          "why": "Im zweiten Absatz sagt sie «por poco me caigo en la escalera y lo perdí»."
+        },
+        {
+          "q": "¿Quién llevó la cartera a la estación de policía?",
+          "options": ["La señora del mercado.", "El joven que la robó.", "Un señor mayor que la encontró en un basurero."],
+          "answer": 2,
+          "why": "Im vierten Absatz kommt ein älterer Herr mit dem Geldbeutel herein, den er in einem Mülleimer gefunden hat."
+        },
+        {
+          "q": "¿Qué faltaba en la cartera?",
+          "options": ["Los documentos.", "El dinero.", "Las tarjetas."],
+          "answer": 1,
+          "why": "Im vierten Absatz heißt es «Faltaba el dinero», während Dokumente und Karten noch da waren."
+        }
+      ]
+    },
+    "write": {
+      "task": "Ayer te pasó algo inesperado en la calle (un pequeño accidente, un robo o un malentendido). Escribe un correo a un amigo para contárselo.",
+      "points": [
+        "Di dónde y cuándo ocurrió y qué estabas haciendo.",
+        "Cuenta qué pasó exactamente.",
+        "Explica cómo reaccionaste y quién te ayudó.",
+        "Di cómo terminó todo."
+      ],
+      "words": "80-100",
+      "model": "Hola, Diego:\n\n¿Cómo estás? No te lo vas a creer, pero ayer tuve un pequeño accidente. Eran las ocho de la mañana e iba al trabajo en bicicleta. Estaba cruzando la avenida cuando un carro giró sin mirar y chocó conmigo. Me caí al suelo y se me rompió el celular. Me asusté mucho. El conductor se bajó enseguida y me pidió perdón. Una señora que lo vio todo llamó a una ambulancia. Por suerte, no fue grave: solo me duele un poco el brazo. Al final, el conductor me dio sus datos para pagar los daños.\n\nUn abrazo,\nLaura",
+      "check": [
+        "Hast du gegrüßt und dich verabschiedet?",
+        "Hast du den Hintergrund im Imperfecto und die Ereignisse im Indefinido erzählt?",
+        "Hast du gesagt, wer dir geholfen hat?",
+        "Hat deine Geschichte ein klares Ende?"
+      ]
+    },
+    "speak": {
+      "task": "Cuenta una anécdota: algo sorprendente, divertido o que te dio un susto.",
+      "points": [
+        "¿Cuándo y dónde pasó? ¿Con quién estabas?",
+        "¿Qué estabas haciendo en ese momento?",
+        "¿Qué pasó de repente y cómo reaccionaste?",
+        "¿Cómo terminó la historia?"
+      ],
+      "phrases": [
+        { "es": "No te lo vas a creer, pero…", "de": "Du wirst es nicht glauben, aber …" },
+        { "es": "Resulta que…", "de": "Es war nämlich so, dass …" },
+        { "es": "De repente…", "de": "Plötzlich …" },
+        { "es": "Por suerte…", "de": "Zum Glück …" },
+        { "es": "Al final todo terminó bien.", "de": "Am Ende ging alles gut aus." }
+      ],
+      "model": "Les voy a contar algo que me pasó hace dos años. Resulta que yo estaba de vacaciones en Lima con mi hermano. Una noche volvíamos al hotel en taxi y estábamos muy cansados. Cuando llegamos, pagué, nos bajamos y el taxi se fue. De repente me di cuenta de que no tenía el celular: se me quedó en el asiento. ¡Qué horror! Mi hermano llamó a mi número desde su celular y, por suerte, el taxista contestó. Nos dijo: «Tranquilos, ya vuelvo». Estuvimos esperando veinte minutos en la calle y por fin llegó. No quiso aceptar dinero, solo nos pidió una foto. Fue un susto, pero al final todo terminó bien. Desde entonces siempre reviso el asiento antes de bajarme."
+    }
+  },
+  {
+    "unit": 11,
+    "read": {
+      "title": "Un viaje para olvidar",
+      "text": "Hola, Marta:\n\nYa volvimos de Cartagena y tengo que contarte el viaje, porque fue un desastre desde el primer día.\n\nSalimos de casa con tiempo, pero cuando llegamos al aeropuerto, la aerolínea ya había cancelado nuestro vuelo por el mal tiempo. Nadie nos había avisado. Estuvimos casi una hora en el mostrador y, por fin, una empleada nos encontró lugar en otro vuelo con escala en Panamá. Como ese avión salió con demora, perdimos la conexión y tuvimos que pasar la noche en el aeropuerto. Yo nunca había dormido en un aeropuerto y no te lo recomiendo.\n\nLlegamos al día siguiente, muy cansados, pero mi maleta no apareció: se había quedado en Panamá. Por suerte, Andrés había puesto algo de mi ropa en su equipaje de mano, así que no tuve que comprar nada. La maleta llegó al hotel tres días después, con una rueda rota.\n\nEl hotel tampoco era como en las fotos. El aire acondicionado no funcionaba y por eso nos cambiaron de habitación dos veces.\n\nA pesar de todo, la ciudad nos encantó y la comida era riquísima. Ya hice una reclamación a la aerolínea por la maleta, pero todavía no me han contestado. Lo bueno es que habíamos comprado un seguro de viaje, así que creo que vamos a recibir un reembolso.\n\n¿Y tú? ¿Cómo estuvieron tus vacaciones?\n\nUn abrazo,\nLucía",
+      "questions": [
+        {
+          "q": "¿Por qué Lucía y Andrés no salieron en su primer vuelo?",
+          "options": ["Porque llegaron tarde al aeropuerto.", "Porque la aerolínea lo había cancelado.", "Porque habían olvidado los pasaportes."],
+          "answer": 1,
+          "why": "Im zweiten Absatz steht, dass die Fluggesellschaft den Flug wegen des schlechten Wetters schon gestrichen hatte."
+        },
+        {
+          "q": "¿Por qué Lucía no tuvo que comprar ropa?",
+          "options": ["Porque Andrés llevaba ropa de ella en su equipaje de mano.", "Porque la maleta llegó esa misma noche.", "Porque la aerolínea le prestó ropa."],
+          "answer": 0,
+          "why": "Im dritten Absatz heißt es, dass Andrés etwas von ihrer Kleidung in sein Handgepäck gepackt hatte."
+        },
+        {
+          "q": "¿Qué problema tuvieron en el hotel?",
+          "options": ["El aire acondicionado no funcionaba.", "Habían cancelado su reserva.", "La habitación no tenía baño."],
+          "answer": 0,
+          "why": "Im vierten Absatz steht, dass die Klimaanlage nicht funktionierte und sie deshalb zweimal das Zimmer wechselten."
+        },
+        {
+          "q": "¿Qué dice Lucía sobre su reclamación?",
+          "options": ["Que ya recibió el reembolso.", "Que todavía no la ha escrito.", "Que la aerolínea aún no ha respondido."],
+          "answer": 2,
+          "why": "Im fünften Absatz schreibt sie «todavía no me han contestado»."
+        }
+      ]
+    },
+    "write": {
+      "task": "Tu vuelo salió con muchas horas de demora y tu maleta llegó rota. Escribe un correo de reclamación a la aerolínea.",
+      "points": [
+        "Indica cuándo y adónde viajaste.",
+        "Explica qué problemas tuviste.",
+        "Cuenta qué consecuencias tuvieron para ti.",
+        "Di qué solución pides."
+      ],
+      "words": "80-100",
+      "model": "Estimados señores:\n\nLes escribo para presentar una reclamación. El 3 de mayo viajé de Bogotá a Lima en el vuelo 245 de su aerolínea. El avión salió con cinco horas de demora y nadie nos explicó el motivo. Por eso perdí mi conexión a Cusco y tuve que pagar una noche de hotel. Además, cuando recogí mi maleta, vi que la habían roto: ya no se podía cerrar. Había pagado un boleto caro y esperaba un mejor servicio. Por lo tanto, solicito el reembolso del hotel y una maleta nueva. Les envío los recibos y unas fotos.\n\nAtentamente,\nKarin Weber",
+      "check": [
+        "Hast du eine förmliche Anrede und Grußformel (usted/ustedes) verwendet?",
+        "Hast du Datum und Strecke deines Fluges genannt?",
+        "Hast du Ursache und Folge verknüpft (por eso, como, por lo tanto)?",
+        "Hast du klar gesagt, welche Lösung du verlangst?"
+      ]
+    },
+    "speak": {
+      "task": "Habla de un viaje en el que tuviste problemas o en el que algo salió mal.",
+      "points": [
+        "¿Adónde fuiste, cuándo y con quién?",
+        "¿Qué habían planeado antes del viaje?",
+        "¿Qué problemas hubo y cómo los resolvieron?",
+        "¿Cómo valoras hoy ese viaje?"
+      ],
+      "phrases": [
+        { "es": "Cuando llegamos, ya había salido el tren.", "de": "Als wir ankamen, war der Zug schon abgefahren." },
+        { "es": "Como no teníamos reserva, …", "de": "Da wir keine Reservierung hatten, …" },
+        { "es": "Por eso tuvimos que…", "de": "Deshalb mussten wir …" },
+        { "es": "Lo peor fue que…", "de": "Das Schlimmste war, dass …" },
+        { "es": "A pesar de todo, …", "de": "Trotz allem …" }
+      ],
+      "model": "Voy a hablar de un viaje que hice hace tres años a México con dos amigos. Habíamos planeado todo muy bien, pero casi nada salió como pensábamos. Alquilamos un carro para ir a la playa y, después de dos horas, el motor empezó a hacer un ruido raro. Como estábamos en la carretera, lejos de cualquier pueblo, tuvimos que llamar a una grúa, que tardó tres horas en llegar. Cuando por fin llegamos al hotel, ya habían cerrado la recepción y le habían dado nuestra habitación a otra familia. Por eso dormimos en el carro. Lo peor fue que yo había dejado mi cargador en casa. A pesar de todo, nos reímos mucho y hoy es mi viaje favorito."
+    }
+  },
+  {
+    "unit": 12,
+    "read": {
+      "title": "Un regalo complicado",
+      "text": "El mes pasado fue el cumpleaños de mi papá y quería regalarle algo especial. Él siempre usa el mismo reloj viejo, así que decidí comprarle uno nuevo. Vi un modelo muy bonito en la vitrina de una joyería del centro comercial, pero costaba demasiado. La vendedora me mostró otros más baratos, pero ninguno me gustó tanto como aquel.\n\nAl final lo busqué en internet y encontré el mismo modelo con una rebaja del treinta por ciento. Hice el pedido el lunes y el envío era gratis. El paquete llegó el jueves, justo a tiempo. Mi hermana me lo envolvió para regalo porque yo soy muy malo para eso.\n\nEl sábado se lo dimos a mi papá durante la cena. Le encantó, pero cuando se lo puso vimos el problema: la correa le quedaba grande y, además, el reloj no funcionaba. ¡Qué vergüenza!\n\nEl lunes llamé a la tienda. Les expliqué el problema y me pidieron una foto del recibo. Se la mandé ese mismo día. Me ofrecieron dos opciones: devolverme el dinero o cambiarme el reloj por otro igual. Elegí el cambio porque a mi papá le gustaba mucho ese modelo. Tuve que enviarles el reloj, pero ellos pagaron el envío.\n\nEl nuevo llegó cinco días después y funciona perfectamente. La correa se la arreglaron gratis en la joyería del centro comercial. Ahora mi papá lo lleva todos los días, y el reloj viejo me lo regaló a mí.",
+      "questions": [
+        {
+          "q": "¿Por qué el autor no compró el reloj en la joyería?",
+          "options": ["Porque la vendedora no fue amable.", "Porque no tenían el modelo que buscaba.", "Porque era demasiado caro."],
+          "answer": 2,
+          "why": "Im ersten Absatz steht, dass das Modell im Schaufenster zu viel kostete («costaba demasiado»)."
+        },
+        {
+          "q": "¿Quién envolvió el regalo?",
+          "options": ["La hermana del autor.", "La vendedora de la joyería.", "La tienda de internet."],
+          "answer": 0,
+          "why": "Im zweiten Absatz heißt es «Mi hermana me lo envolvió para regalo»."
+        },
+        {
+          "q": "¿Qué problema tenía el reloj?",
+          "options": ["Llegó después del cumpleaños.", "No funcionaba y la correa era muy grande.", "Era de otro color."],
+          "answer": 1,
+          "why": "Im dritten Absatz steht, dass das Armband zu groß war und die Uhr nicht funktionierte."
+        },
+        {
+          "q": "¿Cuál de las dos opciones de la tienda eligió el autor?",
+          "options": ["Pidió la devolución del dinero.", "Llevó el reloj a reparar.", "Cambió el reloj por otro igual."],
+          "answer": 2,
+          "why": "Im vierten Absatz sagt er «Elegí el cambio», weil seinem Vater das Modell so gut gefiel."
+        }
+      ]
+    },
+    "write": {
+      "task": "Compraste una chaqueta por internet, pero no estás contento con ella. Escribe un correo a la tienda.",
+      "points": [
+        "Di qué compraste y cuándo.",
+        "Explica cuál es el problema.",
+        "Di si quieres un cambio o la devolución del dinero.",
+        "Pregunta cómo debes enviar el producto y quién paga el envío."
+      ],
+      "words": "80-100",
+      "model": "Estimados señores:\n\nEl 10 de marzo compré en su página una chaqueta azul, talla M (pedido número 4821). El paquete me llegó ayer, pero hay dos problemas. Primero, me enviaron una talla S y me queda muy apretada. Segundo, la chaqueta tiene una mancha en la manga. Quiero cambiarla por otra de la talla correcta. Si ya no la tienen, prefiero la devolución del dinero. ¿Pueden decirme cómo debo enviársela y quién paga el envío? Les mando el recibo y dos fotos con este correo. Pueden escribirme aquí o llamarme al celular por las tardes.\n\nAtentamente,\nJonas Becker",
+      "check": [
+        "Hast du das Produkt und das Kaufdatum genannt?",
+        "Hast du das Problem genau beschrieben?",
+        "Hast du Objektpronomen benutzt, statt das Nomen zu wiederholen (cambiarla, enviársela)?",
+        "Hast du förmlich gegrüßt und dich verabschiedet?"
+      ]
+    },
+    "speak": {
+      "task": "Habla de un regalo especial que le hiciste a alguien o que alguien te hizo a ti.",
+      "points": [
+        "¿Qué regalo era y para quién?",
+        "¿Dónde lo compraron y por qué eligieron ese regalo?",
+        "¿Cuándo y cómo se lo diste (o te lo dieron)?",
+        "¿Cómo reaccionó la persona?"
+      ],
+      "phrases": [
+        { "es": "Se lo regalé a mi mamá porque…", "de": "Ich habe es meiner Mutter geschenkt, weil …" },
+        { "es": "Me lo regalaron para mi cumpleaños.", "de": "Ich habe es zum Geburtstag geschenkt bekommen." },
+        { "es": "Estaba en rebaja.", "de": "Es war reduziert." },
+        { "es": "Me lo envolvieron para regalo.", "de": "Man hat es mir als Geschenk eingepackt." },
+        { "es": "Le quedó perfecto y le encantó.", "de": "Es passte ihm/ihr perfekt und gefiel ihm/ihr sehr." }
+      ],
+      "model": "Quiero hablar de un regalo que le hice a mi mamá el año pasado. Ella cumplía sesenta años y yo quería darle algo especial. A ella le encanta el invierno, pero siempre tiene frío. Por eso fui a una tienda pequeña del centro y le compré una bufanda de lana y unos guantes del mismo color. No eran baratos, pero la calidad era excelente. La vendedora me los envolvió con un papel muy bonito. Se los di en la cena, delante de toda la familia. Cuando abrió el paquete, se puso muy contenta y se probó la bufanda enseguida. Le quedó perfecta. Todavía la usa casi todos los días, y eso me alegra mucho."
+    }
+  },
+  {
+    "unit": 13,
+    "read": {
+      "title": "La ciudad reciclará más a partir de enero",
+      "text": "El gobierno de la ciudad presentó ayer su nuevo plan para cuidar el medio ambiente. A partir del 1 de enero, todos los barrios tendrán contenedores de tres colores: uno para vidrio, otro para papel y otro para envases de plástico. Hasta ahora, solo el centro tenía este servicio.\n\n«Cada año producimos más basura y reciclamos muy poco», explicó la alcaldesa Rosa Medina. «Si no cambiamos nuestras costumbres, dentro de diez años no habrá lugar para tantos residuos».\n\nEl plan incluye otras medidas. Las tiendas ya no podrán regalar bolsas de plástico y los clientes tendrán que llevar sus propias bolsas o pagar por una de papel. Además, la ciudad pondrá paneles de energía solar en veinte escuelas públicas y sembrará cinco mil árboles en parques y avenidas. Según el gobierno, estas medidas reducirán el consumo de electricidad y mejorarán la calidad del aire.\n\nNo todos están contentos. Algunos vecinos piensan que el plan costará demasiado y que subirán los impuestos. Otros dicen que faltará información. «Si nadie nos explica cómo separar la basura, la gente seguirá tirando todo junto», opinó Julio Paredes, dueño de una panadería.\n\nPara resolver las dudas, habrá reuniones informativas en cada barrio durante diciembre. La primera será el sábado 2 a las diez de la mañana en la biblioteca central. La entrada será libre y los asistentes recibirán gratis una bolsa de tela.",
+      "questions": [
+        {
+          "q": "¿Qué cambiará a partir de enero?",
+          "options": ["Todos los barrios tendrán contenedores para reciclar.", "El centro tendrá contenedores por primera vez.", "La ciudad quitará los contenedores de vidrio."],
+          "answer": 0,
+          "why": "Im ersten Absatz steht, dass ab dem 1. Januar alle Viertel die dreifarbigen Container bekommen."
+        },
+        {
+          "q": "Según la alcaldesa, ¿qué pasará si la gente no cambia sus costumbres?",
+          "options": ["Subirá el precio de la electricidad.", "Cerrarán muchas tiendas.", "No habrá lugar para tanta basura."],
+          "answer": 2,
+          "why": "Im zweiten Absatz sagt die Bürgermeisterin, dass es in zehn Jahren keinen Platz mehr für so viele Abfälle geben wird."
+        },
+        {
+          "q": "¿Qué tendrán que hacer los clientes de las tiendas?",
+          "options": ["Pagar por las bolsas de plástico.", "Llevar su propia bolsa o pagar una de papel.", "Devolver los envases a la tienda."],
+          "answer": 1,
+          "why": "Im dritten Absatz heißt es, dass die Kunden eigene Taschen mitbringen oder für eine Papiertüte zahlen müssen."
+        },
+        {
+          "q": "¿Qué opina Julio Paredes?",
+          "options": ["Que la gente no sabrá cómo separar la basura.", "Que subirán los impuestos.", "Que su panadería perderá clientes."],
+          "answer": 0,
+          "why": "Im vierten Absatz sagt er, dass die Leute weiter alles zusammen wegwerfen, wenn niemand die Mülltrennung erklärt."
+        }
+      ]
+    },
+    "write": {
+      "task": "Participas en un foro de internet sobre el medio ambiente. Escribe un comentario sobre el futuro de tu ciudad y sobre lo que harás tú para cuidar el planeta.",
+      "points": [
+        "Describe qué problemas ambientales tiene tu ciudad hoy.",
+        "Di cómo crees que será dentro de veinte años.",
+        "Explica qué harás tú a partir de ahora.",
+        "Di qué pasará si no cambiamos nada."
+      ],
+      "words": "80-100",
+      "model": "Hola a todos:\n\nVivo en una ciudad grande donde hay mucho tráfico y bastante contaminación. Además, producimos demasiada basura y casi nadie recicla. Creo que dentro de veinte años la situación será diferente: habrá menos carros en el centro, más bicicletas y más energía solar. Yo también quiero ayudar. A partir de este mes iré al trabajo en autobús, separaré el vidrio y el papel y compraré menos envases de plástico. Si todos hacemos algo pequeño, mejoraremos el aire de la ciudad. Pero si no cambiamos nada, tendremos más calor, menos agua y más problemas de salud.\n\nSaludos,\nMiriam",
+      "check": [
+        "Hast du die heutigen Probleme im Präsens beschrieben?",
+        "Hast du für Vorhersagen und Vorsätze das Futuro simple benutzt?",
+        "Hast du mindestens einen Bedingungssatz mit si + Präsens + Futuro geschrieben?",
+        "Hast du «habrá» im Singular gelassen?"
+      ]
+    },
+    "speak": {
+      "task": "Habla sobre cómo crees que será la vida dentro de treinta años.",
+      "points": [
+        "¿Cómo serán las ciudades y el transporte?",
+        "¿Qué cambiará en el clima y en la naturaleza?",
+        "¿Qué pasará si seguimos viviendo como ahora?",
+        "¿Qué harás tú para ayudar?"
+      ],
+      "phrases": [
+        { "es": "Dentro de treinta años…", "de": "In dreißig Jahren …" },
+        { "es": "Creo que habrá más…", "de": "Ich glaube, es wird mehr … geben." },
+        { "es": "Si seguimos así, …", "de": "Wenn wir so weitermachen, …" },
+        { "es": "Cada vez más / cada vez menos…", "de": "Immer mehr / immer weniger …" },
+        { "es": "Yo, por mi parte, …", "de": "Ich für meinen Teil …" }
+      ],
+      "model": "En mi opinión, dentro de treinta años la vida será bastante diferente. Creo que casi todos los carros serán eléctricos y que en las ciudades habrá menos ruido y menos humo. Seguramente trabajaremos más desde casa y viajaremos menos en avión. También pienso que el clima cambiará: hará más calor y habrá más sequías e inundaciones. Por eso el agua será un recurso cada vez más valioso. Si seguimos consumiendo tanto, tendremos problemas graves. Pero soy optimista: si usamos más energía solar y reciclamos más, podremos proteger el planeta. Yo, por mi parte, comeré menos carne y no compraré cosas que no necesito. Así cada uno podrá ayudar un poco."
+    }
+  },
+  {
+    "unit": 14,
+    "read": {
+      "title": "Dos departamentos y una duda",
+      "text": "Hola, Pablo:\n\n¿Cómo va todo? Te escribo porque necesito tu consejo. Como sabes, en marzo empiezo a trabajar en Guadalajara y estoy buscando dónde vivir. Ayer visité dos departamentos y no sé cuál elegir.\n\nEl primero está en el centro, a diez minutos a pie de la oficina. Es pequeño, pero tiene mucha luz y un balcón con una vista preciosa. Lo malo es el precio: la renta es alta y los servicios no están incluidos. Además, el dueño pide dos meses de depósito. Lo peor es el ruido, porque abajo hay un bar que cierra muy tarde.\n\nEl segundo está en las afueras, en una zona muy tranquila con muchos árboles. Es más grande y más barato que el primero, y tiene aire acondicionado. Lo compartiría con otra inquilina, una estudiante que parece muy simpática. El problema es que está en el quinto piso y no hay elevador. También tendría que tomar dos autobuses para llegar al trabajo, casi una hora de viaje.\n\nMe gustaría vivir sola, pero no quiero gastar todo mi sueldo en la renta. ¿Qué harías tú en mi lugar? Mi mamá dice que debería elegir el segundo y ahorrar. Yo no estoy tan segura: una hora de autobús cada mañana me parece muchísimo.\n\n¿Podrías llamarme este fin de semana? Tengo que darle una respuesta al dueño del primero antes del lunes.\n\nUn abrazo,\nDaniela",
+      "questions": [
+        {
+          "q": "¿Qué ventaja tiene el departamento del centro?",
+          "options": ["Los servicios están incluidos en la renta.", "Está muy cerca del trabajo de Daniela.", "Está en una zona muy tranquila."],
+          "answer": 1,
+          "why": "Im zweiten Absatz steht, dass die Wohnung zehn Minuten zu Fuß vom Büro entfernt ist."
+        },
+        {
+          "q": "¿Qué es lo peor del primer departamento, según Daniela?",
+          "options": ["El ruido de un bar.", "La falta de luz.", "El tamaño del balcón."],
+          "answer": 0,
+          "why": "Im zweiten Absatz schreibt sie «Lo peor es el ruido», weil unten eine Bar ist, die sehr spät schließt."
+        },
+        {
+          "q": "¿Qué dice Daniela sobre el segundo departamento?",
+          "options": ["Que es más caro que el primero.", "Que tiene elevador.", "Que viviría allí con otra persona."],
+          "answer": 2,
+          "why": "Im dritten Absatz steht «Lo compartiría con otra inquilina», also würde sie die Wohnung teilen."
+        },
+        {
+          "q": "¿Qué quiere Daniela de Pablo?",
+          "options": ["Ayuda con la mudanza.", "Una llamada este fin de semana.", "Dinero para el depósito."],
+          "answer": 1,
+          "why": "Im letzten Absatz fragt sie «¿Podrías llamarme este fin de semana?»."
+        }
+      ]
+    },
+    "write": {
+      "task": "Viste en internet el anuncio de un departamento en renta que te interesa. Escribe un correo al dueño.",
+      "points": [
+        "Preséntate y explica por qué buscas vivienda.",
+        "Pregunta por el precio, los servicios y el depósito.",
+        "Pregunta por otra condición importante para ti (muebles, mascotas, etc.).",
+        "Pide una cita para ver el departamento."
+      ],
+      "words": "80-100",
+      "model": "Estimado señor Ramírez:\n\nMe llamo Felix Braun, soy alemán y a partir de septiembre trabajaré como ingeniero en Monterrey. Vi su anuncio en internet y me interesa mucho el departamento de la calle Hidalgo. ¿Podría decirme cuánto es la renta y si los servicios están incluidos? También me gustaría saber cuánto es el depósito y si el departamento tiene muebles. Además, tengo un gato muy tranquilo: ¿sería un problema? Me encantaría ver el departamento. ¿Sería posible visitarlo el próximo sábado por la mañana? Puede escribirme a este correo o llamarme al celular.\n\nMuchas gracias y saludos cordiales,\nFelix Braun",
+      "check": [
+        "Hast du den Vermieter mit usted angesprochen?",
+        "Hast du dich kurz vorgestellt?",
+        "Hast du höfliche Formen im Condicional benutzt (¿Podría…?, Me gustaría…, ¿Sería posible…?)?",
+        "Hast du um einen Besichtigungstermin gebeten?"
+      ]
+    },
+    "speak": {
+      "task": "Describe cómo sería tu vivienda ideal y compárala con el lugar donde vives ahora.",
+      "points": [
+        "¿Dónde vives ahora y qué es lo bueno y lo malo de ese lugar?",
+        "¿Dónde estaría tu vivienda ideal?",
+        "¿Cómo sería y qué tendría?",
+        "¿Con quién vivirías y qué harías allí?"
+      ],
+      "phrases": [
+        { "es": "Me gustaría vivir en…", "de": "Ich würde gern in … wohnen." },
+        { "es": "Mi casa ideal tendría…", "de": "Mein Traumhaus hätte …" },
+        { "es": "Lo bueno es que…, pero lo malo es…", "de": "Das Gute ist, dass …, aber das Schlechte ist …" },
+        { "es": "Lo más importante para mí es…", "de": "Das Wichtigste für mich ist …" },
+        { "es": "Sería genial tener…", "de": "Es wäre toll, … zu haben." }
+      ],
+      "model": "Ahora vivo en un departamento pequeño en el centro. Lo bueno es que todo está cerca, pero lo malo es el ruido. Mi vivienda ideal sería muy diferente. Me gustaría vivir en una casa en las afueras, cerca de un lago o del mar. No sería muy grande, pero tendría mucha luz, una cocina amplia y una terraza con vista al agua. En el jardín sembraría tomates y tendría un perro. Lo más importante para mí es la tranquilidad, así que no habría vecinos ruidosos. Viviría con mi pareja e invitaríamos a nuestros amigos los fines de semana. Claro, una casa así costaría mucho dinero, pero soñar es gratis. De momento, me conformaría con un balcón."
+    }
+  }
+]

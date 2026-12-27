@@ -1,0 +1,337 @@
+[
+  {
+    "unit": 5,
+    "read": {
+      "title": "Diez días en Perú",
+      "text": "El mes pasado hice mi primer viaje a Perú. Salí de Bogotá un lunes, a principios de agosto, y llegué a Lima tres horas después. En el aeropuerto pasé por la aduana sin problemas y tomé un taxi al hostal. Esa noche cené en un restaurante pequeño cerca del hostal y me acosté temprano.\n\nAl día siguiente conocí a Daniela, una huésped chilena, y decidimos recorrer la ciudad juntas. Visitamos la catedral y un museo de historia, y por la tarde caminamos por el centro. Estuvimos tres días en Lima. Después tomamos un autobús a Cusco. El viaje duró veintidós horas y no pude dormir casi nada.\n\nEn Cusco hicimos una excursión con un guía a las ruinas de Machu Picchu. Compramos los boletos por internet unos días antes, porque en temporada alta se venden muy rápido. Fue el mejor día del viaje: subimos a pie, tomamos muchas fotos y el guía nos explicó la historia del lugar.\n\nFinalmente, Daniela volvió a Chile y yo me quedé dos días más en Cusco. Quise visitar otro museo, pero el martes no abrió. Entonces fui al mercado y compré regalos para mi familia. Volví a casa a mediados de agosto, cansada pero muy contenta. El próximo año quiero conocer Bolivia.",
+      "questions": [
+        {
+          "q": "¿Cómo viajó la autora de Lima a Cusco?",
+          "options": ["En avión", "En autobús", "En taxi"],
+          "answer": 1,
+          "why": "Im zweiten Absatz steht: «Después tomamos un autobús a Cusco»."
+        },
+        {
+          "q": "¿Quién es Daniela?",
+          "options": ["Una chilena que la autora conoció en el hostal", "La guía de la excursión", "Una amiga que viajó con ella desde Bogotá"],
+          "answer": 0,
+          "why": "Der Text sagt «conocí a Daniela, una huésped chilena», sie war also Gast im selben Hostel."
+        },
+        {
+          "q": "¿Por qué compraron los boletos unos días antes?",
+          "options": ["Porque por internet son más baratos", "Porque el guía lo pidió", "Porque en temporada alta se venden muy rápido"],
+          "answer": 2,
+          "why": "Im dritten Absatz wird der Grund genannt: «porque en temporada alta se venden muy rápido»."
+        },
+        {
+          "q": "¿Qué hizo la autora en sus últimos días en Cusco?",
+          "options": ["Visitó otro museo", "Compró regalos en el mercado", "Viajó a Bolivia"],
+          "answer": 1,
+          "why": "Das Museum öffnete am Dienstag nicht, deshalb heißt es: «fui al mercado y compré regalos para mi familia»."
+        }
+      ]
+    },
+    "write": {
+      "task": "Escribe un correo a un amigo de Argentina para contarle tu último viaje.",
+      "points": [
+        "Adónde fuiste, cuándo y con quién",
+        "Cómo viajaste y dónde te alojaste",
+        "Qué hiciste allí",
+        "Qué fue lo mejor del viaje"
+      ],
+      "words": "80-100",
+      "model": "Hola, Martín:\n\n¿Cómo estás? Te escribo para contarte mi último viaje. El mes pasado fui a México con mi hermana. Viajamos en avión y llegamos a Cancún por la noche. Nos alojamos en un hostal pequeño cerca de la playa.\n\nEl primer día recorrimos el centro y al día siguiente hicimos una excursión a las ruinas de Tulum con un guía. También fuimos en barco a una isla y comimos pescado en el puerto.\n\nLo mejor fue la excursión a las ruinas: aprendí mucho y tomé muchas fotos.\n\n¿Y tú? ¿Adónde fuiste en vacaciones?\n\nUn abrazo,\nJonas",
+      "check": [
+        "Hast du gegrüßt und dich verabschiedet?",
+        "Stehen alle abgeschlossenen Handlungen im Indefinido (fui, llegamos, hicimos)?",
+        "Hast du Zeitangaben wie «el mes pasado» oder «al día siguiente» benutzt?",
+        "Hast du gesagt, was das Beste an der Reise war?"
+      ]
+    },
+    "speak": {
+      "task": "Habla de un viaje que hiciste y que recuerdas bien.",
+      "points": [
+        "¿Adónde fuiste, cuándo y con quién?",
+        "¿Cuánto tiempo estuviste allí y dónde te quedaste?",
+        "¿Qué lugares visitaste y qué hiciste?",
+        "¿Qué fue lo mejor y lo peor del viaje?"
+      ],
+      "phrases": [
+        { "es": "Voy a hablar de un viaje que hice hace tres años.", "de": "Ich werde von einer Reise erzählen, die ich vor drei Jahren gemacht habe." },
+        { "es": "Primero llegamos a... y después fuimos a...", "de": "Zuerst kamen wir in ... an und danach fuhren wir nach ..." },
+        { "es": "Estuvimos allí tres semanas.", "de": "Wir waren drei Wochen dort." },
+        { "es": "Lo que más me gustó fue...", "de": "Am besten hat mir ... gefallen." },
+        { "es": "Fue un viaje inolvidable.", "de": "Es war eine unvergessliche Reise." }
+      ],
+      "model": "Voy a hablar de un viaje que hice hace tres años. En julio fui a Colombia con mi mejor amigo. Estuvimos allí tres semanas. Primero llegamos a Bogotá y nos quedamos cuatro días en un hostal del centro. Visitamos un museo muy famoso y subimos a una montaña con una vista increíble. Después tomamos un autobús a Medellín; el viaje duró diez horas. Allí conocimos a dos chicas argentinas e hicimos una excursión con ellas. Al final fuimos a Cartagena y pasamos cinco días en la playa. Lo que más me gustó fue la gente, porque todos fueron muy amables con nosotros. Lo peor fue el último día: perdí mi celular en el aeropuerto. Fue un viaje inolvidable y quiero volver pronto."
+    }
+  },
+  {
+    "unit": 6,
+    "read": {
+      "title": "Así era mi infancia",
+      "text": "Nací en un pueblo pequeño del norte de México y allí pasé toda mi infancia. En aquella época el pueblo tenía solo dos calles principales, una escuela y una cancha de fútbol. No había cine ni centro comercial, pero nunca nos aburríamos.\n\nDe niña vivía con mis padres, mis dos hermanos y mi abuela. Mi papá era mecánico y trabajaba mucho; mi mamá nos llevaba a la escuela a pie todas las mañanas. Yo llevaba un uniforme azul que no me gustaba nada. En el recreo jugábamos al escondite o con una pelota vieja, y a veces hacíamos travesuras. Cuando la maestra nos veía, el castigo era quedarnos en el salón sin recreo.\n\nPor las tardes, después de hacer la tarea, iba a la cancha con mis hermanos. Ellos jugaban al fútbol y yo prefería el básquetbol. Los domingos toda la familia solía comer en casa de mis tíos. Después los adultos jugaban a las cartas y los niños veíamos caricaturas en la televisión. Solo había dos canales.\n\nHoy en día vivo en Monterrey, una ciudad enorme. Mis hijos tienen celular y muchos juguetes, pero casi nunca juegan en la calle. Antes teníamos menos cosas, pero pasábamos más tiempo juntos. Ya no vivo en el pueblo, aunque vuelvo todos los veranos para visitar a mi mamá.",
+      "questions": [
+        {
+          "q": "¿Cómo era el pueblo de la autora?",
+          "options": ["Grande y con muchas tiendas", "Pequeño, pero con un centro comercial", "Pequeño, con pocas calles y sin cine"],
+          "answer": 2,
+          "why": "Im ersten Absatz steht, dass das Dorf nur zwei Hauptstraßen hatte und «no había cine ni centro comercial»."
+        },
+        {
+          "q": "¿Qué pasaba cuando la maestra veía las travesuras?",
+          "options": ["Los niños se quedaban sin recreo", "La maestra llamaba a los padres", "Los niños tenían que limpiar la cancha"],
+          "answer": 0,
+          "why": "Im zweiten Absatz heißt es: «el castigo era quedarnos en el salón sin recreo»."
+        },
+        {
+          "q": "¿Qué deporte prefería la autora?",
+          "options": ["El fútbol", "El básquetbol", "El béisbol"],
+          "answer": 1,
+          "why": "Der dritte Absatz sagt: «Ellos jugaban al fútbol y yo prefería el básquetbol»."
+        },
+        {
+          "q": "Según la autora, ¿qué diferencia hay entre antes y ahora?",
+          "options": ["Antes tenían menos cosas, pero pasaban más tiempo juntos", "Antes los niños tenían más juguetes", "Hoy los niños juegan más en la calle"],
+          "answer": 0,
+          "why": "Im letzten Absatz vergleicht sie: «Antes teníamos menos cosas, pero pasábamos más tiempo juntos»."
+        }
+      ]
+    },
+    "write": {
+      "task": "Escribe un texto para el blog de tu clase de español sobre tu infancia.",
+      "points": [
+        "Dónde vivías y con quién",
+        "Cómo era tu escuela",
+        "Qué hacías en tu tiempo libre",
+        "Qué es diferente en tu vida hoy"
+      ],
+      "words": "80-100",
+      "model": "Cuando era pequeño, vivía en un pueblo cerca de Múnich con mis padres y mi hermana mayor. Nuestra casa era vieja, pero tenía un jardín grande.\n\nMi escuela estaba muy cerca y yo iba a pie todos los días. Era pequeña y solo había cuatro salones. Mi maestra era simpática, aunque nos daba mucha tarea.\n\nPor las tardes jugaba al fútbol con mis amigos o andaba en bicicleta. Los domingos solíamos visitar a mis abuelos.\n\nHoy en día vivo en una ciudad grande y trabajo mucho. Ya no juego al fútbol, pero todavía me encanta andar en bicicleta.",
+      "check": [
+        "Hast du Beschreibungen und Gewohnheiten ins Imperfecto gesetzt (vivía, era, jugaba)?",
+        "Hast du an die Akzente gedacht (tenía, había, solíamos)?",
+        "Hast du früher und heute verglichen, zum Beispiel mit «hoy en día» oder «ya no»?",
+        "Kommen alle vier Punkte der Aufgabe vor?"
+      ]
+    },
+    "speak": {
+      "task": "Habla de cómo era tu vida cuando tenías diez años.",
+      "points": [
+        "¿Dónde vivías y con quién?",
+        "¿Cómo eras de niño o de niña?",
+        "¿Qué hacías después de la escuela y los fines de semana?",
+        "¿Qué es diferente hoy: qué hacías antes y ya no haces?"
+      ],
+      "phrases": [
+        { "es": "Cuando tenía diez años, vivía en...", "de": "Als ich zehn Jahre alt war, wohnte ich in ..." },
+        { "es": "De niño era bastante tranquilo.", "de": "Als Kind war ich ziemlich ruhig." },
+        { "es": "Por lo general, después de la escuela iba a...", "de": "Normalerweise ging ich nach der Schule zu/in ..." },
+        { "es": "Solíamos jugar en la calle.", "de": "Wir spielten gewöhnlich auf der Straße." },
+        { "es": "Antes..., pero ahora ya no.", "de": "Früher ..., aber jetzt nicht mehr." }
+      ],
+      "model": "Cuando tenía diez años, vivía en una ciudad pequeña del sur de Alemania. Era un niño bastante tranquilo y un poco tímido. Tenía el pelo rubio y siempre llevaba una gorra roja. Vivía con mis padres y mi hermano menor en un departamento cerca de un parque. Por lo general, después de la escuela iba al parque con mis amigos y jugábamos al fútbol hasta la noche. También me gustaba mucho leer historietas y ver caricaturas los sábados por la mañana. Mi mejor amigo se llamaba Tobias y vivía en la misma calle; nos veíamos casi todos los días. Antes pasaba mucho tiempo en la calle, pero ahora ya no: paso casi todo el día frente a la computadora. Extraño aquella época porque no tenía preocupaciones."
+    }
+  },
+  {
+    "unit": 7,
+    "read": {
+      "title": "Un susto en el volcán",
+      "text": "El sábado pasado mis amigos y yo fuimos de excursión a un volcán cerca de la ciudad. Salimos muy temprano, al amanecer. Hacía frío, pero el cielo estaba despejado y el paisaje era precioso. Éramos cuatro: Lucía, Andrés, mi hermano Pablo y yo.\n\nEl sendero era empinado y caminábamos despacio. Mientras subíamos, vimos vacas, caballos y hasta un conejo que cruzó el camino. A mediodía llegamos a una cascada y nos sentamos en la orilla del río para comer. Todos estábamos cansados, pero contentos.\n\nEstábamos descansando en la sombra cuando el cielo se puso oscuro. De repente oímos un trueno enorme y empezó a llover muy fuerte. No teníamos paraguas y la cima todavía estaba lejos, así que decidimos bajar. El sendero estaba mojado y Lucía se cayó dos veces, pero por suerte no le pasó nada.\n\nMientras bajábamos, encontramos una cueva pequeña y entramos para esperar. Dentro estaba oscuro y silencioso. Pablo tenía miedo porque pensaba que había serpientes, pero solo vimos una rana. Estuvimos allí casi una hora. Cuando por fin salió el sol, seguimos el camino y llegamos al carro a las seis de la tarde, mojados y con hambre.\n\nNo pudimos llegar a la cima, pero fue un día inolvidable. El próximo mes queremos volver, esta vez con mejor ropa.",
+      "questions": [
+        {
+          "q": "¿Qué tiempo hacía cuando salieron?",
+          "options": ["Llovía mucho", "Hacía frío y el cielo estaba despejado", "Hacía calor y había niebla"],
+          "answer": 1,
+          "why": "Im ersten Absatz steht: «Hacía frío, pero el cielo estaba despejado»."
+        },
+        {
+          "q": "¿Qué estaban haciendo cuando empezó la tormenta?",
+          "options": ["Estaban subiendo a la cima", "Estaban esperando en la cueva", "Estaban descansando en la sombra"],
+          "answer": 2,
+          "why": "Der dritte Absatz beginnt mit «Estábamos descansando en la sombra cuando el cielo se puso oscuro»."
+        },
+        {
+          "q": "¿Por qué tenía miedo Pablo?",
+          "options": ["Porque pensaba que había serpientes en la cueva", "Porque el trueno fue muy fuerte", "Porque Lucía se cayó dos veces"],
+          "answer": 0,
+          "why": "Im vierten Absatz heißt es: «Pablo tenía miedo porque pensaba que había serpientes»."
+        },
+        {
+          "q": "¿Cómo terminó la excursión?",
+          "options": ["Llegaron a la cima por la tarde", "Pasaron la noche en la cueva", "No llegaron a la cima, pero les gustó el día"],
+          "answer": 2,
+          "why": "Der letzte Absatz sagt: «No pudimos llegar a la cima, pero fue un día inolvidable»."
+        }
+      ]
+    },
+    "write": {
+      "task": "Escribe una entrada en un foro de viajes para contar una excursión en la naturaleza en la que pasó algo inesperado.",
+      "points": [
+        "Adónde fuiste y con quién",
+        "Cómo eran el tiempo y el paisaje",
+        "Qué pasó de repente",
+        "Cómo terminó el día"
+      ],
+      "words": "80-100",
+      "model": "El verano pasado fui con mi novia a un lago en las montañas. Era un día soleado y hacía calor. El paisaje era hermoso: el agua estaba clara y no había casi nadie.\n\nEstábamos comiendo en la orilla cuando, de repente, apareció una vaca. Se acercó y empezó a comer nuestro pan. Mi novia gritó y yo me reí. La vaca era mansa, pero no quería irse.\n\nAl final llegó un señor de una granja y se la llevó. Nos quedamos sin comida, pero nos bañamos en el lago y regresamos al atardecer. ¡Fue un día muy divertido!",
+      "check": [
+        "Stehen Wetter und Landschaft im Imperfecto (hacía, era, estaba)?",
+        "Stehen die einzelnen Ereignisse im Indefinido (apareció, llegó, regresamos)?",
+        "Hast du eine unterbrochene Handlung mit «cuando» oder «mientras» erzählt?",
+        "Hat deine Geschichte einen klaren Schluss?"
+      ]
+    },
+    "speak": {
+      "task": "Cuenta una anécdota: algo que te pasó durante un paseo, una excursión o unas vacaciones en la naturaleza.",
+      "points": [
+        "¿Dónde estabas y con quién?",
+        "¿Cómo era el lugar y qué tiempo hacía?",
+        "¿Qué estabas haciendo cuando pasó algo?",
+        "¿Cómo reaccionaste y cómo terminó todo?"
+      ],
+      "phrases": [
+        { "es": "Quiero contar algo que me pasó hace dos años.", "de": "Ich möchte etwas erzählen, das mir vor zwei Jahren passiert ist." },
+        { "es": "Hacía mucho calor y el cielo estaba despejado.", "de": "Es war sehr heiß und der Himmel war wolkenlos." },
+        { "es": "Estaba desayunando cuando, de repente...", "de": "Ich frühstückte gerade, als plötzlich ..." },
+        { "es": "Me asusté mucho.", "de": "Ich habe mich sehr erschrocken." },
+        { "es": "Al principio..., pero después...", "de": "Am Anfang ..., aber danach ..." }
+      ],
+      "model": "Quiero contar algo que me pasó hace dos años en la costa de Costa Rica. Estaba de vacaciones con mi familia y nos alojábamos en una casa pequeña cerca de la selva. Una mañana hacía mucho calor y yo desayunaba en la terraza. Tenía un plátano en la mano y estaba leyendo las noticias en el celular. De repente, un mono bajó de un árbol, saltó a la mesa y me quitó el plátano. Yo me asusté tanto que tiré el café al suelo. Mientras el mono comía tranquilamente, mis hijos se reían y tomaban fotos. Al principio me enojé, pero después también me reí. Desde ese día desayunamos dentro de la casa. Fue una experiencia muy graciosa y nunca la voy a olvidar."
+    }
+  },
+  {
+    "unit": 8,
+    "read": {
+      "title": "¡Tengo noticias!",
+      "text": "Hola, Carla:\n\n¿Cómo has estado? Perdón por no escribirte antes; este mes he tenido muchísimo trabajo. Te cuento que por fin he empezado a hacer deporte en serio. Tú sabes que nunca he sido muy deportista, pero este año voy a participar en una carrera de diez kilómetros. Es en noviembre, así que todavía tengo tiempo.\n\nHasta ahora he entrenado tres veces por semana con un grupo del parque. El entrenador es muy exigente: siempre nos dice que tenemos que estirar antes y después de trotar. Yo ya he aprendido la lección. La semana pasada no estiré, salí a trotar con frío y me lastimé el tobillo. Fui al médico el jueves y me dijo que no es grave, pero que debo descansar unos días. Por eso esta semana no he trotado; solo he caminado un poco y he ido a la piscina. Todavía me duele el tobillo cuando subo escaleras.\n\nLo bueno es que me siento mucho mejor que antes. Últimamente he dormido muy bien y ya no me duele la espalda. Además, he conocido a gente muy simpática en el grupo.\n\n¿Y tú? ¿Alguna vez has participado en una carrera? ¿Todavía juegas tenis? Si quieres, puedes venir a entrenar con nosotros un sábado. ¡Todavía no has visto mi parque favorito!\n\nUn abrazo,\nSofía",
+      "questions": [
+        {
+          "q": "¿Por qué Sofía no ha escrito antes?",
+          "options": ["Porque ha estado enferma", "Porque ha tenido mucho trabajo", "Porque ha estado de viaje"],
+          "answer": 1,
+          "why": "Gleich am Anfang schreibt sie: «este mes he tenido muchísimo trabajo»."
+        },
+        {
+          "q": "¿Qué le pasó a Sofía la semana pasada?",
+          "options": ["Se lastimó el tobillo", "Se cayó en la piscina", "Le empezó a doler la espalda"],
+          "answer": 0,
+          "why": "Im zweiten Absatz steht: «salí a trotar con frío y me lastimé el tobillo»."
+        },
+        {
+          "q": "¿Qué ha hecho Sofía esta semana?",
+          "options": ["Ha trotado tres veces", "No ha hecho nada de ejercicio", "Ha caminado un poco y ha ido a la piscina"],
+          "answer": 2,
+          "why": "Sie schreibt: «esta semana no he trotado; solo he caminado un poco y he ido a la piscina»."
+        },
+        {
+          "q": "¿Qué le propone Sofía a Carla?",
+          "options": ["Jugar tenis el domingo", "Entrenar con el grupo un sábado", "Ir juntas al médico"],
+          "answer": 1,
+          "why": "Im letzten Absatz lädt sie ein: «puedes venir a entrenar con nosotros un sábado»."
+        }
+      ]
+    },
+    "write": {
+      "task": "Un amigo te ha invitado a jugar fútbol este sábado, pero no puedes ir porque te has lastimado. Escríbele un correo.",
+      "points": [
+        "Agradecer la invitación",
+        "Explicar qué te ha pasado y qué te duele",
+        "Contar qué has hecho hasta ahora (médico, descanso)",
+        "Proponer otra fecha"
+      ],
+      "words": "80-100",
+      "model": "Hola, Diego:\n\nMuchas gracias por invitarme al partido del sábado. Me encantaría ir, pero lamentablemente no puedo. Esta mañana me he caído de la bicicleta y me he lastimado la rodilla. Me duele mucho cuando camino.\n\nYa he ido al médico. Me ha dicho que no me he roto nada, pero que tengo que descansar una semana. Hoy me he quedado en casa y me he puesto hielo.\n\n¿Qué te parece si jugamos el próximo mes? Todavía no he visto la cancha nueva y tengo muchas ganas de conocerla.\n\nUn abrazo,\nLukas",
+      "check": [
+        "Hast du dich für die Einladung bedankt?",
+        "Hast du das Perfecto mit «haber» gebildet und das Pronomen davor gesetzt (me he caído)?",
+        "Hast du «me duele» oder «me duelen» richtig benutzt?",
+        "Hast du einen neuen Termin vorgeschlagen und dich verabschiedet?"
+      ]
+    },
+    "speak": {
+      "task": "Habla de tu relación con el deporte y de tus experiencias.",
+      "points": [
+        "¿Qué deportes has practicado en tu vida?",
+        "¿Qué has hecho esta semana para moverte?",
+        "¿Alguna vez te has lastimado?",
+        "¿Qué deporte no has probado todavía y te gustaría probar?"
+      ],
+      "phrases": [
+        { "es": "En mi vida he practicado varios deportes.", "de": "In meinem Leben habe ich mehrere Sportarten betrieben." },
+        { "es": "Esta semana he salido a trotar dos veces.", "de": "Diese Woche bin ich zweimal joggen gegangen." },
+        { "es": "Nunca me he roto un hueso.", "de": "Ich habe mir noch nie einen Knochen gebrochen." },
+        { "es": "Todavía no he probado...", "de": "Ich habe ... noch nicht ausprobiert." },
+        { "es": "Todavía me duele un poco el tobillo.", "de": "Mir tut der Knöchel noch ein bisschen weh." }
+      ],
+      "model": "El deporte es bastante importante para mí. En mi vida he practicado varios deportes: he jugado fútbol, he nadado y también he patinado un par de veces. Últimamente he empezado a trotar porque paso muchas horas sentado en la oficina. Esta semana he salido a trotar dos veces y hoy he ido al trabajo en bicicleta. Por suerte, nunca me he roto un hueso, pero el año pasado me lastimé el tobillo en un partido y estuve tres semanas sin entrenar. Todavía me duele un poco cuando hace frío. Hay un deporte que no he probado todavía: nunca he escalado. Me gustaría intentarlo este año con un amigo que lo ha hecho muchas veces. Creo que moverse es bueno para el cuerpo y también para la cabeza."
+    }
+  },
+  {
+    "unit": 9,
+    "read": {
+      "title": "De mesera a gerente",
+      "text": "Marcela Ríos tiene 34 años y acaba de empezar como gerente del restaurante La Terraza, en Guadalajara. Su historia demuestra que con paciencia y ganas de aprender se puede llegar muy lejos.\n\nMarcela empezó a trabajar a los diecinueve años como mesera de medio tiempo, con un contrato temporal. «Estudiaba contabilidad, pero dejé de ir a la universidad porque no podía pagarla», cuenta. Al poco tiempo, el dueño vio que era puntual, organizada y muy amable con los clientes, y le ofreció un puesto fijo de tiempo completo.\n\nDesde entonces no ha dejado de aprender. Hizo prácticas en la cocina, tomó un curso de administración por las noches y aprendió inglés con una aplicación en el celular. Hace tres años volvió a inscribirse en la universidad y sigue estudiando los sábados. «Llevo quince años trabajando aquí y conozco todos los puestos. Sé cocinar, sé hacer las cuentas y puedo resolver casi cualquier problema», explica.\n\nComo gerente, Marcela se encarga de contratar al personal, organizar los horarios y hablar con los proveedores. Dice que el trabajo es estresante, pero que está bien pagado y le gusta. Su primer proyecto es mejorar las condiciones de los empleados: quiere ofrecer horarios más flexibles y mejores prestaciones.\n\n¿Su consejo para los jóvenes? «Hay que ser paciente y estar dispuesto a aprender. Nadie empieza como jefe».",
+      "questions": [
+        {
+          "q": "¿Por qué dejó Marcela la universidad la primera vez?",
+          "options": ["Porque no le gustaba la carrera", "Porque trabajaba de tiempo completo", "Porque no tenía dinero para pagarla"],
+          "answer": 2,
+          "why": "Im zweiten Absatz sagt sie: «dejé de ir a la universidad porque no podía pagarla»."
+        },
+        {
+          "q": "¿Qué hace Marcela actualmente los sábados?",
+          "options": ["Estudia en la universidad", "Hace prácticas en la cocina", "Toma un curso de inglés"],
+          "answer": 0,
+          "why": "Im dritten Absatz steht, dass sie sich wieder eingeschrieben hat und «sigue estudiando los sábados»."
+        },
+        {
+          "q": "¿Cuánto tiempo lleva Marcela trabajando en el restaurante?",
+          "options": ["Tres años", "Quince años", "Diecinueve años"],
+          "answer": 1,
+          "why": "Sie sagt selbst: «Llevo quince años trabajando aquí»."
+        },
+        {
+          "q": "¿Qué quiere cambiar Marcela como gerente?",
+          "options": ["Quiere dar horarios más flexibles y mejores prestaciones", "Quiere contratar a más meseros", "Quiere pagar mejor a los proveedores"],
+          "answer": 0,
+          "why": "Im vierten Absatz heißt es: «quiere ofrecer horarios más flexibles y mejores prestaciones»."
+        }
+      ]
+    },
+    "write": {
+      "task": "Has visto un anuncio de una escuela de idiomas en México que busca un o una recepcionista bilingüe. Escribe un correo a la directora para solicitar el puesto.",
+      "points": [
+        "Presentarte y decir por qué escribes",
+        "Describir tu formación y tu experiencia laboral",
+        "Explicar tus habilidades y cuánto tiempo llevas aprendiendo español",
+        "Decir cuándo puedes empezar y pedir una entrevista"
+      ],
+      "words": "80-100",
+      "model": "Estimada señora Torres:\n\nMe llamo Anna Becker y le escribo para solicitar el puesto de recepcionista que vi en su página web.\n\nEstudié Turismo en Colonia y trabajé tres años en la recepción de un hotel. Desde 2022 soy empleada de una agencia de viajes, donde me encargo de atender a los clientes.\n\nSoy organizada, puntual y sé trabajar en equipo. Hablo alemán e inglés, y llevo cuatro años aprendiendo español.\n\nEstoy dispuesta a empezar el próximo mes. Le envío mi currículum y me gustaría mucho tener una entrevista con usted.\n\nAtentamente,\nAnna Becker",
+      "check": [
+        "Hast du eine formelle Anrede und einen formellen Gruß benutzt und durchgehend gesiezt (usted)?",
+        "Hast du abgeschlossene Stationen im Indefinido erzählt (estudié, trabajé)?",
+        "Hast du mit «llevar + gerundio» oder «desde» gesagt, seit wann du etwas tust?",
+        "Hast du um ein Vorstellungsgespräch gebeten?"
+      ]
+    },
+    "speak": {
+      "task": "Habla de tu trabajo o de tus estudios.",
+      "points": [
+        "¿A qué te dedicas y desde cuándo?",
+        "¿Cómo empezaste y qué estudiaste?",
+        "¿Qué es lo que más te gusta de tu trabajo y lo que menos?",
+        "¿Qué planes profesionales tienes?"
+      ],
+      "phrases": [
+        { "es": "Trabajo en... desde hace seis años.", "de": "Ich arbeite seit sechs Jahren in/bei ..." },
+        { "es": "Me encargo de organizar proyectos.", "de": "Ich bin dafür zuständig, Projekte zu organisieren." },
+        { "es": "Lo que más me gusta es que...", "de": "Am besten gefällt mir, dass ..." },
+        { "es": "Llevo dos años aprendiendo español.", "de": "Ich lerne seit zwei Jahren Spanisch." },
+        { "es": "Acabo de inscribirme en un curso.", "de": "Ich habe mich gerade für einen Kurs angemeldet." }
+      ],
+      "model": "Voy a hablar de mi vida profesional. Soy ingeniero y trabajo en una empresa de energía desde hace seis años. Estudié Ingeniería en Berlín y, cuando terminé la carrera, hice prácticas en una empresa pequeña. Después empecé a trabajar en mi puesto actual. Me encargo de organizar proyectos y de colaborar con equipos de otros países. Lo que más me gusta es que el trabajo es creativo y que tengo un horario flexible: puedo trabajar desde casa dos días a la semana. Lo que menos me gusta es que a veces es estresante y hay demasiadas reuniones. Llevo dos años aprendiendo español porque quiero trabajar en América Latina en el futuro. Por eso sigo estudiando todas las noches y acabo de inscribirme en el examen DELE."
+    }
+  }
+]

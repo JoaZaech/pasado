@@ -3,7 +3,7 @@ export type Tense = "pres" | "prog" | "indef" | "imperf" | "perf" | "plus" | "fu
 export type VocabEntry = { es: string; de: string; ex?: string; exDe?: string; w?: string; alt?: string }
 export type SentEntry = { es: string; de: string; form?: string; hint?: string; verb?: string; tense?: Tense; person?: number; alt?: string }
 export type CtxEntry = { es: string; de: string; form: string; verb: string; tense: Tense; person: number }
-export type ContrastEntry = { es: string; de: string; options: string[]; answer: string; why?: string }
+export type ContrastEntry = { es: string; de: string; options: string[]; answer: string; why?: string; unit?: number }
 export type DialogLine = { who: string; es: string; de: string }
 export type UnitData = {
   n: number; title: string; es: string; level: "A2" | "B1"; goals: string[]
@@ -25,7 +25,7 @@ export type SItem = SentEntry & { id: string; k: "s"; g: string }
 export type CItem = ContrastEntry & { id: string; k: "c"; g: string }
 export type Item = VItem | KItem | SItem | CItem
 export type Group = { id: string; k: Kind; title: string; sub?: string; pos?: string; unit?: number; ids: string[] }
-export type Unit = UnitData & { vgs: Group[]; sg?: Group; ids: string[] }
+export type Unit = UnitData & { vgs: Group[]; sg?: Group; ids: string[]; cards: string[] } // ids: its words and sentences; cards: everything dealt with it
 
 export type CardState = { i: number; e: number; r: number; l: number; d: number }
 export type Settings = { min: 5 | 10 | 15; vos: boolean; tts: boolean; mic: boolean; sfx: boolean }

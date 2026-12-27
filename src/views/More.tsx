@@ -6,6 +6,7 @@ import { NavRow, Page, SectionTitle, TabBar, TabTitle, TopBar } from "@/componen
 import {
   AlertDialog, AlertDialogAction, AlertDialogCancel, AlertDialogContent, AlertDialogDescription, AlertDialogFooter, AlertDialogHeader, AlertDialogTitle, AlertDialogTrigger,
 } from "@/components/ui/alert-dialog"
+import { Badge } from "@/components/ui/badge"
 import { Button } from "@/components/ui/button"
 import { Field, FieldContent, FieldDescription, FieldGroup, FieldLabel, FieldSeparator, FieldTitle } from "@/components/ui/field"
 import { Switch } from "@/components/ui/switch"
@@ -22,7 +23,7 @@ export function MoreView() {
         <NavRow icon={LightbulbIcon} title="Grammatik" sub="Alle Zeiten und Regeln kurz erklärt" onClick={() => go("grammar")} />
         <NavRow icon={BookOpenIcon} title="Verb-Trainer" sub="Alle Formen eines Verbs und Übungen im Satz" onClick={() => go("verbs")} />
         <NavRow icon={SearchIcon} title="Wörterbuch" sub="Im gesamten Wortschatz suchen" onClick={() => go("dict")} />
-        <NavRow icon={SettingsIcon} title="Einstellungen" sub="Tagespensum, Ton, Sprache, Sicherung" data-a="settings" onClick={() => go("settings")} />
+        <NavRow icon={SettingsIcon} title="Einstellungen" sub="Tagesziel, Ton, Sprache, Sicherung" data-a="settings" onClick={() => go("settings")} />
         <NavRow icon={CircleHelpIcon} title="So funktioniert Pasado" sub="Lernmethode und Tipps" onClick={() => go("help")} />
       </Page>
       <TabBar />
@@ -67,7 +68,7 @@ export function GrammarView() {
 }
 
 export function GrammarPageView() {
-  const p = E.param as { u?: number; i: number }
+  const p = E.param as { u?: number; i: number; then?: string }
   const g = p.u ? unitOf(p.u)!.grammar[p.i] : GRAMMAR[p.i]
   const gid = (g as { group?: string }).group
   const grp = gid ? group(gid) : undefined
@@ -75,9 +76,11 @@ export function GrammarPageView() {
     <>
       <TopBar title={g.title} />
       <Page>
+        {p.then && <Badge variant="secondary">Kurz erklärt, bevor es losgeht</Badge>}
         {/* Grammar html is ours: the content build only lets a short list of bare tags through. */}
         <div className="prose-note" dangerouslySetInnerHTML={{ __html: g.html }} />
-        {grp && <Button className="h-12 w-full text-base" onClick={() => actions.focus(grp.id)}>Jetzt üben</Button>}
+        {p.then ? <Button className="h-12 w-full text-base" data-a="thenDaily" onClick={() => actions.daily(p.then === "extra")}>Verstanden · weiter zur Lektion</Button>
+          : grp && <Button className="h-12 w-full text-base" onClick={() => actions.focus(grp.id)}>Jetzt üben</Button>}
       </Page>
     </>
   )
@@ -106,9 +109,9 @@ export function SettingsView() {
       <Page>
         <FieldGroup>
           <Field>
-            <FieldTitle>Zeit pro Tag</FieldTitle>
+            <FieldTitle>Tagesziel</FieldTitle>
             <FieldDescription>Bestimmt Tagesziel, Aufgaben und neue Karten.</FieldDescription>
-            <ToggleGroup variant="outline" spacing={0} className="w-full" aria-label="Zeit pro Tag" value={[String(s.min)]}
+            <ToggleGroup variant="outline" spacing={0} className="w-full" aria-label="Tagesziel in Minuten" value={[String(s.min)]}
               onValueChange={v => { if (v[0]) actions.setSetting("min", Number(v[0]) as Settings["min"]) }}>
               {[5, 10, 15].map(m => <ToggleGroupItem key={m} value={String(m)} className="h-11 flex-1 aria-pressed:border-primary aria-pressed:bg-primary aria-pressed:text-primary-foreground aria-pressed:hover:bg-primary aria-pressed:hover:text-primary-foreground">{m} min</ToggleGroupItem>)}
             </ToggleGroup>
@@ -121,7 +124,7 @@ export function SettingsView() {
             {hasSR ? "Du sprichst, die App prüft. Die Erkennung läuft über den Sprachdienst deines Browsers (bei Chrome: Google) und braucht Internet und Mikrofon." : "Dieser Browser unterstützt keine Spracherkennung (Chrome auf Android kann es)."}
           </Toggle>
           <Toggle k="sfx" title="Töne">Kurze Töne bei richtig, falsch und am Ende einer Runde.</Toggle>
-          <Toggle k="vos" title="vosotros üben">Die Spanien-Form (habláis, comisteis) auch abfragen.</Toggle>
+          <Toggle k="vos" title="vosotros in Tabellen zeigen">Die Spanien-Form (habláis, comisteis) in den Verbtabellen zeigen. Abgefragt wird ustedes.</Toggle>
         </FieldGroup>
 
         <SectionTitle>Fortschritt sichern</SectionTitle>

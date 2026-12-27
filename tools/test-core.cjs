@@ -5,7 +5,9 @@ let s = C.grade(undefined, 2, 100); assert.deepStrictEqual([s.i, s.d, s.r], [1, 
 s = C.grade(s, 2, 101); assert.deepStrictEqual([s.i, s.d], [3, 104]);
 s = C.grade(s, 2, 104); assert.strictEqual(s.i, 8);
 s = C.grade(s, 1, 112); assert.strictEqual(s.i, 10); assert.ok(s.e < 2.5);
-s = C.grade(s, 0, 122); assert.deepStrictEqual([s.i, s.r, s.l, s.d], [1, 0, 1, 123]);
+s = C.grade(s, 0, 122); assert.deepStrictEqual([s.i, s.r, s.l, s.d], [1, 1, 1, 123]); // sat well: does not start from zero
+{ const next = C.grade(s, 2, 123); assert.strictEqual(next.i, 3); const young = C.grade(C.grade(undefined, 2, 1), 0, 2); assert.strictEqual(young.r, 0); }
+assert.strictEqual(C.check('Me gustan las cebollas. A mí no.', '—Me gustan las cebollas. —A mí no.').q, 2);
 for (let k = 0; k < 30; k++) s = C.grade(s, 0, 1); assert.ok(s.e >= 1.3);
 for (let k = 0; k < 30; k++) s = C.grade(s, 2, 1); assert.ok(s.i <= 365);
 assert.strictEqual(C.check('Comí', 'comí', true).q, 2);
