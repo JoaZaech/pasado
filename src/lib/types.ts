@@ -42,13 +42,13 @@ export type Store = {
   best: { match: number }
 }
 
-export type ExKind = "mc" | "mcRev" | "vgap" | "vlisten" | "read" | "choice" | "kcloze" | "cloze" | "type" | "listen" | "speak" | "tiles"
+export type ExKind = "mc" | "mcRev" | "vgap" | "vlisten" | "read" | "choice" | "kcloze" | "kform" | "cloze" | "type" | "listen" | "speak" | "tiles"
 export type Feedback = { expected?: string; de?: string; note?: string; table?: { inf: string; tense: Tense; person: number }; alt?: string; override?: boolean }
-export type QueueEntry = { it: Item; retry: number }
+export type QueueEntry = { it: Item; retry: number; person?: number } // person: ask this bare form of a verb, without a sentence
 export type Tile = { w: string; i: number }
 export type Task = {
   q: QueueEntry; it: Item; ex: ExKind; intro: boolean; answered: boolean
-  ctx?: CtxEntry; example?: CtxEntry; opts?: (Item | string)[]; picked?: number
+  ctx?: CtxEntry; example?: CtxEntry; person?: number; opts?: (Item | string)[]; picked?: number
   pool?: Tile[]; chosen?: Tile[]
   result?: number; fb?: Feedback; title?: string; requeued?: QueueEntry | null
   undo?: { item?: CardState; newDay: Store["newDay"]; fresh: number; xp: number; storeXp: number; hist: Store["hist"][string]; combo: number; right: number }
@@ -56,6 +56,6 @@ export type Task = {
   t0?: number // when the task came on screen
 }
 export type Session = {
-  kind: "daily" | "focus"; title: string; queue: QueueEntry[]; idx: number; right: number; total: number
+  kind: "daily" | "focus" | "ordered"; title: string; queue: QueueEntry[]; idx: number; right: number; total: number
   fresh: number; xp: number; combo: number; cur?: Task; usedCtx?: Set<string>; secs: number; gift?: number; froze?: boolean; noTts?: boolean; noMic?: boolean; ach: string[]
 }

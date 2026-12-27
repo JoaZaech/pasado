@@ -12,7 +12,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Field, FieldLabel } from "@/components/ui/field"
 import { Input } from "@/components/ui/input"
 import { Progress } from "@/components/ui/progress"
-import { E, UNITS, go, ITEMS, TENSES, actions, back, estimate, goalMin, course, currentUnit, isIrregular, minToday, remaining, unitPct, session, speak, speakSoon, state, ttsOn } from "@/lib/engine"
+import { E, UNITS, go, ITEMS, PRONOUNS, TENSES, actions, back, estimate, goalMin, course, currentUnit, isIrregular, minToday, remaining, unitPct, session, speak, speakSoon, state, ttsOn } from "@/lib/engine"
 import { Core, Fit } from "@/lib/logic"
 import type { CItem, Item, KItem, SItem, Task, VItem } from "@/lib/types"
 import { cn } from "@/lib/utils"
@@ -197,6 +197,12 @@ function Exercise({ c }: { c: Task }) {
       <German>{c.ctx!.de}</German>
       {/* Once the form sits, the tense is no longer given away: you read it from the sentence. */}
       <Hint><b lang="es">{k.inf}</b> ({k.de}){(state(k.id)?.r ?? 0) < 3 && <> · {TENSES[k.tense].es}</>}</Hint>
+      <AnswerInput label="Verbform" disabled={done} />
+    </>)
+    case "kform": return (<>
+      <Tag>Welche Form?</Tag>
+      <Prompt word><span data-kform={`${k.inf}|${k.tense}|${c.person}`}><span className="text-muted-foreground">{PRONOUNS[c.person!]}</span> · <span lang="es">{k.inf}</span></span></Prompt>
+      <Hint><b>{TENSES[k.tense].es}</b> · {TENSES[k.tense].de} · {k.de}</Hint>
       <AnswerInput label="Verbform" disabled={done} />
     </>)
     case "cloze": return (<>

@@ -4,6 +4,7 @@ import { BookOpenIcon, HeadphonesIcon, LayersIcon, PuzzleIcon, SearchIcon, Timer
 import { ConjTable, NavRow, Page, SectionTitle, SpeakButton, TabBar, TabTitle, TopBar } from "@/components/app/common"
 import { Badge } from "@/components/ui/badge"
 import { Button } from "@/components/ui/button"
+import { Toggle } from "@/components/ui/toggle"
 import { Checkbox } from "@/components/ui/checkbox"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 import { Empty, EmptyDescription, EmptyHeader, EmptyMedia, EmptyTitle } from "@/components/ui/empty"
@@ -186,10 +187,13 @@ export function GroupView() {
   const g = GROUPS.find(x => x.id === E.param)
   const [q, setQ] = useState("")
   const [sel, setSel] = useState<string[]>([])
+  const [irr, setIrr] = useState(false)
   if (!g) return <><TopBar title="Üben" /><Page><p className="text-muted-foreground">Diese Gruppe gibt es nicht mehr.</p></Page></>
   const needle = q.trim().toLowerCase()
   const rows = g.ids.map(id => ITEMS.get(id)!).map(it => ({ it, es: it.k === "k" ? it.inf : it.es, de: it.de }))
     .filter(r => (r.es + " " + r.de).toLowerCase().includes(needle))
+    .filter(r => !irr || (r.it.k === "k" && isIrregular(r.it.inf, r.it.tense)))
+  const hasIrr = g.ids.some(id => { const it = ITEMS.get(id)!; return it.k === "k" && isIrregular(it.inf, it.tense) })
   const toggle = (id: string) => setSel(s => (s.includes(id) ? s.filter(x => x !== id) : [...s, id]))
   return (
     <>
@@ -199,6 +203,7 @@ export function GroupView() {
         <Button className="h-12 w-full text-base" data-a="groupMix" onClick={() => actions.focus(g.id)}>Gemischt üben · ca. {estimate(Math.min(15, g.ids.length))} Min</Button>
         <p className="text-sm text-muted-foreground">Oder wähle aus, was du üben willst:</p>
         {g.ids.length > 12 && <SearchBox value={q} onChange={setQ} label="Suchen (spanisch oder deutsch)" />}
+        {hasIrr && <Toggle variant="outline" pressed={irr} onPressedChange={setIrr} data-a="irr" className="h-10 self-start">Nur unregelmäßige</Toggle>}
         <ItemGroup>
           {rows.map(({ it, es, de }) => {
             const st = state(it.id)
@@ -209,7 +214,7 @@ export function GroupView() {
                   <ItemTitle lang="es">{es}</ItemTitle>
                   <ItemDescription className="line-clamp-none">{de}</ItemDescription>
                 </ItemContent>
-                <ItemActions><Badge variant={st ? "secondary" : "outline"}>{!st ? "neu" : st.i >= 21 ? "sitzt" : "gelernt"}</Badge></ItemActions>
+                <ItemActions>{it.k === "k" && isIrregular(it.inf, it.tense) && <Badge variant="outline">unregelmäßig</Badge>}<Badge variant={st ? "secondary" : "outline"}>{!st ? "neu" : st.i >= 21 ? "sitzt" : "gelernt"}</Badge></ItemActions>
               </Item>
             )
           })}

@@ -292,7 +292,11 @@ export function listening() {
 // Tasks still to come: a card you have never seen costs about two, its introduction and the task.
 export const remaining = (S: Session) => S.queue.slice(S.idx).reduce((n, q) => n + (!state(q.it.id) && !q.retry ? 2 : 1), 0)
 // Tasks a chosen set becomes: up to four verb forms are drilled with several sentences each (see actions.practice).
-export const practiceSize = (ids: string[]) => ids.length > 4 ? ids.length : ids.reduce((n, id) => { const it = ITEMS.get(id); return n + (it?.k === "k" ? Math.min(4, (CTX[it.inf + ":" + it.tense] || []).length || 1) : 1) }, 0)
+export const practiceSize = (ids: string[]) => ids.length > 4 ? ids.length : ids.reduce((n, id) => {
+  const it = ITEMS.get(id); if (it?.k !== "k") return n + 1
+  const sentences = (CTX[it.inf + ":" + it.tense] || []).length
+  return n + Math.min(4, sentences || 1) + Math.max(0, personsFor(it.tense).length - new Set(CTX[it.inf + ":" + it.tense].map(x => x.person)).size)
+}, 0)
 export const estimate = (tasks: number) => Math.max(1, Math.round((tasks * secPerTask()) / 60))
 export const level = (xp: number) => 1 + Math.floor(Math.sqrt(xp / 150))
 export const levelFloor = (l: number) => 150 * (l - 1) * (l - 1)
@@ -402,7 +406,7 @@ export function start(kind: Session["kind"], ids: string[], title: string) {
   ids = ids.filter(id => ITEMS.has(id))
   if (!ids.length) return
   // The daily lesson reviews first and then adds the new cards in course order; everything else is mixed.
-  const order = kind === "daily" ? shuffle(ids.filter(id => state(id))).concat(ids.filter(id => !state(id))) : shuffle(ids)
+  const order = kind === "daily" ? shuffle(ids.filter(id => state(id))).concat(ids.filter(id => !state(id))) : kind === "ordered" ? ids : shuffle(ids)
   E.S = { kind, title, queue: order.map(id => ({ it: ITEMS.get(id)!, retry: 0 })), idx: 0, right: 0, total: ids.length, fresh: 0, xp: 0, combo: 0, secs: 0, ach: [] }
   go("session", null, E.view === "summary" || E.view === "session")
 }
@@ -447,13 +451,23 @@ function prepare(c: Task) {
   }
 }
 
+// The persons of a verb form that no sentence asks for (all of them if every person has one).
+function barePersons(it: KItem) {
+  const all = personsFor(it.tense), have = new Set(CTX[it.inf + ":" + it.tense].map(x => x.person))
+  const open = all.filter(p => !have.has(p))
+  return open.length ? open : all
+}
 function next() {
   const S = E.S!
   if (S.idx >= S.queue.length) return finishSession()
   const q = S.queue[S.idx], it = q.it
   const isNew = !state(it.id) && !q.retry
   const c: Task = (S.cur = { q, it, ex: pickEx(it), intro: isNew && (it.k === "v" || it.k === "k"), answered: false, t0: Date.now() })
-  if (it.k === "k") {
+  // A verb form that already sits is sometimes asked bare, for a person its sentences do not cover:
+  // otherwise one card would only ever train the two or three persons that have a sentence.
+  if (it.k === "k" && !c.intro && (q.person !== undefined || ((state(it.id)?.r ?? 0) >= 2 && Math.random() < 1 / 3))) {
+    c.ex = "kform"; c.person = q.person ?? rand(barePersons(it))
+  } else if (it.k === "k") {
     const pool = CTX[it.inf + ":" + it.tense].filter(x => E.store.settings.vos || x.person !== 4)
     // A sentence comes back only when all others of this round are used up.
     const used = (S.usedCtx ||= new Set())
@@ -556,6 +570,14 @@ export const session = {
   typed(val: string) {
     const c = E.S!.cur!, it = c.it
     if (!val.trim() || c.answered) return
+    if (c.ex === "kform") {
+      const k = it as KItem, p = c.person!, form = conjugate(k.inf, k.tense, p)
+      let r = Core.check(val, form, true)
+      if (r.q < 2 && p === 1 && voseo(k.inf, k.tense) === Core.norm(val)) { toast.info(`„${Core.norm(val)}“ ist vos, in Argentinien richtig. Hier ist die tú-Form gefragt.`); return }
+      const other = r.q < 2 && formsOf(k.inf).get(Core.norm(val))
+      if (other) r = { q: 0, note: `„${Core.norm(val)}“ ist ${other}.` }
+      return finish(r.q, { expected: form, de: `${PRONOUNS[p]} · ${k.inf} (${k.de}) · ${TENSES[k.tense].es}`, note: r.note, table: r.q === 0 ? { inf: k.inf, tense: k.tense, person: p } : undefined })
+    }
     if (c.ex === "kcloze" || (c.ex === "cloze" && (it as SItem).verb)) {
       const x = (c.ctx || it) as CtxEntry, inf = it.k === "k" ? it.inf : x.verb
       let r = Core.check(val, x.form.toLowerCase(), true)
@@ -662,7 +684,11 @@ export const actions = {
     start("daily", ids, "Heute")
   },
   focus: (gid: string) => { const g = group(gid); if (g) start("focus", buildFocus(g.ids, 15), g.title) },
-  focusVerb: (inf: string) => start("focus", buildFocus(BY_VERB[inf] || [], 20), inf),
+  // One verb through its tenses in the order the course teaches them.
+  focusVerb(inf: string) {
+    const ids = buildFocus(BY_VERB[inf] || [], 20).sort((a, b) => TENSE_KEYS.indexOf((ITEMS.get(a) as KItem).tense) - TENSE_KEYS.indexOf((ITEMS.get(b) as KItem).tense))
+    start("ordered", ids, inf)
+  },
   toggleDone(key: string, value = 1) { if (E.store.done[key]) delete E.store.done[key]; else E.store.done[key] = Math.max(1, value); save(); emit() },
   watched(secs: number) { if (secs > 0) { (E.store.hist[Core.today()] = todayHist()).v += Math.min(600, secs); save(); emit() } },
   // Exactly the chosen cards. A short choice of verb forms is drilled with several sentences per form.
@@ -675,6 +701,7 @@ export const actions = {
     for (const id of ids) {
       const it = ITEMS.get(id)!
       if (it.k === "k") for (let i = 1; i < Math.min(4, CTX[it.inf + ":" + it.tense].length); i++) extra.push({ it, retry: 1 }) // repeats do not move the schedule
+      if (it.k === "k" && new Set(CTX[it.inf + ":" + it.tense].map(x => x.person)).size < personsFor(it.tense).length) for (const person of barePersons(it)) extra.push({ it, retry: 1, person }) // and the persons no sentence covers
     }
     E.S!.queue.push(...shuffle(extra)); emit()
   },

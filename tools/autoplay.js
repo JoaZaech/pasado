@@ -23,6 +23,7 @@ window.autoplay = async function (max) {
     else if (tag === 'Was bedeutet das Wort?') opt([allV.find(v => v.es === txt('[data-es]')).de]);
     else if (tag === 'Ergänze das Wort' || tag === 'Hör zu und ergänze') { const it = allV.find(v => v.ex && gapped(v.ex, v.w) === sent) || allX.find(x => gapped(x.es, x.form) === sent); await type(it.w || it.form); }
     else if (tag === 'Welche Form passt?') opt([DATA.contrast.find(c => flat(c.es.replace('___', '')) === sent).answer]);
+    else if (tag === 'Welche Form?') { const [inf, t, p] = q('[data-kform]').dataset.kform.split('|'); await type(Conj.conjugate(inf, t, +p)); }
     else if (tag === 'Setz das Verb ein') await type(allX.find(x => gapped(x.es, x.form) === sent).form);
     else if (tag === 'Ergänze den Satz') await type(allS.find(x => x.form && gapped(x.es, x.form) === sent).form);
     else if (tag === 'Übersetze ins Spanische') { const d = txt('[data-word]') || sent; await type((allV.find(v => v.de === d) || allS.find(s => s.de === d)).es); }
