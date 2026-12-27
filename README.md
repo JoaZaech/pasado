@@ -37,3 +37,13 @@ npm run build    # Inhalte prüfen, Typen prüfen, nach dist/ bauen
 ## Auf Android installieren
 
 Seite in Chrome öffnen → Menü ⋮ → „App installieren“ (oder „Zum Startbildschirm hinzufügen“). Sprech-Aufgaben brauchen Internet und die Mikrofon-Erlaubnis.
+
+## Zugangsschutz
+
+Beim ersten Öffnen fragt die App nach einem vierstelligen Code und merkt ihn sich auf dem Gerät.
+Das ist ein Höflichkeitsschloss: Die Prüfung läuft im Browser und die Dateien liegen öffentlich,
+wer in den Code schaut, kommt daran vorbei. Echten Schutz gibt es nur, wenn ein Server den Code
+prüft, bevor er die Dateien ausliefert (zum Beispiel ein Cloudflare Worker vor einem privaten Repo).
+
+Die App hat keinen Server, keine Konten und sendet keine Daten. Der Lernfortschritt liegt nur im
+Browser des Geräts.

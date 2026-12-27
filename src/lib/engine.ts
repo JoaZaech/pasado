@@ -17,7 +17,8 @@ export function shuffle<T>(src: T[]): T[] {
   for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]] }
   return a
 }
-const num = (v: unknown, d: number) => (Number.isFinite(Number(v)) && v !== null && v !== "" ? Number(v) : d)
+// Coerces to a number inside [lo, hi]; anything else becomes the default.
+const num = (v: unknown, d: number, lo = 0, hi = 1e7) => (Number.isFinite(Number(v)) && v !== null && v !== "" ? Math.min(hi, Math.max(lo, Number(v))) : d)
 
 // ---------- change notification ----------
 let version = 0
@@ -35,14 +36,16 @@ export function load(raw?: unknown): Store {
   if (!s) try { s = JSON.parse(localStorage.getItem(KEY) || "null") } catch { /* corrupt: start fresh */ }
   if (!s || typeof s.items !== "object" || s.items === null || Array.isArray(s.items)) s = { items: {} }
   const items: Store["items"] = {}
+  const soon = Core.today() + 366 // an interval is at most 365 days, so no real card is due later
   for (const [id, v] of Object.entries(s.items as Record<string, any>))
-    if (v && typeof v === "object") items[id] = { i: num(v.i, 1), e: num(v.e, 2.5), r: num(v.r, 0), l: num(v.l, 0), d: num(v.d, 0) }
+    if (v && typeof v === "object" && id.length < 80 && id !== "__proto__")
+      items[id] = { i: num(v.i, 1, 0, 365), e: num(v.e, 2.5, 1.3, 3), r: num(v.r, 0, 0, 1e4), l: num(v.l, 0, 0, 1e4), d: num(v.d, 0, 0, soon) }
   const st = s.settings || {}
   const settings = { min: [5, 10, 15].includes(st.min) ? st.min : 10 } as Store["settings"]
   for (const k of ["vos", "tts", "mic", "sfx"] as const) settings[k] = typeof st[k] === "boolean" ? st[k] : DEFAULTS[k]
   const hist: Store["hist"] = {}
   for (const [d, h] of Object.entries((s.hist || {}) as Record<string, any>))
-    if (h && Number.isFinite(+d)) hist[d] = { xp: num(h.xp, 0), n: num(h.n, 0), ok: num(h.ok, 0) }
+    if (h && /^\d{4,6}$/.test(d)) hist[d] = { xp: num(h.xp, 0), n: num(h.n, 0), ok: num(h.ok, 0) }
   const flags = (o: unknown) => Object.fromEntries(Object.entries((o || {}) as Record<string, unknown>).filter(([k]) => k.length < 80).map(([k, v]) => [k, num(v, 1)]))
   return {
     items, settings, hist, xp: num(s.xp, 0), done: flags(s.done), ach: flags(s.ach),
@@ -53,8 +56,8 @@ export function load(raw?: unknown): Store {
 }
 let warned = false
 export function save() {
-  try { localStorage.setItem(KEY, JSON.stringify(E.store)) }
-  catch { if (!warned) { warned = true; toast.error("Fortschritt konnte nicht gespeichert werden (Speicher voll oder blockiert).") } }
+  try { localStorage.setItem(KEY, JSON.stringify(E.store)); warned = false; return true }
+  catch { if (!warned) { warned = true; toast.error("Fortschritt konnte nicht gespeichert werden (Speicher voll oder blockiert).") } return false }
 }
 
 type DialogState = { n: number; shown: Set<number>; ans: Record<number, number>; playing: number | null }
@@ -603,11 +606,21 @@ export const actions = {
   // Returns the parsed backup, or null if the file is not one.
   async readBackup(f: File): Promise<{ items: Record<string, unknown> } | null> {
     try {
+      if (f.size > 2_000_000) return null // a real backup is far smaller
       const s = JSON.parse(await f.text())
       return s && typeof s.items === "object" && s.items !== null && !Array.isArray(s.items) ? s : null
     } catch { return null }
   },
-  restore(s: unknown) { E.store = load(s); save(); emit() },
+  // Keeps only cards this app knows; puts the old progress back if the new one cannot be stored.
+  restore(s: unknown) {
+    const old = E.store, next = load(s)
+    for (const id of Object.keys(next.items)) if (!ITEMS.has(id)) delete next.items[id]
+    E.store = next
+    const ok = save()
+    if (!ok) E.store = old
+    emit()
+    return ok
+  },
   reset() { E.store = load({ items: {}, settings: E.store.settings }); save(); emit() },
 }
 

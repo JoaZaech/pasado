@@ -65,7 +65,8 @@ export function ThemeProvider({
   ...props
 }: ThemeProviderProps) {
   const [theme, setThemeState] = React.useState<Theme>(() => {
-    const storedTheme = localStorage.getItem(storageKey)
+    let storedTheme: string | null = null
+    try { storedTheme = localStorage.getItem(storageKey) } catch { /* storage blocked: follow the system */ }
     if (isTheme(storedTheme)) {
       return storedTheme
     }
@@ -75,7 +76,7 @@ export function ThemeProvider({
 
   const setTheme = React.useCallback(
     (nextTheme: Theme) => {
-      localStorage.setItem(storageKey, nextTheme)
+      try { localStorage.setItem(storageKey, nextTheme) } catch { /* storage blocked */ }
       setThemeState(nextTheme)
     },
     [storageKey]

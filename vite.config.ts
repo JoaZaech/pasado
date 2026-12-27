@@ -5,11 +5,15 @@ import tailwindcss from "@tailwindcss/vite"
 import react from "@vitejs/plugin-react"
 import { defineConfig, type Plugin } from "vite"
 
+const CSP = "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'"
+
 // Fills the service worker's file list after the build, so the app works offline from the first visit.
 function offline(): Plugin {
   return {
     name: "pasado-offline",
     apply: "build",
+    // Only our own files may run or load; a dev server needs inline scripts, so the policy is build-only.
+    transformIndexHtml: html => html.replace("<head>", `<head>\n    <meta http-equiv="Content-Security-Policy" content="${CSP}" />\n    <meta name="referrer" content="no-referrer" />`),
     closeBundle() {
       const dist = resolve(import.meta.dirname, "dist")
       const walk = (dir: string): string[] =>

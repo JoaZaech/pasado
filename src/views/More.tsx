@@ -118,7 +118,7 @@ export function SettingsView() {
             {hasTTS ? "Spanische Wörter und Sätze anhören, Hör-Aufgaben." : "Dieser Browser unterstützt keine Sprachausgabe."}
           </Toggle>
           <Toggle k="mic" title="Sprech-Aufgaben" disabled={!hasSR}>
-            {hasSR ? "Du sprichst, die App prüft. Braucht Internet und Mikrofon." : "Dieser Browser unterstützt keine Spracherkennung (Chrome auf Android kann es)."}
+            {hasSR ? "Du sprichst, die App prüft. Die Erkennung läuft über den Sprachdienst deines Browsers (bei Chrome: Google) und braucht Internet und Mikrofon." : "Dieser Browser unterstützt keine Spracherkennung (Chrome auf Android kann es)."}
           </Toggle>
           <Toggle k="sfx" title="Töne">Kurze Töne bei richtig, falsch und am Ende einer Runde.</Toggle>
           <Toggle k="vos" title="vosotros üben">Die Spanien-Form (habláis, comisteis) auch abfragen.</Toggle>
@@ -146,7 +146,7 @@ export function SettingsView() {
             </AlertDialogHeader>
             <AlertDialogFooter>
               <AlertDialogCancel>Abbrechen</AlertDialogCancel>
-              <AlertDialogAction onClick={() => { actions.restore(backup); setBackup(null); toast.success("Sicherung eingespielt.") }}>Einspielen</AlertDialogAction>
+              <AlertDialogAction onClick={() => { const ok = actions.restore(backup); setBackup(null); if (ok) toast.success("Sicherung eingespielt.") }}>Einspielen</AlertDialogAction>
             </AlertDialogFooter>
           </AlertDialogContent>
         </AlertDialog>
