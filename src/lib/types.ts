@@ -32,28 +32,30 @@ export type Settings = { min: 5 | 10 | 15; vos: boolean; tts: boolean; mic: bool
 export type Store = {
   items: Record<string, CardState>
   settings: Settings
-  hist: Record<string, { xp: number; n: number; ok: number }>
+  hist: Record<string, { xp: number; n: number; ok: number; t: number; tn: number; v: number }> // t: seconds of active practice over tn tasks, v: seconds of video watched
   xp: number
   done: Record<string, number>
   ach: Record<string, number>
-  streak: { last: number; count: number; best: number }
+  streak: { last: number; count: number; best: number; freeze: number } // freeze: missed days it survives (0 to 2)
+  gift: number // day of the last daily surprise
   newDay: { day: number; count: number }
   best: { match: number }
 }
 
-export type ExKind = "mc" | "mcRev" | "vgap" | "vlisten" | "read" | "choice" | "kmc" | "kcloze" | "cloze" | "type" | "listen" | "speak" | "tiles"
+export type ExKind = "mc" | "mcRev" | "vgap" | "vlisten" | "read" | "choice" | "kcloze" | "cloze" | "type" | "listen" | "speak" | "tiles"
 export type Feedback = { expected?: string; de?: string; note?: string; table?: { inf: string; tense: Tense; person: number }; alt?: string; override?: boolean }
 export type QueueEntry = { it: Item; retry: number }
 export type Tile = { w: string; i: number }
 export type Task = {
   q: QueueEntry; it: Item; ex: ExKind; intro: boolean; answered: boolean
-  ctx?: CtxEntry; opts?: (Item | string)[]; picked?: number
+  ctx?: CtxEntry; example?: CtxEntry; opts?: (Item | string)[]; picked?: number
   pool?: Tile[]; chosen?: Tile[]
   result?: number; fb?: Feedback; title?: string; requeued?: QueueEntry | null
-  undo?: { item?: CardState; newDay: Store["newDay"]; fresh: number; xp: number; storeXp: number; hist: { xp: number; n: number; ok: number }; combo: number; right: number }
+  undo?: { item?: CardState; newDay: Store["newDay"]; fresh: number; xp: number; storeXp: number; hist: Store["hist"][string]; combo: number; right: number }
   heard?: string; listening?: boolean; tries?: number
+  t0?: number // when the task came on screen
 }
 export type Session = {
   kind: "daily" | "focus"; title: string; queue: QueueEntry[]; idx: number; right: number; total: number
-  fresh: number; xp: number; combo: number; cur?: Task; lastCtx?: string; noTts?: boolean; noMic?: boolean; ach: string[]
+  fresh: number; xp: number; combo: number; cur?: Task; usedCtx?: Set<string>; secs: number; gift?: number; froze?: boolean; noTts?: boolean; noMic?: boolean; ach: string[]
 }

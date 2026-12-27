@@ -1,5 +1,5 @@
 import { useEffect, useRef } from "react"
-import { BlocksIcon, CheckIcon, XIcon, CogIcon, FlameIcon, LightbulbIcon, LinkIcon, MessageCircleIcon, MessagesSquareIcon, PaletteIcon, PlayIcon, SquareIcon, StarIcon, ZapIcon } from "lucide-react"
+import { BlocksIcon, CheckIcon, CogIcon, FlameIcon, LightbulbIcon, LinkIcon, MessageCircleIcon, MessagesSquareIcon, PaletteIcon, PlayIcon, ShieldIcon, SquareIcon, StarIcon, XIcon, ZapIcon } from "lucide-react"
 
 import { NavRow, Page, Ring, SectionTitle, SpeakButton, TabBar, TopBar } from "@/components/app/common"
 import { Badge } from "@/components/ui/badge"
@@ -11,13 +11,13 @@ import { FieldLegend, FieldSet } from "@/components/ui/field"
 import { Item, ItemContent, ItemDescription, ItemMedia, ItemTitle } from "@/components/ui/item"
 import { Message, MessageContent, MessageGroup, MessageHeader } from "@/components/ui/message"
 import { Progress, ProgressLabel, ProgressValue } from "@/components/ui/progress"
-import { E, TASKS, UNITS, actions, buildDaily, canSpeak, dueIds, go, goalXp, group, learned, level, levelFloor, streakNow, todayHist, unitOf, unitPct } from "@/lib/engine"
+import { E, UNITS, actions, buildDaily, dailyPlan, canSpeak, dueIds, estimate, go, goalMin, group, minToday, learned, level, levelFloor, streakAtRisk, streakNow, todayHist, week, unitOf, unitPct } from "@/lib/engine"
 import { cn } from "@/lib/utils"
 
 export function HomeView() {
   const { store } = E
-  const n = TASKS[store.settings.min] || 24, todo = buildDaily(false), doneToday = !todo.length
-  const h = todayHist(), goal = goalXp(), lv = level(store.xp), lo = levelFloor(lv), hi = levelFloor(lv + 1)
+  const todo = buildDaily(false), doneToday = !todo.length, plan = dailyPlan(todo)
+  const h = todayHist(), goal = goalMin(), mins = minToday(), left = Math.max(0, goal - mins), lv = level(store.xp), lo = levelFloor(lv), hi = levelFloor(lv + 1)
   const cur = UNITS.find(u => unitPct(u) < 0.8) || UNITS[UNITS.length - 1]
   return (
     <>
@@ -28,25 +28,49 @@ export function HomeView() {
             <p lang="es" className="text-sm text-muted-foreground">tu español, cada día</p>
           </div>
           <Badge variant="outline" title="Tage in Folge"><FlameIcon />{streakNow()}</Badge>
+          {store.streak.freeze > 0 && <Badge variant="outline" title="Serienschutz: rettet einen verpassten Tag"><ShieldIcon />{store.streak.freeze}</Badge>}
           <Badge variant="outline" title="Level"><StarIcon />Level {lv}</Badge>
         </header>
 
         <Card>
           <CardHeader>
-            <CardTitle>Tagesziel</CardTitle>
+            <CardTitle>Tagesziel: {goal} Minuten</CardTitle>
             <CardDescription>{dueIds().length} Wiederholungen fällig · {store.xp - lo} / {hi - lo} XP bis Level {lv + 1}</CardDescription>
           </CardHeader>
           <CardContent className="flex items-center gap-4">
-            <Ring pct={h.xp / goal} className="size-16 text-base">{h.xp >= goal ? <><CheckIcon className="size-6 text-success" /><span className="sr-only">Tagesziel erreicht</span></> : `${Math.round((h.xp / goal) * 100)}%`}</Ring>
+            <Ring pct={mins / goal} className="size-16 text-base">{mins >= goal ? <><CheckIcon className="size-6 text-success" /><span className="sr-only">Tagesziel erreicht</span></> : `${left}′`}</Ring>
             <div>
-              <p className="text-2xl font-semibold tabular-nums">{h.xp} / {goal} XP</p>
-              <p className="text-muted-foreground">heute gesammelt</p>
+              <p className="text-2xl font-semibold tabular-nums" data-mins="">{mins} / {goal} Min</p>
+              <p className="text-muted-foreground">{mins >= goal ? "Tagesziel geschafft" : `noch ${left} Min für heute`} · {h.xp} XP</p>
             </div>
           </CardContent>
+          <CardContent className="flex flex-col gap-2">
+            <ol className="flex justify-between" aria-label="Die letzten sieben Tage" data-week="">
+              {week().map(({ d, level: l }) => (
+                <li key={d} className="flex flex-col items-center gap-1 text-xs text-muted-foreground">
+                  <span className={cn("flex size-8 items-center justify-center rounded-full border", l === 2 && "border-primary bg-primary text-primary-foreground", l === 1 && "border-primary text-primary")}>
+                    {l === 2 ? <CheckIcon className="size-4" /> : l === 1 ? <FlameIcon className="size-4" /> : null}
+                    <span className="sr-only">{l === 2 ? "Ziel erreicht" : l === 1 ? "geübt" : "nicht geübt"}</span>
+                  </span>
+                  {new Date(d * 864e5).toLocaleDateString("de-DE", { weekday: "short", timeZone: "UTC" })}
+                </li>
+              ))}
+            </ol>
+            {streakAtRisk() && <p className="text-sm font-medium text-primary" data-risk="">Lern heute, damit deine Serie von {streakNow()} {streakNow() === 1 ? "Tag" : "Tagen"} weiterläuft.</p>}
+          </CardContent>
+          {!doneToday && (
+            <CardContent data-plan="">
+              <p className="text-sm text-muted-foreground">
+                {plan.review > 0 && <>Zuerst {plan.review} {plan.review === 1 ? "Wiederholung" : "Wiederholungen"}. </>}
+                {plan.fresh > 0 && <>{plan.review > 0 ? "Dann" : "Heute"} {plan.fresh} neue {plan.fresh === 1 ? "Karte" : "Karten"}{plan.unit && <> aus Lektion {plan.unit.n}</>}{plan.topics.length > 0 && <>: {plan.topics.join(", ")}</>}.</>}
+              </p>
+            </CardContent>
+          )}
           <CardFooter>
             <Button data-a="daily" className="h-12 w-full text-base" onClick={() => actions.daily(doneToday)}>
               <ZapIcon data-icon="inline-start" />
-              {doneToday ? "Für heute fertig · Extra-Runde" : `Heute lernen · ${Math.min(todo.length, n)} Aufgaben`}
+              {!doneToday ? `${mins > 0 ? "Weiterlernen" : "Heute lernen"} · ca. ${estimate(plan.review + plan.fresh * 2)} Min`
+                : left > 0 ? `Weiter üben · noch ${left} Min` : "Für heute fertig · Extra-Runde"}
             </Button>
           </CardFooter>
         </Card>
@@ -116,15 +140,15 @@ export function UnitView() {
         ))}
         {kg.length > 0 && <SectionTitle>Verben im Satz</SectionTitle>}
         {kg.map(g => (
-          <NavRow key={g.id} icon={CogIcon} title={g.title} sub={`${learned(g.ids)} / ${g.ids.length} Verben · ${g.sub}`} done={learned(g.ids) === g.ids.length} onClick={() => actions.focus(g.id)} />
+          <NavRow key={g.id} icon={CogIcon} title={g.title} sub={`${learned(g.ids)} / ${g.ids.length} Verben · ${g.sub}`} done={learned(g.ids) === g.ids.length} onClick={() => go("group", g.id)} />
         ))}
         <SectionTitle>Wortschatz</SectionTitle>
         {u.vgs.map(g => (
-          <NavRow key={g.id} icon={POS_ICON[g.pos as keyof typeof POS_ICON]} title={g.title} sub={`${learned(g.ids)} / ${g.ids.length} Wörter`} done={learned(g.ids) === g.ids.length} onClick={() => actions.focus(g.id)} />
+          <NavRow key={g.id} icon={POS_ICON[g.pos as keyof typeof POS_ICON]} title={g.title} sub={`${learned(g.ids)} / ${g.ids.length} Wörter`} done={learned(g.ids) === g.ids.length} onClick={() => go("group", g.id)} />
         ))}
         <SectionTitle>Sätze und Dialog</SectionTitle>
         {u.sg && (
-          <NavRow icon={MessageCircleIcon} title="Sätze der Lektion" sub={`${learned(u.sg.ids)} / ${u.sg.ids.length} Sätze`} done={learned(u.sg.ids) === u.sg.ids.length} onClick={() => actions.focus(u.sg!.id)} />
+          <NavRow icon={MessageCircleIcon} title="Sätze der Lektion" sub={`${learned(u.sg.ids)} / ${u.sg.ids.length} Sätze`} done={learned(u.sg.ids) === u.sg.ids.length} onClick={() => go("group", u.sg!.id)} />
         )}
         <NavRow icon={MessagesSquareIcon} title={u.dialog.title} sub="Dialog hören, lesen und verstehen" done={!!done["d:" + u.n]} data-a="dialog" onClick={() => actions.openDialog(u.n)} />
       </Page>

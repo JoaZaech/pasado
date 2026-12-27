@@ -11,6 +11,14 @@ Spanisch lernen von A2 zu B1, als installierbare Web-App (PWA). Jeden Tag ein pa
 - Verb-Trainer, Wörterbuch, Paare-Spiel, Grammatik-Übersicht, Sicherung als Datei.
 - Läuft offline; der Fortschritt liegt nur im Browser des Geräts.
 
+## Videos und Podcasts
+
+- **Videos auf Spanisch** (Üben → Videos): ein Hochkant-Feed ohne Ende aus den Kurzvideos der Kanäle in `content/video-channels.json`. Es kommen nur Videos hinein, deren Titel spanisch ist und kein Englisch enthält (`tools/videos.cjs`).
+- **Auswahl im Feed** (`js/recommend.js`, Test in `tools/test-recommend.cjs`): Die App merkt sich pro Kanal, welchen Anteil eines Videos du schaust, was du wegwischst und wo du das Herz setzt. Kanäle, die du magst, kommen öfter, unbekannte bekommen weiter ihre Chance, derselbe Kanal kommt selten mehrmals hintereinander. Das alles bleibt im Browser.
+- **Podcasts** (Üben → Podcasts): Folgen aus `content/podcasts.json`, nur verlinkt, zum Abhaken.
+- **Hörzeit**: Die gesehene Videozeit und die Länge abgehakter Folgen stehen unter Fortschritt.
+- **Täglich neu**: Der Workflow läuft jede Nacht, holt neue Videos und Folgen und veröffentlicht neu. GitHub schaltet solche Zeitpläne nach 60 Tagen ohne Änderung am Repository ab; dann unter Actions wieder einschalten.
+
 ## Technik
 
 React 19, Vite, Tailwind CSS 4, shadcn/ui (Base UI). Kein Server, keine Konten.

@@ -10,7 +10,7 @@ import { Card, CardDescription, CardHeader, CardTitle } from "@/components/ui/ca
 import { ChartContainer, type ChartConfig } from "@/components/ui/chart"
 import { Item, ItemContent, ItemDescription, ItemMedia, ItemTitle } from "@/components/ui/item"
 import { Progress, ProgressLabel, ProgressValue } from "@/components/ui/progress"
-import { ACH, E, ITEMS, goalXp, learned, level, levelFloor, state, streakNow } from "@/lib/engine"
+import { ACH, E, ITEMS, goalXp, learned, listening, level, levelFloor, state, streakNow } from "@/lib/engine"
 import { Core } from "@/lib/logic"
 import type { CardState } from "@/lib/types"
 import { cn } from "@/lib/utils"
@@ -50,6 +50,7 @@ export function StatsView() {
   const forecast = Array.from({ length: 7 }, (_, i) => ({ day: i === 0 ? "heute" : DAYS[(dow + i) % 7], n: sts.filter(s => (i === 0 ? s.d <= t : s.d === t + i)).length }))
   const cells: number[] = []
   for (let i = WEEKS * 7 - 1; i >= 0; i--) { const h = store.hist[t - i]; cells.push(h ? Math.min(4, 1 + Math.floor((h.xp / goalXp()) * 3)) : 0) }
+  const heard = listening()
   const tot = Object.values(store.hist).reduce((a, h) => ({ n: a.n + h.n, ok: a.ok + h.ok }), { n: 0, ok: 0 })
   const got = ACH.filter(a => store.ach[a.name]).length
   return (
@@ -64,6 +65,9 @@ export function StatsView() {
           </ItemContent>
         </Item>
         <Tiles items={[[streakNow(), "Tage in Folge"], [store.streak.best, "Rekord"], [`${tot.n ? Math.round((tot.ok / tot.n) * 100) : 0}%`, "richtig"]]} />
+        <SectionTitle>Spanisch gehört</SectionTitle>
+        <Tiles items={[[`${heard.week} Min`, "Videos, 7 Tage"], [heard.total >= 120 ? `${(heard.total / 60).toFixed(1).replace(".", ",")} Std` : `${heard.total} Min`, "Videos und Podcasts"], [`≈ ${heard.words.toLocaleString("de-DE")}`, "gehörte Wörter"]]} />
+        <p className="text-sm text-muted-foreground" data-heard-note="">Geschätzt mit 130 Wörtern pro Minute. Podcasts zählen, sobald du eine Folge abhakst.</p>
 
         <SectionTitle>Was du kannst</SectionTitle>
         {KINDS.map(([k, label]) => {

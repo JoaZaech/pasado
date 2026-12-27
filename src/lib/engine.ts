@@ -6,7 +6,7 @@ import { toast } from "sonner"
 import DATA from "@/data/data.js"
 import { Conj, Core } from "@/lib/logic"
 import type {
-  CardState, CItem, CtxEntry, ExKind, Feedback, Group, Item, KItem, SentEntry, Session, SItem, Store, Task, Tense, Tile, Unit, VItem, VocabEntry,
+  CardState, CItem, CtxEntry, ExKind, Feedback, Group, Item, QueueEntry, SentEntry, Session, SItem, Store, Task, Tense, Tile, Unit, VItem, VocabEntry,
 } from "@/lib/types"
 
 export const { VERBS, TENSES, PRONOUNS, conjugate, isIrregular } = Conj
@@ -45,11 +45,12 @@ export function load(raw?: unknown): Store {
   for (const k of ["vos", "tts", "mic", "sfx"] as const) settings[k] = typeof st[k] === "boolean" ? st[k] : DEFAULTS[k]
   const hist: Store["hist"] = {}
   for (const [d, h] of Object.entries((s.hist || {}) as Record<string, any>))
-    if (h && /^\d{4,6}$/.test(d)) hist[d] = { xp: num(h.xp, 0), n: num(h.n, 0), ok: num(h.ok, 0) }
+    if (h && typeof h === "object" && /^\d{4,6}$/.test(d)) hist[d] = { xp: num(h.xp, 0), n: num(h.n, 0), ok: num(h.ok, 0), t: num(h.t, 0, 0, 86400), tn: num(h.tn, 0), v: num(h.v, 0, 0, 86400) }
   const flags = (o: unknown) => Object.fromEntries(Object.entries((o || {}) as Record<string, unknown>).filter(([k]) => k.length < 80).map(([k, v]) => [k, num(v, 1)]))
   return {
     items, settings, hist, xp: num(s.xp, 0), done: flags(s.done), ach: flags(s.ach),
-    streak: { last: num(s.streak?.last, 0), count: num(s.streak?.count, 0), best: num(s.streak?.best, 0) },
+    streak: { last: num(s.streak?.last, 0), count: num(s.streak?.count, 0), best: num(s.streak?.best, 0), freeze: num(s.streak?.freeze, 0, 0, 2) },
+    gift: num(s.gift, 0),
     newDay: { day: num(s.newDay?.day, 0), count: num(s.newDay?.count, 0) },
     best: { match: num(s.best?.match, 0) },
   }
@@ -63,7 +64,7 @@ export function save() {
 type DialogState = { n: number; shown: Set<number>; ans: Record<number, number>; playing: number | null }
 type MatchCard = { id: string; t: string; lang: "es" | "de" }
 type MatchState = { cards: MatchCard[]; sel: number | null; gone: Set<number>; miss: number[] | null; t0: number; secs: number; timer: number; won: boolean; record?: boolean }
-export type View = "home" | "practice" | "stats" | "more" | "unit" | "dialog" | "session" | "summary" | "match" | "verbs" | "verb" | "dict" | "grammar" | "page" | "settings" | "help"
+export type View = "home" | "practice" | "stats" | "more" | "unit" | "dialog" | "session" | "summary" | "match" | "verbs" | "verb" | "dict" | "grammar" | "page" | "settings" | "help" | "videos" | "podcasts" | "group"
 export const TABS: View[] = ["home", "practice", "stats", "more"]
 
 // The one mutable state object.
@@ -239,18 +240,65 @@ export const learned = (ids: string[]) => ids.filter(id => state(id)).length
 export const dueIds = () => { const t = Core.today(); return [...ITEMS.keys()].filter(id => { const s = state(id); return s && s.d <= t }) }
 const newToday = () => (E.store.newDay.day === Core.today() ? E.store.newDay.count : 0)
 export const goalXp = () => (TASKS[E.store.settings.min] || 24) * 5
-export const todayHist = () => E.store.hist[Core.today()] || { xp: 0, n: 0, ok: 0 }
+export const todayHist = () => E.store.hist[Core.today()] || { xp: 0, n: 0, ok: 0, t: 0, tn: 0, v: 0 }
+// Time: the daily goal is minutes of active practice, measured per task (a task left open counts 90 seconds at most).
+export const goalMin = () => E.store.settings.min
+export const minToday = () => Math.floor(todayHist().t / 60)
+export function secPerTask() { // your own pace once there is enough of it, else a typical 20 seconds
+  let t = 0, n = 0
+  for (const h of Object.values(E.store.hist)) if (h.tn > 0) { t += h.t; n += h.tn }
+  return n >= 20 ? Math.min(60, Math.max(8, t / n)) : 20
+}
+const goalTasks = () => Math.round((goalMin() * 60) / secPerTask())
+// Listening: seconds of video watched (measured while it plays) plus the minutes of the podcast episodes ticked off.
+// A ticked episode is stored in `done` with its length in minutes.
+export function listening() {
+  const t = Core.today(), days = Object.entries(E.store.hist)
+  const video = (from: number) => days.reduce((s, [d, h]) => s + (+d >= from ? h.v : 0), 0) / 60
+  const podcasts = Object.entries(E.store.done).reduce((s, [k, v]) => s + (k.startsWith("p:") ? v : 0), 0)
+  const total = video(0) + podcasts
+  return { today: Math.round(video(t)), week: Math.round(video(t - 6)), podcasts, total: Math.round(total), words: Math.round((total * 130) / 100) * 100 } // about 130 words a minute
+}
+// Tasks still to come: a card you have never seen costs about two, its introduction and the task.
+export const remaining = (S: Session) => S.queue.slice(S.idx).reduce((n, q) => n + (!state(q.it.id) && !q.retry ? 2 : 1), 0)
+// Tasks a chosen set becomes: up to four verb forms are drilled with several sentences each (see actions.practice).
+export const practiceSize = (ids: string[]) => ids.length > 4 ? ids.length : ids.reduce((n, id) => { const it = ITEMS.get(id); return n + (it?.k === "k" ? Math.min(4, (CTX[it.inf + ":" + it.tense] || []).length || 1) : 1) }, 0)
+export const estimate = (tasks: number) => Math.max(1, Math.round((tasks * secPerTask()) / 60))
 export const level = (xp: number) => 1 + Math.floor(Math.sqrt(xp / 150))
 export const levelFloor = (l: number) => 150 * (l - 1) * (l - 1)
-export const streakNow = () => (E.store.streak.last >= Core.today() - 1 ? E.store.streak.count : 0)
+// The streak is alive if you practised today or yesterday, or missed one day and still hold a streak shield.
+export const streakNow = () => { const k = E.store.streak, gap = Core.today() - k.last; return gap <= 1 || (gap === 2 && k.freeze > 0) ? k.count : 0 }
+export const streakAtRisk = () => streakNow() > 0 && E.store.streak.last < Core.today()
+// The last seven days, oldest first: 2 goal reached, 1 practised, 0 nothing.
+export const week = () => Array.from({ length: 7 }, (_, i) => {
+  const d = Core.today() - 6 + i, h = E.store.hist[d]
+  return { d, level: !h || (!h.n && !h.xp) ? 0 : h.t >= goalMin() * 60 ? 2 : 1 }
+})
 function addXp(n: number, answered?: boolean, ok?: boolean) {
   const h = (E.store.hist[Core.today()] = todayHist())
   h.xp += n; E.store.xp += n
   if (answered) { h.n++; if (ok) h.ok++ }
 }
+// Returns whether a shield was spent on a missed day.
 function touchStreak() {
   const t = Core.today(), k = E.store.streak
-  if (k.last !== t) { k.count = k.last === t - 1 ? k.count + 1 : 1; k.last = t; k.best = Math.max(k.best, k.count) }
+  if (k.last === t) return false
+  let shield = false
+  const gap = t - k.last
+  if (gap === 1) k.count++
+  else if (gap === 2 && k.freeze > 0 && k.count > 0) { k.freeze--; k.count++; shield = true } // a shield covers the missed day
+  else k.count = 1
+  k.last = t; k.best = Math.max(k.best, k.count)
+  if (k.count % 7 === 0 && k.freeze < 2) k.freeze++ // a new shield for every full week
+  if (shield && !E.S) toast.success("Serie gerettet: Ein Serienschutz hat den verpassten Tag überbrückt.")
+  return shield
+}
+// Once a day, when the minutes are done: a surprise of varying size.
+function dailyGift() {
+  const t = Core.today()
+  if (E.store.gift === t || todayHist().t < goalMin() * 60) return
+  const bonus = rand([10, 10, 15, 15, 20, 20, 25, 30, 50, 100])
+  E.store.gift = t; E.S!.gift = bonus; E.S!.xp += bonus; addXp(bonus)
 }
 export const unitPct = (u: Unit) => (u.ids.length ? learned(u.ids) / u.ids.length : 0)
 const kindCount = (k: string) => [...ITEMS.values()].filter(i => i.k === k && state(i.id)).length
@@ -291,12 +339,23 @@ function newAchievements() {
 function announce() { for (const name of newAchievements()) toast.success("Neuer Erfolg: " + name) }
 
 // ---------- sessions ----------
+// Today's lesson, cut to the minutes left of the daily goal: first what is due for review, then the next
+// new cards of the course in textbook order. A new card takes about twice as long as a review.
 export function buildDaily(extra: boolean) {
-  const n = TASKS[E.store.settings.min] || 24
+  const left = Math.max(extra ? 3 : goalMin() - minToday(), 2)
+  const n = Math.min(60, Math.max(6, Math.round((left * 60) / secPerTask())))
   const due = dueIds().sort((a, b) => state(a)!.d - state(b)!.d).slice(0, n)
-  const quota = n / 2 // new cards only fill what reviews leave free, so the daily load stays bounded
-  const want = Math.min(extra ? quota : Math.max(0, quota - newToday()), Math.max(n - due.length, extra ? 4 : 0))
+  // New cards fill the time the reviews leave, at most half a lesson's worth of them per day.
+  const room = Math.floor((n - due.length) / 2)
+  const want = extra ? Math.max(room, 3) : Math.max(0, Math.min(room, Math.ceil(goalTasks() / 2) - newToday()))
   return due.concat(NEW_ORDER.filter(id => !state(id)).slice(0, want))
+}
+// What today's lesson holds, for the start page.
+export function dailyPlan(ids: string[]) {
+  const fresh = ids.filter(id => !state(id))
+  const groups = [...new Set(fresh.map(id => group(ITEMS.get(id)!.g)!))]
+  const unit = UNITS.find(u => fresh.some(id => u.ids.includes(id)))
+  return { review: ids.length - fresh.length, fresh: fresh.length, unit, topics: groups.slice(0, 2).map(g => g.title) }
 }
 // Focus lesson: due first, then unseen in order, then whatever comes up soonest.
 export function buildFocus(ids: string[], n: number) {
@@ -310,7 +369,9 @@ export const hardIds = () => [...ITEMS.keys()].filter(id => { const s = state(id
 export function start(kind: Session["kind"], ids: string[], title: string) {
   ids = ids.filter(id => ITEMS.has(id))
   if (!ids.length) return
-  E.S = { kind, title, queue: shuffle(ids).map(id => ({ it: ITEMS.get(id)!, retry: 0 })), idx: 0, right: 0, total: ids.length, fresh: 0, xp: 0, combo: 0, ach: [] }
+  // The daily lesson reviews first and then adds the new cards in course order; everything else is mixed.
+  const order = kind === "daily" ? shuffle(ids.filter(id => state(id))).concat(ids.filter(id => !state(id))) : shuffle(ids)
+  E.S = { kind, title, queue: order.map(id => ({ it: ITEMS.get(id)!, retry: 0 })), idx: 0, right: 0, total: ids.length, fresh: 0, xp: 0, combo: 0, secs: 0, ach: [] }
   go("session", null, E.view === "summary" || E.view === "session")
 }
 
@@ -318,7 +379,7 @@ const weighted = (opts: [ExKind, number, boolean?][]) => rand(opts.flatMap(([nam
 function pickEx(it: Item): ExKind {
   const r = state(it.id)?.r ?? 0
   if (it.k === "c") return "choice"
-  if (it.k === "k") return r === 0 ? "kmc" : "kcloze"
+  if (it.k === "k") return "kcloze" // always typed: picking a form from a list teaches nothing
   if (it.k === "v") {
     if (!it.ex) return r < 2 ? "mcRev" : "type"
     if (r === 0) return "mc"
@@ -338,13 +399,6 @@ function prepare(c: Task) {
   c.opts = undefined; c.pool = undefined; c.chosen = undefined; c.picked = undefined
   if (c.ex === "mc" || c.ex === "mcRev") { const v = it as VItem; c.opts = shuffle([it as Item].concat(others(it, o => (o as VItem).de === v.de))) }
   if (c.ex === "choice") c.opts = shuffle((it as CItem).options)
-  if (c.ex === "kmc") {
-    const k = it as KItem, right = c.ctx!.form.toLowerCase(), pool = new Set<string>()
-    for (const p of personsFor(k.tense)) pool.add(conjugate(k.inf, k.tense, p))
-    for (const t of TENSE_KEYS) if (Conj.persons(t).includes(c.ctx!.person)) pool.add(conjugate(k.inf, t, c.ctx!.person))
-    pool.delete(right)
-    c.opts = shuffle([right].concat(shuffle([...pool]).slice(0, 3)))
-  }
   if (c.ex === "tiles") {
     const words = tokens((it as SItem).es)
     const extra = shuffle([...new Set(group(it.g)!.ids.filter(id => id !== it.id).flatMap(id => tokens((ITEMS.get(id) as SItem).es)))].filter(w => !words.includes(w))).slice(0, 3)
@@ -357,10 +411,16 @@ function next() {
   if (S.idx >= S.queue.length) return finishSession()
   const q = S.queue[S.idx], it = q.it
   const isNew = !state(it.id) && !q.retry
-  const c: Task = (S.cur = { q, it, ex: pickEx(it), intro: isNew && (it.k === "v" || it.k === "k"), answered: false })
+  const c: Task = (S.cur = { q, it, ex: pickEx(it), intro: isNew && (it.k === "v" || it.k === "k"), answered: false, t0: Date.now() })
   if (it.k === "k") {
     const pool = CTX[it.inf + ":" + it.tense].filter(x => E.store.settings.vos || x.person !== 4)
-    c.ctx = rand(pool.length > 1 ? pool.filter(x => x.es !== S.lastCtx) : pool); S.lastCtx = c.ctx.es
+    // A sentence comes back only when all others of this round are used up.
+    const used = (S.usedCtx ||= new Set())
+    let open = pool.filter(x => !used.has(x.es))
+    if (!open.length) { pool.forEach(x => used.delete(x.es)); open = pool }
+    c.ctx = rand(open); used.add(c.ctx.es)
+    // The introduction shows another sentence and person than the task, so the answer is not given away.
+    if (c.intro) c.example = rand(pool.filter(x => x.es !== c.ctx!.es && x.person !== c.ctx!.person))
   }
   prepare(c)
   emit()
@@ -388,6 +448,9 @@ function finish(q: number, fb: Feedback = {}) {
   S.combo = q > 0 ? S.combo + 1 : 0
   const gain = (c.q.retry ? (q > 0 ? 3 : 0) : [2, 6, 10][q]) + (q > 0 && S.combo % 5 === 0 ? 5 : 0)
   S.xp += gain; addXp(gain, !c.q.retry, q > 0)
+  const secs = Math.min(90, Math.max(1, Math.round((Date.now() - (c.t0 || Date.now())) / 1000)))
+  S.secs += secs; const day = E.store.hist[Core.today()]; day.t += secs; day.tn++
+  if (touchStreak()) S.froze = true // the day counts from the first task, also when the round is left early
   if (q === 0 && c.q.retry < 2) { // come back to it a few tasks later
     c.requeued = { it: c.it, retry: c.q.retry + 1 }
     S.queue.splice(Math.min(S.idx + 4, S.queue.length), 0, c.requeued)
@@ -398,7 +461,8 @@ function finish(q: number, fb: Feedback = {}) {
 }
 function finishSession() {
   const S = E.S!
-  touchStreak()
+  if (touchStreak()) E.S!.froze = true
+  dailyGift()
   if (S.total >= 10 && S.right === S.total) E.store.done.perfect = 1
   S.ach = newAchievements()
   save(); beep(SFX.win); confetti()
@@ -416,7 +480,7 @@ export const session = {
   override() {
     const S = E.S!, c = S.cur!, u = c.undo!
     if (u.item) E.store.items[c.it.id] = u.item; else delete E.store.items[c.it.id]
-    E.store.newDay = u.newDay; S.fresh = u.fresh; S.xp = u.xp; E.store.xp = u.storeXp; E.store.hist[Core.today()] = u.hist; S.combo = u.combo; S.right = u.right
+    E.store.newDay = u.newDay; S.fresh = u.fresh; S.xp = u.xp; E.store.xp = u.storeXp; E.store.hist[Core.today()] = { ...u.hist, t: todayHist().t, tn: todayHist().tn }; S.combo = u.combo; S.right = u.right
     if (c.requeued) S.queue.splice(S.queue.indexOf(c.requeued), 1)
     c.requeued = null
     if (!c.q.retry) { applyGrade(c.it, 2); S.right++ }
@@ -430,17 +494,13 @@ export const session = {
     if (c.answered) return
     c.picked = i
     if (c.ex === "choice") { const x = it as CItem; return finish(o === x.answer ? 2 : 0, { expected: x.es.replace("___", x.answer), de: x.de, note: x.why }) }
-    if (c.ex === "kmc") {
-      const k = it as KItem, ok = o === c.ctx!.form.toLowerCase()
-      return finish(ok ? 2 : 0, { expected: c.ctx!.es, de: c.ctx!.de, note: ok ? "" : `„${o}“ ist ${formsOf(k.inf).get(o as string)}.`, table: ok ? undefined : { inf: k.inf, tense: k.tense, person: c.ctx!.person } })
-    }
     const v = it as VItem
     finish(o === it ? 2 : 0, { expected: v.ex || v.es, de: `${v.es} = ${v.de}` })
   },
   // Which option is the right one (for colouring after the answer).
   isRight(o: Item | string) {
     const c = E.S!.cur!
-    return c.ex === "choice" ? o === (c.it as CItem).answer : c.ex === "kmc" ? o === c.ctx!.form.toLowerCase() : o === c.it
+    return c.ex === "choice" ? o === (c.it as CItem).answer : o === c.it
   },
   typed(val: string) {
     const c = E.S!.cur!, it = c.it
@@ -537,6 +597,21 @@ export const actions = {
   daily: (extra: boolean) => start("daily", buildDaily(extra), "Heute"),
   focus: (gid: string) => { const g = group(gid); if (g) start("focus", buildFocus(g.ids, 15), g.title) },
   focusVerb: (inf: string) => start("focus", buildFocus(BY_VERB[inf] || [], 20), inf),
+  toggleDone(key: string, value = 1) { if (E.store.done[key]) delete E.store.done[key]; else E.store.done[key] = Math.max(1, value); save(); emit() },
+  watched(secs: number) { if (secs > 0) { (E.store.hist[Core.today()] = todayHist()).v += Math.min(600, secs); save(); emit() } },
+  // Exactly the chosen cards. A short choice of verb forms is drilled with several sentences per form.
+  practice(ids: string[], title: string) {
+    ids = ids.filter(id => ITEMS.has(id))
+    if (!ids.length) return
+    start("focus", ids, title)
+    if (ids.length > 4) return
+    const extra: QueueEntry[] = []
+    for (const id of ids) {
+      const it = ITEMS.get(id)!
+      if (it.k === "k") for (let i = 1; i < Math.min(4, CTX[it.inf + ":" + it.tense].length); i++) extra.push({ it, retry: 1 }) // repeats do not move the schedule
+    }
+    E.S!.queue.push(...shuffle(extra)); emit()
+  },
   hard: () => start("focus", hardIds().slice(0, 20), "Schwierige Karten"),
   unitMix: (n: number) => { const u = unitOf(n); if (u) start("focus", buildFocus(NEW_ORDER.filter(id => u.ids.includes(id)), 20), u.title) },
   unitGrammar(n: number, i: number) {

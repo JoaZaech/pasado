@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState, type ReactNode } from "react"
-import { CheckIcon, FlameIcon, MicIcon, PartyPopperIcon, SnailIcon, TrophyIcon, Volume2Icon, XIcon } from "lucide-react"
+import { CheckIcon, FlameIcon, GiftIcon, MicIcon, PartyPopperIcon, ShieldIcon, SnailIcon, TrophyIcon, Volume2Icon, XIcon } from "lucide-react"
 
 import { ConjTable, GapSentence, Page, SpeakButton } from "@/components/app/common"
 import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert"
@@ -12,7 +12,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Field, FieldLabel } from "@/components/ui/field"
 import { Input } from "@/components/ui/input"
 import { Progress } from "@/components/ui/progress"
-import { E, ITEMS, TENSES, actions, back, goalXp, isIrregular, session, speak, speakSoon, state, todayHist, ttsOn } from "@/lib/engine"
+import { E, ITEMS, TENSES, actions, back, estimate, goalMin, isIrregular, minToday, remaining, session, speak, speakSoon, state, ttsOn } from "@/lib/engine"
 import { Core } from "@/lib/logic"
 import type { CItem, Item, KItem, SItem, Task, VItem } from "@/lib/types"
 import { cn } from "@/lib/utils"
@@ -138,8 +138,8 @@ function Intro({ c }: { c: Task }) {
           <Prompt word><span lang="es">{it.inf}</span></Prompt>
           <German>{it.de}</German>
           <Hint><b>{TENSES[it.tense].es}</b> · {TENSES[it.tense].de}</Hint>
-          <ConjTable inf={it.inf} tense={it.tense} mark={c.ctx!.person} />
-          <Example es={c.ctx!.es} de={c.ctx!.de} />
+          <ConjTable inf={it.inf} tense={it.tense} />
+          {c.example && <Example es={c.example.es} de={c.example.de} />}
         </>
       ) : null}
       <Button data-a="intro" className={big} onClick={session.introDone}>Verstanden, üben</Button>
@@ -188,13 +188,6 @@ function Exercise({ c }: { c: Task }) {
       <Tag>Welche Form passt?</Tag>
       <Prompt><span lang="es"><GapSentence text={x.es} /></span></Prompt>
       <German>{x.de}</German>
-      <Options c={c} label={o => o as string} />
-    </>)
-    case "kmc": return (<>
-      <Tag>Welche Verbform passt?</Tag>
-      <Prompt><span lang="es"><GapSentence text={c.ctx!.es} form={c.ctx!.form} /></span></Prompt>
-      <German>{c.ctx!.de}</German>
-      <Hint><b lang="es">{k.inf}</b> · {TENSES[k.tense].es}</Hint>
       <Options c={c} label={o => o as string} />
     </>)
     case "kcloze": return (<>
@@ -307,7 +300,7 @@ export function SessionView() {
           )}
           <Progress value={Math.round((S.idx / S.queue.length) * 100)} aria-label="Fortschritt der Runde" className="flex-1 **:data-[slot=progress-track]:h-2.5" />
           {S.combo >= 3 && <Badge variant="outline"><FlameIcon />{S.combo}</Badge>}
-          <Badge variant="secondary" className="mr-2 tabular-nums">{S.xp} XP</Badge>
+          <Badge variant="secondary" className="mr-2 tabular-nums" data-left="">noch ca. {estimate(remaining(S))} Min</Badge>
         </div>
       </header>
       <Page className={c.answered ? "pb-[calc(70svh+1rem)]" : undefined}>
@@ -321,7 +314,7 @@ export function SessionView() {
 export function SummaryView() {
   const S = E.S!
   const pct = S.total ? Math.round((S.right / S.total) * 100) : 0
-  const t = Core.today(), h = todayHist(), streak = E.store.streak.count
+  const t = Core.today(), streak = E.store.streak.count
   const tomorrow = [...ITEMS.keys()].filter(id => state(id)?.d === t + 1).length
   const Big = pct === 100 ? TrophyIcon : PartyPopperIcon
   return (
@@ -332,7 +325,7 @@ export function SummaryView() {
         <p className="text-muted-foreground">{S.title}</p>
       </div>
       <div className="grid grid-cols-3 gap-2" data-sum-stats="">
-        {[[`+${S.xp}`, "XP"], [`${pct}%`, "beim 1. Versuch"], [S.fresh, "neu gelernt"]].map(([n, l]) => (
+        {[[`${Math.max(1, Math.round(S.secs / 60))} Min`, `gelernt · +${S.xp} XP`], [`${pct}%`, "beim 1. Versuch"], [S.fresh, "neu gelernt"]].map(([n, l]) => (
           <Card key={l} size="sm">
             <CardHeader>
               <CardTitle className="text-2xl tabular-nums">{n}</CardTitle>
@@ -342,8 +335,22 @@ export function SummaryView() {
         ))}
       </div>
       <p className="text-sm text-muted-foreground">
-        {streak} {streak === 1 ? "Tag" : "Tage"} in Folge · Tagesziel {Math.min(100, Math.round((h.xp / goalXp()) * 100))} %
+        {streak} {streak === 1 ? "Tag" : "Tage"} in Folge · heute {minToday()} von {goalMin()} Minuten
       </p>
+      {S.gift && (
+        <Alert data-gift="">
+          <GiftIcon />
+          <AlertTitle>Tagesziel geschafft!</AlertTitle>
+          <AlertDescription>Deine Überraschung für heute: +{S.gift} XP.</AlertDescription>
+        </Alert>
+      )}
+      {S.froze && (
+        <Alert>
+          <ShieldIcon />
+          <AlertTitle>Serie gerettet</AlertTitle>
+          <AlertDescription>Du hast einen Tag verpasst, ein Serienschutz hat ihn überbrückt.</AlertDescription>
+        </Alert>
+      )}
       {S.ach.length > 0 && (
         <Alert>
           <TrophyIcon />
@@ -351,7 +358,7 @@ export function SummaryView() {
           <AlertDescription>{S.ach.join(" · ")}</AlertDescription>
         </Alert>
       )}
-      <p className="text-sm text-muted-foreground">Morgen sind {tomorrow} Wiederholungen fällig.</p>
+      <p className="text-sm text-muted-foreground">Morgen warten {tomorrow} Wiederholungen und der nächste Abschnitt auf dich.{E.store.streak.count % 7 === 6 && E.store.streak.freeze < 2 && " Morgen gibt es außerdem einen Serienschutz."}</p>
       <Button className={big} data-a="done" onClick={back}>Fertig</Button>
       <Button variant="outline" className={big} data-a="again" onClick={() => actions.daily(true)}>Noch eine Runde</Button>
     </Page>

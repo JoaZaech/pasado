@@ -1,0 +1,21 @@
+[
+  { "name": "Hoy Hablamos Básico", "level": "easy", "note": "Kurze Folgen in einfachem Spanisch, Spanien", "feed": "https://www.hoyhablamos.com/feed/podcast-basico/" },
+  { "name": "Dreaming Spanish Podcast", "level": "easy", "note": "Gespräche in langsamem, klarem Spanisch", "feed": "https://rss.buzzsprout.com/2404122.rss" },
+  { "name": "Español para Falsos Principiantes", "level": "easy", "note": "Spanish Language Coach, langsam gesprochen", "feed": "https://rss.buzzsprout.com/2437041.rss" },
+  { "name": "Hoy Hablamos", "level": "mid", "note": "Tägliche Folge zu Alltag, Kultur und Grammatik, Spanien", "feed": "https://www.hoyhablamos.com/category/podcast/feed/" },
+  { "name": "Español con Juan", "level": "mid", "note": "Geschichten und Gedanken, deutlich gesprochen, Spanien", "feed": "https://espanolconjuan.blubrry.net/feed/podcast/" },
+  { "name": "Intermediate Spanish Podcast", "level": "mid", "note": "Spanish Language Coach, Themen für die Mittelstufe", "feed": "https://rss.buzzsprout.com/2381323.rss" },
+  { "name": "Easy Spanish", "level": "mid", "note": "Lockere Gespräche über den Alltag", "feed": "https://feeds.fireside.fm/easyspanish/rss" },
+  { "name": "How to Spanish Podcast", "level": "mid", "note": "Zwei Lehrende aus Mexiko im Gespräch", "feed": "https://anchor.fm/s/10594f934/podcast/rss" },
+  { "name": "No Hay Tos", "level": "mid", "note": "Echtes mexikanisches Spanisch mit Erklärungen", "feed": "https://feeds.simplecast.com/UrwSRKXH" },
+  { "name": "Españolistos", "level": "mid", "note": "Unterhaltsame Gespräche, Kolumbien", "feed": "https://feeds.soundcloud.com/users/soundcloud:users:250273737/sounds.rss" },
+  { "name": "Unlimited Spanish", "level": "mid", "note": "Kurze Folgen mit Frage-Antwort-Übungen", "feed": "https://rss.libsyn.com/shows/73741/destinations/320894.xml" },
+  { "name": "Charlas Hispanas", "level": "mid", "note": "Kultur und Geschichte aus der spanischsprachigen Welt", "feed": "https://charlashispanas.com/feed/podcast/" },
+  { "name": "Español Automático", "level": "mid", "note": "Natürlich sprechen lernen, Spanien", "feed": "https://app.kajabi.com/podcasts/2147495670/feed" },
+  { "name": "Spanishland School Podcast", "level": "mid", "note": "Tipps in zehn Minuten oder weniger", "feed": "https://rss.libsyn.com/shows/115184/destinations/653553.xml" },
+  { "name": "Duolingo Spanish Podcast", "level": "mid", "note": "Wahre Geschichten, Spanisch mit englischer Moderation", "feed": "https://anchor.fm/s/fc714074/podcast/rss" },
+  { "name": "Radio Ambulante", "level": "native", "note": "Reportagen aus Lateinamerika, für Muttersprachler", "feed": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/b3c9b6e7-72ba-45c4-aff9-b1e7012d213b/092b66a8-4329-4183-bb12-b1e7012d216f/podcast.rss" },
+  { "name": "El hilo", "level": "native", "note": "Nachrichten aus Lateinamerika erklärt, für Muttersprachler", "feed": "https://feeds.simplecast.com/PnBY9sJF" },
+  { "name": "TED en Español", "level": "native", "note": "Vorträge auf Spanisch, für Muttersprachler", "feed": "https://feeds.acast.com/public/shows/c7c8d4c1-dcdb-4ed7-95e9-1aade928b5f9" },
+  { "name": "Entiende Tu Mente", "level": "native", "note": "Psychologie in 20 Minuten, für Muttersprachler", "feed": "https://feeds.acast.com/public/shows/69779e4cf4b515342e3b249c" }
+]

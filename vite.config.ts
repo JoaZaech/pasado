@@ -5,7 +5,9 @@ import tailwindcss from "@tailwindcss/vite"
 import react from "@vitejs/plugin-react"
 import { defineConfig, type Plugin } from "vite"
 
-const CSP = "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'"
+// Refreshed every day: fetched from the network, not part of the offline bundle or its version.
+const DATA = ["videos.json", "podcasts.json"]
+const CSP = "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://i.ytimg.com; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; frame-src https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'none'"
 
 // Fills the service worker's file list after the build, so the app works offline from the first visit.
 function offline(): Plugin {
@@ -18,7 +20,7 @@ function offline(): Plugin {
       const dist = resolve(import.meta.dirname, "dist")
       const walk = (dir: string): string[] =>
         readdirSync(dir, { withFileTypes: true }).flatMap(e => (e.isDirectory() ? walk(join(dir, e.name)) : [join(dir, e.name)]))
-      const files = walk(dist).map(f => relative(dist, f).split("\\").join("/")).filter(f => f !== "sw.js" && !f.endsWith(".map"))
+      const files = walk(dist).map(f => relative(dist, f).split("\\").join("/")).filter(f => f !== "sw.js" && !f.endsWith(".map") && !DATA.includes(f))
       const hash = createHash("sha1")
       for (const f of files) hash.update(f).update(readFileSync(join(dist, f)))
       const list = ["./", ...files.filter(f => f !== "index.html").map(f => "./" + f)]

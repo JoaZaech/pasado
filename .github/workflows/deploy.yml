@@ -4,6 +4,8 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  schedule:
+    - cron: "17 4 * * *" # every morning: new videos and podcast episodes
 
 permissions:
   contents: read
@@ -25,6 +27,11 @@ jobs:
           cache: npm
       - run: npm ci --ignore-scripts
       - run: npm test
+      # Fresh lists for the video feed and the podcasts; if a source is down the committed lists are used.
+      # If the published list cannot be read, the nightly run stops here and yesterday's site stays up.
+      - run: node tools/videos.cjs --merge https://joazaech.github.io/pasado/videos.json
+        continue-on-error: ${{ github.event_name != 'schedule' }}
+      - run: node tools/podcasts.cjs || true
       - run: npm run build
       - uses: actions/upload-pages-artifact@v3
         with:

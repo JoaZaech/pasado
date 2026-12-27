@@ -1,15 +1,16 @@
 import { useEffect, useState } from "react"
-import { BookOpenIcon, LayersIcon, PuzzleIcon, SearchIcon, TimerIcon } from "lucide-react"
+import { BookOpenIcon, HeadphonesIcon, LayersIcon, PuzzleIcon, SearchIcon, TimerIcon, TvMinimalPlayIcon } from "lucide-react"
 
 import { ConjTable, NavRow, Page, SectionTitle, SpeakButton, TabBar, TabTitle, TopBar } from "@/components/app/common"
 import { Badge } from "@/components/ui/badge"
 import { Button } from "@/components/ui/button"
+import { Checkbox } from "@/components/ui/checkbox"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 import { Empty, EmptyDescription, EmptyHeader, EmptyMedia, EmptyTitle } from "@/components/ui/empty"
 import { InputGroup, InputGroupAddon, InputGroupInput } from "@/components/ui/input-group"
 import { Item, ItemActions, ItemContent, ItemDescription, ItemGroup, ItemTitle } from "@/components/ui/item"
 import { Progress } from "@/components/ui/progress"
-import { BY_VERB, CTX, E, GROUPS, TENSES, TENSE_KEYS, VERBS, actions, dictSearch, go, hardIds, isIrregular, learned, state } from "@/lib/engine"
+import { BY_VERB, CTX, E, GROUPS, ITEMS, TENSES, TENSE_KEYS, VERBS, actions, dictSearch, estimate, go, hardIds, isIrregular, learned, practiceSize, state } from "@/lib/engine"
 import type { Group } from "@/lib/types"
 import { cn } from "@/lib/utils"
 
@@ -17,7 +18,7 @@ function GroupCard({ g }: { g: Group }) {
   const n = learned(g.ids)
   return (
     <Card size="sm" data-a="focus" data-g={g.id} role="button" tabIndex={0} className="cursor-pointer hover:bg-muted"
-      onClick={() => actions.focus(g.id)} onKeyDown={e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); actions.focus(g.id) } }}>
+      onClick={() => go("group", g.id)} onKeyDown={e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); go("group", g.id) } }}>
       <CardHeader>
         <CardTitle>{g.title}</CardTitle>
         {g.sub && <CardDescription>{g.sub}</CardDescription>}
@@ -51,6 +52,8 @@ export function PracticeView() {
         {hard > 0 && <NavRow icon={PuzzleIcon} title="Schwierige Karten" sub={`${hard} Karten, die oft falsch waren`} onClick={actions.hard} />}
         <NavRow icon={LayersIcon} title="Paare finden" sub={best ? `Spiel · Rekord ${best} s` : "Spiel gegen die Uhr"} data-a="match" onClick={() => { go("match"); actions.newMatch() }} />
         <NavRow icon={BookOpenIcon} title="Verb-Trainer" sub={`${VERBS.length} Verben in allen Zeiten, geübt im Satz`} onClick={() => go("verbs")} />
+        <NavRow icon={TvMinimalPlayIcon} title="Videos auf Spanisch" sub="Endloser Feed mit Kurzvideos, nur Spanisch" data-a="videos" onClick={() => go("videos")} />
+        <NavRow icon={HeadphonesIcon} title="Podcasts" sub="Folgen zum Hören und Abhaken" data-a="podcasts" onClick={() => go("podcasts")} />
         <NavRow icon={SearchIcon} title="Wörterbuch" sub={`${words} Wörter`} onClick={() => go("dict")} />
         <Section title="Zeiten: Verben im Satz" k="k" />
         <Section title="Knifflige Entscheidungen" k="c" />
@@ -162,6 +165,7 @@ export function VerbView() {
               </CardHeader>
               <CardContent className="flex flex-col gap-2">
                 <ConjTable inf={inf} tense={t} all />
+                {c && <Button variant="outline" onClick={() => actions.practice([`k:${inf}:${t}`], `${inf} · ${TENSES[t].es}`)}>Diese Zeit üben</Button>}
                 {c && (
                   <div>
                     <p lang="es">{c.es} <SpeakButton text={c.es} /></p>
@@ -173,6 +177,53 @@ export function VerbView() {
           )
         })}
       </Page>
+    </>
+  )
+}
+
+// All cards of one group: practise a mix, or tick exactly the ones you want.
+export function GroupView() {
+  const g = GROUPS.find(x => x.id === E.param)
+  const [q, setQ] = useState("")
+  const [sel, setSel] = useState<string[]>([])
+  if (!g) return <><TopBar title="Üben" /><Page><p className="text-muted-foreground">Diese Gruppe gibt es nicht mehr.</p></Page></>
+  const needle = q.trim().toLowerCase()
+  const rows = g.ids.map(id => ITEMS.get(id)!).map(it => ({ it, es: it.k === "k" ? it.inf : it.es, de: it.de }))
+    .filter(r => (r.es + " " + r.de).toLowerCase().includes(needle))
+  const toggle = (id: string) => setSel(s => (s.includes(id) ? s.filter(x => x !== id) : [...s, id]))
+  return (
+    <>
+      <TopBar title={g.title} />
+      <Page className={sel.length ? "pb-28" : undefined}>
+        {g.sub && <p className="text-sm text-muted-foreground">{g.sub}</p>}
+        <Button className="h-12 w-full text-base" data-a="groupMix" onClick={() => actions.focus(g.id)}>Gemischt üben · ca. {estimate(Math.min(15, g.ids.length))} Min</Button>
+        <p className="text-sm text-muted-foreground">Oder wähle aus, was du üben willst:</p>
+        {g.ids.length > 12 && <SearchBox value={q} onChange={setQ} label="Suchen (spanisch oder deutsch)" />}
+        <ItemGroup>
+          {rows.map(({ it, es, de }) => {
+            const st = state(it.id)
+            return (
+              <Item key={it.id} variant="outline" size="xs" render={<label />} className="cursor-pointer hover:bg-muted">
+                <Checkbox checked={sel.includes(it.id)} onCheckedChange={() => toggle(it.id)} data-pick="" />
+                <ItemContent>
+                  <ItemTitle lang="es">{es}</ItemTitle>
+                  <ItemDescription className="line-clamp-none">{de}</ItemDescription>
+                </ItemContent>
+                <ItemActions><Badge variant={st ? "secondary" : "outline"}>{!st ? "neu" : st.i >= 21 ? "sitzt" : "gelernt"}</Badge></ItemActions>
+              </Item>
+            )
+          })}
+        </ItemGroup>
+        {!rows.length && <p className="text-sm text-muted-foreground">Nichts gefunden.</p>}
+      </Page>
+      {sel.length > 0 && (
+        <div className="fixed inset-x-0 bottom-0 z-20 border-t bg-background pb-[env(safe-area-inset-bottom)]">
+          <div className="mx-auto flex w-full max-w-md gap-2 p-4">
+            <Button variant="outline" className="h-12" onClick={() => setSel([])}>Leeren</Button>
+            <Button className="h-12 flex-1 text-base" data-a="pickGo" onClick={() => actions.practice(sel, g.title)}>Auswahl üben · {sel.length} · ca. {estimate(practiceSize(sel))} Min</Button>
+          </div>
+        </div>
+      )}
     </>
   )
 }
