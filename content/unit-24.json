@@ -1,0 +1,172 @@
+{
+  "n": 24,
+  "title": "Kultur, Wissenschaft und Vermutungen: Bilanz ziehen",
+  "es": "¿Qué habrá pasado?",
+  "level": "B1",
+  "goals": [
+    "Ich kann sagen, was bis zu einem bestimmten Zeitpunkt geschehen sein wird.",
+    "Ich kann Vermutungen über Gegenwärtiges und Vergangenes äußern und abstufen.",
+    "Ich kann über ein Buch, einen Film oder ein Kunstwerk sprechen und es bewerten.",
+    "Ich kann die Zeiten des Spanischen bewusst wählen und eine längere Geschichte sicher erzählen."
+  ],
+  "tenses": ["futp", "fut", "cond"],
+  "uses": [],
+  "grammar": [
+    {
+      "title": "Futuro perfecto: Was bis dahin geschehen sein wird",
+      "html": "<p>Das <b>futuro perfecto</b> entspricht dem deutschen Futur II (<em>ich werde gemacht haben</em>). Du bildest es mit dem Futur von <b>haber</b> und dem unveränderlichen Partizip.</p><table><tr><th>Person</th><th>haber</th><th>Partizip</th></tr><tr><td>yo</td><td><b>habré</b></td><td>terminado</td></tr><tr><td>tú</td><td><b>habrás</b></td><td>comido</td></tr><tr><td>él / ella / usted</td><td><b>habrá</b></td><td>salido</td></tr><tr><td>nosotros</td><td><b>habremos</b></td><td>hecho</td></tr><tr><td>ellos / ustedes</td><td><b>habrán</b></td><td>vuelto</td></tr></table><h3>1. Abgeschlossene Zukunft</h3><p>Du blickst von einem Zeitpunkt in der Zukunft zurück. Typische Signale: <b>para</b> + Zeitpunkt, <b>dentro de</b>, <b>cuando</b> + subjuntivo, <b>ya</b>.</p><ul><li><i>Para diciembre <b>habré terminado</b> el curso.</i> – Bis Dezember werde ich den Kurs abgeschlossen haben.</li><li><i>Cuando llegues, ya <b>habremos cenado</b>.</i> – Wenn du ankommst, werden wir schon gegessen haben.</li></ul><h3>2. Vermutung über Vergangenes</h3><p>Viel häufiger im Alltag: Du weißt nicht, was passiert ist, und rätst. Im Deutschen steht dafür meist <em>wohl</em> oder <em>wird ... sein</em>.</p><ul><li><i>No contesta. <b>Se habrá quedado</b> sin batería.</i> – Sie antwortet nicht. Ihr Akku wird wohl leer sein.</li><li><i>¿Dónde <b>habré puesto</b> las llaves?</i> – Wo habe ich bloß die Schlüssel hingelegt?</li></ul><h3>Typische Fehler</h3><ul><li>Die unregelmäßigen Partizipien gelten weiter: <b>hecho, dicho, visto, escrito, puesto, vuelto, abierto, roto</b>.</li><li>Zwischen <i>haber</i> und Partizip steht nichts: <i>ya habrá salido</i>, nie <i>habrá ya salido</i>. Pronomen stehen davor: <i>se lo habrá dicho</i>.</li><li>Für den Zeitpunkt sagst du <b>para</b> el lunes, nicht <i>hasta el lunes</i>.</li></ul>"
+    },
+    {
+      "title": "Vermutungen äußern und abstufen",
+      "html": "<p>Spanisch drückt Vermutungen oft allein durch die Zeitform aus, ohne ein Wort wie <em>wohl</em> oder <em>vermutlich</em>. Welche Zeit du nimmst, hängt davon ab, worüber du rätst.</p><table><tr><th>Sicher gewusst</th><th>Nur vermutet</th></tr><tr><td>presente: <i>Son las diez.</i></td><td><b>futuro simple</b>: <i>Serán las diez.</i></td></tr><tr><td>perfecto / indefinido: <i>Ha salido. / Salió.</i></td><td><b>futuro perfecto</b>: <i>Habrá salido.</i></td></tr><tr><td>imperfecto: <i>Eran las diez.</i></td><td><b>condicional</b>: <i>Serían las diez.</i></td></tr></table><ul><li><i>Carlos no vino; <b>estará</b> enfermo.</i> – Carlos ist nicht gekommen; er wird wohl krank sein.</li><li><i>Cuando terminó la obra, <b>serían</b> las once.</i> – Als das Stück endete, war es wohl elf.</li></ul><h3>Ausdrücke der Wahrscheinlichkeit</h3><table><tr><th>Ausdruck</th><th>Modus</th></tr><tr><td><b>seguro que</b>, <b>supongo que</b>, <b>a lo mejor</b></td><td>immer Indikativ</td></tr><tr><td><b>quizás</b>, <b>tal vez</b>, <b>probablemente</b></td><td>Indikativ oder Subjuntivo (Subjuntivo klingt unsicherer)</td></tr><tr><td><b>puede que</b>, <b>es posible que</b>, <b>es probable que</b></td><td>immer Subjuntivo</td></tr></table><ul><li><i><b>A lo mejor</b> está en el metro.</i> – Vielleicht ist sie in der U-Bahn.</li><li><i><b>Tal vez</b> llegue más tarde.</i> – Vielleicht kommt sie später.</li><li><i><b>Puede que</b> no tenga señal.</i> – Kann sein, dass sie keinen Empfang hat.</li></ul><h3>Typische Fehler</h3><ul><li><i>A lo mejor</i> bedeutet <em>vielleicht</em>, nicht <em>am besten</em>, und steht nie mit Subjuntivo.</li><li>Nach <i>quizás</i> und <i>tal vez</i> folgt kein <i>que</i>: <i>quizás venga</i>.</li><li>Deutsche hängen gern ein Adverb an das Futur an. <i>Estará en casa</i> genügt; die Zeitform trägt die Vermutung schon in sich.</li></ul>"
+    },
+    {
+      "title": "Bilanz: Alle Zeiten im Überblick und Rezensionen schreiben",
+      "html": "<p>Mit dieser Einheit kennst du das ganze Zeitensystem des Indikativs. Ordne die Zeiten auf einer Linie von der Vorvergangenheit bis zur Zukunft.</p><table><tr><th>Zeit</th><th>Funktion</th><th>Beispiel</th></tr><tr><td>pluscuamperfecto</td><td>vor einem anderen Ereignis der Vergangenheit</td><td><i>ya <b>había empezado</b></i></td></tr><tr><td>indefinido</td><td>abgeschlossenes Ereignis, Handlungskette</td><td><i>ayer <b>vimos</b> la obra</i></td></tr><tr><td>imperfecto</td><td>Hintergrund, Gewohnheit, Beschreibung</td><td><i>de niña <b>tocaba</b> el piano</i></td></tr><tr><td>perfecto</td><td>Vergangenes mit Bezug zum Jetzt</td><td><i>este año <b>he leído</b> mucho</i></td></tr><tr><td>presente</td><td>jetzt, Gewohnheit</td><td><i><b>leo</b> cada noche</i></td></tr><tr><td>futuro perfecto</td><td>bis dahin abgeschlossen; Vermutung</td><td><i>para junio <b>habré terminado</b></i></td></tr><tr><td>futuro</td><td>Vorhersage; Vermutung</td><td><i><b>iremos</b> al teatro</i></td></tr><tr><td>condicional</td><td>Hypothese, Höflichkeit; Vermutung</td><td><i>me <b>gustaría</b> verla</i></td></tr></table><ul><li><i>Cuando llegamos, la obra ya había empezado y el público estaba en silencio.</i> – Als wir ankamen, hatte das Stück schon begonnen und das Publikum war still.</li></ul><h3>Über Bücher, Filme und Kunst sprechen</h3><p>Rezensionen leben von Relativsätzen und von Bewertungen mit Subjuntivo.</p><ul><li><i>Es una novela <b>que</b> cuenta la vida de un pintor.</i> – Es ist ein Roman, der das Leben eines Malers erzählt.</li><li><i>Me encanta <b>que</b> el final <b>sea</b> abierto.</i> – Ich finde es toll, dass das Ende offen ist.</li><li><i>Busco un libro <b>que</b> me <b>haga</b> reír.</i> – Ich suche ein Buch, das mich zum Lachen bringt.</li></ul><h3>Typische Fehler</h3><ul><li>Den Inhalt eines Buches erzählst du im <b>presente</b>, dein Erlebnis damit in der Vergangenheit: <i>La leí en dos días.</i></li><li>Nach Bewertungen wie <i>me gusta que</i> oder <i>es una lástima que</i> steht der Subjuntivo, nicht der Indikativ.</li></ul>"
+    }
+  ],
+  "vocab": [
+    {
+      "topic": "u24-arte",
+      "title": "Kunst, Literatur, Musik und Bühne",
+      "kind": "noun",
+      "items": [
+        {"es": "el escritor", "de": "der Schriftsteller", "ex": "Para 2030 ese escritor habrá publicado diez novelas.", "exDe": "Bis 2030 wird dieser Schriftsteller zehn Romane veröffentlicht haben.", "w": "escritor"},
+        {"es": "el autor", "de": "der Autor, der Verfasser", "ex": "¿Quién será el autor de este libro?", "exDe": "Wer wohl der Autor dieses Buches ist?", "w": "autor"},
+        {"es": "el pintor", "de": "der Maler", "ex": "El pintor vivió muchos años en México.", "exDe": "Der Maler lebte viele Jahre in Mexiko.", "w": "pintor"},
+        {"es": "el músico", "de": "der Musiker", "ex": "Mi abuelo era músico y tocaba en fiestas.", "exDe": "Mein Großvater war Musiker und spielte auf Festen.", "w": "músico"},
+        {"es": "el cantante", "de": "der Sänger", "ex": "El cantante ya habrá salido del hotel.", "exDe": "Der Sänger wird das Hotel wohl schon verlassen haben.", "w": "cantante"},
+        {"es": "el actor", "de": "der Schauspieler", "ex": "Ese actor ha ganado muchos premios.", "exDe": "Dieser Schauspieler hat viele Preise gewonnen.", "w": "actor"},
+        {"es": "la actriz", "de": "die Schauspielerin", "ex": "La actriz tendrá unos cuarenta años.", "exDe": "Die Schauspielerin wird etwa vierzig Jahre alt sein.", "w": "actriz"},
+        {"es": "el director", "de": "der Regisseur; der Direktor", "ex": "El director filmó la película en Colombia.", "exDe": "Der Regisseur drehte den Film in Kolumbien.", "w": "director"},
+        {"es": "el artista", "de": "der Künstler", "ex": "Es una artista que pinta con las manos.", "exDe": "Sie ist eine Künstlerin, die mit den Händen malt.", "w": "artista"},
+        {"es": "el cuadro", "de": "das Bild, das Gemälde", "ex": "Este cuadro costará muchísimo dinero.", "exDe": "Dieses Gemälde kostet bestimmt sehr viel Geld.", "w": "cuadro"},
+        {"es": "la cultura", "de": "die Kultur", "ex": "Me interesa mucho la cultura de América Latina.", "exDe": "Die Kultur Lateinamerikas interessiert mich sehr.", "w": "cultura"},
+        {"es": "el escenario", "de": "die Bühne", "ex": "Cuando entramos, los músicos ya estaban en el escenario.", "exDe": "Als wir hereinkamen, standen die Musiker schon auf der Bühne.", "w": "escenario"},
+        {"es": "el teatro", "de": "das Theater", "ex": "Anoche fuimos al teatro con unos amigos.", "exDe": "Gestern Abend sind wir mit ein paar Freunden ins Theater gegangen.", "w": "teatro"},
+        {"es": "la obra de teatro", "de": "das Theaterstück", "ex": "La obra de teatro habrá empezado ya.", "exDe": "Das Theaterstück wird wohl schon angefangen haben.", "w": "obra de teatro"},
+        {"es": "el personaje", "de": "die Figur (in Buch, Film, Stück)", "ex": "Mi personaje favorito muere al final.", "exDe": "Meine Lieblingsfigur stirbt am Ende.", "w": "personaje"},
+        {"es": "el protagonista", "de": "die Hauptfigur, der Hauptdarsteller", "ex": "La protagonista es una joven que busca a su padre.", "exDe": "Die Hauptfigur ist eine junge Frau, die ihren Vater sucht.", "w": "protagonista"},
+        {"es": "el argumento", "de": "die Handlung (Buch, Film); das Argument", "ex": "El argumento me pareció demasiado complicado.", "exDe": "Die Handlung fand ich zu kompliziert.", "w": "argumento"},
+        {"es": "el poema", "de": "das Gedicht", "ex": "Le escribí un poema para su cumpleaños.", "exDe": "Ich habe ihr ein Gedicht zum Geburtstag geschrieben.", "w": "poema"},
+        {"es": "el capítulo", "de": "das Kapitel", "ex": "Para el lunes habré leído tres capítulos.", "exDe": "Bis Montag werde ich drei Kapitel gelesen haben.", "w": "capítulos"},
+        {"es": "la escena", "de": "die Szene", "ex": "La última escena me hizo llorar.", "exDe": "Die letzte Szene hat mich zum Weinen gebracht.", "w": "escena"},
+        {"es": "el instrumento", "de": "das Instrument", "ex": "De niña tocaba dos instrumentos.", "exDe": "Als Kind spielte ich zwei Instrumente.", "w": "instrumentos"},
+        {"es": "el público", "de": "das Publikum", "ex": "El público aplaudió durante cinco minutos.", "exDe": "Das Publikum klatschte fünf Minuten lang.", "w": "público"},
+        {"es": "el estilo", "de": "der Stil", "ex": "Me encanta el estilo de esta pintora.", "exDe": "Ich liebe den Stil dieser Malerin.", "w": "estilo"},
+        {"es": "la literatura", "de": "die Literatur", "ex": "Estudió literatura en la Universidad de Buenos Aires.", "exDe": "Sie hat an der Universität von Buenos Aires Literatur studiert.", "w": "literatura"}
+      ]
+    },
+    {
+      "topic": "u24-ciencia",
+      "title": "Wissenschaft, Universum, Zahlen und Maße",
+      "kind": "noun",
+      "items": [
+        {"es": "la ciencia", "de": "die Wissenschaft", "ex": "La ciencia ha avanzado mucho en este siglo.", "exDe": "Die Wissenschaft ist in diesem Jahrhundert weit vorangekommen.", "w": "ciencia"},
+        {"es": "el científico", "de": "der Wissenschaftler", "ex": "En diez años los científicos habrán encontrado una solución.", "exDe": "In zehn Jahren werden die Wissenschaftler eine Lösung gefunden haben.", "w": "científicos"},
+        {"es": "el experimento", "de": "das Experiment, der Versuch", "ex": "Hicimos un experimento en la clase de química.", "exDe": "Wir haben im Chemieunterricht ein Experiment gemacht.", "w": "experimento"},
+        {"es": "el laboratorio", "de": "das Labor", "ex": "Trabajaba en un laboratorio cuando la conocí.", "exDe": "Sie arbeitete in einem Labor, als ich sie kennenlernte.", "w": "laboratorio"},
+        {"es": "el descubrimiento", "de": "die Entdeckung", "ex": "Fue el descubrimiento más importante del año.", "exDe": "Es war die wichtigste Entdeckung des Jahres.", "w": "descubrimiento"},
+        {"es": "la investigación", "de": "die Forschung, die Untersuchung", "ex": "La investigación durará por lo menos tres años.", "exDe": "Die Forschung wird mindestens drei Jahre dauern.", "w": "investigación"},
+        {"es": "el universo", "de": "das Universum", "ex": "Nadie sabe qué tan grande es el universo.", "exDe": "Niemand weiß, wie groß das Universum ist.", "w": "universo"},
+        {"es": "el espacio", "de": "der Weltraum; der Raum, der Platz", "ex": "¿Te gustaría viajar al espacio algún día?", "exDe": "Würdest du gern eines Tages in den Weltraum reisen?", "w": "espacio"},
+        {"es": "el astronauta", "de": "der Astronaut", "ex": "De niño quería ser astronauta.", "exDe": "Als Kind wollte ich Astronaut werden.", "w": "astronauta"},
+        {"es": "la teoría", "de": "die Theorie", "ex": "Tengo una teoría: se habrá quedado dormida.", "exDe": "Ich habe eine Theorie: Sie wird wohl eingeschlafen sein.", "w": "teoría"},
+        {"es": "el resultado", "de": "das Ergebnis", "ex": "Mañana ya habremos recibido los resultados.", "exDe": "Morgen werden wir die Ergebnisse schon bekommen haben.", "w": "resultados"},
+        {"es": "la causa", "de": "die Ursache", "ex": "Todavía no se conoce la causa del accidente.", "exDe": "Die Ursache des Unfalls ist noch nicht bekannt.", "w": "causa"},
+        {"es": "el efecto", "de": "die Wirkung, der Effekt", "ex": "La pastilla no tuvo ningún efecto.", "exDe": "Die Tablette hatte keinerlei Wirkung.", "w": "efecto"},
+        {"es": "la consecuencia", "de": "die Folge, die Konsequenz", "ex": "Esa decisión tendrá consecuencias graves.", "exDe": "Diese Entscheidung wird schwere Folgen haben.", "w": "consecuencias"},
+        {"es": "el misterio", "de": "das Rätsel, das Geheimnis", "ex": "Lo que pasó esa noche sigue siendo un misterio.", "exDe": "Was in jener Nacht geschah, ist immer noch ein Rätsel.", "w": "misterio"},
+        {"es": "la cifra", "de": "die Zahl (Angabe), die Ziffer", "ex": "Las cifras de este año son mejores.", "exDe": "Die Zahlen dieses Jahres sind besser.", "w": "cifras"},
+        {"es": "el porcentaje", "de": "der Prozentsatz", "ex": "¿Qué porcentaje de la gente habla español?", "exDe": "Wie viel Prozent der Leute sprechen Spanisch?", "w": "porcentaje"},
+        {"es": "el promedio", "de": "der Durchschnitt", "ex": "En promedio duermo siete horas.", "exDe": "Im Durchschnitt schlafe ich sieben Stunden.", "w": "promedio"},
+        {"es": "el número", "de": "die Zahl, die Nummer", "ex": "Se habrá equivocado de número.", "exDe": "Er wird sich wohl verwählt haben.", "w": "número"},
+        {"es": "la cantidad", "de": "die Menge, die Anzahl", "ex": "Había una cantidad increíble de gente.", "exDe": "Es war eine unglaubliche Menge Leute da.", "w": "cantidad"},
+        {"es": "la velocidad", "de": "die Geschwindigkeit", "ex": "El tren iba a gran velocidad.", "exDe": "Der Zug fuhr mit hoher Geschwindigkeit.", "w": "velocidad"},
+        {"es": "la distancia", "de": "die Entfernung, der Abstand", "ex": "¿Qué distancia hay entre Lima y Cusco?", "exDe": "Wie groß ist die Entfernung zwischen Lima und Cusco?", "w": "distancia"},
+        {"es": "la altura", "de": "die Höhe", "ex": "La Paz está a 3600 metros de altura.", "exDe": "La Paz liegt auf 3600 Metern Höhe.", "w": "altura"},
+        {"es": "las matemáticas", "de": "die Mathematik", "ex": "En la escuela me costaban mucho las matemáticas.", "exDe": "In der Schule fiel mir Mathematik sehr schwer.", "w": "matemáticas"}
+      ]
+    },
+    {
+      "topic": "u24-suposiciones",
+      "title": "Vermutung, Wahrscheinlichkeit und Bilanz",
+      "kind": "other",
+      "items": [
+        {"es": "quizás", "de": "vielleicht", "ex": "Quizás esté enferma y por eso no vino.", "exDe": "Vielleicht ist sie krank und ist deshalb nicht gekommen.", "w": "Quizás", "alt": "Auch: quizá (ohne s), gleichbedeutend."},
+        {"es": "tal vez", "de": "vielleicht", "ex": "Tal vez lleguen un poco más tarde.", "exDe": "Vielleicht kommen sie etwas später.", "w": "Tal vez"},
+        {"es": "a lo mejor", "de": "vielleicht (immer mit Indikativ)", "ex": "A lo mejor se le olvidó la cita.", "exDe": "Vielleicht hat er den Termin vergessen.", "w": "A lo mejor"},
+        {"es": "probablemente", "de": "wahrscheinlich", "ex": "Probablemente habrán salido tarde del trabajo.", "exDe": "Wahrscheinlich sind sie spät von der Arbeit losgekommen.", "w": "Probablemente"},
+        {"es": "posiblemente", "de": "möglicherweise", "ex": "Posiblemente nos veamos en diciembre.", "exDe": "Möglicherweise sehen wir uns im Dezember.", "w": "Posiblemente"},
+        {"es": "seguramente", "de": "sicherlich, bestimmt (Vermutung)", "ex": "Seguramente estará en una reunión.", "exDe": "Sie ist bestimmt in einer Besprechung.", "w": "Seguramente"},
+        {"es": "seguro que", "de": "bestimmt, ganz sicher (mit Indikativ)", "ex": "Seguro que ya vio tu mensaje.", "exDe": "Bestimmt hat er deine Nachricht schon gesehen.", "w": "Seguro que"},
+        {"es": "puede que", "de": "es kann sein, dass (mit Subjuntivo)", "ex": "Puede que no tenga batería en el celular.", "exDe": "Kann sein, dass ihr Handy keinen Akku mehr hat.", "w": "Puede que"},
+        {"es": "es posible que", "de": "es ist möglich, dass (mit Subjuntivo)", "ex": "Es posible que haya mucho tráfico.", "exDe": "Es ist möglich, dass viel Verkehr ist.", "w": "Es posible que"},
+        {"es": "es probable que", "de": "es ist wahrscheinlich, dass (mit Subjuntivo)", "ex": "Es probable que llueva esta tarde.", "exDe": "Es ist wahrscheinlich, dass es heute Nachmittag regnet.", "w": "Es probable que"},
+        {"es": "supongo que", "de": "ich nehme an, dass", "ex": "Supongo que habrá perdido el autobús.", "exDe": "Ich nehme an, dass er den Bus verpasst hat.", "w": "Supongo que"},
+        {"es": "me imagino que", "de": "ich kann mir vorstellen, dass", "ex": "Me imagino que estarás muy cansado.", "exDe": "Ich kann mir vorstellen, dass du sehr müde bist.", "w": "Me imagino que"},
+        {"es": "lo más probable es que", "de": "höchstwahrscheinlich (mit Subjuntivo)", "ex": "Lo más probable es que venga en taxi.", "exDe": "Höchstwahrscheinlich kommt sie mit dem Taxi.", "w": "Lo más probable es que"},
+        {"es": "quién sabe", "de": "wer weiß", "ex": "¡Quién sabe dónde habrá dejado las llaves!", "exDe": "Wer weiß, wo er die Schlüssel gelassen hat!", "w": "Quién sabe"},
+        {"es": "ni idea", "de": "keine Ahnung", "ex": "No tengo ni idea de dónde estará.", "exDe": "Ich habe keine Ahnung, wo sie sein könnte.", "w": "ni idea"},
+        {"es": "a saber", "de": "wer weiß (schon)", "ex": "A saber qué le habrá dicho.", "exDe": "Wer weiß, was er ihr gesagt hat.", "w": "A saber", "alt": "Vor allem in Spanien; in Lateinamerika sagt man eher quién sabe."},
+        {"es": "para entonces", "de": "bis dahin", "ex": "Para entonces ya habré terminado la carrera.", "exDe": "Bis dahin werde ich das Studium schon abgeschlossen haben.", "w": "Para entonces"},
+        {"es": "para esa fecha", "de": "bis zu diesem Datum, bis dahin", "ex": "Para esa fecha ya nos habremos mudado.", "exDe": "Bis zu diesem Datum werden wir schon umgezogen sein.", "w": "Para esa fecha"},
+        {"es": "para fin de año", "de": "bis zum Jahresende", "ex": "Para fin de año habré ahorrado bastante.", "exDe": "Bis zum Jahresende werde ich ziemlich viel gespart haben.", "w": "Para fin de año"},
+        {"es": "de aquí a un año", "de": "in einem Jahr (von jetzt an gerechnet)", "ex": "De aquí a un año hablarás muy bien.", "exDe": "In einem Jahr wirst du sehr gut sprechen.", "w": "De aquí a un año"},
+        {"es": "en total", "de": "insgesamt", "ex": "En total hemos visitado ocho países.", "exDe": "Insgesamt haben wir acht Länder besucht.", "w": "En total"},
+        {"es": "hasta la fecha", "de": "bis heute, bislang", "ex": "Hasta la fecha nadie ha resuelto el misterio.", "exDe": "Bis heute hat niemand das Rätsel gelöst.", "w": "Hasta la fecha"},
+        {"es": "al fin y al cabo", "de": "schließlich, letzten Endes", "ex": "Al fin y al cabo, todo salió bien.", "exDe": "Letzten Endes ist alles gut gegangen.", "w": "Al fin y al cabo"},
+        {"es": "en definitiva", "de": "letztendlich, alles in allem", "ex": "En definitiva, fue un año muy bueno.", "exDe": "Alles in allem war es ein sehr gutes Jahr.", "w": "En definitiva"}
+      ]
+    }
+  ],
+  "sentences": [
+    {"es": "Para diciembre habré terminado el curso de español.", "de": "Bis Dezember werde ich den Spanischkurs abgeschlossen haben.", "form": "habré terminado", "verb": "terminar", "tense": "futp", "person": 0},
+    {"es": "Dentro de un año habremos visitado toda América Latina.", "de": "In einem Jahr werden wir ganz Lateinamerika besucht haben.", "form": "habremos visitado", "verb": "visitar", "tense": "futp", "person": 3},
+    {"es": "Cuando llegues, ya habré hecho la cena.", "de": "Wenn du ankommst, werde ich das Abendessen schon gemacht haben.", "form": "habré hecho", "verb": "hacer", "tense": "futp", "person": 0},
+    {"es": "Para el viernes habrás leído la novela, ¿no?", "de": "Bis Freitag wirst du den Roman gelesen haben, oder?", "form": "habrás leído", "verb": "leer", "tense": "futp", "person": 1},
+    {"es": "Mañana a esta hora ya habrán vuelto de Lima.", "de": "Morgen um diese Zeit werden sie schon aus Lima zurück sein.", "form": "habrán vuelto", "verb": "volver", "tense": "futp", "person": 5},
+    {"es": "Marta no contesta; se habrá quedado sin batería.", "de": "Marta antwortet nicht; ihr Akku wird wohl leer sein.", "form": "se habrá quedado", "verb": "quedarse", "tense": "futp", "person": 2},
+    {"es": "No encuentro mis llaves. ¿Dónde las habré puesto?", "de": "Ich finde meine Schlüssel nicht. Wo habe ich sie bloß hingelegt?", "form": "habré puesto", "verb": "poner", "tense": "futp", "person": 0},
+    {"es": "¿Quién habrá escrito este poema tan bonito?", "de": "Wer hat wohl dieses schöne Gedicht geschrieben?", "form": "habrá escrito", "verb": "escribir", "tense": "futp", "person": 2},
+    {"es": "El teatro está cerrado. ¿Qué habrá pasado?", "de": "Das Theater ist geschlossen. Was ist da wohl passiert?", "form": "habrá pasado", "verb": "pasar", "tense": "futp", "person": 2},
+    {"es": "No tengo reloj, pero serán las ocho.", "de": "Ich habe keine Uhr, aber es wird wohl acht sein.", "form": "serán", "verb": "ser", "tense": "fut", "person": 5},
+    {"es": "Carlos no vino a clase; estará enfermo.", "de": "Carlos ist nicht zum Unterricht gekommen; er wird wohl krank sein.", "form": "estará", "verb": "estar", "tense": "fut", "person": 2},
+    {"es": "¿Cuántos años tendrá esa actriz?", "de": "Wie alt mag diese Schauspielerin wohl sein?", "form": "tendrá", "verb": "tener", "tense": "fut", "person": 2},
+    {"es": "Cuando terminó la obra de teatro, serían las once.", "de": "Als das Theaterstück zu Ende war, war es wohl elf.", "form": "serían", "verb": "ser", "tense": "cond", "person": 5},
+    {"es": "Ayer no me llamó; estaría muy ocupada.", "de": "Gestern hat sie mich nicht angerufen; sie war wohl sehr beschäftigt.", "form": "estaría", "verb": "estar", "tense": "cond", "person": 2},
+    {"es": "Seguro que Lucía está todavía en el laboratorio.", "de": "Bestimmt ist Lucía noch im Labor.", "form": "está", "verb": "estar", "tense": "pres", "person": 2},
+    {"es": "Puede que el director llegue un poco tarde.", "de": "Kann sein, dass der Regisseur etwas später kommt.", "form": "llegue", "verb": "llegar", "tense": "subj", "person": 2},
+    {"es": "Es posible que tengamos que esperar más.", "de": "Es ist möglich, dass wir länger warten müssen.", "form": "tengamos", "verb": "tener", "tense": "subj", "person": 3},
+    {"es": "A lo mejor el público no entendió el final.", "de": "Vielleicht hat das Publikum das Ende nicht verstanden.", "form": "A lo mejor", "hint": "vielleicht (drei Wörter, immer mit Indikativ)"},
+    {"es": "Cuando llegamos al teatro, la obra ya había empezado.", "de": "Als wir am Theater ankamen, hatte das Stück schon angefangen.", "form": "había empezado", "verb": "empezar", "tense": "plus", "person": 2},
+    {"es": "De niña yo tocaba el piano todos los días.", "de": "Als Kind spielte ich jeden Tag Klavier.", "form": "tocaba", "verb": "tocar", "tense": "imperf", "person": 0},
+    {"es": "Ayer vimos una película que nos encantó.", "de": "Gestern haben wir einen Film gesehen, der uns begeistert hat.", "form": "vimos", "verb": "ver", "tense": "indef", "person": 3},
+    {"es": "Este año he leído más libros que nunca.", "de": "Dieses Jahr habe ich mehr Bücher gelesen als je zuvor.", "form": "he leído", "verb": "leer", "tense": "perf", "person": 0},
+    {"es": "Mientras esperábamos a Marta, empezó a llover.", "de": "Während wir auf Marta warteten, fing es an zu regnen.", "form": "esperábamos", "verb": "esperar", "tense": "imperf", "person": 3},
+    {"es": "El pintor nació en Chile, pero vivía en París.", "de": "Der Maler wurde in Chile geboren, lebte aber in Paris.", "form": "nació", "verb": "nacer", "tense": "indef", "person": 2}
+  ],
+  "dialog": {
+    "title": "Vor dem Theater: Wo bleibt Valentina?",
+    "lines": [
+      {"who": "Sofía", "es": "Ya son las ocho menos diez y Valentina no llega. ¿Qué habrá pasado?", "de": "Es ist schon zehn vor acht und Valentina kommt nicht. Was ist da wohl passiert?"},
+      {"who": "Mateo", "es": "Habrá salido tarde del trabajo, como siempre.", "de": "Sie wird wohl spät von der Arbeit losgekommen sein, wie immer."},
+      {"who": "Sofía", "es": "Le escribí hace media hora y no ha contestado.", "de": "Ich habe ihr vor einer halben Stunde geschrieben und sie hat nicht geantwortet."},
+      {"who": "Mateo", "es": "A lo mejor se quedó sin batería. O tal vez no vio el mensaje.", "de": "Vielleicht ist ihr Akku leer. Oder sie hat die Nachricht nicht gesehen."},
+      {"who": "Sofía", "es": "Puede que esté en el otro teatro. Hay dos en esta calle.", "de": "Kann sein, dass sie am anderen Theater ist. In dieser Straße gibt es zwei."},
+      {"who": "Mateo", "es": "Es posible. Mientras esperamos: ¿ya leíste la novela de la que te hablé?", "de": "Möglich. Während wir warten: Hast du den Roman schon gelesen, von dem ich dir erzählt habe?"},
+      {"who": "Sofía", "es": "Todavía no, pero para fin de año la habré terminado, te lo prometo.", "de": "Noch nicht, aber bis zum Jahresende werde ich ihn zu Ende gelesen haben, versprochen."},
+      {"who": "Mateo", "es": "Yo para entonces habré visto veinte obras de teatro. ¡Es mi récord!", "de": "Ich werde bis dahin zwanzig Theaterstücke gesehen haben. Das ist mein Rekord!"},
+      {"who": "Sofía", "es": "Y yo habré aprobado mi último examen. En definitiva, habrá sido un buen año.", "de": "Und ich werde meine letzte Prüfung bestanden haben. Alles in allem wird es ein gutes Jahr gewesen sein."},
+      {"who": "Mateo", "es": "Mira, la obra empieza en cinco minutos. ¿Entramos o seguimos esperando?", "de": "Schau, das Stück fängt in fünf Minuten an. Gehen wir rein oder warten wir weiter?"},
+      {"who": "Sofía", "es": "Espera, me está llamando. ¡Valentina! ¿Dónde estás? Dice que se quedó dormida.", "de": "Warte, sie ruft mich gerade an. Valentina! Wo bist du? Sie sagt, sie ist eingeschlafen."},
+      {"who": "Mateo", "es": "¡Lo sabía! Seguro que se pierde la primera escena.", "de": "Ich wusste es! Bestimmt verpasst sie die erste Szene."}
+    ],
+    "questions": [
+      {"q": "Was vermutet Mateo zuerst?", "options": ["Valentina ist wohl spät von der Arbeit losgekommen.", "Valentina ist wohl krank geworden.", "Valentina hat wohl die Eintrittskarten vergessen."], "answer": "Valentina ist wohl spät von der Arbeit losgekommen."},
+      {"q": "Welche Möglichkeit hält Sofía für denkbar?", "options": ["Valentina wartet am anderen Theater in derselben Straße.", "Valentina hat sich im Datum geirrt.", "Valentina ist schon im Saal."], "answer": "Valentina wartet am anderen Theater in derselben Straße."},
+      {"q": "Was wird Sofía bis zum Jahresende geschafft haben?", "options": ["Sie wird den Roman gelesen und ihre letzte Prüfung bestanden haben.", "Sie wird zwanzig Theaterstücke gesehen haben.", "Sie wird einen Roman geschrieben haben."], "answer": "Sie wird den Roman gelesen und ihre letzte Prüfung bestanden haben."},
+      {"q": "Was ist mit Valentina wirklich passiert?", "options": ["Sie ist eingeschlafen.", "Ihr Akku war leer.", "Sie hatte einen Unfall."], "answer": "Sie ist eingeschlafen."}
+    ]
+  }
+}

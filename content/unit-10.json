@@ -1,0 +1,174 @@
+{
+ "n": 10,
+ "title": "Anekdoten, Unfälle und Vorfälle erzählen",
+ "es": "No te lo vas a creer",
+ "level": "B1",
+ "goals": [
+  "Ich kann eine Anekdote zusammenhängend und spannend erzählen.",
+  "Ich kann einen Unfall, Diebstahl oder Notfall schildern und melden.",
+  "Ich kann sagen, was mir aus Versehen passiert ist.",
+  "Ich kann als Zuhörer nachfragen und Überraschung, Mitgefühl oder Zweifel zeigen."
+ ],
+ "tenses": ["indef", "imperf"],
+ "uses": [],
+ "grammar": [
+  {
+   "title": "Indefinido für Fortgeschrittene: alle unregelmäßigen Gruppen",
+   "html": "<p>In einer längeren Erzählung trägt das <b>Indefinido</b> die Handlung (was passierte, Schritt für Schritt), das <b>Imperfecto</b> malt den Hintergrund (was gerade lief, wie es war). Für spannende Geschichten brauchst du jetzt auch die restlichen unregelmäßigen Stämme. Sie haben alle dieselben Endungen ohne Akzent: <b>-e, -iste, -o, -imos, -ieron</b>.</p><table><tr><th>Verb</th><th>Stamm</th><th>yo / él / ellos</th></tr><tr><td>andar</td><td>anduv-</td><td>anduve, anduvo, anduvieron</td></tr><tr><td>caber</td><td>cup-</td><td>cupe, cupo, cupieron</td></tr><tr><td>traer</td><td>traj-</td><td>traje, trajo, <b>trajeron</b></td></tr><tr><td>conducir</td><td>conduj-</td><td>conduje, condujo, <b>condujeron</b></td></tr><tr><td>traducir</td><td>traduj-</td><td>traduje, tradujo, <b>tradujeron</b></td></tr></table><p>Nach <b>j</b> fällt das i weg: <i>trajeron, dijeron</i> (nicht „trajieron“).</p><h3>Die y-Gruppe</h3><p>Bei Verben mit Vokal vor der Endung wird in der 3. Person aus i ein <b>y</b>: <i>leer</i> → <b>leyó, leyeron</b>; <i>caer</i> → <b>cayó, cayeron</b>; <i>oír</i> → <b>oyó, oyeron</b>; <i>construir</i> → <b>construyó</b>; <i>huir</i> → <b>huyó, huyeron</b>. Die übrigen Formen von leer, caer und oír tragen einen Akzent: <i>leí, leíste, caímos</i>.</p><ul><li><i><b>Anduve</b> una hora buscando a la policía.</i> – Ich lief eine Stunde herum und suchte die Polizei.</li><li><i>No <b>cupimos</b> todos en el taxi.</i> – Wir passten nicht alle ins Taxi.</li><li><i>El ladrón <b>oyó</b> la alarma y <b>huyó</b>.</i> – Der Dieb hörte den Alarm und floh.</li><li><i>Los bomberos <b>trajeron</b> una escalera.</i> – Die Feuerwehrleute brachten eine Leiter.</li></ul><p><b>Typische Fehler:</b> regelmäßig bilden („andé“, „conducí“, „traducí“) oder das y vergessen („leió“, „caieron“).</p>"
+  },
+  {
+   "title": "Mittendrin, abgeschlossen oder nur beinahe",
+   "html": "<h3>estaba + gerundio oder estuve + gerundio?</h3><p><b>Estaba + gerundio</b> zeigt eine Handlung mitten im Verlauf, ohne Anfang und Ende. Sie ist der Hintergrund, in den etwas hineinplatzt. <b>Estuve + gerundio</b> fasst eine Dauer als abgeschlossenes Ganzes zusammen, fast immer mit einer Zeitangabe (<i>dos horas, toda la tarde, un rato</i>).</p><ul><li><i><b>Estaba escribiendo</b> un mensaje cuando me robaron el celular.</i> – Ich schrieb gerade eine Nachricht, als man mir das Handy stahl.</li><li><i><b>Estuve esperando</b> dos horas en la policía.</i> – Ich habe zwei Stunden bei der Polizei gewartet.</li></ul><p>Im Deutschen heißt beides oft einfach „ich wartete“. Frag dich: Wird die Handlung unterbrochen (estaba) oder ist sie vorbei und gemessen (estuve)?</p><h3>Was fast passiert wäre</h3><table><tr><th>Form</th><th>Bedeutung</th></tr><tr><td><b>iba a</b> + infinitivo</td><td>ich wollte gerade / hatte vor (und dann kam es anders)</td></tr><tr><td><b>estaba a punto de</b> + infinitivo</td><td>ich war kurz davor</td></tr><tr><td><b>por poco</b> + presente</td><td>beinahe, um ein Haar</td></tr></table><ul><li><i><b>Iba a</b> llamarte, pero se apagó el celular.</i> – Ich wollte dich gerade anrufen, aber das Handy ging aus.</li><li><i><b>Estábamos a punto de</b> salir cuando sonó la alarma.</i> – Wir waren kurz davor zu gehen, als der Alarm losging.</li><li><i><b>Por poco</b> me <b>caigo</b> en la escalera.</i> – Ich wäre beinahe auf der Treppe gestürzt.</li></ul><p><b>Typische Fehler:</b> Nach <i>por poco</i> steht im gesprochenen Spanisch das <b>Präsens</b>, obwohl die Sache vergangen ist. Deutsche übersetzen gern den Konjunktiv („wäre gefallen“) wörtlich. Und: <i>iba a</i> steht immer im Imperfecto, nie „fui a llamarte“ für einen nicht ausgeführten Plan.</p>"
+  },
+  {
+   "title": "Aus Versehen: se me cayó – und wie man lebendig erzählt",
+   "html": "<p>Wenn etwas ungewollt passiert, stellt das Spanische die Sache als Subjekt hin und die betroffene Person als „Opfer“: <b>se</b> + <b>me/te/le/nos/les</b> + Verb. Das Verb richtet sich nach der <b>Sache</b>, nicht nach der Person.</p><table><tr><th>Person</th><th>eine Sache</th><th>mehrere Sachen</th></tr><tr><td>(a mí)</td><td>se <b>me</b> cayó el vaso</td><td>se <b>me</b> cayeron los vasos</td></tr><tr><td>(a ti)</td><td>se <b>te</b> olvidó la llave</td><td>se <b>te</b> olvidaron las llaves</td></tr><tr><td>(a él, a ella, a usted)</td><td>se <b>le</b> rompió el celular</td><td>se <b>le</b> rompieron los lentes</td></tr></table><ul><li><i><b>Se me olvidó</b> el pasaporte en casa.</i> – Ich habe den Pass zu Hause vergessen.</li><li><i>A Laura <b>se le cayeron</b> las llaves al agua.</i> – Laura sind die Schlüssel ins Wasser gefallen.</li><li><i>¿<b>Se te rompió</b> la pantalla?</i> – Ist dir der Bildschirm kaputtgegangen?</li></ul><p>Vergleiche: <i>Rompí el vaso</i> klingt nach eigener Tat, <i>Se me rompió el vaso</i> nach Missgeschick – wie deutsch „mir ist das Glas kaputtgegangen“. <b>Typische Fehler:</b> „me se cayó“ (Reihenfolge immer <b>se me</b>) und der Singular bei mehreren Sachen („se me olvidó las llaves“).</p><h3>Konnektoren und Zuhörersignale</h3><p>Eine Anekdote beginnt gern mit <i><b>¿Sabes qué?</b></i> oder <i><b>Resulta que</b> ...</i> (Stell dir vor ...). Die Wende kommt mit <i><b>de pronto</b>, <b>en eso</b>, <b>justo en ese momento</b></i>, der Schluss mit <i><b>total que</b></i> (kurz und gut) oder <i><b>en fin</b></i>. Bewertet wird mit <i><b>menos mal que</b>, <b>por suerte</b>, <b>por desgracia</b></i>. Als Zuhörer zeigst du Interesse: <i><b>¡No me digas!</b> <b>¿En serio?</b> <b>¡Qué susto!</b> <b>¿Y qué pasó?</b></i> Schweigendes Zuhören wirkt im Spanischen schnell desinteressiert.</p>"
+  }
+ ],
+ "vocab": [
+  {
+   "topic": "u10-sucesos",
+   "title": "Unfälle, Notfälle, Kriminalität und Justiz",
+   "kind": "noun",
+   "items": [
+    {"es": "el accidente", "de": "der Unfall", "ex": "Hubo un accidente en la avenida principal.", "exDe": "Auf der Hauptstraße gab es einen Unfall.", "w": "accidente"},
+    {"es": "el choque", "de": "der Zusammenstoß", "ex": "Vi un choque entre un taxi y un autobús.", "exDe": "Ich habe einen Zusammenstoß zwischen einem Taxi und einem Bus gesehen.", "w": "choque"},
+    {"es": "el incendio", "de": "der Brand", "ex": "El incendio empezó en la cocina del restaurante.", "exDe": "Der Brand begann in der Küche des Restaurants.", "w": "incendio"},
+    {"es": "la emergencia", "de": "der Notfall", "ex": "En una emergencia, llama a este número.", "exDe": "Ruf im Notfall diese Nummer an.", "w": "emergencia"},
+    {"es": "la ambulancia", "de": "der Krankenwagen", "ex": "La ambulancia llegó en cinco minutos.", "exDe": "Der Krankenwagen war in fünf Minuten da.", "w": "ambulancia"},
+    {"es": "el bombero", "de": "der Feuerwehrmann", "ex": "Un bombero sacó al niño del edificio.", "exDe": "Ein Feuerwehrmann holte das Kind aus dem Gebäude.", "w": "bombero"},
+    {"es": "la policía", "de": "die Polizei", "ex": "Llamamos a la policía porque oímos ruidos raros.", "exDe": "Wir riefen die Polizei, weil wir seltsame Geräusche hörten.", "w": "policía"},
+    {"es": "el robo", "de": "der Diebstahl, der Einbruch", "ex": "Anoche hubo un robo en la tienda de enfrente.", "exDe": "Gestern Nacht gab es einen Einbruch im Laden gegenüber.", "w": "robo"},
+    {"es": "el ladrón", "de": "der Dieb", "ex": "El ladrón salió corriendo con mi bolso.", "exDe": "Der Dieb rannte mit meiner Handtasche davon.", "w": "ladrón"},
+    {"es": "la víctima", "de": "das Opfer", "ex": "La víctima del robo era una turista alemana.", "exDe": "Das Opfer des Diebstahls war eine deutsche Touristin.", "w": "víctima"},
+    {"es": "el testigo", "de": "der Zeuge", "ex": "Yo fui el único testigo del accidente.", "exDe": "Ich war der einzige Zeuge des Unfalls.", "w": "testigo"},
+    {"es": "el daño", "de": "der Schaden", "ex": "Por suerte, el daño del carro no es grave.", "exDe": "Zum Glück ist der Schaden am Auto nicht schlimm.", "w": "daño"},
+    {"es": "el peligro", "de": "die Gefahr", "ex": "Los niños ya están fuera de peligro.", "exDe": "Die Kinder sind schon außer Gefahr.", "w": "peligro"},
+    {"es": "el susto", "de": "der Schreck", "ex": "Me diste un susto enorme con ese grito.", "exDe": "Du hast mir mit diesem Schrei einen riesigen Schreck eingejagt.", "w": "susto"},
+    {"es": "la denuncia", "de": "die Anzeige", "ex": "Tienes que poner una denuncia en la policía.", "exDe": "Du musst bei der Polizei Anzeige erstatten.", "w": "denuncia"},
+    {"es": "la multa", "de": "der Strafzettel, das Bußgeld", "ex": "Me pusieron una multa por manejar muy rápido.", "exDe": "Ich habe einen Strafzettel bekommen, weil ich zu schnell gefahren bin.", "w": "multa"},
+    {"es": "la cárcel", "de": "das Gefängnis", "ex": "El ladrón pasó dos años en la cárcel.", "exDe": "Der Dieb verbrachte zwei Jahre im Gefängnis.", "w": "cárcel"},
+    {"es": "el juez", "de": "der Richter", "ex": "El juez escuchó a todos los testigos.", "exDe": "Der Richter hörte alle Zeugen an.", "w": "juez"},
+    {"es": "el abogado", "de": "der Anwalt", "ex": "Mi abogado dice que no tengo la culpa.", "exDe": "Mein Anwalt sagt, dass ich nicht schuld bin.", "w": "abogado"},
+    {"es": "la anécdota", "de": "die Anekdote", "ex": "Mi abuelo siempre contaba la misma anécdota.", "exDe": "Mein Großvater erzählte immer dieselbe Anekdote.", "w": "anécdota"},
+    {"es": "el malentendido", "de": "das Missverständnis", "ex": "Perdona, todo fue un malentendido.", "exDe": "Entschuldige, das war alles ein Missverständnis.", "w": "malentendido"},
+    {"es": "la casualidad", "de": "der Zufall", "ex": "Nos encontramos por casualidad en el aeropuerto.", "exDe": "Wir haben uns zufällig am Flughafen getroffen.", "w": "casualidad"},
+    {"es": "la broma", "de": "der Scherz, der Streich", "ex": "Tranquilo, solo era una broma.", "exDe": "Ganz ruhig, das war nur ein Scherz.", "w": "broma"},
+    {"es": "el golpe", "de": "der Schlag, der Stoß", "ex": "Me di un golpe en la cabeza con la puerta.", "exDe": "Ich habe mir den Kopf an der Tür gestoßen.", "w": "golpe"}
+   ]
+  },
+  {
+   "topic": "u10-incidentes",
+   "title": "Verben: Was passiert ist",
+   "kind": "verb",
+   "items": [
+    {"es": "caerse", "de": "hinfallen, herunterfallen", "ex": "Me caí de la bicicleta y me dolía todo.", "exDe": "Ich bin vom Fahrrad gefallen und mir tat alles weh.", "w": "Me caí"},
+    {"es": "chocar", "de": "zusammenstoßen, (gegen etwas) fahren", "ex": "Un carro chocó contra el semáforo.", "exDe": "Ein Auto ist gegen die Ampel gefahren.", "w": "chocó"},
+    {"es": "atropellar", "de": "überfahren, anfahren", "ex": "Un taxi casi atropella a mi perro.", "exDe": "Ein Taxi hätte fast meinen Hund überfahren.", "w": "atropella"},
+    {"es": "robar", "de": "stehlen, rauben", "ex": "Me robaron la mochila en el metro.", "exDe": "Mir wurde in der U-Bahn der Rucksack gestohlen.", "w": "robaron"},
+    {"es": "romperse", "de": "kaputtgehen, zerbrechen", "ex": "La ventana se rompió durante la tormenta.", "exDe": "Das Fenster ging während des Sturms kaputt.", "w": "se rompió"},
+    {"es": "olvidar", "de": "vergessen", "ex": "Nunca voy a olvidar ese día.", "exDe": "Ich werde diesen Tag nie vergessen.", "w": "olvidar"},
+    {"es": "escapar", "de": "entkommen, fliehen", "ex": "El ladrón escapó por el techo.", "exDe": "Der Dieb entkam über das Dach.", "w": "escapó"},
+    {"es": "huir", "de": "fliehen, flüchten", "ex": "Todos huyeron cuando sonó la alarma.", "exDe": "Alle flohen, als der Alarm losging.", "w": "huyeron"},
+    {"es": "perseguir", "de": "verfolgen", "ex": "La policía persiguió al ladrón por todo el barrio.", "exDe": "Die Polizei verfolgte den Dieb durch das ganze Viertel.", "w": "persiguió"},
+    {"es": "salvar", "de": "retten", "ex": "El cinturón de seguridad me salvó la vida.", "exDe": "Der Sicherheitsgurt hat mir das Leben gerettet.", "w": "salvó"},
+    {"es": "quemarse", "de": "sich verbrennen; anbrennen", "ex": "Me quemé la mano con el horno.", "exDe": "Ich habe mir am Ofen die Hand verbrannt.", "w": "Me quemé"},
+    {"es": "tropezar", "de": "stolpern", "ex": "Tropecé con una piedra en la oscuridad.", "exDe": "Ich bin in der Dunkelheit über einen Stein gestolpert.", "w": "Tropecé"},
+    {"es": "resbalar", "de": "ausrutschen", "ex": "El piso estaba mojado y resbalé.", "exDe": "Der Boden war nass und ich bin ausgerutscht.", "w": "resbalé"},
+    {"es": "asustarse", "de": "sich erschrecken", "ex": "Me asusté mucho cuando oí el golpe.", "exDe": "Ich habe mich sehr erschrocken, als ich den Schlag hörte.", "w": "Me asusté"},
+    {"es": "darse cuenta de", "de": "bemerken, merken", "ex": "No me di cuenta de nada.", "exDe": "Ich habe nichts bemerkt.", "w": "me di cuenta de"},
+    {"es": "ocurrir", "de": "geschehen, sich ereignen", "ex": "El accidente ocurrió a las tres de la mañana.", "exDe": "Der Unfall geschah um drei Uhr morgens.", "w": "ocurrió"},
+    {"es": "suceder", "de": "geschehen, passieren", "ex": "Nadie sabe qué sucedió esa noche.", "exDe": "Niemand weiß, was in jener Nacht geschah.", "w": "sucedió"},
+    {"es": "equivocarse", "de": "sich irren", "ex": "Perdón, me equivoqué de puerta.", "exDe": "Entschuldigung, ich habe mich in der Tür geirrt.", "w": "me equivoqué"},
+    {"es": "encontrarse con", "de": "(zufällig) treffen", "ex": "Ayer me encontré con Lucía en el banco.", "exDe": "Gestern habe ich Lucía zufällig in der Bank getroffen.", "w": "me encontré con"},
+    {"es": "esconder", "de": "verstecken", "ex": "El ladrón escondió el dinero en el jardín.", "exDe": "Der Dieb versteckte das Geld im Garten.", "w": "escondió"},
+    {"es": "aparecer", "de": "auftauchen, erscheinen", "ex": "De pronto apareció un perro enorme.", "exDe": "Plötzlich tauchte ein riesiger Hund auf.", "w": "apareció"},
+    {"es": "detener", "de": "festnehmen; anhalten", "ex": "La policía detuvo a dos jóvenes.", "exDe": "Die Polizei nahm zwei junge Leute fest.", "w": "detuvo"},
+    {"es": "denunciar", "de": "anzeigen", "ex": "Voy a denunciar el robo ahora mismo.", "exDe": "Ich werde den Diebstahl sofort anzeigen.", "w": "denunciar"},
+    {"es": "enterarse de", "de": "erfahren, mitbekommen", "ex": "¿Te enteraste de lo que pasó ayer?", "exDe": "Hast du mitbekommen, was gestern passiert ist?", "w": "Te enteraste de"}
+   ]
+  },
+  {
+   "topic": "u10-relato",
+   "title": "Erzählkonnektoren und Reaktionen",
+   "kind": "other",
+   "items": [
+    {"es": "resulta que", "de": "es stellt sich heraus, dass; stell dir vor", "ex": "Resulta que el ladrón era su propio primo.", "exDe": "Stell dir vor, der Dieb war sein eigener Cousin.", "w": "Resulta que"},
+    {"es": "de pronto", "de": "plötzlich", "ex": "De pronto se apagaron todas las lámparas.", "exDe": "Plötzlich gingen alle Lampen aus.", "w": "De pronto"},
+    {"es": "de golpe", "de": "schlagartig, auf einmal", "ex": "La puerta se abrió de golpe.", "exDe": "Die Tür ging schlagartig auf.", "w": "de golpe"},
+    {"es": "en eso", "de": "in dem Moment, da", "ex": "Íbamos a salir y en eso llegó la policía.", "exDe": "Wir wollten gerade gehen, und da kam die Polizei.", "w": "en eso"},
+    {"es": "justo en ese momento", "de": "genau in diesem Moment", "ex": "Justo en ese momento sonó mi celular.", "exDe": "Genau in diesem Moment klingelte mein Handy.", "w": "Justo en ese momento"},
+    {"es": "mientras tanto", "de": "währenddessen, inzwischen", "ex": "Llamé a la ambulancia; mientras tanto, Ana cuidaba al herido.", "exDe": "Ich rief den Krankenwagen; währenddessen kümmerte sich Ana um den Verletzten.", "w": "mientras tanto"},
+    {"es": "al cabo de", "de": "nach (Ablauf von)", "ex": "Al cabo de una hora llegaron los bomberos.", "exDe": "Nach einer Stunde kam die Feuerwehr.", "w": "Al cabo de"},
+    {"es": "total que", "de": "kurz und gut, jedenfalls", "ex": "Total que perdimos el avión.", "exDe": "Kurz und gut, wir haben das Flugzeug verpasst.", "w": "Total que"},
+    {"es": "menos mal que", "de": "nur gut, dass; zum Glück", "ex": "Menos mal que llevabas el pasaporte.", "exDe": "Nur gut, dass du den Reisepass dabeihattest.", "w": "Menos mal que"},
+    {"es": "por suerte", "de": "zum Glück", "ex": "Por suerte, nadie resultó herido.", "exDe": "Zum Glück wurde niemand verletzt.", "w": "Por suerte"},
+    {"es": "por desgracia", "de": "leider, unglücklicherweise", "ex": "Por desgracia, no vimos la cara del ladrón.", "exDe": "Leider haben wir das Gesicht des Diebes nicht gesehen.", "w": "Por desgracia"},
+    {"es": "a propósito", "de": "absichtlich", "ex": "Perdón, no lo hice a propósito.", "exDe": "Entschuldigung, ich habe es nicht absichtlich getan.", "w": "a propósito"},
+    {"es": "sin querer", "de": "versehentlich, aus Versehen", "ex": "Rompí la lámpara sin querer.", "exDe": "Ich habe die Lampe aus Versehen kaputt gemacht.", "w": "sin querer"},
+    {"es": "por poco", "de": "beinahe, um ein Haar", "ex": "Por poco me atropella un autobús.", "exDe": "Beinahe hätte mich ein Bus überfahren.", "w": "Por poco"},
+    {"es": "de todas formas", "de": "trotzdem, jedenfalls", "ex": "No encontraron nada, pero de todas formas puse la denuncia.", "exDe": "Sie fanden nichts, aber ich habe trotzdem Anzeige erstattet.", "w": "de todas formas"},
+    {"es": "en fin", "de": "kurzum, na ja", "ex": "En fin, fue un día para olvidar.", "exDe": "Na ja, es war ein Tag zum Vergessen.", "w": "En fin"},
+    {"es": "¡no me digas!", "de": "Sag bloß! Was du nicht sagst!", "ex": "¡No me digas! ¿Chocaste otra vez?", "exDe": "Sag bloß! Hast du schon wieder einen Unfall gebaut?", "w": "No me digas"},
+    {"es": "¿en serio?", "de": "Im Ernst? Echt?", "ex": "¿En serio? ¿Te robaron el carro?", "exDe": "Im Ernst? Dir wurde das Auto gestohlen?", "w": "En serio"},
+    {"es": "¡qué susto!", "de": "Was für ein Schreck!", "ex": "¡Qué susto! Pensé que era un ladrón.", "exDe": "Was für ein Schreck! Ich dachte, es wäre ein Dieb.", "w": "Qué susto"},
+    {"es": "¡qué horror!", "de": "Wie schrecklich!", "ex": "¡Qué horror! ¿Y nadie te ayudó?", "exDe": "Wie schrecklich! Und niemand hat dir geholfen?", "w": "Qué horror"},
+    {"es": "¡qué raro!", "de": "Wie seltsam!", "ex": "¡Qué raro! La puerta estaba abierta.", "exDe": "Wie seltsam! Die Tür stand offen.", "w": "Qué raro"},
+    {"es": "¡qué mala suerte!", "de": "So ein Pech!", "ex": "¡Qué mala suerte! Se te rompió el celular nuevo.", "exDe": "So ein Pech! Dir ist das neue Handy kaputtgegangen.", "w": "Qué mala suerte"},
+    {"es": "¡qué vergüenza!", "de": "Wie peinlich!", "ex": "¡Qué vergüenza! Me caí delante de todos.", "exDe": "Wie peinlich! Ich bin vor allen hingefallen.", "w": "Qué vergüenza"},
+    {"es": "¡no puede ser!", "de": "Das kann nicht sein!", "ex": "¡No puede ser! Dejé las llaves dentro del carro.", "exDe": "Das kann nicht sein! Ich habe die Schlüssel im Auto gelassen.", "w": "No puede ser"}
+   ]
+  }
+ ],
+ "sentences": [
+  {"es": "Resulta que anduve dos horas buscando el carro.", "de": "Stell dir vor, ich bin zwei Stunden herumgelaufen und habe das Auto gesucht.", "form": "anduve", "verb": "andar", "tense": "indef", "person": 0},
+  {"es": "Éramos seis y, por desgracia, no cupimos en el taxi.", "de": "Wir waren zu sechst und passten leider nicht ins Taxi.", "form": "cupimos", "hint": "caber, Indefinido (nosotros)"},
+  {"es": "Por suerte, el bombero trajo una escalera muy larga.", "de": "Zum Glück brachte der Feuerwehrmann eine sehr lange Leiter.", "form": "trajo", "verb": "traer", "tense": "indef", "person": 2},
+  {"es": "Total que conduje demasiado rápido y me pusieron una multa.", "de": "Kurz und gut, ich bin zu schnell gefahren und habe einen Strafzettel bekommen.", "form": "conduje", "verb": "conducir", "tense": "indef", "person": 0},
+  {"es": "Menos mal que el testigo tradujo todo para la policía.", "de": "Nur gut, dass der Zeuge alles für die Polizei übersetzt hat.", "form": "tradujo", "hint": "traducir, Indefinido (él)"},
+  {"es": "En eso, el ladrón oyó la alarma y escapó.", "de": "In dem Moment hörte der Dieb den Alarm und entkam.", "form": "oyó", "verb": "oír", "tense": "indef", "person": 2},
+  {"es": "De pronto, el ladrón nos vio y huyó.", "de": "Plötzlich sah uns der Dieb und floh.", "form": "huyó", "hint": "huir, Indefinido (él)"},
+  {"es": "Mi abuelo leyó la noticia y, de golpe, se asustó.", "de": "Mein Großvater las die Nachricht und erschrak schlagartig.", "form": "leyó", "verb": "leer", "tense": "indef", "person": 2},
+  {"es": "Esta mañana por poco me caigo en la escalera.", "de": "Heute Morgen wäre ich beinahe auf der Treppe gestürzt.", "form": "caigo", "verb": "caer", "tense": "pres", "person": 0},
+  {"es": "Por poco choco con un autobús en la esquina.", "de": "Beinahe wäre ich an der Ecke mit einem Bus zusammengestoßen.", "form": "Por poco", "hint": "beinahe (Ausdruck + Präsens)"},
+  {"es": "Iba a llamarte, pero en eso se apagó el celular.", "de": "Ich wollte dich gerade anrufen, aber da ging das Handy aus.", "form": "Iba", "verb": "ir", "tense": "imperf", "person": 0},
+  {"es": "Estábamos a punto de salir cuando, de pronto, sonó la alarma.", "de": "Wir waren kurz davor zu gehen, als plötzlich der Alarm losging.", "form": "a punto de", "hint": "kurz davor (estar ... + Infinitiv)"},
+  {"es": "Estaba cruzando la calle y, de golpe, me atropelló una bicicleta.", "de": "Ich überquerte gerade die Straße, und auf einmal fuhr mich ein Fahrrad an.", "form": "Estaba", "verb": "estar", "tense": "imperf", "person": 0},
+  {"es": "Estuve esperando a la policía dos horas; total que me fui.", "de": "Ich habe zwei Stunden auf die Polizei gewartet; kurz und gut, ich bin gegangen.", "form": "Estuve", "verb": "estar", "tense": "indef", "person": 0},
+  {"es": "Estuvimos hablando tres horas y, mientras tanto, se quemó la cena.", "de": "Wir haben drei Stunden geredet, und währenddessen ist das Abendessen angebrannt.", "form": "Estuvimos", "verb": "estar", "tense": "indef", "person": 3},
+  {"es": "Resulta que se me cayó el celular al agua.", "de": "Stell dir vor, mir ist das Handy ins Wasser gefallen.", "form": "cayó", "verb": "caer", "tense": "indef", "person": 2},
+  {"es": "Por desgracia, se me olvidaron las llaves dentro del carro.", "de": "Leider habe ich die Schlüssel im Auto vergessen.", "form": "olvidaron", "verb": "olvidar", "tense": "indef", "person": 5},
+  {"es": "A mi hermano se le rompieron los lentes sin querer.", "de": "Meinem Bruder ist aus Versehen die Brille kaputtgegangen.", "form": "rompieron", "verb": "romper", "tense": "indef", "person": 5},
+  {"es": "Lavaba los platos y, sin querer, se me rompió un vaso.", "de": "Ich spülte gerade ab, und aus Versehen ist mir ein Glas kaputtgegangen.", "form": "se me", "hint": "mir ist ... (se + Pronomen)"},
+  {"es": "¿En serio? ¿Se te olvidó el pasaporte en el taxi?", "de": "Im Ernst? Du hast deinen Reisepass im Taxi vergessen?", "form": "Se te", "hint": "dir ist ... (se + Pronomen)"},
+  {"es": "Dormía tranquilamente cuando, de pronto, oí un golpe en la puerta.", "de": "Ich schlief ruhig, als ich plötzlich einen Schlag an der Tür hörte.", "form": "Dormía", "verb": "dormir", "tense": "imperf", "person": 0},
+  {"es": "Hubo un choque en la esquina; por suerte, no fue grave.", "de": "An der Ecke gab es einen Zusammenstoß; zum Glück war es nicht schlimm.", "form": "Hubo", "verb": "haber", "tense": "indef", "person": 2},
+  {"es": "Yo pagaba la cuenta y, mientras tanto, me robaron la mochila.", "de": "Ich bezahlte die Rechnung, und währenddessen wurde mir der Rucksack gestohlen.", "form": "mientras tanto", "hint": "währenddessen (Konnektor)"},
+  {"es": "Al cabo de una hora vinieron los bomberos.", "de": "Nach einer Stunde kam die Feuerwehr.", "form": "vinieron", "verb": "venir", "tense": "indef", "person": 5}
+ ],
+ "dialog": {
+  "title": "In einer Bar in Buenos Aires: Das gestohlene Handy",
+  "lines": [
+   {"who": "Nico", "es": "¿Sabes qué? No te lo vas a creer: ayer me robaron el celular.", "de": "Weißt du was? Du wirst es nicht glauben: Gestern wurde mir das Handy gestohlen."},
+   {"who": "Vera", "es": "¡No me digas! ¿Y qué pasó? ¿Dónde fue?", "de": "Sag bloß! Und was ist passiert? Wo war das?"},
+   {"who": "Nico", "es": "En el autobús. Iba al trabajo y estaba escribiendo un mensaje.", "de": "Im Bus. Ich fuhr zur Arbeit und schrieb gerade eine Nachricht."},
+   {"who": "Vera", "es": "¿Y no te diste cuenta de nada?", "de": "Und du hast nichts bemerkt?"},
+   {"who": "Nico", "es": "Resulta que un chico tropezó conmigo y se me cayó el celular.", "de": "Stell dir vor, ein Junge stieß mit mir zusammen und mir fiel das Handy herunter."},
+   {"who": "Vera", "es": "¡Qué raro! Seguro que lo hizo a propósito.", "de": "Wie seltsam! Das hat er bestimmt absichtlich gemacht."},
+   {"who": "Nico", "es": "Claro. Iba a recogerlo, pero en eso otro tipo lo agarró y huyó.", "de": "Klar. Ich wollte es gerade aufheben, aber da schnappte es sich ein anderer Typ und floh."},
+   {"who": "Vera", "es": "¡Qué horror! ¿Y lo perseguiste?", "de": "Wie schrecklich! Und hast du ihn verfolgt?"},
+   {"who": "Nico", "es": "Sí, corrí tres cuadras detrás de él, pero por poco me atropella un taxi.", "de": "Ja, ich bin ihm drei Blocks hinterhergerannt, aber beinahe hätte mich ein Taxi überfahren."},
+   {"who": "Vera", "es": "¡Qué susto! Menos mal que no te pasó nada. ¿Pusiste la denuncia?", "de": "Was für ein Schreck! Nur gut, dass dir nichts passiert ist. Hast du Anzeige erstattet?"},
+   {"who": "Nico", "es": "Sí, estuve dos horas esperando en la policía. Total que perdí toda la tarde.", "de": "Ja, ich habe zwei Stunden bei der Polizei gewartet. Kurz und gut, ich habe den ganzen Nachmittag verloren."},
+   {"who": "Vera", "es": "Pues a mí el año pasado se me olvidó la mochila en un taxi.", "de": "Also, ich habe letztes Jahr meinen Rucksack in einem Taxi vergessen."},
+   {"who": "Nico", "es": "¿En serio? ¿Y apareció?", "de": "Im Ernst? Und ist er wieder aufgetaucht?"},
+   {"who": "Vera", "es": "Por suerte, sí. El taxista la trajo a mi casa al día siguiente.", "de": "Zum Glück ja. Der Taxifahrer brachte ihn am nächsten Tag zu mir nach Hause."}
+  ],
+  "questions": [
+   {"q": "Wo wurde Nico das Handy gestohlen?", "options": ["Im Bus", "In einer Bar", "In einem Taxi"], "answer": "Im Bus"},
+   {"q": "Was machte Nico gerade, als es passierte?", "options": ["Er telefonierte mit Vera", "Er schrieb eine Nachricht", "Er schlief"], "answer": "Er schrieb eine Nachricht"},
+   {"q": "Was wäre Nico bei der Verfolgung beinahe passiert?", "options": ["Er wäre fast gestürzt", "Er hätte fast den Bus verpasst", "Ein Taxi hätte ihn fast überfahren"], "answer": "Ein Taxi hätte ihn fast überfahren"},
+   {"q": "Wie hat Vera ihren Rucksack zurückbekommen?", "options": ["Die Polizei hat ihn gefunden", "Der Taxifahrer brachte ihn zu ihr nach Hause", "Sie hat ihn nie zurückbekommen"], "answer": "Der Taxifahrer brachte ihn zu ihr nach Hause"}
+  ]
+ }
+}

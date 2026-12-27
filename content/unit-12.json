@@ -1,0 +1,174 @@
+{
+ "n": 12,
+ "title": "Einkaufen, Schenken, Umtauschen",
+ "es": "¿Se lo envuelvo?",
+ "level": "B1",
+ "goals": [
+  "Ich kann sagen, wem ich was gebe, schenke, leihe oder schicke, ohne die Nomen zu wiederholen.",
+  "Ich kann mich in Geschäften beraten lassen und etwas anprobieren.",
+  "Ich kann etwas reklamieren, umtauschen oder zurückgeben.",
+  "Ich kann Produkte vergleichen und eine Wahl begründen."
+ ],
+ "tenses": [],
+ "uses": ["compras"],
+ "grammar": [
+  {
+   "title": "Indirekte Objektpronomen: me, te, le, nos, les",
+   "html": "<p>Das indirekte Objekt antwortet auf die Frage <b>wem?</b> (deutscher Dativ). Typische Verben sind <i>dar, regalar, prestar, enviar, mostrar, traer, pedir, recomendar, decir</i>. Das Pronomen steht <b>vor dem konjugierten Verb</b>.</p><table><tr><th>Person</th><th>Pronomen</th><th>Deutsch</th></tr><tr><td>yo</td><td><b>me</b></td><td>mir</td></tr><tr><td>tú</td><td><b>te</b></td><td>dir</td></tr><tr><td>él, ella, usted</td><td><b>le</b></td><td>ihm, ihr, Ihnen</td></tr><tr><td>nosotros</td><td><b>nos</b></td><td>uns</td></tr><tr><td>ellos, ellas, ustedes</td><td><b>les</b></td><td>ihnen, euch, Ihnen</td></tr></table><p><b>le</b> und <b>les</b> gelten für Männer und Frauen gleich. Weil sie mehrdeutig sind, nennt man die Person oft zusätzlich mit <b>a</b>. Diese Verdopplung ist im Spanischen normal und kein Fehler: Das Pronomen bleibt, auch wenn die Person genannt wird.</p><ul><li><i>¿<b>Me</b> prestas tu chaqueta?</i> – Leihst du mir deine Jacke?</li><li><i><b>Le</b> regalé una bufanda <b>a mi hermana</b>.</i> – Ich habe meiner Schwester einen Schal geschenkt.</li><li><i><b>A mis padres les</b> compré un reloj.</i> – Meinen Eltern habe ich eine Uhr gekauft.</li><li><i>El vendedor <b>nos</b> mostró otro modelo.</i> – Der Verkäufer hat uns ein anderes Modell gezeigt.</li></ul><p>Steht ein direktes Objekt am Satzanfang, wird es ebenfalls durch ein Pronomen wieder aufgenommen: <i>El libro <b>lo</b> compré ayer.</i> – Das Buch habe ich gestern gekauft.</p><p><b>Typische Fehler:</b> das Pronomen weglassen (<i>Regalé una bufanda a mi hermana</i> klingt unvollständig, besser <i><b>Le</b> regalé ...</i>), für Frauen <i>la</i> statt <b>le</b> verwenden (richtig: <i><b>Le</b> di el recibo a la vendedora</i>) und das Pronomen wie im Deutschen hinter das Verb stellen.</p>"
+  },
+  {
+   "title": "Zwei Pronomen: me lo, te la, se lo – und wo sie stehen",
+   "html": "<p>Wenn du sowohl die Person als auch die Sache durch Pronomen ersetzt, gilt die feste Reihenfolge <b>indirekt vor direkt</b>: erst die Person, dann die Sache. Im Deutschen ist es umgekehrt („ich gebe <em>es dir</em>“).</p><ul><li><i>¿El recibo? <b>Te lo</b> doy ahora.</i> – Die Quittung? Ich gebe sie dir jetzt.</li><li><i>Las botas <b>nos las</b> enviaron ayer.</i> – Die Stiefel haben sie uns gestern geschickt.</li></ul><h3>le / les wird zu se</h3><p>Vor <i>lo, la, los, las</i> werden <b>le</b> und <b>les</b> immer zu <b>se</b>. <i>Le lo</i> gibt es nicht.</p><ul><li><i>Le di la corbata a mi papá.</i> → <i><b>Se la</b> di.</i> – Ich habe sie ihm gegeben.</li><li><i>¿<b>Se lo</b> envuelvo para regalo?</i> – Soll ich es Ihnen als Geschenk einpacken?</li></ul><p>Dieses <b>se</b> ist nicht reflexiv. Wer gemeint ist, klärt man bei Bedarf mit <i>a él, a ella, a usted, a ellos</i>.</p><h3>Stellung</h3><p>Die Pronomen stehen <b>vor dem konjugierten Verb</b> oder <b>angehängt</b> an Infinitiv und Gerundium, aber immer zusammen und nie dazwischen. Beim Anhängen bekommt das Verb einen Akzent, damit die Betonung gleich bleibt.</p><table><tr><th>vor dem Verb</th><th>angehängt</th></tr><tr><td><i><b>Se lo</b> voy a dar.</i></td><td><i>Voy a <b>dárselo</b>.</i></td></tr><tr><td><i><b>Te la</b> estoy enviando.</i></td><td><i>Estoy <b>enviándotela</b>.</i></td></tr><tr><td><i><b>Me lo</b> puedo probar.</i></td><td><i>Puedo <b>probármelo</b>.</i></td></tr></table><p><b>Typische Fehler:</b> die deutsche Reihenfolge (<i>lo te doy</i>), <i>le lo</i> statt <b>se lo</b>, die Pronomen trennen (<i>se voy a darlo</i>) und der vergessene Akzent (<i>darselo</i> statt <b>dárselo</b>). In der Verneinung steht <i>no</i> vor den Pronomen: <i>No <b>se lo</b> dije.</i></p>"
+  },
+  {
+   "title": "Auswählen und vergleichen: este, ese, aquel; otro, el mismo, cualquiera",
+   "html": "<p>Im Geschäft zeigst du auf Dinge, ohne das Nomen zu wiederholen. Die Demonstrativa stehen dann allein und richten sich in Geschlecht und Zahl nach dem gemeinten Nomen.</p><table><tr><th>Entfernung</th><th>maskulin</th><th>feminin</th></tr><tr><td>hier bei mir</td><td><b>este, estos</b></td><td><b>esta, estas</b></td></tr><tr><td>dort bei dir</td><td><b>ese, esos</b></td><td><b>esa, esas</b></td></tr><tr><td>dort drüben</td><td><b>aquel, aquellos</b></td><td><b>aquella, aquellas</b></td></tr></table><ul><li><i>Esta chaqueta me queda apretada; prefiero <b>aquella</b>.</i> – Diese Jacke ist mir zu eng; ich nehme lieber die dort drüben.</li><li><i>¿Tiene <b>otro</b> más sencillo?</i> – Haben Sie ein anderes, schlichteres?</li><li><i>Quiero <b>el mismo</b> modelo en otra talla.</i> – Ich möchte dasselbe Modell in einer anderen Größe.</li><li><i>Me puedes dar <b>cualquiera</b>.</i> – Du kannst mir irgendeins geben, egal welches.</li></ul><p><b>otro</b> steht immer ohne unbestimmten Artikel: <i>otra talla</i>, nie <i>una otra talla</i>. <b>mismo</b> braucht dagegen den bestimmten Artikel: <i>la misma marca</i>.</p><h3>Wiederholung: Vergleich und Reklamation</h3><p>Die Wahl begründest du mit <b>más / menos ... que</b>, <b>tan ... como</b> und dem Superlativ: <i>Este es <b>más holgado que</b> ese.</i> <i>Es <b>el más elegante de</b> la tienda.</i> Unregelmäßig sind <b>mejor</b> und <b>peor</b>. Beim Reklamieren erzählst du mit den Vergangenheitszeiten, was war: <i>Lo <b>compré</b> ayer y ya <b>estaba</b> roto.</i> – Ich habe es gestern gekauft und es war schon kaputt.</p><p><b>Typische Fehler:</b> <i>un otro</i>, <i>más bueno</i> statt <b>mejor</b> und <i>el más elegante en la tienda</i> statt <b>de</b> la tienda.</p>"
+  }
+ ],
+ "vocab": [
+  {
+   "topic": "u12-tiendas",
+   "title": "Geschäfte, Einkauf und Kleidung (Aufbau)",
+   "kind": "noun",
+   "items": [
+    {"es": "la panadería", "de": "die Bäckerei", "ex": "Compré el pan en la panadería de la esquina.", "exDe": "Ich habe das Brot in der Bäckerei an der Ecke gekauft.", "w": "panadería"},
+    {"es": "la carnicería", "de": "die Metzgerei", "ex": "En esa carnicería venden la mejor carne del barrio.", "exDe": "In dieser Metzgerei gibt es das beste Fleisch des Viertels.", "w": "carnicería"},
+    {"es": "la librería", "de": "die Buchhandlung", "ex": "Encontré esta novela en una librería del centro.", "exDe": "Ich habe diesen Roman in einer Buchhandlung im Zentrum gefunden.", "w": "librería"},
+    {"es": "la zapatería", "de": "das Schuhgeschäft", "ex": "Trabajé dos años en una zapatería.", "exDe": "Ich habe zwei Jahre in einem Schuhgeschäft gearbeitet.", "w": "zapatería"},
+    {"es": "la joyería", "de": "das Juweliergeschäft", "ex": "Le compré el reloj en una joyería.", "exDe": "Ich habe ihm die Uhr in einem Juweliergeschäft gekauft.", "w": "joyería"},
+    {"es": "el centro comercial", "de": "das Einkaufszentrum", "ex": "El sábado fuimos al centro comercial.", "exDe": "Am Samstag sind wir ins Einkaufszentrum gegangen.", "w": "centro comercial"},
+    {"es": "el probador", "de": "die Umkleidekabine", "ex": "Los probadores están al fondo, a la derecha.", "exDe": "Die Umkleidekabinen sind hinten rechts.", "w": "probadores"},
+    {"es": "la vitrina", "de": "das Schaufenster", "ex": "Vi estos zapatos en la vitrina y me encantaron.", "exDe": "Ich habe diese Schuhe im Schaufenster gesehen und fand sie toll.", "w": "vitrina", "alt": "In Spanien: el escaparate."},
+    {"es": "la garantía", "de": "die Garantie", "ex": "La computadora tiene dos años de garantía.", "exDe": "Der Computer hat zwei Jahre Garantie.", "w": "garantía"},
+    {"es": "la devolución", "de": "die Rückgabe", "ex": "Para la devolución necesitas el recibo.", "exDe": "Für die Rückgabe brauchst du die Quittung.", "w": "devolución"},
+    {"es": "el vendedor", "de": "der Verkäufer", "ex": "El vendedor me recomendó otra talla.", "exDe": "Der Verkäufer hat mir eine andere Größe empfohlen.", "w": "vendedor"},
+    {"es": "la marca", "de": "die Marke", "ex": "No conozco esa marca, pero me gusta.", "exDe": "Ich kenne diese Marke nicht, aber sie gefällt mir.", "w": "marca"},
+    {"es": "el modelo", "de": "das Modell", "ex": "¿Tiene este modelo en negro?", "exDe": "Haben Sie dieses Modell in Schwarz?", "w": "modelo"},
+    {"es": "la calidad", "de": "die Qualität", "ex": "La calidad de estos zapatos es muy buena.", "exDe": "Die Qualität dieser Schuhe ist sehr gut.", "w": "calidad"},
+    {"es": "la etiqueta", "de": "das Etikett, das Preisschild", "ex": "El precio estaba en la etiqueta.", "exDe": "Der Preis stand auf dem Etikett.", "w": "etiqueta"},
+    {"es": "el envío", "de": "der Versand, die Sendung", "ex": "El envío es gratis si compras dos.", "exDe": "Der Versand ist kostenlos, wenn du zwei kaufst.", "w": "envío"},
+    {"es": "el pedido", "de": "die Bestellung", "ex": "Mi pedido llegó ayer por la tarde.", "exDe": "Meine Bestellung ist gestern Nachmittag angekommen.", "w": "pedido"},
+    {"es": "la compra", "de": "der Einkauf, der Kauf", "ex": "Hice la compra por internet y me la enviaron.", "exDe": "Ich habe den Einkauf im Internet gemacht und sie haben ihn mir geschickt.", "w": "compra"},
+    {"es": "la rebaja", "de": "der Preisnachlass; las rebajas: der Schlussverkauf", "ex": "Compré este abrigo en las rebajas de enero.", "exDe": "Ich habe diesen Mantel im Januar-Schlussverkauf gekauft.", "w": "rebajas"},
+    {"es": "la bufanda", "de": "der Schal", "ex": "Mi abuela me regaló una bufanda roja.", "exDe": "Meine Großmutter hat mir einen roten Schal geschenkt.", "w": "bufanda"},
+    {"es": "los guantes", "de": "die Handschuhe", "ex": "Hacía frío y no llevaba guantes.", "exDe": "Es war kalt und ich trug keine Handschuhe.", "w": "guantes"},
+    {"es": "la corbata", "de": "die Krawatte", "ex": "Nunca me pongo corbata para trabajar.", "exDe": "Ich trage zur Arbeit nie eine Krawatte.", "w": "corbata"},
+    {"es": "la cartera", "de": "die Brieftasche, der Geldbeutel", "ex": "Dejé la cartera en la caja de la tienda.", "exDe": "Ich habe den Geldbeutel an der Kasse im Geschäft liegen lassen.", "w": "cartera", "alt": "In Chile und Argentinien bedeutet la cartera die Handtasche; der Geldbeutel heißt dort la billetera."},
+    {"es": "el anillo", "de": "der Ring", "ex": "Le regaló un anillo de oro a su novia.", "exDe": "Er hat seiner Freundin einen goldenen Ring geschenkt.", "w": "anillo"}
+   ]
+  },
+  {
+   "topic": "u12-dar",
+   "title": "Verben: Geben, Schenken, Anprobieren",
+   "kind": "verb",
+   "items": [
+    {"es": "dar", "de": "geben", "ex": "¿Me das una bolsa, por favor?", "exDe": "Gibst du mir bitte eine Tüte?", "w": "das"},
+    {"es": "regalar", "de": "schenken", "ex": "¿Qué le regalaste a tu mamá?", "exDe": "Was hast du deiner Mama geschenkt?", "w": "regalaste"},
+    {"es": "prestar", "de": "leihen, verleihen", "ex": "Le presté mi chaqueta a Laura.", "exDe": "Ich habe Laura meine Jacke geliehen.", "w": "presté"},
+    {"es": "devolver", "de": "zurückgeben", "ex": "Devolví los zapatos porque me quedaban pequeños.", "exDe": "Ich habe die Schuhe zurückgegeben, weil sie mir zu klein waren.", "w": "Devolví"},
+    {"es": "enviar", "de": "schicken, senden", "ex": "Te envío el paquete mañana por la mañana.", "exDe": "Ich schicke dir das Paket morgen früh.", "w": "envío"},
+    {"es": "entregar", "de": "liefern, übergeben", "ex": "Me entregaron el pedido en dos días.", "exDe": "Sie haben mir die Bestellung in zwei Tagen geliefert.", "w": "entregaron"},
+    {"es": "mostrar", "de": "zeigen", "ex": "¿Me muestra ese collar, por favor?", "exDe": "Zeigen Sie mir bitte diese Halskette?", "w": "muestra"},
+    {"es": "ofrecer", "de": "anbieten", "ex": "Nos ofrecieron un descuento del veinte por ciento.", "exDe": "Sie haben uns einen Rabatt von zwanzig Prozent angeboten.", "w": "ofrecieron"},
+    {"es": "traer", "de": "bringen, mitbringen", "ex": "Te traje un regalo de Chile.", "exDe": "Ich habe dir ein Geschenk aus Chile mitgebracht.", "w": "traje"},
+    {"es": "pedir", "de": "bestellen, bitten um", "ex": "Pedí estos libros por internet la semana pasada.", "exDe": "Ich habe diese Bücher letzte Woche im Internet bestellt.", "w": "Pedí"},
+    {"es": "recomendar", "de": "empfehlen", "ex": "¿Qué marca me recomienda usted?", "exDe": "Welche Marke empfehlen Sie mir?", "w": "recomienda"},
+    {"es": "envolver", "de": "einpacken, einwickeln", "ex": "¿Me lo envuelve para regalo, por favor?", "exDe": "Packen Sie es mir bitte als Geschenk ein?", "w": "envuelve"},
+    {"es": "probarse", "de": "anprobieren", "ex": "Me probé tres vestidos y no compré ninguno.", "exDe": "Ich habe drei Kleider anprobiert und keins gekauft.", "w": "Me probé"},
+    {"es": "quedar bien", "de": "gut stehen, gut passen", "ex": "Ese color te queda bien.", "exDe": "Diese Farbe steht dir gut.", "w": "queda bien"},
+    {"es": "combinar", "de": "zusammenpassen, kombinieren", "ex": "Esta corbata no combina con tu camisa.", "exDe": "Diese Krawatte passt nicht zu deinem Hemd.", "w": "combina"},
+    {"es": "escoger", "de": "aussuchen, auswählen", "ex": "Todavía no he escogido el regalo para Luis.", "exDe": "Ich habe das Geschenk für Luis noch nicht ausgesucht.", "w": "escogido"},
+    {"es": "encargar", "de": "bestellen, in Auftrag geben", "ex": "Encargamos el pastel en la panadería.", "exDe": "Wir haben die Torte in der Bäckerei bestellt.", "w": "Encargamos"},
+    {"es": "apartar", "de": "zurücklegen (lassen)", "ex": "¿Me puede apartar esta camisa hasta mañana?", "exDe": "Können Sie mir dieses Hemd bis morgen zurücklegen?", "w": "apartar", "alt": "Vor allem in Mexiko; anderswo auch: reservar, guardar."},
+    {"es": "rebajar", "de": "(im Preis) herabsetzen, reduzieren", "ex": "Rebajaron todos los abrigos a mitad de precio.", "exDe": "Sie haben alle Mäntel auf den halben Preis reduziert.", "w": "Rebajaron"},
+    {"es": "regatear", "de": "feilschen, handeln", "ex": "En el mercado siempre regateábamos un poco.", "exDe": "Auf dem Markt haben wir immer ein bisschen gefeilscht.", "w": "regateábamos"},
+    {"es": "buscar", "de": "suchen", "ex": "Busco un regalo para mi sobrina.", "exDe": "Ich suche ein Geschenk für meine Nichte.", "w": "Busco"},
+    {"es": "encontrar", "de": "finden", "ex": "No encontré mi talla en ninguna tienda.", "exDe": "Ich habe meine Größe in keinem Geschäft gefunden.", "w": "encontré"},
+    {"es": "necesitar", "de": "brauchen", "ex": "Necesitaba un traje para la boda.", "exDe": "Ich brauchte einen Anzug für die Hochzeit.", "w": "Necesitaba"},
+    {"es": "agotarse", "de": "ausverkauft sein, ausgehen", "ex": "Las entradas se agotaron en una hora.", "exDe": "Die Eintrittskarten waren in einer Stunde ausverkauft.", "w": "se agotaron"}
+   ]
+  },
+  {
+   "topic": "u12-productos",
+   "title": "Adjektive: Produkte und Kleidung",
+   "kind": "adj",
+   "items": [
+    {"es": "apretado", "de": "eng, zu eng (Kleidung)", "ex": "Este pantalón me queda muy apretado.", "exDe": "Diese Hose ist mir viel zu eng.", "w": "apretado"},
+    {"es": "holgado", "de": "weit, locker (Kleidung)", "ex": "Prefiero la ropa holgada para estar en casa.", "exDe": "Für zu Hause mag ich lieber weite Kleidung.", "w": "holgada"},
+    {"es": "elegante", "de": "elegant, schick", "ex": "Anoche llevabas un vestido muy elegante.", "exDe": "Gestern Abend hast du ein sehr elegantes Kleid getragen.", "w": "elegante"},
+    {"es": "de moda", "de": "in Mode, angesagt", "ex": "Ese color estuvo de moda el año pasado.", "exDe": "Diese Farbe war letztes Jahr in Mode.", "w": "de moda"},
+    {"es": "pasado de moda", "de": "altmodisch, aus der Mode", "ex": "Mi abrigo ya está pasado de moda.", "exDe": "Mein Mantel ist schon aus der Mode.", "w": "pasado de moda"},
+    {"es": "rebajado", "de": "reduziert, heruntergesetzt", "ex": "Todos los zapatos estaban rebajados.", "exDe": "Alle Schuhe waren reduziert.", "w": "rebajados"},
+    {"es": "gratis", "de": "kostenlos, gratis", "ex": "Me dieron una bolsa gratis con la compra.", "exDe": "Sie haben mir zum Einkauf eine Tasche gratis dazugegeben.", "w": "gratis"},
+    {"es": "disponible", "de": "verfügbar, vorrätig", "ex": "Esa talla ya no estaba disponible.", "exDe": "Diese Größe war nicht mehr vorrätig.", "w": "disponible"},
+    {"es": "usado", "de": "gebraucht", "ex": "Compré un carro usado y funciona muy bien.", "exDe": "Ich habe ein gebrauchtes Auto gekauft und es läuft sehr gut.", "w": "usado"},
+    {"es": "de segunda mano", "de": "aus zweiter Hand, secondhand", "ex": "Compré esta bicicleta de segunda mano.", "exDe": "Ich habe dieses Fahrrad aus zweiter Hand gekauft.", "w": "de segunda mano"},
+    {"es": "útil", "de": "nützlich", "ex": "Me regalaron algo muy útil: una mochila.", "exDe": "Sie haben mir etwas sehr Nützliches geschenkt: einen Rucksack.", "w": "útil"},
+    {"es": "sencillo", "de": "schlicht, einfach", "ex": "Busco un vestido sencillo para la oficina.", "exDe": "Ich suche ein schlichtes Kleid fürs Büro.", "w": "sencillo"},
+    {"es": "formal", "de": "förmlich, formell", "ex": "Para la entrevista me puse ropa formal.", "exDe": "Zum Vorstellungsgespräch habe ich formelle Kleidung angezogen.", "w": "formal"},
+    {"es": "deportivo", "de": "sportlich, Sport-", "ex": "Siempre usaba zapatos deportivos para caminar.", "exDe": "Zum Gehen trug ich immer Sportschuhe.", "w": "deportivos"},
+    {"es": "adecuado", "de": "passend, geeignet", "ex": "Esa falda no es adecuada para el frío.", "exDe": "Dieser Rock ist für die Kälte nicht geeignet.", "w": "adecuada"},
+    {"es": "perfecto", "de": "perfekt", "ex": "El traje te quedó perfecto.", "exDe": "Der Anzug hat dir perfekt gepasst.", "w": "perfecto"},
+    {"es": "ideal", "de": "ideal", "ex": "Este reloj es el regalo ideal para papá.", "exDe": "Diese Uhr ist das ideale Geschenk für Papa.", "w": "ideal"},
+    {"es": "defectuoso", "de": "defekt, fehlerhaft", "ex": "Devolví el celular porque estaba defectuoso.", "exDe": "Ich habe das Handy zurückgegeben, weil es defekt war.", "w": "defectuoso"},
+    {"es": "roto", "de": "kaputt, zerrissen", "ex": "La camisa llegó rota y la cambié.", "exDe": "Das Hemd kam kaputt an und ich habe es umgetauscht.", "w": "rota"},
+    {"es": "manchado", "de": "fleckig, befleckt", "ex": "El suéter ya estaba manchado cuando lo compré.", "exDe": "Der Pullover hatte schon Flecken, als ich ihn kaufte.", "w": "manchado"},
+    {"es": "arrugado", "de": "zerknittert", "ex": "No puedo ponerme esta camisa, está arrugada.", "exDe": "Ich kann dieses Hemd nicht anziehen, es ist zerknittert.", "w": "arrugada"},
+    {"es": "favorito", "de": "Lieblings-", "ex": "Perdí mi gorra favorita en el metro.", "exDe": "Ich habe meine Lieblingsmütze in der U-Bahn verloren.", "w": "favorita"},
+    {"es": "mismo", "de": "gleich, derselbe", "ex": "Mi hermano y yo compramos el mismo suéter.", "exDe": "Mein Bruder und ich haben den gleichen Pullover gekauft.", "w": "mismo"},
+    {"es": "distinto", "de": "anders, verschieden", "ex": "¿Tiene este modelo en un color distinto?", "exDe": "Haben Sie dieses Modell in einer anderen Farbe?", "w": "distinto"}
+   ]
+  }
+ ],
+ "sentences": [
+  {"es": "A mi hermana le regalé una bufanda roja.", "de": "Meiner Schwester habe ich einen roten Schal geschenkt.", "form": "le", "hint": "ihr (indirektes Objekt)"},
+  {"es": "¿Me prestas tu bolso negro para la fiesta?", "de": "Leihst du mir deine schwarze Handtasche für die Party?", "form": "Me", "hint": "mir (indirektes Objekt)"},
+  {"es": "Compré estos guantes ayer y ya los devolví.", "de": "Ich habe diese Handschuhe gestern gekauft und schon zurückgegeben.", "form": "los", "hint": "sie (direktes Objekt: los guantes)"},
+  {"es": "¿La corbata? Se la di a mi papá.", "de": "Die Krawatte? Die habe ich meinem Papa gegeben.", "form": "Se la", "hint": "sie ihm (zwei Pronomen)"},
+  {"es": "El recibo se lo entregué a la vendedora.", "de": "Die Quittung habe ich der Verkäuferin übergeben.", "form": "se lo", "hint": "sie (el recibo) ihr (zwei Pronomen)"},
+  {"es": "Compré un anillo y voy a regalárselo a mi novia.", "de": "Ich habe einen Ring gekauft und werde ihn meiner Freundin schenken.", "form": "regalárselo", "hint": "regalar + ihn ihr (an den Infinitiv angehängt)"},
+  {"es": "¿Las botas? Estoy enviándoselas ahora mismo, señora.", "de": "Die Stiefel? Ich schicke sie Ihnen gerade jetzt.", "form": "enviándoselas", "hint": "enviar im Gerundio + sie Ihnen (angehängt)"},
+  {"es": "Si no te gusta la camisa, te la cambio.", "de": "Wenn dir das Hemd nicht gefällt, tausche ich es dir um.", "form": "te la", "hint": "es (la camisa) dir (zwei Pronomen)"},
+  {"es": "Llevamos estos libros. ¿Nos los puede envolver para regalo?", "de": "Wir nehmen diese Bücher. Können Sie sie uns als Geschenk einpacken?", "form": "Nos los", "hint": "sie uns (zwei Pronomen)"},
+  {"es": "Me encanta esa chaqueta; ¿me la puedo probar?", "de": "Ich finde diese Jacke toll; kann ich sie anprobieren?", "form": "me la", "hint": "probarse: Reflexivpronomen + sie (la chaqueta)"},
+  {"es": "Mi hermana me trajo esta corbata de México.", "de": "Meine Schwester hat mir diese Krawatte aus Mexiko mitgebracht.", "form": "me", "hint": "mir (indirektes Objekt)"},
+  {"es": "¿Quién te dio ese anillo tan bonito?", "de": "Wer hat dir diesen hübschen Ring gegeben?", "form": "te", "hint": "dir (indirektes Objekt)"},
+  {"es": "Todos los modelos son bonitos; puedes escoger cualquiera.", "de": "Alle Modelle sind schön; du kannst irgendeins aussuchen.", "form": "cualquiera", "hint": "irgendeins, egal welches (Indefinitpronomen)"},
+  {"es": "Le pedí al vendedor una talla más grande.", "de": "Ich habe den Verkäufer um eine größere Größe gebeten.", "form": "Le", "hint": "ihn/ihm (indirektes Objekt, verdoppelt al vendedor)"},
+  {"es": "Ya te lo he dicho: esa marca es mejor.", "de": "Ich habe es dir schon gesagt: Diese Marke ist besser.", "form": "te lo", "hint": "es dir (zwei Pronomen)"},
+  {"es": "Le ofrezco un descuento si lleva dos pares.", "de": "Ich biete Ihnen einen Rabatt an, wenn Sie zwei Paar nehmen.", "form": "Le", "hint": "Ihnen (indirektes Objekt, usted)"},
+  {"es": "No quiero decírselo a Ana; el regalo es una sorpresa.", "de": "Ich will es Ana nicht sagen; das Geschenk ist eine Überraschung.", "form": "decírselo", "hint": "decir + es ihr (an den Infinitiv angehängt)"},
+  {"es": "Este suéter se lo voy a devolver a la tienda.", "de": "Diesen Pullover werde ich dem Geschäft zurückgeben.", "form": "se lo", "hint": "ihn (el suéter) dem Geschäft (zwei Pronomen)"},
+  {"es": "Esta blusa me queda apretada; prefiero aquella de allá.", "de": "Diese Bluse ist mir zu eng; ich nehme lieber die dort drüben.", "form": "aquella", "hint": "die dort drüben (Demonstrativpronomen, weit weg)"},
+  {"es": "No me gusta este modelo; ¿tiene otro más sencillo?", "de": "Dieses Modell gefällt mir nicht; haben Sie ein anderes, schlichteres?", "form": "otro", "hint": "ein anderes (ohne Artikel)"},
+  {"es": "El vestido estaba roto, así que me lo cambiaron.", "de": "Das Kleid war kaputt, also haben sie es mir umgetauscht.", "form": "me lo", "hint": "es mir (zwei Pronomen)"},
+  {"es": "Mis abuelos siempre nos regalaban dulces en Navidad.", "de": "Meine Großeltern haben uns zu Weihnachten immer Süßigkeiten geschenkt.", "form": "nos", "hint": "uns (indirektes Objekt)"},
+  {"es": "A Pablo le quedaba grande el abrigo y lo devolvió.", "de": "Pablo war der Mantel zu groß und er hat ihn zurückgegeben.", "form": "lo", "hint": "ihn (direktes Objekt: el abrigo)"},
+  {"es": "Ese reloj es carísimo; no puedo comprártelo.", "de": "Diese Uhr ist sündhaft teuer; ich kann sie dir nicht kaufen.", "form": "comprártelo", "hint": "comprar + sie (el reloj) dir (an den Infinitiv angehängt)"}
+ ],
+ "dialog": {
+  "title": "Umtausch im Bekleidungsgeschäft in Santiago",
+  "lines": [
+   {"who": "Diego", "es": "Buenas tardes. Quisiera cambiar esta chaqueta; me la regaló mi hermana.", "de": "Guten Tag. Ich würde gern diese Jacke umtauschen; meine Schwester hat sie mir geschenkt."},
+   {"who": "Carla", "es": "Claro. ¿Cuál es el problema? ¿Le queda mal?", "de": "Natürlich. Was ist das Problem? Passt sie Ihnen nicht?"},
+   {"who": "Diego", "es": "Sí, me queda apretada. Además, una manga ya estaba manchada.", "de": "Ja, sie ist mir zu eng. Außerdem hatte ein Ärmel schon einen Fleck."},
+   {"who": "Carla", "es": "Lo siento mucho. ¿Tiene el recibo? ¿Me lo puede mostrar?", "de": "Das tut mir sehr leid. Haben Sie die Quittung? Können Sie sie mir zeigen?"},
+   {"who": "Diego", "es": "Sí, mi hermana me lo dio ayer. Aquí lo tiene.", "de": "Ja, meine Schwester hat sie mir gestern gegeben. Hier, bitte."},
+   {"who": "Carla", "es": "Perfecto. Le muestro otros modelos: este es más holgado y está rebajado.", "de": "Sehr gut. Ich zeige Ihnen andere Modelle: Dieses hier ist weiter und reduziert."},
+   {"who": "Diego", "es": "Ese me gusta, pero prefiero aquel de la vitrina. ¿Puedo probármelo?", "de": "Das gefällt mir, aber ich nehme lieber das im Schaufenster. Kann ich es anprobieren?"},
+   {"who": "Carla", "es": "Por supuesto, ahora se lo traigo. El probador está al fondo.", "de": "Selbstverständlich, ich bringe es Ihnen gleich. Die Umkleidekabine ist hinten."},
+   {"who": "Diego", "es": "Me queda perfecto. Me lo llevo. ¿Tengo que pagar la diferencia?", "de": "Es passt mir perfekt. Ich nehme es. Muss ich die Differenz bezahlen?"},
+   {"who": "Carla", "es": "No, cuesta lo mismo que la chaqueta. ¿Necesita algo más?", "de": "Nein, es kostet genauso viel wie die Jacke. Brauchen Sie noch etwas?"},
+   {"who": "Diego", "es": "Sí, me llevo esa bufanda para mi hermana. Quiero regalársela mañana.", "de": "Ja, ich nehme den Schal da für meine Schwester. Ich will ihn ihr morgen schenken."},
+   {"who": "Carla", "es": "¡Qué buena idea! ¿Se la envuelvo para regalo?", "de": "Was für eine gute Idee! Soll ich ihn Ihnen als Geschenk einpacken?"},
+   {"who": "Diego", "es": "Sí, por favor. Seguro que le va a encantar.", "de": "Ja, bitte. Er wird ihr bestimmt sehr gefallen."},
+   {"who": "Carla", "es": "Aquí tiene. Si no le gusta, nos la puede devolver.", "de": "Bitte sehr. Wenn er ihr nicht gefällt, kann sie ihn uns zurückgeben."}
+  ],
+  "questions": [
+   {"q": "Von wem hat Diego die Jacke bekommen?", "options": ["Von seiner Schwester", "Von seiner Freundin", "Er hat sie selbst gekauft"], "answer": "Von seiner Schwester"},
+   {"q": "Warum möchte Diego die Jacke umtauschen?", "options": ["Sie ist ihm zu eng und hatte einen Fleck", "Sie ist ihm zu weit und zu teuer", "Ihm gefällt die Farbe nicht"], "answer": "Sie ist ihm zu eng und hatte einen Fleck"},
+   {"q": "Welches Modell nimmt Diego am Ende?", "options": ["Das Modell aus dem Schaufenster", "Das reduzierte, weitere Modell", "Keines, er bekommt sein Geld zurück"], "answer": "Das Modell aus dem Schaufenster"},
+   {"q": "Was lässt Diego als Geschenk einpacken?", "options": ["Einen Schal für seine Schwester", "Eine Krawatte für seinen Vater", "Die neue Jacke für sich selbst"], "answer": "Einen Schal für seine Schwester"}
+  ]
+ }
+}

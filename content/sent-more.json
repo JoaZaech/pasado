@@ -1,0 +1,900 @@
+[
+ {
+  "group": "pres",
+  "title": "Presente: Gegenwart",
+  "items": [
+   {
+    "es": "Soy de Alemania, pero vivo en México.",
+    "de": "Ich komme aus Deutschland, aber ich wohne in Mexiko.",
+    "verb": "ser",
+    "tense": "pres",
+    "person": 0,
+    "form": "soy"
+   },
+   {
+    "es": "¿De dónde eres tú?",
+    "de": "Woher kommst du?",
+    "verb": "ser",
+    "tense": "pres",
+    "person": 1,
+    "form": "eres"
+   },
+   {
+    "es": "Mi hermana es médica en un hospital.",
+    "de": "Meine Schwester ist Ärztin in einem Krankenhaus.",
+    "verb": "ser",
+    "tense": "pres",
+    "person": 2,
+    "form": "es"
+   },
+   {
+    "es": "Somos cinco en mi familia.",
+    "de": "Wir sind zu fünft in meiner Familie.",
+    "verb": "ser",
+    "tense": "pres",
+    "person": 3,
+    "form": "somos"
+   },
+   {
+    "es": "Mis vecinos son muy amables.",
+    "de": "Meine Nachbarn sind sehr freundlich.",
+    "verb": "ser",
+    "tense": "pres",
+    "person": 5,
+    "form": "son"
+   },
+   {
+    "es": "Hoy estoy un poco cansado.",
+    "de": "Heute bin ich ein bisschen müde.",
+    "verb": "estar",
+    "tense": "pres",
+    "person": 0,
+    "form": "estoy"
+   },
+   {
+    "es": "¿Dónde estás ahora?",
+    "de": "Wo bist du gerade?",
+    "verb": "estar",
+    "tense": "pres",
+    "person": 1,
+    "form": "estás"
+   },
+   {
+    "es": "La comida ya está lista.",
+    "de": "Das Essen ist schon fertig.",
+    "verb": "estar",
+    "tense": "pres",
+    "person": 2,
+    "form": "está"
+   },
+   {
+    "es": "Estamos en el centro, cerca del mercado.",
+    "de": "Wir sind im Zentrum, in der Nähe vom Markt.",
+    "verb": "estar",
+    "tense": "pres",
+    "person": 3,
+    "form": "estamos"
+   },
+   {
+    "es": "Tengo una reunión a las tres.",
+    "de": "Ich habe um drei ein Meeting.",
+    "verb": "tener",
+    "tense": "pres",
+    "person": 0,
+    "form": "tengo"
+   },
+   {
+    "es": "¿Tienes tiempo esta tarde?",
+    "de": "Hast du heute Nachmittag Zeit?",
+    "verb": "tener",
+    "tense": "pres",
+    "person": 1,
+    "form": "tienes"
+   },
+   {
+    "es": "Hoy me siento mucho mejor.",
+    "de": "Heute fühle ich mich viel besser.",
+    "verb": "sentirse",
+    "tense": "pres",
+    "person": 0,
+    "form": "me siento"
+   },
+   {
+    "es": "Ustedes tienen razón, es muy caro.",
+    "de": "Ihr habt recht, es ist sehr teuer.",
+    "verb": "tener",
+    "tense": "pres",
+    "person": 5,
+    "form": "tienen"
+   },
+   {
+    "es": "Siempre hago ejercicio por la mañana.",
+    "de": "Ich mache morgens immer Sport.",
+    "verb": "hacer",
+    "tense": "pres",
+    "person": 0,
+    "form": "hago"
+   },
+   {
+    "es": "¿Qué haces los fines de semana?",
+    "de": "Was machst du am Wochenende?",
+    "verb": "hacer",
+    "tense": "pres",
+    "person": 1,
+    "form": "haces"
+   },
+   {
+    "es": "Hoy hace mucho calor aquí.",
+    "de": "Heute ist es hier sehr heiß.",
+    "verb": "hacer",
+    "tense": "pres",
+    "person": 2,
+    "form": "hace"
+   },
+   {
+    "es": "Voy al trabajo en bicicleta.",
+    "de": "Ich fahre mit dem Fahrrad zur Arbeit.",
+    "verb": "ir",
+    "tense": "pres",
+    "person": 0,
+    "form": "voy"
+   },
+   {
+    "es": "¿Vas a la fiesta de Laura?",
+    "de": "Gehst du zu Lauras Party?",
+    "verb": "ir",
+    "tense": "pres",
+    "person": 1,
+    "form": "vas"
+   },
+   {
+    "es": "Vamos al cine todos los viernes.",
+    "de": "Wir gehen jeden Freitag ins Kino.",
+    "verb": "ir",
+    "tense": "pres",
+    "person": 3,
+    "form": "vamos"
+   },
+   {
+    "es": "Mis papás van a la playa cada verano.",
+    "de": "Meine Eltern fahren jeden Sommer an den Strand.",
+    "verb": "ir",
+    "tense": "pres",
+    "person": 5,
+    "form": "van"
+   },
+   {
+    "es": "No puedo ir contigo esta noche.",
+    "de": "Ich kann heute Abend nicht mit dir mitkommen.",
+    "verb": "poder",
+    "tense": "pres",
+    "person": 0,
+    "form": "puedo"
+   },
+   {
+    "es": "¿Puedes hablar más despacio, por favor?",
+    "de": "Kannst du bitte langsamer sprechen?",
+    "verb": "poder",
+    "tense": "pres",
+    "person": 1,
+    "form": "puedes"
+   },
+   {
+    "es": "¿Podemos pagar con tarjeta?",
+    "de": "Können wir mit Karte zahlen?",
+    "verb": "poder",
+    "tense": "pres",
+    "person": 3,
+    "form": "podemos"
+   },
+   {
+    "es": "Siempre digo lo que pienso.",
+    "de": "Ich sage immer, was ich denke.",
+    "verb": "decir",
+    "tense": "pres",
+    "person": 0,
+    "form": "digo"
+   },
+   {
+    "es": "Mi abuela dice que la vida es corta.",
+    "de": "Meine Oma sagt, dass das Leben kurz ist.",
+    "verb": "decir",
+    "tense": "pres",
+    "person": 2,
+    "form": "dice"
+   },
+   {
+    "es": "No veo bien sin mis lentes.",
+    "de": "Ohne meine Brille sehe ich nicht gut.",
+    "verb": "ver",
+    "tense": "pres",
+    "person": 0,
+    "form": "veo"
+   },
+   {
+    "es": "Conozco un restaurante muy bueno cerca de aquí.",
+    "de": "Ich kenne ein sehr gutes Restaurant hier in der Nähe.",
+    "verb": "conocer",
+    "tense": "pres",
+    "person": 0,
+    "form": "conozco"
+   },
+   {
+    "es": "Te doy mi número de teléfono.",
+    "de": "Ich gebe dir meine Telefonnummer.",
+    "verb": "dar",
+    "tense": "pres",
+    "person": 0,
+    "form": "doy"
+   },
+   {
+    "es": "No sé dónde están mis llaves.",
+    "de": "Ich weiß nicht, wo meine Schlüssel sind.",
+    "verb": "saber",
+    "tense": "pres",
+    "person": 0,
+    "form": "sé"
+   },
+   {
+    "es": "¿Sabes cocinar comida mexicana?",
+    "de": "Kannst du mexikanisch kochen?",
+    "verb": "saber",
+    "tense": "pres",
+    "person": 1,
+    "form": "sabes"
+   },
+   {
+    "es": "Quiero un café con leche, por favor.",
+    "de": "Ich möchte bitte einen Milchkaffee.",
+    "verb": "querer",
+    "tense": "pres",
+    "person": 0,
+    "form": "quiero"
+   },
+   {
+    "es": "¿Quieres venir con nosotros?",
+    "de": "Willst du mit uns mitkommen?",
+    "verb": "querer",
+    "tense": "pres",
+    "person": 1,
+    "form": "quieres"
+   },
+   {
+    "es": "Prefiero el té sin azúcar.",
+    "de": "Ich trinke Tee lieber ohne Zucker.",
+    "verb": "preferir",
+    "tense": "pres",
+    "person": 0,
+    "form": "prefiero"
+   },
+   {
+    "es": "Vengo de la oficina, estoy muerto.",
+    "de": "Ich komme aus dem Büro, ich bin fix und fertig.",
+    "verb": "venir",
+    "tense": "pres",
+    "person": 0,
+    "form": "vengo"
+   },
+   {
+    "es": "La tienda cierra a las nueve.",
+    "de": "Der Laden schließt um neun.",
+    "verb": "cerrar",
+    "tense": "pres",
+    "person": 2,
+    "form": "cierra"
+   },
+   {
+    "es": "Siempre pongo música cuando cocino.",
+    "de": "Ich mache immer Musik an, wenn ich koche.",
+    "verb": "poner",
+    "tense": "pres",
+    "person": 0,
+    "form": "pongo"
+   },
+   {
+    "es": "Salgo del trabajo a las seis.",
+    "de": "Ich habe um sechs Feierabend.",
+    "verb": "salir",
+    "tense": "pres",
+    "person": 0,
+    "form": "salgo"
+   },
+   {
+    "es": "Traigo pan para el desayuno.",
+    "de": "Ich bringe Brot fürs Frühstück mit.",
+    "verb": "traer",
+    "tense": "pres",
+    "person": 0,
+    "form": "traigo"
+   },
+   {
+    "es": "Manejo con cuidado cuando llueve.",
+    "de": "Ich fahre vorsichtig, wenn es regnet.",
+    "verb": "manejar",
+    "tense": "pres",
+    "person": 0,
+    "form": "manejo"
+   },
+   {
+    "es": "Hablamos español en casa.",
+    "de": "Wir sprechen zu Hause Spanisch.",
+    "verb": "hablar",
+    "tense": "pres",
+    "person": 3,
+    "form": "hablamos"
+   },
+   {
+    "es": "¿Comes carne o eres vegetariano?",
+    "de": "Isst du Fleisch oder bist du Vegetarier?",
+    "verb": "comer",
+    "tense": "pres",
+    "person": 1,
+    "form": "comes"
+   },
+   {
+    "es": "Vuelvo a casa en una hora.",
+    "de": "Ich komme in einer Stunde nach Hause.",
+    "verb": "volver",
+    "tense": "pres",
+    "person": 0,
+    "form": "vuelvo"
+   },
+   {
+    "es": "Mi esposa trabaja en un banco.",
+    "de": "Meine Frau arbeitet bei einer Bank.",
+    "verb": "trabajar",
+    "tense": "pres",
+    "person": 2,
+    "form": "trabaja"
+   },
+   {
+    "es": "Estudio español todos los días.",
+    "de": "Ich lerne jeden Tag Spanisch.",
+    "verb": "estudiar",
+    "tense": "pres",
+    "person": 0,
+    "form": "estudio"
+   },
+   {
+    "es": "Duermo muy mal cuando hace calor.",
+    "de": "Ich schlafe sehr schlecht, wenn es heiß ist.",
+    "verb": "dormir",
+    "tense": "pres",
+    "person": 0,
+    "form": "duermo"
+   },
+   {
+    "es": "¿Qué piden ustedes de postre?",
+    "de": "Was bestellt ihr zum Nachtisch?",
+    "verb": "pedir",
+    "tense": "pres",
+    "person": 5,
+    "form": "piden"
+   },
+   {
+    "es": "No entiendo esta palabra.",
+    "de": "Ich verstehe dieses Wort nicht.",
+    "verb": "entender",
+    "tense": "pres",
+    "person": 0,
+    "form": "entiendo"
+   },
+   {
+    "es": "Mis amigos juegan fútbol los domingos.",
+    "de": "Meine Freunde spielen sonntags Fußball.",
+    "verb": "jugar",
+    "tense": "pres",
+    "person": 5,
+    "form": "juegan"
+   },
+   {
+    "es": "Me levanto a las seis y media.",
+    "de": "Ich stehe um halb sieben auf.",
+    "verb": "levantarse",
+    "tense": "pres",
+    "person": 0,
+    "form": "me levanto"
+   },
+   {
+    "es": "¿A qué hora te acuestas normalmente?",
+    "de": "Um wie viel Uhr gehst du normalerweise ins Bett?",
+    "verb": "acostarse",
+    "tense": "pres",
+    "person": 1,
+    "form": "te acuestas"
+   }
+  ]
+ },
+ {
+  "group": "fut",
+  "title": "Futuro: Zukunft",
+  "items": [
+   {
+    "es": "Mañana por la mañana iré al médico.",
+    "de": "Morgen früh werde ich zum Arzt gehen.",
+    "verb": "ir",
+    "tense": "fut",
+    "person": 0,
+    "form": "iré"
+   },
+   {
+    "es": "¿Irás a la boda de tu prima?",
+    "de": "Wirst du zur Hochzeit deiner Cousine gehen?",
+    "verb": "ir",
+    "tense": "fut",
+    "person": 1,
+    "form": "irás"
+   },
+   {
+    "es": "El próximo año iremos a Colombia.",
+    "de": "Nächstes Jahr werden wir nach Kolumbien reisen.",
+    "verb": "ir",
+    "tense": "fut",
+    "person": 3,
+    "form": "iremos"
+   },
+   {
+    "es": "Mañana será un día muy largo.",
+    "de": "Morgen wird ein sehr langer Tag.",
+    "verb": "ser",
+    "tense": "fut",
+    "person": 2,
+    "form": "será"
+   },
+   {
+    "es": "Todo estará listo para el lunes.",
+    "de": "Bis Montag wird alles fertig sein.",
+    "verb": "estar",
+    "tense": "fut",
+    "person": 2,
+    "form": "estará"
+   },
+   {
+    "es": "Estaré en casa toda la tarde.",
+    "de": "Ich werde den ganzen Nachmittag zu Hause sein.",
+    "verb": "estar",
+    "tense": "fut",
+    "person": 0,
+    "form": "estaré"
+   },
+   {
+    "es": "Mañana tendré más tiempo para ti.",
+    "de": "Morgen werde ich mehr Zeit für dich haben.",
+    "verb": "tener",
+    "tense": "fut",
+    "person": 0,
+    "form": "tendré"
+   },
+   {
+    "es": "Tendrás que esperar un poco más.",
+    "de": "Du wirst noch ein bisschen warten müssen.",
+    "verb": "tener",
+    "tense": "fut",
+    "person": 1,
+    "form": "tendrás"
+   },
+   {
+    "es": "Lo haré mañana, te lo prometo.",
+    "de": "Ich mache es morgen, versprochen.",
+    "verb": "hacer",
+    "tense": "fut",
+    "person": 0,
+    "form": "haré"
+   },
+   {
+    "es": "¿Qué harán ustedes en las vacaciones?",
+    "de": "Was werdet ihr in den Ferien machen?",
+    "verb": "hacer",
+    "tense": "fut",
+    "person": 5,
+    "form": "harán"
+   },
+   {
+    "es": "No podré ir a la reunión del jueves.",
+    "de": "Ich werde nicht zum Meeting am Donnerstag kommen können.",
+    "verb": "poder",
+    "tense": "fut",
+    "person": 0,
+    "form": "podré"
+   },
+   {
+    "es": "Pronto podrás hablar español sin problemas.",
+    "de": "Bald wirst du problemlos Spanisch sprechen können.",
+    "verb": "poder",
+    "tense": "fut",
+    "person": 1,
+    "form": "podrás"
+   },
+   {
+    "es": "Te diré la verdad mañana.",
+    "de": "Ich werde dir morgen die Wahrheit sagen.",
+    "verb": "decir",
+    "tense": "fut",
+    "person": 0,
+    "form": "diré"
+   },
+   {
+    "es": "Mis papás vendrán a visitarnos en diciembre.",
+    "de": "Meine Eltern werden uns im Dezember besuchen kommen.",
+    "verb": "venir",
+    "tense": "fut",
+    "person": 5,
+    "form": "vendrán"
+   },
+   {
+    "es": "¿Vendrás conmigo al concierto el sábado?",
+    "de": "Kommst du am Samstag mit mir aufs Konzert?",
+    "verb": "venir",
+    "tense": "fut",
+    "person": 1,
+    "form": "vendrás"
+   },
+   {
+    "es": "Pondré la mesa en cinco minutos.",
+    "de": "Ich decke in fünf Minuten den Tisch.",
+    "verb": "poner",
+    "tense": "fut",
+    "person": 0,
+    "form": "pondré"
+   },
+   {
+    "es": "Te daré una respuesta la próxima semana.",
+    "de": "Ich gebe dir nächste Woche eine Antwort.",
+    "verb": "dar",
+    "tense": "fut",
+    "person": 0,
+    "form": "daré"
+   },
+   {
+    "es": "Ya veremos qué pasa mañana.",
+    "de": "Wir werden schon sehen, was morgen passiert.",
+    "verb": "ver",
+    "tense": "fut",
+    "person": 3,
+    "form": "veremos"
+   },
+   {
+    "es": "Mañana sabremos los resultados del examen.",
+    "de": "Morgen werden wir die Prüfungsergebnisse erfahren.",
+    "verb": "saber",
+    "tense": "fut",
+    "person": 3,
+    "form": "sabremos"
+   },
+   {
+    "es": "Mi jefe no querrá cambiar la fecha.",
+    "de": "Mein Chef wird den Termin nicht ändern wollen.",
+    "verb": "querer",
+    "tense": "fut",
+    "person": 2,
+    "form": "querrá"
+   },
+   {
+    "es": "Saldré de la oficina un poco antes.",
+    "de": "Ich werde etwas früher aus dem Büro gehen.",
+    "verb": "salir",
+    "tense": "fut",
+    "person": 0,
+    "form": "saldré"
+   },
+   {
+    "es": "Habrá mucha gente en el centro mañana.",
+    "de": "Morgen werden viele Leute im Zentrum sein.",
+    "verb": "haber",
+    "tense": "fut",
+    "person": 2,
+    "form": "habrá"
+   },
+   {
+    "es": "Te llamaré esta noche después de cenar.",
+    "de": "Ich rufe dich heute Abend nach dem Essen an.",
+    "verb": "llamar",
+    "tense": "fut",
+    "person": 0,
+    "form": "llamaré"
+   },
+   {
+    "es": "Llegaremos tarde por el tráfico.",
+    "de": "Wir werden wegen des Verkehrs zu spät kommen.",
+    "verb": "llegar",
+    "tense": "fut",
+    "person": 3,
+    "form": "llegaremos"
+   },
+   {
+    "es": "El próximo mes viajaré a Perú.",
+    "de": "Nächsten Monat werde ich nach Peru reisen.",
+    "verb": "viajar",
+    "tense": "fut",
+    "person": 0,
+    "form": "viajaré"
+   },
+   {
+    "es": "Mis amigos comprarán los boletos mañana.",
+    "de": "Meine Freunde werden morgen die Tickets kaufen.",
+    "verb": "comprar",
+    "tense": "fut",
+    "person": 5,
+    "form": "comprarán"
+   },
+   {
+    "es": "Volveré a casa antes de las diez.",
+    "de": "Ich werde vor zehn wieder zu Hause sein.",
+    "verb": "volver",
+    "tense": "fut",
+    "person": 0,
+    "form": "volveré"
+   },
+   {
+    "es": "¿Dónde vivirás el próximo año?",
+    "de": "Wo wirst du nächstes Jahr wohnen?",
+    "verb": "vivir",
+    "tense": "fut",
+    "person": 1,
+    "form": "vivirás"
+   },
+   {
+    "es": "Ella traerá el postre para la fiesta.",
+    "de": "Sie wird den Nachtisch für die Party mitbringen.",
+    "verb": "traer",
+    "tense": "fut",
+    "person": 2,
+    "form": "traerá"
+   },
+   {
+    "es": "Nos quedaremos tres noches en Cartagena.",
+    "de": "Wir werden drei Nächte in Cartagena bleiben.",
+    "verb": "quedarse",
+    "tense": "fut",
+    "person": 3,
+    "form": "nos quedaremos"
+   }
+  ]
+ },
+ {
+  "group": "frases",
+  "title": "Redewendungen fürs Gespräch",
+  "items": [
+   {
+    "es": "¿Qué hiciste el fin de semana?",
+    "de": "Was hast du am Wochenende gemacht?"
+   },
+   {
+    "es": "No me acuerdo bien, pero...",
+    "de": "Ich erinnere mich nicht genau, aber ..."
+   },
+   {
+    "es": "Lo que pasa es que...",
+    "de": "Die Sache ist die: ..."
+   },
+   {
+    "es": "¡Qué bueno!",
+    "de": "Wie schön!"
+   },
+   {
+    "es": "Me di cuenta de que...",
+    "de": "Mir ist aufgefallen, dass ..."
+   },
+   {
+    "es": "¿Y tú qué tal?",
+    "de": "Und wie geht's dir?"
+   },
+   {
+    "es": "¿En serio? No lo puedo creer.",
+    "de": "Im Ernst? Das kann ich nicht glauben."
+   },
+   {
+    "es": "¡Qué lástima!",
+    "de": "Wie schade!"
+   },
+   {
+    "es": "¡No me digas!",
+    "de": "Was du nicht sagst!"
+   },
+   {
+    "es": "A ver, déjame pensar.",
+    "de": "Mal sehen, lass mich überlegen."
+   },
+   {
+    "es": "O sea, no es tan fácil.",
+    "de": "Also, ich meine, es ist nicht so einfach."
+   },
+   {
+    "es": "La verdad es que no sé.",
+    "de": "Ehrlich gesagt weiß ich es nicht."
+   },
+   {
+    "es": "Creo que tienes razón.",
+    "de": "Ich glaube, du hast recht."
+   },
+   {
+    "es": "No estoy de acuerdo contigo.",
+    "de": "Da bin ich nicht deiner Meinung."
+   },
+   {
+    "es": "Depende de la situación.",
+    "de": "Das kommt auf die Situation an."
+   },
+   {
+    "es": "¿Cómo se dice esto en español?",
+    "de": "Wie sagt man das auf Spanisch?"
+   },
+   {
+    "es": "¿Me lo puedes repetir, por favor?",
+    "de": "Kannst du das bitte wiederholen?"
+   },
+   {
+    "es": "Perdón, no te entendí.",
+    "de": "Entschuldige, ich habe dich nicht verstanden."
+   },
+   {
+    "es": "¿Qué quieres decir con eso?",
+    "de": "Was meinst du damit?"
+   },
+   {
+    "es": "Te cuento lo que me pasó ayer.",
+    "de": "Ich erzähl dir, was mir gestern passiert ist."
+   },
+   {
+    "es": "Resulta que no había nadie.",
+    "de": "Es stellte sich heraus, dass niemand da war."
+   },
+   {
+    "es": "Al final todo salió bien.",
+    "de": "Am Ende ist alles gut gegangen."
+   },
+   {
+    "es": "Y entonces, ¿qué pasó?",
+    "de": "Und was ist dann passiert?"
+   },
+   {
+    "es": "De repente empezó a llover.",
+    "de": "Plötzlich fing es an zu regnen."
+   },
+   {
+    "es": "Por cierto, ¿cómo está tu familia?",
+    "de": "Übrigens, wie geht es deiner Familie?"
+   },
+   {
+    "es": "Hace mucho que no nos vemos.",
+    "de": "Wir haben uns lange nicht gesehen."
+   },
+   {
+    "es": "¿Cómo te fue en el trabajo?",
+    "de": "Wie lief es bei der Arbeit?"
+   },
+   {
+    "es": "Me fue muy bien, gracias.",
+    "de": "Es lief sehr gut, danke."
+   },
+   {
+    "es": "No pasa nada, tranquilo.",
+    "de": "Macht nichts, alles gut."
+   },
+   {
+    "es": "No te preocupes por eso.",
+    "de": "Mach dir darüber keine Sorgen."
+   },
+   {
+    "es": "Me parece una buena idea.",
+    "de": "Das halte ich für eine gute Idee."
+   },
+   {
+    "es": "Para mí, lo más importante es...",
+    "de": "Für mich ist das Wichtigste ..."
+   },
+   {
+    "es": "Por un lado sí, por otro lado no.",
+    "de": "Einerseits ja, andererseits nein."
+   },
+   {
+    "es": "Es que no tuve tiempo.",
+    "de": "Ich hatte nämlich keine Zeit."
+   },
+   {
+    "es": "Tengo ganas de salir esta noche.",
+    "de": "Ich habe Lust, heute Abend auszugehen."
+   },
+   {
+    "es": "Me da igual, elige tú.",
+    "de": "Mir ist es egal, entscheide du."
+   },
+   {
+    "es": "¡Qué casualidad!",
+    "de": "Was für ein Zufall!"
+   },
+   {
+    "es": "Menos mal que llegaste a tiempo.",
+    "de": "Zum Glück bist du rechtzeitig gekommen."
+   },
+   {
+    "es": "Ojalá que todo salga bien.",
+    "de": "Hoffentlich geht alles gut."
+   },
+   {
+    "es": "¿Te acuerdas de aquel viaje?",
+    "de": "Erinnerst du dich an die Reise damals?"
+   },
+   {
+    "es": "Se me olvidó por completo.",
+    "de": "Das habe ich komplett vergessen."
+   },
+   {
+    "es": "Estoy acostumbrado a levantarme temprano.",
+    "de": "Ich bin es gewohnt, früh aufzustehen."
+   },
+   {
+    "es": "Acabo de llegar a casa.",
+    "de": "Ich bin gerade nach Hause gekommen."
+   },
+   {
+    "es": "Estuve a punto de llamarte.",
+    "de": "Ich hätte dich fast angerufen."
+   },
+   {
+    "es": "Me quedé sin batería.",
+    "de": "Mein Akku war leer."
+   },
+   {
+    "es": "¿Qué te pareció la película?",
+    "de": "Wie fandest du den Film?"
+   },
+   {
+    "es": "Me encantó, la verdad.",
+    "de": "Ich fand es ehrlich gesagt toll."
+   },
+   {
+    "es": "No estuvo mal, pero esperaba más.",
+    "de": "Es war nicht schlecht, aber ich hatte mehr erwartet."
+   },
+   {
+    "es": "Bueno, pues nada, nos vemos mañana.",
+    "de": "Na gut, dann sehen wir uns morgen."
+   },
+   {
+    "es": "Cuéntame, ¿qué hay de nuevo?",
+    "de": "Erzähl mal, was gibt's Neues?"
+   },
+   {
+    "es": "Nada nuevo, todo igual.",
+    "de": "Nichts Neues, alles beim Alten."
+   },
+   {
+    "es": "¿Te puedo hacer una pregunta?",
+    "de": "Darf ich dich etwas fragen?"
+   },
+   {
+    "es": "Claro que sí, dime.",
+    "de": "Na klar, schieß los."
+   },
+   {
+    "es": "Con mucho gusto.",
+    "de": "Sehr gerne."
+   },
+   {
+    "es": "Lo siento mucho, fue sin querer.",
+    "de": "Es tut mir sehr leid, das war keine Absicht."
+   },
+   {
+    "es": "Vale la pena intentarlo.",
+    "de": "Es lohnt sich, es zu versuchen."
+   },
+   {
+    "es": "No tengo ni idea.",
+    "de": "Ich habe keine Ahnung."
+   },
+   {
+    "es": "Más o menos, depende del día.",
+    "de": "So lala, das hängt vom Tag ab."
+   },
+   {
+    "es": "Que te vaya bien.",
+    "de": "Mach's gut!"
+   },
+   {
+    "es": "Igualmente, cuídate mucho.",
+    "de": "Gleichfalls, pass gut auf dich auf."
+   }
+  ]
+ }
+]

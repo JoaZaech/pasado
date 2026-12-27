@@ -1,0 +1,174 @@
+{
+ "n": 6,
+ "title": "Früher: Kindheit, Gewohnheiten und Sport",
+ "es": "Cuando era niño",
+ "level": "A2",
+ "goals": [
+  "Ich kann beschreiben, wie Menschen, Orte und Dinge früher waren.",
+  "Ich kann von Gewohnheiten in meiner Kindheit und Jugend erzählen.",
+  "Ich kann früher und heute miteinander vergleichen.",
+  "Ich kann über Sport und Spiele sprechen, die ich früher gemacht habe."
+ ],
+ "tenses": ["imperf"],
+ "uses": ["ocio"],
+ "grammar": [
+  {
+   "title": "Das Pretérito imperfecto: Formen",
+   "html": "<p>Das Imperfecto ist die zweite einfache Vergangenheit des Spanischen. Seine Formen sind sehr regelmäßig: Bei Verben auf <b>-ar</b> hängst du <b>-aba</b> an den Stamm, bei Verben auf <b>-er</b> und <b>-ir</b> die Endung <b>-ía</b>.</p><table><tr><th></th><th>jugar</th><th>comer</th><th>vivir</th></tr><tr><td>yo</td><td>jug<b>aba</b></td><td>com<b>ía</b></td><td>viv<b>ía</b></td></tr><tr><td>tú</td><td>jug<b>abas</b></td><td>com<b>ías</b></td><td>viv<b>ías</b></td></tr><tr><td>él, ella, usted</td><td>jug<b>aba</b></td><td>com<b>ía</b></td><td>viv<b>ía</b></td></tr><tr><td>nosotros</td><td>jug<b>ábamos</b></td><td>com<b>íamos</b></td><td>viv<b>íamos</b></td></tr><tr><td>ellos, ustedes</td><td>jug<b>aban</b></td><td>com<b>ían</b></td><td>viv<b>ían</b></td></tr></table><p>Es gibt nur drei unregelmäßige Verben:</p><ul><li><b>ser</b>: era, eras, era, éramos, eran</li><li><b>ir</b>: iba, ibas, iba, íbamos, iban</li><li><b>ver</b>: veía, veías, veía, veíamos, veían</li></ul><p>Stammvokalwechsel gibt es im Imperfecto nicht: <i>juego</i>, aber <i>jugaba</i>; <i>duermo</i>, aber <i>dormía</i>; <i>puedo</i>, aber <i>podía</i>.</p><ul><li><i>De niño <b>vivía</b> en Quito.</i> – Als Kind wohnte ich in Quito.</li><li><i>Mis hermanos y yo <b>íbamos</b> a pie a la escuela.</i> – Meine Geschwister und ich gingen zu Fuß zur Schule.</li><li><i>¿Qué caricaturas <b>veías</b>?</i> – Welche Zeichentrickfilme hast du geschaut?</li><li><i>Mi abuelo <b>era</b> muy alto.</i> – Mein Großvater war sehr groß.</li></ul><p><b>Typische Fehler:</b> Die Formen für <i>yo</i> und <i>él/ella</i> sind gleich; wenn es unklar wird, setz das Pronomen dazu (<i>yo tenía</i>, <i>ella tenía</i>). Vergiss die Akzente nicht: alle <b>-ía</b>-Formen tragen einen, bei den -ar-Verben nur die nosotros-Form (<i>jugábamos</i>), ebenso <i>éramos</i> und <i>íbamos</i>.</p>"
+  },
+  {
+   "title": "Wann Imperfecto? Gewohnheiten, Beschreibungen, soler und había",
+   "html": "<p>Das Indefinido aus Einheit 5 erzählt, <em>was passiert ist</em> (einmal, abgeschlossen). Das Imperfecto beschreibt, <em>wie es früher war</em>, ohne Anfang und Ende zu nennen. Du brauchst es für:</p><ul><li><b>Gewohnheiten:</b> <i>Todos los veranos <b>íbamos</b> a la playa.</i> – Jeden Sommer fuhren wir an den Strand.</li><li><b>Beschreibungen</b> von Menschen, Orten und Dingen: <i>La casa <b>era</b> pequeña y <b>tenía</b> un jardín.</i> – Das Haus war klein und hatte einen Garten.</li><li><b>Alter:</b> <i>Cuando <b>tenía</b> ocho años, jugaba al béisbol.</i> – Als ich acht war, spielte ich Baseball.</li><li><b>Uhrzeit:</b> <i><b>Eran</b> las diez de la noche.</i> – Es war zehn Uhr abends. (Aber: <i>Era la una.</i>)</li></ul><p>Eine Gewohnheit kannst du auch mit <b>soler + Infinitiv</b> ausdrücken (etwas gewöhnlich tun): <i>Mi papá <b>solía</b> leer el periódico después de cenar.</i> – Mein Vater las nach dem Abendessen gewöhnlich die Zeitung. Formen: solía, solías, solía, solíamos, solían.</p><p>Das Imperfecto von <i>hay</i> ist <b>había</b> (es gab). Es bleibt immer im Singular: <i>En mi barrio <b>había</b> muchos niños.</i> – In meinem Viertel gab es viele Kinder.</p><p><b>Typische Fehler:</b> Das Deutsche macht diesen Unterschied nicht: »ich spielte« und »ich habe gespielt« können beide für Indefinido oder Imperfecto stehen. Frag dich deshalb: Geht es um »immer wieder« oder »wie es war«? Dann Imperfecto. Achte auf Signalwörter wie <i>de niño</i>, <i>cada domingo</i>, <i>en aquella época</i>. Falsch ist <i>habían muchos niños</i>, und das Alter steht mit <i>tener</i>, nie mit <i>ser</i>: <i>tenía</i> ocho años.</p>"
+  },
+  {
+   "title": "Früher und heute, jugar a, todos / algunos / nadie / ningún",
+   "html": "<p>Um früher und heute zu vergleichen, stellst du <b>antes</b> + Imperfecto und <b>ahora</b> + Präsens gegenüber. <b>Ya no</b> heißt »nicht mehr«, <b>todavía</b> »immer noch«.</p><ul><li><i><b>Antes</b> vivía en el campo, <b>ahora</b> vivo en Lima.</i> – Früher wohnte ich auf dem Land, jetzt wohne ich in Lima.</li><li><i><b>Ya no</b> juego al tenis.</i> – Ich spiele nicht mehr Tennis.</li><li><i><b>Todavía</b> toco la guitarra.</i> – Ich spiele immer noch Gitarre.</li></ul><p>Für »spielen« hat das Spanische mehrere Verben:</p><ul><li><b>jugar a</b> + Artikel + Spiel oder Sport: <i>jugar <b>al</b> fútbol, <b>al</b> ajedrez, <b>a las</b> cartas</i>. In Lateinamerika hörst du auch <i>jugar fútbol</i> ohne <i>a</i>.</li><li><b>practicar</b> + Sportart ohne Artikel: <i>practicar natación</i>. Auch <i>hacer deporte</i>.</li><li><b>tocar</b> + Artikel + Instrument: <i>tocar <b>el</b> piano</i>.</li></ul><p>Erste unbestimmte Wörter:</p><ul><li><b>todos / todas</b> (alle): <i><b>Todos</b> jugábamos en la calle.</i> – Wir spielten alle auf der Straße.</li><li><b>algunos / algunas</b> (einige): <i><b>Algunos</b> niños tenían bicicleta.</i> – Einige Kinder hatten ein Fahrrad.</li><li><b>nadie</b> (niemand): <i><b>Nadie</b> tenía celular.</i> – Niemand hatte ein Handy.</li><li><b>ningún / ninguna</b> + Nomen (kein): <i>No había <b>ningún</b> parque.</i> – Es gab keinen Park.</li></ul><p><b>Typische Fehler:</b> Steht <i>nadie</i> oder <i>ningún</i> hinter dem Verb, braucht der Satz zusätzlich <b>no</b>: <i><b>No</b> venía nadie.</i> Vor dem Verb entfällt es: <i>Nadie venía.</i> Sag nie <i>jugar la guitarra</i>, ein Instrument wird immer mit <i>tocar</i> gespielt. Und »nicht mehr« ist <i>ya no</i>, nicht <i>no más</i>.</p>"
+  }
+ ],
+ "vocab": [
+  {
+   "topic": "u06-infancia",
+   "title": "Kindheit und Lebensphasen",
+   "kind": "noun",
+   "items": [
+    {"es": "la infancia", "de": "die Kindheit", "ex": "Pasé mi infancia en un pueblo pequeño.", "exDe": "Ich habe meine Kindheit in einem kleinen Dorf verbracht.", "w": "infancia"},
+    {"es": "la niñez", "de": "die Kindheit, die Kinderjahre", "ex": "En mi niñez no había celulares.", "exDe": "In meiner Kindheit gab es keine Handys.", "w": "niñez"},
+    {"es": "la adolescencia", "de": "die Jugendzeit, die Pubertät", "ex": "En la adolescencia discutía mucho con mis padres.", "exDe": "In der Pubertät stritt ich viel mit meinen Eltern.", "w": "adolescencia"},
+    {"es": "la juventud", "de": "die Jugend", "ex": "Mi abuelo viajó mucho en su juventud.", "exDe": "Mein Großvater ist in seiner Jugend viel gereist.", "w": "juventud"},
+    {"es": "la vejez", "de": "das (hohe) Alter", "ex": "Mis abuelos viven tranquilos en su vejez.", "exDe": "Meine Großeltern leben im Alter ruhig.", "w": "vejez"},
+    {"es": "la generación", "de": "die Generation", "ex": "Mi generación creció sin internet.", "exDe": "Meine Generation ist ohne Internet aufgewachsen.", "w": "generación"},
+    {"es": "la época", "de": "die Zeit, die Epoche", "ex": "Fue la mejor época de mi vida.", "exDe": "Es war die beste Zeit meines Lebens.", "w": "época"},
+    {"es": "el juguete", "de": "das Spielzeug", "ex": "Mi juguete favorito era un tren rojo.", "exDe": "Mein Lieblingsspielzeug war ein roter Zug.", "w": "juguete"},
+    {"es": "la muñeca", "de": "die Puppe", "ex": "Mi hermana siempre dormía con su muñeca.", "exDe": "Meine Schwester schlief immer mit ihrer Puppe.", "w": "muñeca"},
+    {"es": "el recreo", "de": "die (Schul-)Pause", "ex": "En el recreo jugábamos al fútbol.", "exDe": "In der Pause spielten wir Fußball.", "w": "recreo"},
+    {"es": "el columpio", "de": "die Schaukel", "ex": "Había un columpio en el jardín de mi abuela.", "exDe": "Im Garten meiner Großmutter gab es eine Schaukel.", "w": "columpio"},
+    {"es": "la travesura", "de": "der Streich", "ex": "Mi hermano hacía una travesura cada día.", "exDe": "Mein Bruder spielte jeden Tag einen Streich.", "w": "travesura"},
+    {"es": "el castigo", "de": "die Strafe", "ex": "El castigo fue una semana sin televisión.", "exDe": "Die Strafe war eine Woche ohne Fernsehen.", "w": "castigo"},
+    {"es": "el premio", "de": "der Preis, die Belohnung", "ex": "Gané un premio en la escuela.", "exDe": "Ich habe in der Schule einen Preis gewonnen.", "w": "premio"},
+    {"es": "el apodo", "de": "der Spitzname", "ex": "En mi clase todos tenían un apodo.", "exDe": "In meiner Klasse hatten alle einen Spitznamen.", "w": "apodo"},
+    {"es": "la caricatura", "de": "der Zeichentrickfilm", "ex": "Los sábados veíamos caricaturas en la tele.", "exDe": "Samstags schauten wir Zeichentrickfilme im Fernsehen.", "w": "caricaturas", "alt": "In Spanien: los dibujos animados."},
+    {"es": "la historieta", "de": "der Comic", "ex": "Mi primo leía historietas toda la tarde.", "exDe": "Mein Cousin las den ganzen Nachmittag Comics.", "w": "historietas", "alt": "In Spanien: el cómic, el tebeo."},
+    {"es": "el escondite", "de": "das Versteck; das Versteckspiel", "ex": "Los niños jugaban al escondite en el parque.", "exDe": "Die Kinder spielten im Park Verstecken.", "w": "escondite", "alt": "In Lateinamerika oft: jugar a las escondidas."},
+    {"es": "la pelota", "de": "der Ball", "ex": "Jugábamos con una pelota vieja en la calle.", "exDe": "Wir spielten mit einem alten Ball auf der Straße.", "w": "pelota"},
+    {"es": "el dulce", "de": "die Süßigkeit", "ex": "Mi abuela siempre nos daba dulces.", "exDe": "Meine Großmutter gab uns immer Süßigkeiten.", "w": "dulces", "alt": "In Spanien eher: el caramelo, las chuches."},
+    {"es": "el uniforme", "de": "die Uniform", "ex": "En mi escuela llevábamos uniforme azul.", "exDe": "An meiner Schule trugen wir eine blaue Uniform.", "w": "uniforme"},
+    {"es": "la mascota", "de": "das Haustier", "ex": "Mi primera mascota fue un gato negro.", "exDe": "Mein erstes Haustier war eine schwarze Katze.", "w": "mascota"},
+    {"es": "la memoria", "de": "das Gedächtnis", "ex": "Mi abuela tiene muy buena memoria.", "exDe": "Meine Großmutter hat ein sehr gutes Gedächtnis.", "w": "memoria"},
+    {"es": "el nacimiento", "de": "die Geburt", "ex": "Nos mudamos después del nacimiento de mi hermano.", "exDe": "Nach der Geburt meines Bruders sind wir umgezogen.", "w": "nacimiento"}
+   ]
+  },
+  {
+   "topic": "u06-deportes",
+   "title": "Sportarten, Wettkampf und Spiele",
+   "kind": "noun",
+   "items": [
+    {"es": "el básquetbol", "de": "der Basketball (Sportart)", "ex": "De joven jugaba al básquetbol en la universidad.", "exDe": "In jungen Jahren spielte ich an der Uni Basketball.", "w": "básquetbol", "alt": "In Spanien: el baloncesto."},
+    {"es": "el béisbol", "de": "der Baseball (Sportart)", "ex": "Mi tío veía béisbol todos los domingos.", "exDe": "Mein Onkel schaute jeden Sonntag Baseball.", "w": "béisbol"},
+    {"es": "el tenis", "de": "das Tennis", "ex": "Antes jugaba al tenis con mi hermana.", "exDe": "Früher spielte ich mit meiner Schwester Tennis.", "w": "tenis"},
+    {"es": "la natación", "de": "das Schwimmen (Sportart)", "ex": "Practico natación dos veces por semana.", "exDe": "Ich schwimme zweimal pro Woche.", "w": "natación"},
+    {"es": "el ciclismo", "de": "der Radsport", "ex": "El ciclismo es muy popular en Colombia.", "exDe": "Radsport ist in Kolumbien sehr beliebt.", "w": "ciclismo"},
+    {"es": "el senderismo", "de": "das Wandern", "ex": "Antes hacíamos senderismo en las montañas.", "exDe": "Früher gingen wir in den Bergen wandern.", "w": "senderismo"},
+    {"es": "el jugador", "de": "der Spieler", "ex": "El mejor jugador del equipo era mi primo.", "exDe": "Der beste Spieler der Mannschaft war mein Cousin.", "w": "jugador"},
+    {"es": "el entrenador", "de": "der Trainer", "ex": "Nuestro entrenador era muy serio.", "exDe": "Unser Trainer war sehr ernst.", "w": "entrenador"},
+    {"es": "el árbitro", "de": "der Schiedsrichter", "ex": "El árbitro terminó el partido a las seis.", "exDe": "Der Schiedsrichter beendete das Spiel um sechs.", "w": "árbitro"},
+    {"es": "el aficionado", "de": "der Fan, der Anhänger", "ex": "Había muchos aficionados en la calle.", "exDe": "Auf der Straße waren viele Fans.", "w": "aficionados", "alt": "In Lateinamerika auch: el hincha."},
+    {"es": "el campeón", "de": "der Meister, der Champion", "ex": "Mi equipo fue campeón el año pasado.", "exDe": "Meine Mannschaft wurde letztes Jahr Meister.", "w": "campeón"},
+    {"es": "el campeonato", "de": "die Meisterschaft", "ex": "Ganamos el campeonato en 2019.", "exDe": "Wir haben 2019 die Meisterschaft gewonnen.", "w": "campeonato"},
+    {"es": "la cancha", "de": "der Sportplatz, das Spielfeld", "ex": "Detrás de la escuela había una cancha.", "exDe": "Hinter der Schule gab es einen Sportplatz.", "w": "cancha", "alt": "In Spanien: el campo (Fußball), la pista (Tennis)."},
+    {"es": "el estadio", "de": "das Stadion", "ex": "Mi papá me llevaba al estadio cada mes.", "exDe": "Mein Vater nahm mich jeden Monat mit ins Stadion.", "w": "estadio"},
+    {"es": "la piscina", "de": "das Schwimmbad", "ex": "En verano íbamos a la piscina.", "exDe": "Im Sommer gingen wir ins Schwimmbad.", "w": "piscina", "alt": "In Mexiko: la alberca; in Argentinien: la pileta."},
+    {"es": "el gol", "de": "das Tor (Treffer)", "ex": "Mi hermano metió dos goles ayer.", "exDe": "Mein Bruder hat gestern zwei Tore geschossen.", "w": "goles"},
+    {"es": "el empate", "de": "das Unentschieden", "ex": "El partido terminó en empate.", "exDe": "Das Spiel endete unentschieden.", "w": "empate"},
+    {"es": "la victoria", "de": "der Sieg", "ex": "Celebramos la victoria hasta la medianoche.", "exDe": "Wir haben den Sieg bis Mitternacht gefeiert.", "w": "victoria"},
+    {"es": "la derrota", "de": "die Niederlage", "ex": "Fue una derrota muy triste para el equipo.", "exDe": "Es war eine sehr traurige Niederlage für die Mannschaft.", "w": "derrota"},
+    {"es": "la medalla", "de": "die Medaille", "ex": "Mi hermana ganó una medalla de oro.", "exDe": "Meine Schwester hat eine Goldmedaille gewonnen.", "w": "medalla"},
+    {"es": "el balón", "de": "der (große) Ball", "ex": "Necesitamos un balón nuevo para el partido.", "exDe": "Wir brauchen einen neuen Ball für das Spiel.", "w": "balón"},
+    {"es": "el entrenamiento", "de": "das Training", "ex": "El entrenamiento empezaba a las cinco.", "exDe": "Das Training begann um fünf.", "w": "entrenamiento"},
+    {"es": "el ajedrez", "de": "das Schach", "ex": "Mi abuelo y yo jugábamos al ajedrez.", "exDe": "Mein Großvater und ich spielten Schach.", "w": "ajedrez"},
+    {"es": "las cartas", "de": "die Spielkarten", "ex": "Por las noches jugábamos a las cartas.", "exDe": "Abends spielten wir Karten.", "w": "cartas"}
+   ]
+  },
+  {
+   "topic": "u06-antes",
+   "title": "Zeitangaben für früher und heute",
+   "kind": "other",
+   "items": [
+    {"es": "de niño", "de": "als Kind", "ex": "Mi papá vivía en el campo de niño.", "exDe": "Mein Vater wohnte als Kind auf dem Land.", "w": "de niño", "alt": "Für eine Frau: de niña."},
+    {"es": "de pequeño", "de": "als kleines Kind", "ex": "Mi hermano era muy tímido de pequeño.", "exDe": "Mein Bruder war als kleines Kind sehr schüchtern.", "w": "de pequeño", "alt": "In Lateinamerika auch: de chico."},
+    {"es": "de joven", "de": "in jungen Jahren", "ex": "Mi abuela bailaba mucho de joven.", "exDe": "Meine Großmutter tanzte in jungen Jahren viel.", "w": "de joven"},
+    {"es": "en aquella época", "de": "damals, zu jener Zeit", "ex": "No teníamos carro en aquella época.", "exDe": "Damals hatten wir kein Auto.", "w": "en aquella época"},
+    {"es": "en aquel entonces", "de": "damals", "ex": "Mis padres vivían en Lima en aquel entonces.", "exDe": "Meine Eltern wohnten damals in Lima.", "w": "en aquel entonces"},
+    {"es": "cuando era pequeño", "de": "als ich klein war", "ex": "Tenía un perro cuando era pequeño.", "exDe": "Ich hatte einen Hund, als ich klein war.", "w": "cuando era pequeño"},
+    {"es": "cuando tenía diez años", "de": "als ich zehn (Jahre alt) war", "ex": "Aprendí a nadar cuando tenía diez años.", "exDe": "Ich habe schwimmen gelernt, als ich zehn war.", "w": "cuando tenía diez años"},
+    {"es": "todos los veranos", "de": "jeden Sommer", "ex": "Íbamos a la playa todos los veranos.", "exDe": "Wir fuhren jeden Sommer an den Strand.", "w": "todos los veranos"},
+    {"es": "cada domingo", "de": "jeden Sonntag", "ex": "Visitábamos a mis abuelos cada domingo.", "exDe": "Wir besuchten jeden Sonntag meine Großeltern.", "w": "cada domingo"},
+    {"es": "todas las tardes", "de": "jeden Nachmittag", "ex": "Juego con mis hijos todas las tardes.", "exDe": "Ich spiele jeden Nachmittag mit meinen Kindern.", "w": "todas las tardes"},
+    {"es": "casi todos los días", "de": "fast jeden Tag", "ex": "Hablo con mi madre casi todos los días.", "exDe": "Ich spreche fast jeden Tag mit meiner Mutter.", "w": "casi todos los días"},
+    {"es": "por lo general", "de": "in der Regel, meistens", "ex": "En casa cenábamos por lo general a las ocho.", "exDe": "Zu Hause aßen wir in der Regel um acht zu Abend.", "w": "por lo general"},
+    {"es": "de costumbre", "de": "gewöhnlich, üblich", "ex": "Ese día salí más temprano que de costumbre.", "exDe": "An dem Tag bin ich früher als gewöhnlich losgegangen.", "w": "de costumbre"},
+    {"es": "como siempre", "de": "wie immer", "ex": "Mi tío llegó tarde, como siempre.", "exDe": "Mein Onkel kam wie immer zu spät.", "w": "como siempre"},
+    {"es": "con frecuencia", "de": "häufig", "ex": "Antes íbamos al cine con frecuencia.", "exDe": "Früher gingen wir häufig ins Kino.", "w": "con frecuencia"},
+    {"es": "a diario", "de": "täglich", "ex": "Mi abuelo leía el periódico a diario.", "exDe": "Mein Großvater las täglich die Zeitung.", "w": "a diario"},
+    {"es": "durante años", "de": "jahrelang", "ex": "Jugué en el mismo equipo durante años.", "exDe": "Ich habe jahrelang in derselben Mannschaft gespielt.", "w": "durante años"},
+    {"es": "ya no", "de": "nicht mehr", "ex": "Mi hermano ya no juega al fútbol.", "exDe": "Mein Bruder spielt nicht mehr Fußball.", "w": "ya no"},
+    {"es": "hoy en día", "de": "heutzutage", "ex": "Los niños juegan menos en la calle hoy en día.", "exDe": "Heutzutage spielen die Kinder weniger auf der Straße.", "w": "hoy en día"},
+    {"es": "actualmente", "de": "zurzeit, derzeit", "ex": "Mi hija vive actualmente en Bogotá.", "exDe": "Meine Tochter wohnt zurzeit in Bogotá.", "w": "actualmente"},
+    {"es": "ahora", "de": "jetzt", "ex": "Antes vivía en el campo, ahora vivo en Lima.", "exDe": "Früher wohnte ich auf dem Land, jetzt wohne ich in Lima.", "w": "ahora"},
+    {"es": "antiguamente", "de": "früher, in alten Zeiten", "ex": "Antiguamente la gente viajaba a caballo.", "exDe": "Früher reisten die Leute zu Pferd.", "w": "Antiguamente"},
+    {"es": "en mis tiempos", "de": "zu meiner Zeit", "ex": "No había internet en mis tiempos.", "exDe": "Zu meiner Zeit gab es kein Internet.", "w": "en mis tiempos"},
+    {"es": "en los años noventa", "de": "in den Neunzigerjahren", "ex": "Mi familia vivía en Chile en los años noventa.", "exDe": "Meine Familie wohnte in den Neunzigerjahren in Chile.", "w": "en los años noventa"}
+   ]
+  }
+ ],
+ "sentences": [
+  {"es": "De niño vivía en un pueblo cerca del mar.", "de": "Als Kind wohnte ich in einem Dorf in der Nähe des Meeres.", "form": "vivía", "verb": "vivir", "tense": "imperf", "person": 0},
+  {"es": "Mi abuela era muy cariñosa con todos sus nietos.", "de": "Meine Großmutter war sehr liebevoll zu all ihren Enkeln.", "form": "era", "verb": "ser", "tense": "imperf", "person": 2},
+  {"es": "Todos los veranos íbamos a la playa con mis primos.", "de": "Jeden Sommer fuhren wir mit meinen Cousins an den Strand.", "form": "íbamos", "verb": "ir", "tense": "imperf", "person": 3},
+  {"es": "Los sábados veíamos caricaturas toda la mañana.", "de": "Samstags schauten wir den ganzen Vormittag Zeichentrickfilme.", "form": "veíamos", "verb": "ver", "tense": "imperf", "person": 3},
+  {"es": "Cuando tenía ocho años, pasaba horas en el columpio.", "de": "Als ich acht war, verbrachte ich Stunden auf der Schaukel.", "form": "tenía", "verb": "tener", "tense": "imperf", "person": 0},
+  {"es": "Ya eran las diez de la noche y nadie dormía.", "de": "Es war schon zehn Uhr abends und niemand schlief.", "form": "eran", "verb": "ser", "tense": "imperf", "person": 5},
+  {"es": "En el recreo jugábamos al escondite en el patio.", "de": "In der Pause spielten wir auf dem Hof Verstecken.", "form": "jugábamos", "verb": "jugar", "tense": "imperf", "person": 3},
+  {"es": "Antes había un cine en mi barrio, ahora no.", "de": "Früher gab es in meinem Viertel ein Kino, jetzt nicht mehr.", "form": "había", "verb": "haber", "tense": "imperf", "person": 2},
+  {"es": "De joven mi mamá practicaba natación a diario.", "de": "In jungen Jahren schwamm meine Mutter täglich.", "form": "practicaba", "hint": "practicar, Imperfecto (sie)"},
+  {"es": "¿A qué jugabas tú cuando eras pequeña?", "de": "Was hast du gespielt, als du klein warst?", "form": "jugabas", "verb": "jugar", "tense": "imperf", "person": 1},
+  {"es": "Antes yo tocaba la guitarra, pero ya no.", "de": "Früher spielte ich Gitarre, aber jetzt nicht mehr.", "form": "tocaba", "verb": "tocar", "tense": "imperf", "person": 0},
+  {"es": "De joven mi papá solía correr por las mañanas.", "de": "In jungen Jahren ging mein Vater morgens gewöhnlich laufen.", "form": "solía", "hint": "soler, Imperfecto (er)"},
+  {"es": "Nosotros solíamos almorzar con los abuelos cada domingo.", "de": "Wir aßen gewöhnlich jeden Sonntag mit den Großeltern zu Mittag.", "form": "solíamos", "hint": "soler, Imperfecto (wir)"},
+  {"es": "Antes comía mucha carne, ahora soy vegetariana.", "de": "Früher aß ich viel Fleisch, jetzt bin ich Vegetarierin.", "form": "comía", "verb": "comer", "tense": "imperf", "person": 0},
+  {"es": "Antes jugaba al tenis, pero ya no tengo tiempo.", "de": "Früher spielte ich Tennis, aber ich habe keine Zeit mehr.", "form": "ya no", "hint": "nicht mehr"},
+  {"es": "Mi abuelo tiene noventa años y todavía maneja su carro.", "de": "Mein Großvater ist neunzig und fährt immer noch sein Auto.", "form": "todavía", "hint": "immer noch (Gegenstück zu ya no, nicht aún)"},
+  {"es": "En mi escuela nadie llevaba uniforme.", "de": "An meiner Schule trug niemand eine Uniform.", "form": "nadie", "hint": "niemand"},
+  {"es": "En mi equipo todos tenían un apodo divertido.", "de": "In meiner Mannschaft hatten alle einen lustigen Spitznamen.", "form": "todos", "hint": "alle"},
+  {"es": "En mi pueblo algunos niños iban a la escuela en bicicleta.", "de": "In meinem Dorf fuhren einige Kinder mit dem Fahrrad zur Schule.", "form": "algunos", "hint": "einige"},
+  {"es": "En mi pueblo no había ningún estadio.", "de": "In meinem Dorf gab es kein Stadion.", "form": "ningún", "hint": "kein (vor maskulinem Nomen)"},
+  {"es": "Mi hermana jugaba al básquetbol en el equipo de la escuela.", "de": "Meine Schwester spielte in der Schulmannschaft Basketball.", "form": "al", "hint": "jugar + Präposition mit Artikel"},
+  {"es": "Hoy en día hay muchas canchas, pero antes había pocas.", "de": "Heutzutage gibt es viele Sportplätze, aber früher gab es wenige.", "form": "hay", "hint": "es gibt (heute)"},
+  {"es": "Mis hermanos leían historietas todas las tardes.", "de": "Meine Brüder lasen jeden Nachmittag Comics.", "form": "leían", "verb": "leer", "tense": "imperf", "person": 5},
+  {"es": "De pequeña me levantaba a las seis casi todos los días.", "de": "Als kleines Kind stand ich fast jeden Tag um sechs auf.", "form": "me levantaba", "verb": "levantarse", "tense": "imperf", "person": 0}
+ ],
+ "dialog": {
+  "title": "Wie war das früher, Oma?",
+  "lines": [
+   {"who": "Valeria", "es": "Abuela, ¿cómo era tu vida cuando eras niña?", "de": "Oma, wie war dein Leben, als du ein Kind warst?"},
+   {"who": "Rosa", "es": "Muy diferente, hijita. Vivíamos en una casa pequeña en Barranco.", "de": "Ganz anders, mein Kind. Wir wohnten in einem kleinen Haus in Barranco."},
+   {"who": "Valeria", "es": "¿Y cómo era tu escuela?", "de": "Und wie war deine Schule?"},
+   {"who": "Rosa", "es": "Era solo para niñas. Todas llevábamos uniforme gris e íbamos a pie.", "de": "Sie war nur für Mädchen. Wir trugen alle eine graue Uniform und gingen zu Fuß."},
+   {"who": "Valeria", "es": "¿A qué jugaban ustedes después de clases?", "de": "Was habt ihr nach dem Unterricht gespielt?"},
+   {"who": "Rosa", "es": "Jugábamos en la calle: a la pelota, al escondite... Casi no había carros.", "de": "Wir spielten auf der Straße: Ball, Verstecken ... Es gab fast keine Autos."},
+   {"who": "Valeria", "es": "¿No veían televisión?", "de": "Habt ihr nicht ferngesehen?"},
+   {"who": "Rosa", "es": "No, en casa no había tele. Por las noches escuchábamos la radio.", "de": "Nein, zu Hause gab es keinen Fernseher. Abends hörten wir Radio."},
+   {"who": "Valeria", "es": "¿Y qué hacían los domingos?", "de": "Und was habt ihr sonntags gemacht?"},
+   {"who": "Rosa", "es": "Íbamos a misa y luego toda la familia almorzaba en casa de mi abuela.", "de": "Wir gingen in die Messe, und dann aß die ganze Familie bei meiner Großmutter zu Mittag."},
+   {"who": "Valeria", "es": "¡Qué bonito! Ahora cada uno come mirando su celular.", "de": "Wie schön! Heute isst jeder mit dem Blick aufs Handy."},
+   {"who": "Rosa", "es": "Sí, antes hablábamos más. Pero hoy en día la vida es más cómoda.", "de": "Ja, früher redeten wir mehr. Aber heutzutage ist das Leben bequemer."},
+   {"who": "Valeria", "es": "¿Todavía ves a tus amigas de esa época?", "de": "Siehst du deine Freundinnen von damals noch?"},
+   {"who": "Rosa", "es": "A algunas sí. Ya no jugamos en la calle, pero todavía nos reímos mucho.", "de": "Einige schon. Wir spielen nicht mehr auf der Straße, aber wir lachen immer noch viel."}
+  ],
+  "questions": [
+   {"q": "Wie kam Rosa als Kind zur Schule?", "options": ["Zu Fuß", "Mit dem Bus", "Mit dem Auto ihres Vaters"], "answer": "Zu Fuß"},
+   {"q": "Was machte die Familie abends?", "options": ["Sie hörte Radio.", "Sie sah fern.", "Sie spielte Karten."], "answer": "Sie hörte Radio."},
+   {"q": "Wo aß die Familie sonntags zu Mittag?", "options": ["Bei Rosas Großmutter", "In einem Restaurant", "In der Schule"], "answer": "Bei Rosas Großmutter"},
+   {"q": "Was findet Rosa heute besser als früher?", "options": ["Das Leben ist bequemer.", "Die Leute reden mehr miteinander.", "Die Kinder spielen mehr auf der Straße."], "answer": "Das Leben ist bequemer."}
+  ]
+ }
+}

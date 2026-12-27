@@ -1,0 +1,173 @@
+{
+ "n": 20,
+ "title": "Geld, Bank und Zukunftspläne",
+ "es": "Cuando tenga dinero...",
+ "level": "B1",
+ "goals": [
+  "Ich kann sagen, was ich tun werde, sobald etwas eintritt.",
+  "Ich kann Zweck und Grund klar unterscheiden und ausdrücken.",
+  "Ich kann in der Bank und beim Bezahlen das Nötige erledigen.",
+  "Ich kann über Preise, Einkommen und Ausgaben sprechen und Zahlen nennen."
+ ],
+ "tenses": ["subj"],
+ "uses": [],
+ "grammar": [
+  {
+   "title": "Zeitsätze mit Zukunftsbezug: cuando, en cuanto, hasta que + subjuntivo",
+   "html": "<p>Im Deutschen sagst du „Wenn ich Geld <em>habe</em>, kaufe ich ein Auto“. Im Spanischen steht im Nebensatz der <b>subjuntivo</b>, sobald das Ereignis noch in der Zukunft liegt, also noch nicht eingetreten ist. Der Hauptsatz steht im Futuro, mit <i>ir a</i> oder im Imperativ.</p><table><tr><th>Konjunktion</th><th>Bedeutung</th></tr><tr><td><b>cuando</b></td><td>wenn, sobald</td></tr><tr><td><b>en cuanto / tan pronto como</b></td><td>sobald</td></tr><tr><td><b>hasta que</b></td><td>bis</td></tr><tr><td><b>después de que</b></td><td>nachdem</td></tr><tr><td><b>antes de que</b></td><td>bevor (immer subjuntivo!)</td></tr></table><ul><li><i>Cuando <b>tenga</b> dinero, compraré un carro.</i> – Wenn ich Geld habe, kaufe ich ein Auto.</li><li><i>Llámame en cuanto <b>llegues</b>.</i> – Ruf mich an, sobald du ankommst.</li><li><i>No firmes hasta que <b>leamos</b> el contrato.</i> – Unterschreib nicht, bis wir den Vertrag gelesen haben.</li><li><i>Saca dinero antes de que <b>cierren</b>.</i> – Heb Geld ab, bevor sie schließen.</li></ul><h3>Kontrast: cuando + Indikativ</h3><p>Bei Gewohnheiten und in der Vergangenheit ist das Ereignis real, deshalb steht der Indikativ:</p><ul><li><i>Cuando <b>llego</b> a casa, ceno.</i> – (Immer) wenn ich nach Hause komme … (Gewohnheit)</li><li><i>Cuando <b>llegué</b>, cené.</i> – Als ich ankam … (Vergangenheit)</li><li><i>Cuando <b>llegue</b>, cenaré.</i> – Wenn ich ankomme … (Zukunft)</li></ul><p><strong>Typische Fehler:</strong> Nach <i>cuando</i> steht nie das Futuro: nicht „cuando tendré“, sondern <i>cuando <b>tenga</b></i>. Und: Bei gleichem Subjekt nimmst du <i>antes de / después de / hasta</i> + Infinitiv: <i>Antes de <b>pagar</b>, reviso el saldo.</i> Das deutsche „wenn“ als Bedingung ist dagegen <i>si</i> + Präsens: <i>Si tengo dinero, voy.</i></p>"
+  },
+  {
+   "title": "Zweck und Grund: para (que) und por",
+   "html": "<p><b>para + infinitivo</b> („um zu“) benutzt du, wenn beide Satzteile dasselbe Subjekt haben. Wechselt das Subjekt, brauchst du <b>para que + subjuntivo</b> („damit“).</p><ul><li><i>Ahorro <b>para comprar</b> una casa.</i> – Ich spare, um ein Haus zu kaufen.</li><li><i>Te presto dinero <b>para que pagues</b> la factura.</i> – Ich leihe dir Geld, damit du die Rechnung bezahlst.</li></ul><h3>por oder para?</h3><p>Beide heißen oft „für“. <b>para</b> blickt nach vorn (Ziel), <b>por</b> blickt zurück oder auf den Weg (Ursache, Tausch).</p><table><tr><th>por</th><th>para</th></tr><tr><td>Grund: <i>Gracias <b>por</b> tu ayuda.</i> (Danke für deine Hilfe.)</td><td>Zweck: <i>Es <b>para</b> ahorrar.</i> (Es ist zum Sparen.)</td></tr><tr><td>Tausch, Preis: <i>Pagué cien soles <b>por</b> el libro.</i> (… für das Buch bezahlt.)</td><td>Empfänger: <i>Es <b>para</b> mi hermana.</i> (Es ist für meine Schwester.)</td></tr><tr><td>Dauer: <i>Viví allí <b>por</b> dos años.</i> (zwei Jahre lang)</td><td>Frist: <i>Lo necesito <b>para</b> el lunes.</i> (bis Montag)</td></tr><tr><td>Weg: <i>Pasamos <b>por</b> el centro.</i> (durch das Zentrum)</td><td>Richtung: <i>Salgo <b>para</b> Lima.</i> (Ich breche nach Lima auf.)</td></tr><tr><td>Mittel: <i>Te llamo <b>por</b> teléfono.</i> (per Telefon)</td><td>Meinung: <i><b>Para</b> mí, es caro.</i> (Für mich / Meiner Meinung nach …)</td></tr></table><p><strong>Typische Fehler:</strong> „Danke für“ ist immer <i>gracias <b>por</b></i>. Ein Preis im Tausch steht mit <i>por</i> (<i>lo compré por veinte dólares</i>). Nach <i>para que</i> steht nie der Indikativ: nicht „para que pagas“, sondern <i>para que <b>pagues</b></i>. Und „weil / wegen“ ist <i>porque / por</i>, niemals <i>para</i>: <i>Llegué tarde <b>por</b> el tráfico.</i> – Ich kam wegen des Verkehrs zu spät.</p>"
+  },
+  {
+   "title": "Verben mit fester Präposition und große Zahlen",
+   "html": "<p>Viele Verben verlangen eine feste Präposition, die oft nicht der deutschen entspricht. Lerne sie immer zusammen mit dem Verb:</p><table><tr><th>Spanisch</th><th>Deutsch</th></tr><tr><td>pensar <b>en</b></td><td>denken an</td></tr><tr><td>soñar <b>con</b></td><td>träumen von</td></tr><tr><td>depender <b>de</b></td><td>abhängen von</td></tr><tr><td>acordarse <b>de</b></td><td>sich erinnern an</td></tr><tr><td>confiar <b>en</b></td><td>vertrauen (auf)</td></tr><tr><td>invertir <b>en</b></td><td>investieren in</td></tr><tr><td>insistir <b>en</b></td><td>bestehen auf</td></tr><tr><td>tratar <b>de</b> + Infinitiv</td><td>versuchen zu</td></tr></table><ul><li><i>Sueño <b>con</b> abrir un negocio.</i> – Ich träume davon, ein Geschäft zu eröffnen.</li><li><i>Pienso mucho <b>en</b> el futuro.</i> – Ich denke viel an die Zukunft.</li><li><i>Depende <b>del</b> precio.</i> – Es hängt vom Preis ab.</li></ul><p><strong>Typische Fehler:</strong> nicht „soñar de“, nicht „pensar a“, nicht „depender en“. Nach der Präposition steht der Infinitiv, nie ein Gerundium: <i>Insisto <b>en pagar</b> yo.</i> – Ich bestehe darauf, selbst zu zahlen.</p><p>Die Grundpräpositionen im Überblick: <b>a</b> (Richtung, Uhrzeit, Person als Objekt: <i>Llamo <b>a</b> la asesora</i>), <b>de</b> (Herkunft, Besitz), <b>en</b> (Ort: in, auf, an), <b>con</b> / <b>sin</b> (mit / ohne: <i>un crédito <b>sin</b> comisión</i>), <b>sobre</b> (auf, über ein Thema), <b>desde … hasta</b> (von … bis: <i>Abren <b>desde</b> las nueve <b>hasta</b> las cinco</i> – Sie haben von neun bis fünf geöffnet).</p><h3>Große Zahlen, Prozent, Preise</h3><ul><li><b>cien</b> allein und vor Nomen, <b>ciento</b> vor weiteren Zahlen: <i>cien soles, ciento veinte soles</i>.</li><li>Hunderter gleichen sich an: <i>doscient<b>os</b> pesos, doscient<b>as</b> personas</i>.</li><li><b>mil</b> ohne „ein“: <i>mil dólares, tres mil</i>. Aber: <i><b>un millón de</b> pesos, dos millones de habitantes</i>.</li><li>Prozent mit Artikel: <i>El interés es <b>del ocho por ciento</b>. Subió <b>un diez por ciento</b>.</i></li><li>Preise: <i>¿Cuánto cuesta? – Cuesta mil quinientos soles.</i></li></ul><p>Zur Wiederholung: Reale Bedingungen bildest du weiter mit <i>si</i> + Präsens + Futuro: <i>Si bajan los precios, compraremos el departamento.</i></p>"
+  }
+ ],
+ "vocab": [
+  {
+   "topic": "u20-dinero",
+   "title": "Geld, Bank und Wirtschaft",
+   "kind": "noun",
+   "items": [
+    {"es": "la cuenta bancaria", "de": "das Bankkonto", "ex": "Abrí una cuenta bancaria en Lima.", "exDe": "Ich habe in Lima ein Bankkonto eröffnet.", "w": "cuenta bancaria"},
+    {"es": "el cajero automático", "de": "der Geldautomat", "ex": "El cajero automático no me devolvió la tarjeta.", "exDe": "Der Geldautomat hat mir die Karte nicht zurückgegeben.", "w": "cajero automático"},
+    {"es": "el préstamo", "de": "das Darlehen, der Kredit", "ex": "Pedimos un préstamo para comprar el carro.", "exDe": "Wir haben ein Darlehen aufgenommen, um das Auto zu kaufen.", "w": "préstamo"},
+    {"es": "la deuda", "de": "die Schuld, die Schulden", "ex": "Cuando pague la deuda, estaré más tranquilo.", "exDe": "Wenn ich die Schulden bezahlt habe, bin ich ruhiger.", "w": "deuda"},
+    {"es": "el ahorro", "de": "die Ersparnis, das Sparen", "ex": "Gastó todos sus ahorros en el viaje.", "exDe": "Er hat all seine Ersparnisse für die Reise ausgegeben.", "w": "ahorros"},
+    {"es": "el interés", "de": "der Zins, die Zinsen", "ex": "Este banco cobra un interés muy alto.", "exDe": "Diese Bank verlangt sehr hohe Zinsen.", "w": "interés"},
+    {"es": "el impuesto", "de": "die Steuer", "ex": "El impuesto sobre la gasolina subió otra vez.", "exDe": "Die Steuer auf Benzin ist schon wieder gestiegen.", "w": "impuesto"},
+    {"es": "la factura", "de": "die Rechnung", "ex": "¿Ya pagaste la factura de la luz?", "exDe": "Hast du die Stromrechnung schon bezahlt?", "w": "factura"},
+    {"es": "el presupuesto", "de": "das Budget, der Kostenvoranschlag", "ex": "Hicimos un presupuesto para las vacaciones.", "exDe": "Wir haben ein Budget für den Urlaub aufgestellt.", "w": "presupuesto"},
+    {"es": "el gasto", "de": "die Ausgabe", "ex": "La renta es mi gasto más grande.", "exDe": "Die Miete ist meine größte Ausgabe.", "w": "gasto"},
+    {"es": "el ingreso", "de": "das Einkommen, die Einnahme", "ex": "Sus ingresos bajaron mucho el año pasado.", "exDe": "Seine Einnahmen sind letztes Jahr stark gesunken.", "w": "ingresos"},
+    {"es": "la ganancia", "de": "der Gewinn", "ex": "La tienda no dio ninguna ganancia este año.", "exDe": "Der Laden hat dieses Jahr keinen Gewinn gebracht.", "w": "ganancia"},
+    {"es": "la moneda", "de": "die Münze; die Währung", "ex": "El sol es la moneda de Perú.", "exDe": "Der Sol ist die Währung von Peru.", "w": "moneda"},
+    {"es": "el billete", "de": "der Geldschein", "ex": "Solo tengo un billete de cien pesos.", "exDe": "Ich habe nur einen Hundert-Peso-Schein.", "w": "billete", "alt": "In Spanien auch: die Fahrkarte, das Ticket (Lateinamerika: el boleto)."},
+    {"es": "la transferencia", "de": "die Überweisung", "ex": "Te hice la transferencia ayer por la tarde.", "exDe": "Ich habe dir die Überweisung gestern Nachmittag gemacht.", "w": "transferencia"},
+    {"es": "la inversión", "de": "die Investition, die Geldanlage", "ex": "Comprar ese departamento fue una buena inversión.", "exDe": "Diese Wohnung zu kaufen war eine gute Investition.", "w": "inversión"},
+    {"es": "la economía", "de": "die Wirtschaft", "ex": "La economía del país creció el año pasado.", "exDe": "Die Wirtschaft des Landes ist letztes Jahr gewachsen.", "w": "economía"},
+    {"es": "el negocio", "de": "das Geschäft", "ex": "Mi tía tenía un negocio de flores.", "exDe": "Meine Tante hatte ein Blumengeschäft.", "w": "negocio"},
+    {"es": "la inflación", "de": "die Inflation", "ex": "Con tanta inflación, todo cuesta más.", "exDe": "Bei so viel Inflation kostet alles mehr.", "w": "inflación"},
+    {"es": "el crédito", "de": "der Kredit", "ex": "El banco no nos quiso dar el crédito.", "exDe": "Die Bank wollte uns den Kredit nicht geben.", "w": "crédito"},
+    {"es": "la tarjeta de crédito", "de": "die Kreditkarte", "ex": "¿Puedo pagar con tarjeta de crédito?", "exDe": "Kann ich mit Kreditkarte bezahlen?", "w": "tarjeta de crédito"},
+    {"es": "el saldo", "de": "der Kontostand, das Guthaben", "ex": "Consulté mi saldo desde el celular.", "exDe": "Ich habe meinen Kontostand vom Handy aus abgefragt.", "w": "saldo"},
+    {"es": "la comisión", "de": "die Gebühr, die Provision", "ex": "Me cobraron una comisión por sacar dinero.", "exDe": "Sie haben mir eine Gebühr fürs Geldabheben berechnet.", "w": "comisión"},
+    {"es": "el vuelto", "de": "das Wechselgeld", "ex": "El taxista no tenía vuelto.", "exDe": "Der Taxifahrer hatte kein Wechselgeld.", "w": "vuelto", "alt": "In Mexiko: el cambio; in Spanien: la vuelta."}
+   ]
+  },
+  {
+   "topic": "u20-finanzas",
+   "title": "Verben: Geld und Geschäfte",
+   "kind": "verb",
+   "items": [
+    {"es": "pagar", "de": "zahlen, bezahlen", "ex": "Te pagaré en cuanto reciba mi sueldo.", "exDe": "Ich bezahle dich, sobald ich mein Gehalt bekomme.", "w": "pagaré"},
+    {"es": "cobrar", "de": "kassieren, berechnen; (Gehalt) bekommen", "ex": "¿Cuánto cobran por abrir una cuenta?", "exDe": "Wie viel verlangen sie für eine Kontoeröffnung?", "w": "cobran"},
+    {"es": "costar", "de": "kosten", "ex": "Los boletos costaron trescientos dólares.", "exDe": "Die Tickets haben dreihundert Dollar gekostet.", "w": "costaron"},
+    {"es": "valer", "de": "wert sein, kosten", "ex": "Esta casa vale más de un millón.", "exDe": "Dieses Haus ist mehr als eine Million wert.", "w": "vale"},
+    {"es": "deber", "de": "schulden", "ex": "Todavía le debo cien soles a mi hermano.", "exDe": "Ich schulde meinem Bruder noch hundert Soles.", "w": "debo"},
+    {"es": "invertir", "de": "investieren, anlegen", "ex": "Invirtieron todo su dinero en la empresa.", "exDe": "Sie haben ihr ganzes Geld in die Firma investiert.", "w": "Invirtieron"},
+    {"es": "pedir prestado", "de": "sich (etwas) leihen, borgen", "ex": "Le pedí prestado el carro a mi papá.", "exDe": "Ich habe mir das Auto von meinem Vater geliehen.", "w": "pedí prestado"},
+    {"es": "retirar", "de": "abheben", "ex": "Ayer retiré doscientos soles del cajero.", "exDe": "Gestern habe ich zweihundert Soles am Automaten abgehoben.", "w": "retiré"},
+    {"es": "sacar dinero", "de": "Geld abheben", "ex": "Voy a sacar dinero antes de que cierren.", "exDe": "Ich hebe Geld ab, bevor sie schließen.", "w": "sacar dinero"},
+    {"es": "depositar", "de": "einzahlen", "ex": "Mi jefe me depositó el sueldo ayer.", "exDe": "Mein Chef hat mir gestern das Gehalt eingezahlt.", "w": "depositó"},
+    {"es": "transferir", "de": "überweisen", "ex": "Te transfiero el dinero cuando llegue a casa.", "exDe": "Ich überweise dir das Geld, wenn ich nach Hause komme.", "w": "transfiero"},
+    {"es": "endeudarse", "de": "sich verschulden", "ex": "Se endeudaron para pagar la boda.", "exDe": "Sie haben sich verschuldet, um die Hochzeit zu bezahlen.", "w": "Se endeudaron"},
+    {"es": "financiar", "de": "finanzieren", "ex": "El banco financió la mitad del proyecto.", "exDe": "Die Bank hat die Hälfte des Projekts finanziert.", "w": "financió"},
+    {"es": "ganarse la vida", "de": "seinen Lebensunterhalt verdienen", "ex": "Mi abuelo se ganaba la vida vendiendo fruta.", "exDe": "Mein Großvater verdiente seinen Lebensunterhalt mit dem Verkauf von Obst.", "w": "se ganaba la vida"},
+    {"es": "exportar", "de": "exportieren, ausführen", "ex": "Perú exporta mucha fruta a Europa.", "exDe": "Peru exportiert viel Obst nach Europa.", "w": "exporta"},
+    {"es": "fabricar", "de": "herstellen", "ex": "Antes fabricaban carros en esta ciudad.", "exDe": "Früher wurden in dieser Stadt Autos hergestellt.", "w": "fabricaban"},
+    {"es": "negociar", "de": "verhandeln, aushandeln", "ex": "Negociamos el precio durante una hora.", "exDe": "Wir haben eine Stunde lang über den Preis verhandelt.", "w": "Negociamos"},
+    {"es": "calcular", "de": "berechnen, ausrechnen", "ex": "Calcula cuánto necesitamos para el viaje.", "exDe": "Rechne aus, wie viel wir für die Reise brauchen.", "w": "Calcula"},
+    {"es": "sumar", "de": "addieren, zusammenzählen", "ex": "Sumé todos los gastos del mes.", "exDe": "Ich habe alle Ausgaben des Monats zusammengezählt.", "w": "Sumé"},
+    {"es": "restar", "de": "abziehen, subtrahieren", "ex": "Tienes que restar los impuestos del sueldo.", "exDe": "Du musst die Steuern vom Gehalt abziehen.", "w": "restar"},
+    {"es": "comparar", "de": "vergleichen", "ex": "Compara los precios antes de comprar.", "exDe": "Vergleiche die Preise, bevor du kaufst.", "w": "Compara"},
+    {"es": "alcanzar", "de": "reichen, ausreichen", "ex": "El dinero no nos alcanzó para el taxi.", "exDe": "Das Geld hat uns nicht fürs Taxi gereicht.", "w": "alcanzó"},
+    {"es": "sobrar", "de": "übrig bleiben", "ex": "Si sobra dinero, iremos a cenar.", "exDe": "Wenn Geld übrig bleibt, gehen wir essen.", "w": "sobra"},
+    {"es": "faltar", "de": "fehlen", "ex": "Me faltan diez soles para el boleto.", "exDe": "Mir fehlen zehn Soles für das Ticket.", "w": "faltan"}
+   ]
+  },
+  {
+   "topic": "u20-porpara",
+   "title": "por, para und Konjunktionen für Zeit und Zweck",
+   "kind": "other",
+   "items": [
+    {"es": "para que", "de": "damit", "ex": "Te lo presto para que pagues la renta.", "exDe": "Ich leihe es dir, damit du die Miete bezahlst.", "w": "para que"},
+    {"es": "en cuanto", "de": "sobald", "ex": "Llámame en cuanto llegues al banco.", "exDe": "Ruf mich an, sobald du bei der Bank ankommst.", "w": "en cuanto"},
+    {"es": "tan pronto como", "de": "sobald", "ex": "Te pagaré tan pronto como pueda.", "exDe": "Ich bezahle dich, sobald ich kann.", "w": "tan pronto como"},
+    {"es": "hasta que", "de": "bis (Konjunktion)", "ex": "No compres nada hasta que yo llegue.", "exDe": "Kauf nichts, bis ich komme.", "w": "hasta que"},
+    {"es": "antes de que", "de": "bevor", "ex": "Vámonos antes de que cierren la tienda.", "exDe": "Lass uns gehen, bevor sie den Laden schließen.", "w": "antes de que"},
+    {"es": "después de que", "de": "nachdem", "ex": "Hablaremos después de que termines de trabajar.", "exDe": "Wir reden, nachdem du mit der Arbeit fertig bist.", "w": "después de que"},
+    {"es": "por culpa de", "de": "wegen, durch die Schuld von", "ex": "Llegué tarde por culpa de mi hermano.", "exDe": "Ich bin wegen meines Bruders zu spät gekommen.", "w": "por culpa de"},
+    {"es": "gracias a", "de": "dank", "ex": "Gracias a mis padres pude estudiar.", "exDe": "Dank meiner Eltern konnte ich studieren.", "w": "Gracias a"},
+    {"es": "a causa de", "de": "wegen, aufgrund von", "ex": "Cerraron la fábrica a causa de la crisis.", "exDe": "Sie haben die Fabrik wegen der Krise geschlossen.", "w": "a causa de"},
+    {"es": "debido a", "de": "aufgrund von, infolge", "ex": "Los precios subieron debido a la inflación.", "exDe": "Die Preise sind aufgrund der Inflation gestiegen.", "w": "debido a"},
+    {"es": "por si acaso", "de": "für alle Fälle, vorsichtshalber", "ex": "Lleva efectivo por si acaso.", "exDe": "Nimm für alle Fälle Bargeld mit.", "w": "por si acaso"},
+    {"es": "por ciento", "de": "Prozent", "ex": "Los precios subieron un diez por ciento.", "exDe": "Die Preise sind um zehn Prozent gestiegen.", "w": "por ciento"},
+    {"es": "por cierto", "de": "übrigens", "ex": "Por cierto, ¿ya pagaste la luz?", "exDe": "Übrigens, hast du den Strom schon bezahlt?", "w": "Por cierto"},
+    {"es": "por lo visto", "de": "anscheinend, offenbar", "ex": "Por lo visto, el banco ya cerró.", "exDe": "Anscheinend hat die Bank schon geschlossen.", "w": "Por lo visto"},
+    {"es": "por casualidad", "de": "zufällig", "ex": "Encontré este trabajo por casualidad.", "exDe": "Ich habe diese Arbeit zufällig gefunden.", "w": "por casualidad"},
+    {"es": "para siempre", "de": "für immer", "ex": "No voy a vivir aquí para siempre.", "exDe": "Ich werde nicht für immer hier wohnen.", "w": "para siempre"},
+    {"es": "para nada", "de": "überhaupt nicht", "ex": "Ese carro no me gustó para nada.", "exDe": "Dieses Auto hat mir überhaupt nicht gefallen.", "w": "para nada"},
+    {"es": "para colmo", "de": "zu allem Überfluss", "ex": "Perdí la cartera y, para colmo, llovía.", "exDe": "Ich verlor den Geldbeutel, und zu allem Überfluss regnete es.", "w": "para colmo"},
+    {"es": "por adelantado", "de": "im Voraus", "ex": "Tuvimos que pagar dos meses por adelantado.", "exDe": "Wir mussten zwei Monate im Voraus bezahlen.", "w": "por adelantado"},
+    {"es": "a cambio de", "de": "im Tausch gegen, als Gegenleistung für", "ex": "Me dio su bicicleta a cambio de mi guitarra.", "exDe": "Er gab mir sein Fahrrad im Tausch gegen meine Gitarre.", "w": "a cambio de"},
+    {"es": "en vez de", "de": "anstatt, statt", "ex": "Ahorra en vez de gastar tanto.", "exDe": "Spare, anstatt so viel auszugeben.", "w": "en vez de"},
+    {"es": "a plazos", "de": "in Raten, auf Raten", "ex": "Compramos la lavadora a plazos.", "exDe": "Wir haben die Waschmaschine auf Raten gekauft.", "w": "a plazos", "alt": "In Lateinamerika häufig auch: en cuotas."},
+    {"es": "en efectivo", "de": "in bar, bar", "ex": "¿Va a pagar en efectivo o con tarjeta?", "exDe": "Zahlen Sie bar oder mit Karte?", "w": "en efectivo"},
+    {"es": "al contado", "de": "bar, in einer Summe (nicht auf Raten)", "ex": "Mi tío pagó el carro al contado.", "exDe": "Mein Onkel hat das Auto in einer Summe bezahlt.", "w": "al contado"}
+   ]
+  }
+ ],
+ "sentences": [
+  {"es": "Cuando tenga dinero, compraré un carro nuevo.", "de": "Wenn ich Geld habe, kaufe ich ein neues Auto.", "form": "tenga", "verb": "tener", "tense": "subj", "person": 0},
+  {"es": "En cuanto reciba el sueldo, te devolveré el préstamo.", "de": "Sobald ich das Gehalt bekomme, zahle ich dir das Darlehen zurück.", "form": "reciba", "verb": "recibir", "tense": "subj", "person": 0},
+  {"es": "Avísame cuando llegues al banco.", "de": "Sag mir Bescheid, wenn du bei der Bank ankommst.", "form": "llegues", "verb": "llegar", "tense": "subj", "person": 1},
+  {"es": "No firmes nada hasta que leamos el contrato.", "de": "Unterschreib nichts, bis wir den Vertrag gelesen haben.", "form": "leamos", "verb": "leer", "tense": "subj", "person": 3},
+  {"es": "Saca dinero antes de que cierren el banco.", "de": "Heb Geld ab, bevor sie die Bank schließen.", "form": "cierren", "verb": "cerrar", "tense": "subj", "person": 5},
+  {"es": "Tan pronto como termine de pagar el crédito, viajaremos a Cusco.", "de": "Sobald ich den Kredit abbezahlt habe, reisen wir nach Cusco.", "form": "termine", "verb": "terminar", "tense": "subj", "person": 0},
+  {"es": "Después de que paguemos la deuda, empezaremos a ahorrar.", "de": "Nachdem wir die Schulden bezahlt haben, fangen wir an zu sparen.", "form": "paguemos", "verb": "pagar", "tense": "subj", "person": 3},
+  {"es": "Cuando llegué al cajero automático, ya no había billetes.", "de": "Als ich am Geldautomaten ankam, gab es keine Scheine mehr.", "form": "llegué", "verb": "llegar", "tense": "indef", "person": 0},
+  {"es": "Cuando era estudiante, nunca tenía dinero a fin de mes.", "de": "Als ich Student war, hatte ich am Monatsende nie Geld.", "form": "era", "verb": "ser", "tense": "imperf", "person": 0},
+  {"es": "Cuando voy al mercado, siempre pago en efectivo.", "de": "Wenn ich auf den Markt gehe, zahle ich immer bar.", "form": "voy", "verb": "ir", "tense": "pres", "person": 0},
+  {"es": "Ahorro cada mes para comprar una casa.", "de": "Ich spare jeden Monat, um ein Haus zu kaufen.", "form": "comprar", "hint": "comprar: Infinitiv oder Subjuntivo? (gleiches Subjekt)"},
+  {"es": "Te presto dinero para que pagues la factura.", "de": "Ich leihe dir Geld, damit du die Rechnung bezahlst.", "form": "pagues", "verb": "pagar", "tense": "subj", "person": 1},
+  {"es": "Trabajamos mucho para que nuestros hijos vivan mejor.", "de": "Wir arbeiten viel, damit unsere Kinder besser leben.", "form": "vivan", "verb": "vivir", "tense": "subj", "person": 5},
+  {"es": "Te lo explico otra vez para que lo entiendas.", "de": "Ich erkläre es dir noch einmal, damit du es verstehst.", "form": "entiendas", "verb": "entender", "tense": "subj", "person": 1},
+  {"es": "Pagué doscientos soles por estos zapatos.", "de": "Ich habe zweihundert Soles für diese Schuhe bezahlt.", "form": "por", "hint": "für (Tausch, Preis): por oder para?"},
+  {"es": "Esta transferencia es para mi hermana.", "de": "Diese Überweisung ist für meine Schwester.", "form": "para", "hint": "für (Empfänger): por oder para?"},
+  {"es": "Necesito el presupuesto para el lunes.", "de": "Ich brauche den Kostenvoranschlag bis Montag.", "form": "para", "hint": "bis (Frist): por oder para?"},
+  {"es": "Gracias por el préstamo, me ayudaste mucho.", "de": "Danke für das Darlehen, du hast mir sehr geholfen.", "form": "por", "hint": "für (Grund des Dankes): por oder para?"},
+  {"es": "Para mí, esta comisión es demasiado alta.", "de": "Meiner Meinung nach ist diese Gebühr zu hoch.", "form": "Para", "hint": "Meinung („für mich“): por oder para?"},
+  {"es": "Perdimos el negocio por la crisis.", "de": "Wir haben das Geschäft wegen der Krise verloren.", "form": "por", "hint": "wegen (Grund): por oder para?"},
+  {"es": "Siempre pienso en el futuro de mis hijos.", "de": "Ich denke immer an die Zukunft meiner Kinder.", "form": "en", "hint": "pensar + Präposition (denken an)"},
+  {"es": "Sueño con abrir mi propio negocio.", "de": "Ich träume davon, mein eigenes Geschäft zu eröffnen.", "form": "con", "hint": "soñar + Präposition (träumen von)"},
+  {"es": "El interés depende de la inflación.", "de": "Der Zins hängt von der Inflation ab.", "form": "de", "hint": "depender + Präposition (abhängen von)"},
+  {"es": "Mis padres invirtieron sus ahorros en una pequeña tienda.", "de": "Meine Eltern haben ihre Ersparnisse in einen kleinen Laden investiert.", "form": "en", "hint": "invertir + Präposition (investieren in)"}
+ ],
+ "dialog": {
+  "title": "In der Bank: ein Kredit für die erste Wohnung",
+  "lines": [
+   {"who": "Sra. Rojas", "es": "Buenos días. ¿En qué puedo ayudarlos?", "de": "Guten Tag. Womit kann ich Ihnen helfen?"},
+   {"who": "Diego", "es": "Mi novia y yo queremos pedir un préstamo para comprar un departamento.", "de": "Meine Freundin und ich möchten ein Darlehen aufnehmen, um eine Wohnung zu kaufen."},
+   {"who": "Sra. Rojas", "es": "Muy bien. ¿Ya tienen una cuenta bancaria con nosotros?", "de": "Sehr gut. Haben Sie schon ein Bankkonto bei uns?"},
+   {"who": "Diego", "es": "Todavía no. La abriremos en cuanto usted nos explique las condiciones.", "de": "Noch nicht. Wir eröffnen es, sobald Sie uns die Bedingungen erklärt haben."},
+   {"who": "Sra. Rojas", "es": "El interés es del ocho por ciento anual y no cobramos comisión.", "de": "Der Zins beträgt acht Prozent pro Jahr, und wir berechnen keine Gebühr."},
+   {"who": "Diego", "es": "¿Y cuánto tenemos que pagar por adelantado?", "de": "Und wie viel müssen wir im Voraus bezahlen?"},
+   {"who": "Sra. Rojas", "es": "El diez por ciento del valor. Cuando lo tengan, podremos darles el crédito.", "de": "Zehn Prozent des Wertes. Wenn Sie das haben, können wir Ihnen den Kredit geben."},
+   {"who": "Diego", "es": "Hemos ahorrado cuarenta mil soles, pero todavía nos faltan diez mil.", "de": "Wir haben vierzigtausend Soles gespart, aber uns fehlen noch zehntausend."},
+   {"who": "Sra. Rojas", "es": "Entonces no firmen nada hasta que tengan esa cantidad.", "de": "Dann unterschreiben Sie nichts, bis Sie diesen Betrag haben."},
+   {"who": "Diego", "es": "De acuerdo. Ahorraremos un año más para que la deuda sea más pequeña.", "de": "Einverstanden. Wir sparen noch ein Jahr, damit die Schulden kleiner sind."},
+   {"who": "Sra. Rojas", "es": "Buena idea. Les doy este presupuesto para que lo revisen en casa.", "de": "Gute Idee. Ich gebe Ihnen diese Aufstellung mit, damit Sie sie zu Hause durchsehen."},
+   {"who": "Diego", "es": "Gracias. Tan pronto como tengamos el dinero, volveremos a verla.", "de": "Danke. Sobald wir das Geld haben, kommen wir wieder zu Ihnen."},
+   {"who": "Sra. Rojas", "es": "Los espero. Y antes de que se vayan, tomen mi tarjeta.", "de": "Ich erwarte Sie. Und bevor Sie gehen, nehmen Sie meine Karte mit."}
+  ],
+  "questions": [
+   {"q": "Wofür möchten Diego und seine Freundin das Darlehen?", "options": ["Für den Kauf einer Wohnung", "Für ein neues Auto", "Für ein eigenes Geschäft"], "answer": "Für den Kauf einer Wohnung"},
+   {"q": "Wie hoch ist der Zins pro Jahr?", "options": ["Acht Prozent", "Zehn Prozent", "Vier Prozent"], "answer": "Acht Prozent"},
+   {"q": "Wie viel Geld fehlt den beiden noch für die Anzahlung?", "options": ["Zehntausend Soles", "Vierzigtausend Soles", "Fünfzigtausend Soles"], "answer": "Zehntausend Soles"},
+   {"q": "Was rät die Beraterin?", "options": ["Nichts zu unterschreiben, bis sie den Betrag zusammenhaben", "Sofort ein Konto zu eröffnen und zu unterschreiben", "Den Kredit bei einer anderen Bank zu beantragen"], "answer": "Nichts zu unterschreiben, bis sie den Betrag zusammenhaben"}
+  ]
+ }
+}

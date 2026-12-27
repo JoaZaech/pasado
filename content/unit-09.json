@@ -1,0 +1,173 @@
+{
+ "n": 9,
+ "title": "Arbeit, Beruf und Ausbildung",
+ "es": "Mi vida profesional",
+ "level": "B1",
+ "goals": [
+  "Ich kann meinen beruflichen Werdegang und meine Aufgaben beschreiben.",
+  "Ich kann sagen, seit wann ich etwas tue, womit ich aufgehört habe und was ich weiterhin mache.",
+  "Ich kann in einem Bewerbungsgespräch über Stärken und Erfahrungen sprechen.",
+  "Ich kann Arbeitsbedingungen vergleichen und bewerten."
+ ],
+ "tenses": ["perf", "indef"],
+ "uses": ["trabajo"],
+ "grammar": [
+  {
+   "title": "Verbalperiphrasen mit Infinitiv: anfangen, aufhören, wieder tun",
+   "html": "<p>Eine Verbalperiphrase (<i>perífrasis verbal</i>) besteht aus einem konjugierten Verb, meist einer Präposition und einem Infinitiv. Zusammen drücken sie aus, in welcher Phase eine Handlung ist. Im Deutschen brauchst du dafür oft ein Adverb (wieder, gerade, fast).</p><table><tr><th>Periphrase</th><th>Bedeutung</th></tr><tr><td><b>empezar a</b> + Inf.</td><td>anfangen zu</td></tr><tr><td><b>ponerse a</b> + Inf.</td><td>sich daranmachen, (plötzlich) loslegen</td></tr><tr><td><b>volver a</b> + Inf.</td><td>etwas wieder / noch einmal tun</td></tr><tr><td><b>dejar de</b> + Inf.</td><td>aufhören zu</td></tr><tr><td><b>acabar de</b> + Inf.</td><td>gerade eben etwas getan haben</td></tr><tr><td><b>estar a punto de</b> + Inf.</td><td>kurz davor sein, etwas zu tun</td></tr></table><p>Konjugiert wird nur das erste Verb, in jeder Zeit:</p><ul><li><i><b>Empecé a</b> trabajar aquí en 2019.</i> – Ich habe 2019 angefangen, hier zu arbeiten.</li><li><i>Después del almuerzo <b>me puse a</b> escribir correos.</i> – Nach dem Mittagessen machte ich mich ans E-Mail-Schreiben.</li><li><i>La empresa <b>volvió a</b> contratar gente.</i> – Die Firma hat wieder Leute eingestellt.</li><li><i><b>Dejé de</b> fumar hace un año.</i> – Ich habe vor einem Jahr mit dem Rauchen aufgehört.</li><li><i><b>Acabo de</b> mandar mi currículum.</i> – Ich habe gerade meinen Lebenslauf abgeschickt.</li></ul><p><i>Acabar de</i> und <i>estar a punto de</i> stehen in der Vergangenheit im Imperfecto: <i><b>Acababa de</b> llegar cuando sonó el teléfono</i> (ich war gerade angekommen); <i><b>Estaba a punto de</b> salir</i> (ich wollte gerade gehen).</p><p><b>Typische Fehler:</b> die Präposition vergessen (<i>empecé trabajar</i>) oder vertauschen (<i>dejar a</i> statt <b>dejar de</b>); „wieder“ mit <i>otra vez</i> überstrapazieren, wo <b>volver a</b> natürlicher klingt; und nach <i>acabar de</i> ein Partizip setzen. Richtig ist immer der Infinitiv.</p>"
+  },
+  {
+   "title": "Seit wann? seguir, llevar, desde, desde hace, hace ... que",
+   "html": "<p>Für Handlungen, die andauern, benutzt das Spanische das Gerundium und – anders als das Englische – das <b>Präsens</b>, nicht das Perfekt.</p><ul><li><b>seguir + gerundio</b>: immer noch etwas tun. <i><b>Sigo trabajando</b> en la misma empresa.</i> – Ich arbeite immer noch in derselben Firma.</li><li><b>llevar + Zeitraum + gerundio</b>: etwas seit ... tun. <i><b>Llevo</b> cinco años <b>viviendo</b> en México.</i> – Ich wohne seit fünf Jahren in Mexiko.</li><li><b>llevar + Zeitraum + sin + infinitivo</b>: etwas seit ... nicht tun. <i><b>Llevo</b> dos meses <b>sin fumar</b>.</i> – Ich rauche seit zwei Monaten nicht mehr.</li></ul><p>In einer Erzählung steht <i>llevar</i> im Imperfecto: <i>Cuando me llamaron, <b>llevaba</b> un año <b>buscando</b> empleo.</i> – Als sie mich anriefen, suchte ich schon seit einem Jahr Arbeit.</p><h3>Vier Wörter für „seit“</h3><table><tr><th>Form</th><th>steht vor</th><th>Beispiel</th></tr><tr><td><b>desde</b></td><td>Zeitpunkt</td><td><i>Trabajo aquí desde 2020 / desde enero.</i></td></tr><tr><td><b>desde hace</b></td><td>Zeitraum</td><td><i>Trabajo aquí desde hace tres años.</i></td></tr><tr><td><b>desde que</b></td><td>Satz mit Verb</td><td><i>Desde que cambié de empleo, estoy más tranquilo.</i></td></tr><tr><td><b>hace ... que</b></td><td>Zeitraum am Satzanfang</td><td><i>Hace tres años que trabajo aquí.</i></td></tr></table><p><b>Typische Fehler:</b> <i>desde tres años</i> (richtig: <b>desde hace</b> tres años); <i>sigo a trabajar</i> oder <i>sigo trabajar</i> (richtig mit Gerundium: <b>sigo trabajando</b>); und <i>llevo viviendo desde cinco años</i> – nach <i>llevar</i> steht der Zeitraum ohne Präposition. Verneint wird mit <b>sin + Infinitiv</b>, nicht mit <i>no</i> + Gerundium.</p>"
+  },
+  {
+   "title": "Lebenslauf und Fähigkeiten: he trabajado / trabajé, saber / conocer / poder",
+   "html": "<h3>Perfecto oder Indefinido im Lebenslauf</h3><p>Mit einer abgeschlossenen Zeitangabe (<i>en 2018, de 2015 a 2019, el año pasado</i>) steht das <b>Indefinido</b>. Ohne Zeitangabe oder mit <i>hasta ahora, alguna vez, ya</i> – also wenn es um die Erfahrung bis heute geht – steht das <b>Perfecto</b>.</p><ul><li><i><b>Trabajé</b> de mesero de 2015 a 2018.</i> – Ich habe von 2015 bis 2018 als Kellner gearbeitet.</li><li><i><b>He trabajado</b> en tres hoteles.</i> – Ich habe (bisher) in drei Hotels gearbeitet.</li></ul><h3>Können und kennen</h3><ul><li><b>saber</b> + Infinitiv: etwas gelernt haben, es können. <i><b>Sé</b> manejar y <b>sé</b> hablar inglés.</i> – Ich kann Auto fahren und Englisch sprechen.</li><li><b>poder</b> + Infinitiv: die Möglichkeit oder Erlaubnis haben. <i>Hoy no <b>puedo</b> manejar, estoy muy cansado.</i> – Heute kann ich nicht fahren, ich bin sehr müde.</li><li><b>conocer</b>: Personen, Orte, Dinge aus eigener Erfahrung kennen. <i>¿<b>Conoces</b> a la gerente? <b>Conozco</b> bien este programa.</i> – Kennst du die Managerin? Ich kenne dieses Programm gut.</li></ul><h3>Beruf ohne Artikel</h3><p>Nach <i>ser</i> und <i>trabajar de / como</i> steht der Beruf <b>ohne Artikel</b>: <i><b>Soy enfermera.</b> Mi hermano <b>trabaja de</b> cocinero. <b>Trabajo como</b> programador.</i> Der Artikel kommt nur dazu, wenn ein Adjektiv den Beruf näher bestimmt: <i>Es <b>un</b> médico excelente.</i></p><p><b>Typische Fehler:</b> <i>soy un ingeniero</i> (wie im Englischen); <i>puedo hablar español</i> für eine erlernte Fähigkeit (richtig: <b>sé</b> hablar español); <i>sé a tu jefe</i> statt <b>conozco a</b> tu jefe; und das Perfecto mit genauer Jahreszahl (<i>he trabajado allí en 2018</i>).</p>"
+  }
+ ],
+ "vocab": [
+  {
+   "topic": "u09-profesiones",
+   "title": "Berufe und Arbeitsleben",
+   "kind": "noun",
+   "items": [
+    {"es": "el médico", "de": "der Arzt", "ex": "Mi tío trabaja como médico en un hospital.", "exDe": "Mein Onkel arbeitet als Arzt in einem Krankenhaus.", "w": "médico", "alt": "Weibliche Form: la médica; im Alltag sagt man auch el doctor / la doctora."},
+    {"es": "el enfermero", "de": "der Krankenpfleger", "ex": "Mi hermana es enfermera desde hace diez años.", "exDe": "Meine Schwester ist seit zehn Jahren Krankenschwester.", "w": "enfermera"},
+    {"es": "el ingeniero", "de": "der Ingenieur", "ex": "El ingeniero acaba de terminar el proyecto.", "exDe": "Der Ingenieur hat das Projekt gerade abgeschlossen.", "w": "ingeniero"},
+    {"es": "el contador", "de": "der Buchhalter", "ex": "El contador revisó todas las cuentas ayer.", "exDe": "Der Buchhalter hat gestern alle Konten geprüft.", "w": "contador", "alt": "In Spanien: el contable."},
+    {"es": "el cocinero", "de": "der Koch", "ex": "El cocinero empezó a trabajar a las seis.", "exDe": "Der Koch fing um sechs an zu arbeiten.", "w": "cocinero"},
+    {"es": "el electricista", "de": "der Elektriker", "ex": "Llamamos a un electricista porque no había luz.", "exDe": "Wir haben einen Elektriker gerufen, weil es keinen Strom gab.", "w": "electricista"},
+    {"es": "el plomero", "de": "der Klempner", "ex": "El plomero vino a reparar la ducha.", "exDe": "Der Klempner kam, um die Dusche zu reparieren.", "w": "plomero", "alt": "In Spanien: el fontanero."},
+    {"es": "el mecánico", "de": "der Mechaniker", "ex": "El mecánico todavía no ha arreglado el carro.", "exDe": "Der Mechaniker hat das Auto noch nicht repariert.", "w": "mecánico"},
+    {"es": "el peluquero", "de": "der Friseur", "ex": "Mi peluquero lleva veinte años cortando el pelo.", "exDe": "Mein Friseur schneidet seit zwanzig Jahren Haare.", "w": "peluquero"},
+    {"es": "el gerente", "de": "der Geschäftsführer, der Manager", "ex": "La gerente volvió a cambiar el horario.", "exDe": "Die Managerin hat den Dienstplan schon wieder geändert.", "w": "gerente", "alt": "Weibliche Form: la gerente."},
+    {"es": "el empleado", "de": "der Angestellte", "ex": "En 2010 la empresa tenía solo veinte empleados.", "exDe": "2010 hatte die Firma nur zwanzig Angestellte.", "w": "empleados"},
+    {"es": "el programador", "de": "der Programmierer", "ex": "Buscan un programador con mucha experiencia.", "exDe": "Sie suchen einen Programmierer mit viel Erfahrung.", "w": "programador"},
+    {"es": "el empleo", "de": "die Arbeitsstelle, die Beschäftigung", "ex": "Llevo tres meses buscando empleo.", "exDe": "Ich suche seit drei Monaten Arbeit.", "w": "empleo"},
+    {"es": "el puesto", "de": "die Stelle, der Posten", "ex": "Me ofrecieron un puesto en Cancún.", "exDe": "Man hat mir eine Stelle in Cancún angeboten.", "w": "puesto"},
+    {"es": "el contrato", "de": "der Vertrag", "ex": "Ayer leí el contrato con calma.", "exDe": "Gestern habe ich den Vertrag in Ruhe gelesen.", "w": "contrato"},
+    {"es": "el currículum", "de": "der Lebenslauf", "ex": "Mandé mi currículum a cinco empresas.", "exDe": "Ich habe meinen Lebenslauf an fünf Firmen geschickt.", "w": "currículum", "alt": "Auch: la hoja de vida (z. B. Kolumbien), el CV."},
+    {"es": "la vacante", "de": "die freie Stelle", "ex": "Hay una vacante en la recepción del hotel.", "exDe": "An der Hotelrezeption ist eine Stelle frei.", "w": "vacante"},
+    {"es": "el ascenso", "de": "die Beförderung", "ex": "Después de dos años consiguió un ascenso.", "exDe": "Nach zwei Jahren bekam sie eine Beförderung.", "w": "ascenso"},
+    {"es": "el desempleo", "de": "die Arbeitslosigkeit", "ex": "El desempleo bajó mucho el año pasado.", "exDe": "Die Arbeitslosigkeit ist letztes Jahr stark gesunken.", "w": "desempleo", "alt": "In Spanien meist: el paro."},
+    {"es": "el salario", "de": "der Lohn, das Gehalt", "ex": "El salario era bajo, pero aprendí mucho.", "exDe": "Der Lohn war niedrig, aber ich habe viel gelernt.", "w": "salario"},
+    {"es": "las prestaciones", "de": "die Zusatzleistungen, die Sozialleistungen", "ex": "Este empleo incluye buenas prestaciones.", "exDe": "Diese Stelle bietet gute Zusatzleistungen.", "w": "prestaciones", "alt": "Vor allem in Mexiko: Urlaubsgeld, Versicherung usw. vom Arbeitgeber."},
+    {"es": "la jornada", "de": "der Arbeitstag, die Arbeitszeit", "ex": "Mi jornada empieza a las ocho.", "exDe": "Mein Arbeitstag beginnt um acht.", "w": "jornada"},
+    {"es": "las prácticas", "de": "das Praktikum", "ex": "Hice mis prácticas en un hotel de Madrid.", "exDe": "Ich habe mein Praktikum in einem Hotel in Madrid gemacht.", "w": "prácticas", "alt": "In Lateinamerika auch: la pasantía."},
+    {"es": "la habilidad", "de": "die Fähigkeit, die Fertigkeit", "ex": "Hablar idiomas es una habilidad muy útil.", "exDe": "Sprachen zu sprechen ist eine sehr nützliche Fähigkeit.", "w": "habilidad"}
+   ]
+  },
+  {
+   "topic": "u09-laboral",
+   "title": "Verben: Arbeiten und Lernen",
+   "kind": "verb",
+   "items": [
+    {"es": "contratar", "de": "einstellen", "ex": "La empresa contrató a diez personas en marzo.", "exDe": "Die Firma hat im März zehn Leute eingestellt.", "w": "contrató"},
+    {"es": "despedir", "de": "entlassen", "ex": "Despidieron a mi vecino después de veinte años.", "exDe": "Mein Nachbar wurde nach zwanzig Jahren entlassen.", "w": "Despidieron"},
+    {"es": "renunciar", "de": "kündigen (selbst)", "ex": "Renuncié porque el horario era horrible.", "exDe": "Ich habe gekündigt, weil die Arbeitszeiten furchtbar waren.", "w": "Renuncié", "alt": "In Spanien eher: dimitir, dejar el trabajo."},
+    {"es": "solicitar", "de": "beantragen, sich bewerben um", "ex": "Solicité un puesto en el aeropuerto.", "exDe": "Ich habe mich um eine Stelle am Flughafen beworben.", "w": "Solicité"},
+    {"es": "postularse", "de": "sich bewerben", "ex": "Me postulé para una vacante en un banco.", "exDe": "Ich habe mich auf eine freie Stelle bei einer Bank beworben.", "w": "Me postulé", "alt": "Lateinamerika; in Spanien: presentarse a / solicitar un puesto."},
+    {"es": "ascender", "de": "aufsteigen, befördert werden", "ex": "Mi prima ascendió a gerente en dos años.", "exDe": "Meine Cousine ist in zwei Jahren zur Managerin aufgestiegen.", "w": "ascendió"},
+    {"es": "dirigir", "de": "leiten", "ex": "Ella dirige un equipo de ocho personas.", "exDe": "Sie leitet ein Team von acht Personen.", "w": "dirige"},
+    {"es": "encargarse de", "de": "sich kümmern um, zuständig sein für", "ex": "Yo me encargo de las reservas del hotel.", "exDe": "Ich bin für die Reservierungen des Hotels zuständig.", "w": "me encargo de"},
+    {"es": "dedicarse a", "de": "beruflich machen, sich widmen", "ex": "¿A qué te dedicas?", "exDe": "Was machst du beruflich?", "w": "te dedicas"},
+    {"es": "organizar", "de": "organisieren", "ex": "Ayer organizamos una reunión con los clientes.", "exDe": "Gestern haben wir ein Treffen mit den Kunden organisiert.", "w": "organizamos"},
+    {"es": "desarrollar", "de": "entwickeln", "ex": "Mi equipo desarrolla programas para hospitales.", "exDe": "Mein Team entwickelt Programme für Krankenhäuser.", "w": "desarrolla"},
+    {"es": "colaborar", "de": "zusammenarbeiten, mitarbeiten", "ex": "He colaborado en varios proyectos de la universidad.", "exDe": "Ich habe an mehreren Projekten der Universität mitgearbeitet.", "w": "colaborado"},
+    {"es": "capacitarse", "de": "sich fortbilden", "ex": "Sigo capacitándome para conseguir un puesto mejor.", "exDe": "Ich bilde mich weiterhin fort, um eine bessere Stelle zu bekommen.", "w": "capacitándome", "alt": "Lateinamerika; in Spanien: formarse."},
+    {"es": "aprobar", "de": "bestehen (Prüfung)", "ex": "Por fin aprobé el examen de manejo.", "exDe": "Endlich habe ich die Fahrprüfung bestanden.", "w": "aprobé"},
+    {"es": "reprobar", "de": "durchfallen (in)", "ex": "Mi hermano reprobó matemáticas el año pasado.", "exDe": "Mein Bruder ist letztes Jahr in Mathe durchgefallen.", "w": "reprobó", "alt": "Lateinamerika; in Spanien: suspender."},
+    {"es": "inscribirse", "de": "sich anmelden, sich einschreiben", "ex": "Me inscribí en un curso de francés.", "exDe": "Ich habe mich für einen Französischkurs angemeldet.", "w": "Me inscribí"},
+    {"es": "repasar", "de": "wiederholen (Lernstoff)", "ex": "Antes del examen repaso todos mis apuntes.", "exDe": "Vor der Prüfung wiederhole ich alle meine Notizen.", "w": "repaso"},
+    {"es": "practicar", "de": "üben", "ex": "Practico español con mis colegas todos los días.", "exDe": "Ich übe jeden Tag Spanisch mit meinen Kollegen.", "w": "Practico"},
+    {"es": "memorizar", "de": "auswendig lernen", "ex": "De niño memorizaba canciones en inglés.", "exDe": "Als Kind lernte ich englische Lieder auswendig.", "w": "memorizaba"},
+    {"es": "traducir", "de": "übersetzen", "ex": "Mi colega traduce los correos al alemán.", "exDe": "Meine Kollegin übersetzt die E-Mails ins Deutsche.", "w": "traduce"},
+    {"es": "pronunciar", "de": "aussprechen", "ex": "¿Cómo se pronuncia esta palabra?", "exDe": "Wie spricht man dieses Wort aus?", "w": "pronuncia"},
+    {"es": "corregir", "de": "korrigieren, verbessern", "ex": "La profesora corrigió todos los exámenes anoche.", "exDe": "Die Lehrerin hat gestern Abend alle Prüfungen korrigiert.", "w": "corrigió"},
+    {"es": "enseñar", "de": "unterrichten, beibringen", "ex": "Mi mamá enseñaba inglés en una escuela.", "exDe": "Meine Mutter unterrichtete Englisch an einer Schule.", "w": "enseñaba"},
+    {"es": "aprender", "de": "lernen", "ex": "Empecé a aprender español hace dos años.", "exDe": "Ich habe vor zwei Jahren angefangen, Spanisch zu lernen.", "w": "aprender"}
+   ]
+  },
+  {
+   "topic": "u09-perfil",
+   "title": "Adjektive: Stelle und Bewerberprofil",
+   "kind": "adj",
+   "items": [
+    {"es": "fijo", "de": "fest, unbefristet", "ex": "Por fin tengo un puesto fijo.", "exDe": "Endlich habe ich eine feste Stelle.", "w": "fijo"},
+    {"es": "temporal", "de": "befristet, vorübergehend", "ex": "Era un empleo temporal, solo para el verano.", "exDe": "Es war ein befristeter Job, nur für den Sommer.", "w": "temporal"},
+    {"es": "de tiempo completo", "de": "Vollzeit-", "ex": "Busco un trabajo de tiempo completo.", "exDe": "Ich suche eine Vollzeitstelle.", "w": "de tiempo completo", "alt": "In Spanien: a tiempo completo."},
+    {"es": "de medio tiempo", "de": "Teilzeit-, halbtags", "ex": "En la universidad tenía un empleo de medio tiempo.", "exDe": "Während des Studiums hatte ich einen Teilzeitjob.", "w": "de medio tiempo", "alt": "In Spanien: a tiempo parcial, a media jornada."},
+    {"es": "bien pagado", "de": "gut bezahlt", "ex": "Es un trabajo difícil, pero bien pagado.", "exDe": "Es ist eine schwierige Arbeit, aber gut bezahlt.", "w": "bien pagado"},
+    {"es": "mal pagado", "de": "schlecht bezahlt", "ex": "Dejé ese empleo porque estaba mal pagado.", "exDe": "Ich habe diese Stelle aufgegeben, weil sie schlecht bezahlt war.", "w": "mal pagado"},
+    {"es": "desempleado", "de": "arbeitslos", "ex": "Mi primo estuvo desempleado casi un año.", "exDe": "Mein Cousin war fast ein Jahr arbeitslos.", "w": "desempleado", "alt": "In Spanien meist: en paro, parado."},
+    {"es": "capacitado", "de": "qualifiziert, ausgebildet", "ex": "Necesitamos gente capacitada para este puesto.", "exDe": "Wir brauchen qualifizierte Leute für diese Stelle.", "w": "capacitada"},
+    {"es": "exigente", "de": "anspruchsvoll, streng", "ex": "Mi primera jefa era muy exigente.", "exDe": "Meine erste Chefin war sehr anspruchsvoll.", "w": "exigente"},
+    {"es": "eficiente", "de": "effizient, tüchtig", "ex": "La nueva secretaria es rápida y eficiente.", "exDe": "Die neue Sekretärin ist schnell und effizient.", "w": "eficiente"},
+    {"es": "creativo", "de": "kreativ", "ex": "Siempre fue una persona muy creativa.", "exDe": "Sie war schon immer ein sehr kreativer Mensch.", "w": "creativa"},
+    {"es": "organizado", "de": "organisiert, gut strukturiert", "ex": "Soy organizado y termino todo a tiempo.", "exDe": "Ich bin organisiert und werde mit allem rechtzeitig fertig.", "w": "organizado"},
+    {"es": "independiente", "de": "selbstständig, unabhängig", "ex": "Desde que vive sola es más independiente.", "exDe": "Seit sie allein wohnt, ist sie selbstständiger.", "w": "independiente"},
+    {"es": "motivado", "de": "motiviert", "ex": "Al principio todos estábamos muy motivados.", "exDe": "Am Anfang waren wir alle sehr motiviert.", "w": "motivados"},
+    {"es": "estresante", "de": "stressig", "ex": "La semana pasada fue muy estresante.", "exDe": "Die letzte Woche war sehr stressig.", "w": "estresante"},
+    {"es": "bilingüe", "de": "zweisprachig", "ex": "Mis hijos son bilingües: hablan alemán y español.", "exDe": "Meine Kinder sind zweisprachig: Sie sprechen Deutsch und Spanisch.", "w": "bilingües"},
+    {"es": "estable", "de": "stabil, sicher", "ex": "Después de muchos años encontró un empleo estable.", "exDe": "Nach vielen Jahren fand er eine sichere Stelle.", "w": "estable"},
+    {"es": "dispuesto", "de": "bereit", "ex": "Estoy dispuesta a trabajar los fines de semana.", "exDe": "Ich bin bereit, am Wochenende zu arbeiten.", "w": "dispuesta"},
+    {"es": "flexible", "de": "flexibel", "ex": "Por suerte mi horario es bastante flexible.", "exDe": "Zum Glück ist meine Arbeitszeit ziemlich flexibel.", "w": "flexible"},
+    {"es": "exitoso", "de": "erfolgreich", "ex": "Su abuelo fue un empresario muy exitoso.", "exDe": "Sein Großvater war ein sehr erfolgreicher Unternehmer.", "w": "exitoso"},
+    {"es": "capaz", "de": "fähig, imstande", "ex": "Es capaz de aprender cualquier idioma.", "exDe": "Er ist fähig, jede Sprache zu lernen.", "w": "capaz"},
+    {"es": "puntual", "de": "pünktlich", "ex": "Mi antiguo jefe nunca fue puntual.", "exDe": "Mein früherer Chef war nie pünktlich.", "w": "puntual"},
+    {"es": "confiable", "de": "zuverlässig", "ex": "Buscamos a una persona confiable y amable.", "exDe": "Wir suchen eine zuverlässige und freundliche Person.", "w": "confiable", "alt": "In Spanien: fiable, de confianza."},
+    {"es": "remoto", "de": "remote, aus der Ferne", "ex": "Desde 2020 mi trabajo es totalmente remoto.", "exDe": "Seit 2020 ist meine Arbeit komplett remote.", "w": "remoto", "alt": "In Spanien oft: el teletrabajo."}
+   ]
+  }
+ ],
+ "sentences": [
+  {"es": "Empecé a trabajar en este hotel hace tres años.", "de": "Ich habe vor drei Jahren angefangen, in diesem Hotel zu arbeiten.", "form": "Empecé", "verb": "empezar", "tense": "indef", "person": 0},
+  {"es": "Mi hermana se puso a buscar empleo en enero.", "de": "Meine Schwester hat sich im Januar auf die Arbeitssuche gemacht.", "form": "se puso", "verb": "ponerse", "tense": "indef", "person": 2},
+  {"es": "Después de las prácticas volví a estudiar inglés.", "de": "Nach dem Praktikum habe ich wieder Englisch gelernt.", "form": "volví", "verb": "volver", "tense": "indef", "person": 0},
+  {"es": "Dejé de fumar cuando cambié de empleo.", "de": "Ich habe mit dem Rauchen aufgehört, als ich die Stelle wechselte.", "form": "Dejé", "verb": "dejar", "tense": "indef", "person": 0},
+  {"es": "Acabo de mandar mi currículum a la empresa.", "de": "Ich habe gerade meinen Lebenslauf an die Firma geschickt.", "form": "Acabo de", "hint": "gerade eben getan (yo, Präsens, zwei Wörter)"},
+  {"es": "Estaba a punto de salir cuando llamó el gerente.", "de": "Ich wollte gerade gehen, als der Manager anrief.", "form": "a punto de", "hint": "kurz davor sein: estar ... + Infinitiv (drei Wörter)"},
+  {"es": "Sigo trabajando en la misma empresa que antes.", "de": "Ich arbeite immer noch in derselben Firma wie früher.", "form": "Sigo", "verb": "seguir", "tense": "pres", "person": 0},
+  {"es": "Llevo cinco años viviendo en Cancún.", "de": "Ich wohne seit fünf Jahren in Cancún.", "form": "Llevo", "verb": "llevar", "tense": "pres", "person": 0},
+  {"es": "Llevamos dos meses sin recibir el salario.", "de": "Wir bekommen seit zwei Monaten keinen Lohn.", "form": "sin", "hint": "llevar + Zeitraum + ? + Infinitiv (seit ... nicht)"},
+  {"es": "Trabajo como programador desde hace seis meses.", "de": "Ich arbeite seit sechs Monaten als Programmierer.", "form": "desde hace", "hint": "seit + Zeitraum (zwei Wörter)"},
+  {"es": "Desde que tengo un puesto fijo, duermo mejor.", "de": "Seit ich eine feste Stelle habe, schlafe ich besser.", "form": "Desde que", "hint": "seit(dem) + Satz mit Verb (zwei Wörter)"},
+  {"es": "Hace diez años que soy enfermera.", "de": "Ich bin seit zehn Jahren Krankenschwester.", "form": "Hace", "hint": "seit zehn Jahren: ? + Zeitraum + que"},
+  {"es": "Trabajé de mesero de 2015 a 2018.", "de": "Ich habe von 2015 bis 2018 als Kellner gearbeitet.", "form": "Trabajé", "verb": "trabajar", "tense": "indef", "person": 0},
+  {"es": "Hasta ahora he trabajado en tres hoteles diferentes.", "de": "Bisher habe ich in drei verschiedenen Hotels gearbeitet.", "form": "he trabajado", "verb": "trabajar", "tense": "perf", "person": 0},
+  {"es": "Cuando me llamaron, llevaba un año buscando empleo.", "de": "Als sie mich anriefen, suchte ich schon seit einem Jahr Arbeit.", "form": "llevaba", "verb": "llevar", "tense": "imperf", "person": 0},
+  {"es": "Acababa de llegar a la oficina cuando empezó la reunión.", "de": "Ich war gerade im Büro angekommen, als die Besprechung anfing.", "form": "Acababa de", "hint": "war gerade ...: acabar de im Imperfecto (yo)"},
+  {"es": "¿Sabes usar este programa de contabilidad?", "de": "Kannst du mit diesem Buchhaltungsprogramm umgehen?", "form": "Sabes", "verb": "saber", "tense": "pres", "person": 1},
+  {"es": "A los setenta años mi abuelo seguía trabajando de mecánico.", "de": "Mit siebzig arbeitete mein Großvater immer noch als Mechaniker.", "form": "seguía", "verb": "seguir", "tense": "imperf", "person": 2},
+  {"es": "Estamos a punto de firmar el contrato con el hotel.", "de": "Wir sind kurz davor, den Vertrag mit dem Hotel zu unterschreiben.", "form": "Estamos", "verb": "estar", "tense": "pres", "person": 3},
+  {"es": "Mi mamá trabaja de cocinera en un restaurante.", "de": "Meine Mutter arbeitet als Köchin in einem Restaurant.", "form": "de", "hint": "arbeiten als: trabajar ? + Beruf (nicht «como»)"},
+  {"es": "El jefe volvió a contratar a dos empleados temporales.", "de": "Der Chef hat wieder zwei befristete Angestellte eingestellt.", "form": "volvió", "verb": "volver", "tense": "indef", "person": 2},
+  {"es": "Los empleados se pusieron a trabajar a las ocho.", "de": "Die Angestellten machten sich um acht an die Arbeit.", "form": "se pusieron", "verb": "ponerse", "tense": "indef", "person": 5},
+  {"es": "Ayer empezamos a organizar el curso para los nuevos.", "de": "Gestern haben wir angefangen, den Kurs für die Neuen zu organisieren.", "form": "empezamos", "verb": "empezar", "tense": "indef", "person": 3},
+  {"es": "El año pasado dejamos de trabajar los sábados.", "de": "Letztes Jahr haben wir aufgehört, samstags zu arbeiten.", "form": "dejamos", "verb": "dejar", "tense": "indef", "person": 3}
+ ],
+ "dialog": {
+  "title": "Bewerbungsgespräch im Hotel in Cancún",
+  "lines": [
+   {"who": "Sra. Herrera", "es": "Buenos días, Daniela. ¿A qué se dedica actualmente?", "de": "Guten Morgen, Daniela. Was machen Sie zurzeit beruflich?"},
+   {"who": "Daniela", "es": "Soy recepcionista. Llevo seis años trabajando en hoteles.", "de": "Ich bin Rezeptionistin. Ich arbeite seit sechs Jahren in Hotels."},
+   {"who": "Sra. Herrera", "es": "¿Y dónde ha trabajado hasta ahora?", "de": "Und wo haben Sie bisher gearbeitet?"},
+   {"who": "Daniela", "es": "De 2018 a 2020 fui mesera en un hotel; después, recepcionista en un hostal.", "de": "Von 2018 bis 2020 war ich Kellnerin in einem Hotel, danach Rezeptionistin in einem Hostel."},
+   {"who": "Sra. Herrera", "es": "¿Por qué dejó de trabajar en el hostal?", "de": "Warum haben Sie aufgehört, im Hostel zu arbeiten?"},
+   {"who": "Daniela", "es": "El puesto era temporal y estaba mal pagado. Renuncié en mayo.", "de": "Die Stelle war befristet und schlecht bezahlt. Ich habe im Mai gekündigt."},
+   {"who": "Sra. Herrera", "es": "Entiendo. ¿Sabe hablar inglés?", "de": "Ich verstehe. Können Sie Englisch sprechen?"},
+   {"who": "Daniela", "es": "Sí, soy bilingüe. Además, sigo estudiando francés por las noches.", "de": "Ja, ich bin zweisprachig. Außerdem lerne ich abends weiter Französisch."},
+   {"who": "Sra. Herrera", "es": "Muy bien. Aquí el empleo es de tiempo completo, con buenas prestaciones.", "de": "Sehr gut. Hier ist die Stelle in Vollzeit, mit guten Zusatzleistungen."},
+   {"who": "Daniela", "es": "Perfecto. Busco un empleo estable desde hace meses.", "de": "Perfekt. Ich suche seit Monaten eine sichere Stelle."},
+   {"who": "Sra. Herrera", "es": "¿Cuándo puede empezar a trabajar con nosotros?", "de": "Wann können Sie anfangen, bei uns zu arbeiten?"},
+   {"who": "Daniela", "es": "Acabo de terminar un curso, así que puedo empezar el lunes.", "de": "Ich habe gerade einen Kurs abgeschlossen, also kann ich am Montag anfangen."},
+   {"who": "Sra. Herrera", "es": "Excelente. Entonces el lunes le mostramos el hotel. ¡Bienvenida!", "de": "Ausgezeichnet. Dann zeigen wir Ihnen am Montag das Hotel. Willkommen!"}
+  ],
+  "questions": [
+   {"q": "Wie lange arbeitet Daniela schon in Hotels?", "options": ["Seit sechs Jahren", "Seit zwei Jahren", "Seit sechs Monaten"], "answer": "Seit sechs Jahren"},
+   {"q": "Warum hat Daniela im Hostel gekündigt?", "options": ["Die Chefin war zu anspruchsvoll.", "Die Stelle war befristet und schlecht bezahlt.", "Sie wollte Französisch studieren."], "answer": "Die Stelle war befristet und schlecht bezahlt."},
+   {"q": "Was macht Daniela weiterhin abends?", "options": ["Sie arbeitet als Kellnerin.", "Sie besucht einen Englischkurs.", "Sie lernt Französisch."], "answer": "Sie lernt Französisch."},
+   {"q": "Wann kann Daniela anfangen?", "options": ["Im Mai", "Am Montag", "In sechs Monaten"], "answer": "Am Montag"}
+  ]
+ }
+}

@@ -1,0 +1,173 @@
+{
+ "n": 13,
+ "title": "Zukunft und Umwelt",
+ "es": "El mundo de mañana",
+ "level": "B1",
+ "goals": [
+  "Ich kann Vorhersagen über die Zukunft machen und Pläne formulieren.",
+  "Ich kann Bedingungen und ihre Folgen ausdrücken.",
+  "Ich kann über Umweltprobleme und mögliche Lösungen sprechen.",
+  "Ich kann Versprechen geben und Entwicklungen beschreiben."
+ ],
+ "tenses": ["fut"],
+ "uses": [],
+ "grammar": [
+  {
+   "title": "Futuro simple: Formen und unregelmäßige Stämme",
+   "html": "<p>Mit dem <b>futuro simple</b> machst du Vorhersagen, gibst Versprechen und sprichst über Dinge, die noch weit weg oder unsicher sind. Die Bildung ist einfach: An den <b>ganzen Infinitiv</b> hängst du die Endungen <b>-é, -ás, -á, -emos, -án</b>. Sie sind für -ar, -er und -ir gleich.</p><table><tr><th></th><th>hablar</th><th>ser</th><th>vivir</th></tr><tr><td>yo</td><td>hablar<b>é</b></td><td>ser<b>é</b></td><td>vivir<b>é</b></td></tr><tr><td>tú</td><td>hablar<b>ás</b></td><td>ser<b>ás</b></td><td>vivir<b>ás</b></td></tr><tr><td>él, ella, usted</td><td>hablar<b>á</b></td><td>ser<b>á</b></td><td>vivir<b>á</b></td></tr><tr><td>nosotros</td><td>hablar<b>emos</b></td><td>ser<b>emos</b></td><td>vivir<b>emos</b></td></tr><tr><td>ellos, ustedes</td><td>hablar<b>án</b></td><td>ser<b>án</b></td><td>vivir<b>án</b></td></tr></table><p>Zwölf Verben haben einen unregelmäßigen Stamm, aber dieselben Endungen:</p><ul><li>mit -d-: tener – <b>tendré</b>, poner – <b>pondré</b>, salir – <b>saldré</b>, venir – <b>vendré</b>, valer – <b>valdré</b></li><li>ohne -e-: poder – <b>podré</b>, saber – <b>sabré</b>, haber – <b>habré</b>, querer – <b>querré</b>, caber – <b>cabré</b></li><li>verkürzt: hacer – <b>haré</b>, decir – <b>diré</b></li></ul><p><i>Mañana <b>lloverá</b> en todo el país.</i> – Morgen wird es im ganzen Land regnen.<br><i>Te prometo que <b>vendré</b> a ayudarte.</i> – Ich verspreche dir, dass ich komme und dir helfe.<br><i>¿Qué <b>harán</b> ustedes con tanta basura?</i> – Was werdet ihr (werden Sie) mit so viel Müll machen?<br><i>No <b>podremos</b> vivir sin agua.</i> – Wir werden ohne Wasser nicht leben können.</p><p><b>Typische Fehler:</b> Alle Formen außer nosotros tragen einen Akzent (<i>hablaré</i>, nicht <i>hablare</i>). Der Stamm ist der Infinitiv, nicht der Präsensstamm: <i>volveré</i>, nicht <i>vuelveré</i>. Und es gibt kein Hilfsverb wie das deutsche „werden“: <i>comeré</i> ist ein einziges Wort.</p>"
+  },
+  {
+   "title": "ir a, Futuro oder Präsens? Zeitangaben und habrá",
+   "html": "<p>Das Spanische hat drei Wege, über die Zukunft zu sprechen. Im Alltag sind alle drei häufig.</p><ul><li><b>ir a + infinitivo</b>: feste Absichten und Dinge, die sich schon abzeichnen. <i><b>Voy a sembrar</b> tomates este verano.</i> – Ich werde diesen Sommer Tomaten säen (das habe ich vor).</li><li><b>futuro simple</b>: Vorhersagen, Versprechen, Fernes und Unsicheres. <i>En 2050 <b>viviremos</b> de otra manera.</i> – 2050 werden wir anders leben.</li><li><b>presente</b>: Fahrpläne, Termine und fest Vereinbartes, immer mit Zeitangabe. <i>El tren <b>sale</b> mañana a las siete.</i> – Der Zug fährt morgen um sieben.</li></ul><p><b>habrá</b> ist das Futur von <i>hay</i> und bleibt wie <i>hay</i> immer im Singular: <i>Antes <b>había</b> muchos árboles aquí; en el futuro <b>habrá</b> más edificios.</i> – Früher gab es hier viele Bäume; in Zukunft wird es mehr Gebäude geben. Falsch ist <i>habrán problemas</i>.</p><p><b>Zukunftsmarker:</b> <b>dentro de</b> + Zeitraum heißt „in“ vom jetzigen Zeitpunkt aus: <i><b>Dentro de</b> diez años todo será distinto.</i> – In zehn Jahren wird alles anders sein. <b>el año que viene</b> ist „nächstes Jahr“, <b>a partir de</b> bedeutet „ab“: <i><b>A partir de</b> enero reciclaremos el vidrio.</i> – Ab Januar recyceln wir das Glas.</p><p><b>Typische Fehler:</b> Deutsche benutzen gern überall das Präsens („Ich rufe dich an“). Für Versprechen und Vorhersagen klingt im Spanischen das Futuro natürlicher: <i>Te <b>llamaré</b>.</i> Bei <i>ir a</i> darf das <b>a</b> nicht fehlen: <i>voy a reciclar</i>, nicht <i>voy reciclar</i>. Und „in zwei Wochen“ ist <i>dentro de dos semanas</i> oder <i>en dos semanas</i>, aber nie <i>después de dos semanas</i>.</p>"
+  },
+  {
+   "title": "Reale Bedingungen mit si und Entwicklungen beschreiben",
+   "html": "<p>Mit <b>si</b> (falls, wenn) nennst du eine Bedingung, die wirklich eintreten kann. Im si-Satz steht immer das <b>presente</b>, auch wenn die Zukunft gemeint ist. Im Hauptsatz hast du drei Möglichkeiten:</p><table><tr><th>si + presente</th><th>Hauptsatz</th></tr><tr><td><i>Si no <b>llueve</b>,</i></td><td><i><b>habrá</b> una sequía.</i> (futuro: Folge)</td></tr><tr><td><i>Si <b>tengo</b> tiempo,</i></td><td><i><b>voy</b> en bicicleta.</i> (presente: Gewohnheit)</td></tr><tr><td><i>Si <b>ves</b> basura,</i></td><td><i><b>ponla</b> en el contenedor.</i> (imperativo: Aufforderung)</td></tr></table><p><i>Si no <b>cuidamos</b> el planeta, nuestros hijos <b>tendrán</b> problemas.</i> – Wenn wir den Planeten nicht schützen, werden unsere Kinder Probleme haben.<br><i>Si <b>ahorras</b> energía, <b>pagarás</b> menos.</i> – Wenn du Energie sparst, zahlst du weniger.</p><p><b>Typische Fehler:</b> Nach <i>si</i> steht nie das Futuro: <i>si lloverá</i> ist falsch, richtig ist <i>si llueve</i>. Das deutsche „wenn“ hat zwei Übersetzungen: <i>si</i> für die Bedingung, <i>cuando</i> für die Zeit. Und <b>si</b> (falls) trägt keinen Akzent, <b>sí</b> (ja) schon.</p><h3>Entwicklungen</h3><ul><li><b>cada vez más / menos</b> – immer mehr / weniger: <i>Hay <b>cada vez más</b> carros eléctricos.</i> – Es gibt immer mehr Elektroautos. Auch mit Adjektiv: <i>cada vez más caro</i> – immer teurer.</li><li><b>seguir + gerundio</b> – etwas weiterhin tun: <i>Si <b>seguimos contaminando</b>, el aire empeorará.</i> – Wenn wir weiter verschmutzen, wird die Luft schlechter.</li><li><b>dejar de + infinitivo</b> – mit etwas aufhören: <i>Algún día <b>dejaremos de usar</b> petróleo.</i> – Eines Tages werden wir aufhören, Erdöl zu verwenden.</li></ul><p>Vorsicht: „immer mehr“ ist nicht <i>siempre más</i>, und nach <i>seguir</i> steht das Gerundio, kein Infinitiv.</p>"
+  }
+ ],
+ "vocab": [
+  {
+   "topic": "u13-medioambiente",
+   "title": "Umwelt, Energie und Naturkatastrophen",
+   "kind": "noun",
+   "items": [
+    {"es": "el medio ambiente", "de": "die Umwelt", "ex": "Todos debemos cuidar el medio ambiente.", "exDe": "Wir alle müssen die Umwelt schützen.", "w": "medio ambiente"},
+    {"es": "la contaminación", "de": "die Verschmutzung", "ex": "La contaminación del aire aumentó mucho el año pasado.", "exDe": "Die Luftverschmutzung hat letztes Jahr stark zugenommen.", "w": "contaminación"},
+    {"es": "el cambio climático", "de": "der Klimawandel", "ex": "El cambio climático afectará a todos los países.", "exDe": "Der Klimawandel wird alle Länder betreffen.", "w": "cambio climático"},
+    {"es": "el calentamiento global", "de": "die Erderwärmung", "ex": "Los científicos hablaron del calentamiento global en la conferencia.", "exDe": "Die Wissenschaftler sprachen auf der Konferenz über die Erderwärmung.", "w": "calentamiento global"},
+    {"es": "el reciclaje", "de": "das Recycling", "ex": "En mi barrio el reciclaje empezó hace dos años.", "exDe": "In meinem Viertel hat das Recycling vor zwei Jahren angefangen.", "w": "reciclaje"},
+    {"es": "el residuo", "de": "der Abfall, der Reststoff", "ex": "Esa fábrica tiraba sus residuos al río.", "exDe": "Diese Fabrik kippte ihre Abfälle in den Fluss.", "w": "residuos"},
+    {"es": "la energía", "de": "die Energie", "ex": "Si apagas la luz, ahorrarás energía.", "exDe": "Wenn du das Licht ausmachst, sparst du Energie.", "w": "energía"},
+    {"es": "la energía solar", "de": "die Solarenergie", "ex": "Dentro de poco usaremos más energía solar.", "exDe": "Bald werden wir mehr Solarenergie nutzen.", "w": "energía solar"},
+    {"es": "el recurso", "de": "die Ressource, der Rohstoff", "ex": "El agua es un recurso muy valioso.", "exDe": "Wasser ist eine sehr wertvolle Ressource.", "w": "recurso"},
+    {"es": "el petróleo", "de": "das Erdöl", "ex": "El precio del petróleo subió otra vez.", "exDe": "Der Erdölpreis ist wieder gestiegen.", "w": "petróleo"},
+    {"es": "la electricidad", "de": "der Strom, die Elektrizität", "ex": "Ayer nos quedamos sin electricidad toda la tarde.", "exDe": "Gestern hatten wir den ganzen Nachmittag keinen Strom.", "w": "electricidad", "alt": "Für „Strom“ sagt man im Alltag auch la luz."},
+    {"es": "el consumo", "de": "der Verbrauch", "ex": "El consumo de agua bajó este año.", "exDe": "Der Wasserverbrauch ist dieses Jahr gesunken.", "w": "consumo"},
+    {"es": "la escasez", "de": "die Knappheit, der Mangel", "ex": "Habrá escasez de agua si no llueve pronto.", "exDe": "Es wird Wasserknappheit geben, wenn es nicht bald regnet.", "w": "escasez"},
+    {"es": "la sequía", "de": "die Dürre", "ex": "La sequía destruyó la cosecha de maíz.", "exDe": "Die Dürre hat die Maisernte zerstört.", "w": "sequía"},
+    {"es": "la inundación", "de": "die Überschwemmung", "ex": "La inundación dejó muchas casas bajo el agua.", "exDe": "Die Überschwemmung setzte viele Häuser unter Wasser.", "w": "inundación"},
+    {"es": "el terremoto", "de": "das Erdbeben", "ex": "El terremoto nos despertó a las tres.", "exDe": "Das Erdbeben hat uns um drei geweckt.", "w": "terremoto", "alt": "In Lateinamerika heißt ein schwächeres Beben el temblor."},
+    {"es": "el huracán", "de": "der Hurrikan", "ex": "El huracán llegará a la costa mañana.", "exDe": "Der Hurrikan wird morgen die Küste erreichen.", "w": "huracán"},
+    {"es": "la deforestación", "de": "die Abholzung", "ex": "La deforestación amenaza a muchos animales de la selva.", "exDe": "Die Abholzung bedroht viele Tiere des Regenwaldes.", "w": "deforestación"},
+    {"es": "la especie", "de": "die Art, die Spezies", "ex": "Esta especie de tortuga vive solo aquí.", "exDe": "Diese Schildkrötenart lebt nur hier.", "w": "especie"},
+    {"es": "el planeta", "de": "der Planet", "ex": "Solo tenemos un planeta y hay que cuidarlo.", "exDe": "Wir haben nur einen Planeten und müssen auf ihn achten.", "w": "planeta"},
+    {"es": "el humo", "de": "der Rauch", "ex": "Había tanto humo que no veíamos nada.", "exDe": "Es gab so viel Rauch, dass wir nichts sahen.", "w": "humo"},
+    {"es": "el envase", "de": "die Verpackung, der Behälter", "ex": "Lavé el envase antes de tirarlo.", "exDe": "Ich habe die Verpackung ausgespült, bevor ich sie weggeworfen habe.", "w": "envase"},
+    {"es": "el contenedor", "de": "der Container, die Mülltonne", "ex": "El contenedor de vidrio estaba lleno.", "exDe": "Der Glascontainer war voll.", "w": "contenedor"},
+    {"es": "la cosecha", "de": "die Ernte", "ex": "Este año la cosecha de café fue excelente.", "exDe": "Dieses Jahr war die Kaffeeernte ausgezeichnet.", "w": "cosecha"}
+   ]
+  },
+  {
+   "topic": "u13-ecologia",
+   "title": "Verben: Schützen, Verbrauchen, Verändern",
+   "kind": "verb",
+   "items": [
+    {"es": "reciclar", "de": "recyceln, wiederverwerten", "ex": "En mi casa reciclamos papel y vidrio.", "exDe": "Bei mir zu Hause recyceln wir Papier und Glas.", "w": "reciclamos"},
+    {"es": "contaminar", "de": "verschmutzen", "ex": "Los carros viejos contaminan mucho el aire.", "exDe": "Alte Autos verschmutzen die Luft stark.", "w": "contaminan"},
+    {"es": "proteger", "de": "schützen", "ex": "Protegeremos el bosque si trabajamos juntos.", "exDe": "Wir werden den Wald schützen, wenn wir zusammenarbeiten.", "w": "Protegeremos"},
+    {"es": "cuidar", "de": "pflegen, sich kümmern um", "ex": "Mi abuela cuidaba mucho su jardín.", "exDe": "Meine Großmutter pflegte ihren Garten sehr.", "w": "cuidaba"},
+    {"es": "conservar", "de": "erhalten, bewahren", "ex": "Costa Rica conservó gran parte de sus selvas.", "exDe": "Costa Rica hat einen großen Teil seiner Regenwälder erhalten.", "w": "conservó"},
+    {"es": "ahorrar", "de": "sparen", "ex": "Con esta ducha ahorrarás mucha agua.", "exDe": "Mit dieser Dusche wirst du viel Wasser sparen.", "w": "ahorrarás"},
+    {"es": "desperdiciar", "de": "verschwenden", "ex": "Antes desperdiciábamos mucha comida en casa.", "exDe": "Früher haben wir zu Hause viel Essen verschwendet.", "w": "desperdiciábamos"},
+    {"es": "reducir", "de": "verringern, reduzieren", "ex": "El gobierno redujo el uso de bolsas de plástico.", "exDe": "Die Regierung hat den Gebrauch von Plastiktüten verringert.", "w": "redujo"},
+    {"es": "reutilizar", "de": "wiederverwenden", "ex": "Siempre reutilizo las botellas de vidrio.", "exDe": "Ich verwende Glasflaschen immer wieder.", "w": "reutilizo"},
+    {"es": "separar", "de": "trennen", "ex": "¿Ya separaste la basura?", "exDe": "Hast du den Müll schon getrennt?", "w": "separaste"},
+    {"es": "tirar", "de": "wegwerfen", "ex": "Mucha gente tira comida todos los días.", "exDe": "Viele Leute werfen jeden Tag Essen weg.", "w": "tira", "alt": "In Lateinamerika auch botar."},
+    {"es": "sembrar", "de": "säen", "ex": "Mi abuelo sembró maíz en primavera.", "exDe": "Mein Großvater hat im Frühling Mais gesät.", "w": "sembró"},
+    {"es": "plantar", "de": "pflanzen", "ex": "Los estudiantes plantaron cien árboles ayer.", "exDe": "Die Studierenden haben gestern hundert Bäume gepflanzt.", "w": "plantaron"},
+    {"es": "destruir", "de": "zerstören", "ex": "El huracán destruyó muchas casas de la costa.", "exDe": "Der Hurrikan hat viele Häuser an der Küste zerstört.", "w": "destruyó"},
+    {"es": "dañar", "de": "schaden, beschädigen", "ex": "El humo daña la salud de los niños.", "exDe": "Der Rauch schadet der Gesundheit der Kinder.", "w": "daña"},
+    {"es": "amenazar", "de": "bedrohen", "ex": "La sequía amenazaba la cosecha de todo el valle.", "exDe": "Die Dürre bedrohte die Ernte des ganzen Tals.", "w": "amenazaba"},
+    {"es": "evitar", "de": "vermeiden", "ex": "Si vas en bicicleta, evitarás el tráfico.", "exDe": "Wenn du mit dem Fahrrad fährst, vermeidest du den Verkehr.", "w": "evitarás"},
+    {"es": "aumentar", "de": "zunehmen, steigen; erhöhen", "ex": "La temperatura aumentará dos grados en unos años.", "exDe": "Die Temperatur wird in einigen Jahren um zwei Grad steigen.", "w": "aumentará"},
+    {"es": "disminuir", "de": "abnehmen, zurückgehen; verringern", "ex": "El consumo de carne disminuyó el año pasado.", "exDe": "Der Fleischkonsum ist letztes Jahr zurückgegangen.", "w": "disminuyó"},
+    {"es": "mejorar", "de": "besser werden, verbessern", "ex": "El aire de la ciudad mejoró bastante.", "exDe": "Die Luft in der Stadt ist deutlich besser geworden.", "w": "mejoró"},
+    {"es": "empeorar", "de": "schlechter werden, verschlechtern", "ex": "Si no hacemos nada, la situación empeorará.", "exDe": "Wenn wir nichts tun, wird die Lage schlechter.", "w": "empeorará"},
+    {"es": "desaparecer", "de": "verschwinden", "ex": "Muchas especies desaparecieron en el último siglo.", "exDe": "Viele Arten sind im letzten Jahrhundert verschwunden.", "w": "desaparecieron"},
+    {"es": "consumir", "de": "verbrauchen, konsumieren", "ex": "Este carro consume muy poca gasolina.", "exDe": "Dieses Auto verbraucht sehr wenig Benzin.", "w": "consume"},
+    {"es": "producir", "de": "erzeugen, herstellen", "ex": "Ese país produjo más energía solar que nunca.", "exDe": "Dieses Land hat mehr Solarenergie erzeugt als je zuvor.", "w": "produjo"}
+   ]
+  },
+  {
+   "topic": "u13-futuro",
+   "title": "Zeitangaben und Bedingungen für die Zukunft",
+   "kind": "other",
+   "items": [
+    {"es": "mañana", "de": "morgen", "ex": "Dicen que mañana lloverá en todo el país.", "exDe": "Es heißt, dass es morgen im ganzen Land regnen wird.", "w": "mañana"},
+    {"es": "pasado mañana", "de": "übermorgen", "ex": "Mis primos de Bogotá vendrán pasado mañana.", "exDe": "Meine Cousins aus Bogotá kommen übermorgen.", "w": "pasado mañana"},
+    {"es": "esta noche", "de": "heute Abend, heute Nacht", "ex": "Dicen que esta noche habrá una tormenta fuerte.", "exDe": "Es heißt, dass es heute Nacht ein starkes Gewitter geben wird.", "w": "esta noche"},
+    {"es": "dentro de poco", "de": "bald, in Kürze", "ex": "Sabremos el resultado dentro de poco.", "exDe": "Wir werden das Ergebnis in Kürze erfahren.", "w": "dentro de poco"},
+    {"es": "la próxima semana", "de": "nächste Woche", "ex": "Te llamaré la próxima semana.", "exDe": "Ich rufe dich nächste Woche an.", "w": "la próxima semana"},
+    {"es": "el mes que viene", "de": "nächsten Monat", "ex": "Nos mudaremos el mes que viene.", "exDe": "Wir ziehen nächsten Monat um.", "w": "el mes que viene"},
+    {"es": "el año que viene", "de": "nächstes Jahr", "ex": "Estudiaré en Costa Rica el año que viene.", "exDe": "Nächstes Jahr werde ich in Costa Rica studieren.", "w": "el año que viene"},
+    {"es": "algún día", "de": "eines Tages, irgendwann", "ex": "Quiero visitar el Amazonas algún día.", "exDe": "Ich möchte eines Tages den Amazonas besuchen.", "w": "algún día"},
+    {"es": "en el futuro", "de": "in Zukunft", "ex": "¿Cómo serán las ciudades en el futuro?", "exDe": "Wie werden die Städte in Zukunft sein?", "w": "en el futuro"},
+    {"es": "a partir de", "de": "ab, von ... an", "ex": "Reciclaremos todo el papel a partir de enero.", "exDe": "Ab Januar werden wir das ganze Papier recyceln.", "w": "a partir de"},
+    {"es": "de ahora en adelante", "de": "von jetzt an, ab sofort", "ex": "Iré al trabajo en bicicleta de ahora en adelante.", "exDe": "Von jetzt an fahre ich mit dem Fahrrad zur Arbeit.", "w": "de ahora en adelante"},
+    {"es": "más tarde", "de": "später", "ex": "Ahora no puedo, te llamo más tarde.", "exDe": "Jetzt kann ich nicht, ich rufe dich später an.", "w": "más tarde"},
+    {"es": "a largo plazo", "de": "langfristig", "ex": "La energía solar saldrá más barata a largo plazo.", "exDe": "Solarenergie wird langfristig günstiger sein.", "w": "a largo plazo"},
+    {"es": "a corto plazo", "de": "kurzfristig", "ex": "No veremos muchos cambios a corto plazo.", "exDe": "Kurzfristig werden wir nicht viele Veränderungen sehen.", "w": "a corto plazo"},
+    {"es": "cuanto antes", "de": "so bald wie möglich", "ex": "Hay que arreglar esto cuanto antes.", "exDe": "Das muss so bald wie möglich in Ordnung gebracht werden.", "w": "cuanto antes"},
+    {"es": "tarde o temprano", "de": "früher oder später", "ex": "Tendremos que dejar el petróleo tarde o temprano.", "exDe": "Früher oder später werden wir auf Erdöl verzichten müssen.", "w": "tarde o temprano"},
+    {"es": "cada vez más", "de": "immer mehr", "ex": "Hay cada vez más carros eléctricos en la ciudad.", "exDe": "Es gibt immer mehr Elektroautos in der Stadt.", "w": "cada vez más"},
+    {"es": "cada vez menos", "de": "immer weniger", "ex": "En mi pueblo llueve cada vez menos.", "exDe": "In meinem Dorf regnet es immer weniger.", "w": "cada vez menos"},
+    {"es": "si", "de": "falls, wenn (Bedingung)", "ex": "Nos quedaremos en casa si llueve.", "exDe": "Wir bleiben zu Hause, wenn es regnet.", "w": "si"},
+    {"es": "si no", "de": "sonst, wenn nicht", "ex": "Tenemos que salir ya; si no, perderemos el autobús.", "exDe": "Wir müssen jetzt los; sonst verpassen wir den Bus.", "w": "si no"},
+    {"es": "en caso de", "de": "im Falle von, bei", "ex": "Haremos la fiesta adentro en caso de lluvia.", "exDe": "Bei Regen feiern wir drinnen.", "w": "en caso de"},
+    {"es": "de lo contrario", "de": "andernfalls, sonst", "ex": "Debemos ahorrar agua; de lo contrario, habrá escasez.", "exDe": "Wir müssen Wasser sparen; andernfalls wird es knapp.", "w": "de lo contrario"},
+    {"es": "en unos años", "de": "in einigen Jahren", "ex": "Todos manejaremos carros eléctricos en unos años.", "exDe": "In einigen Jahren werden wir alle Elektroautos fahren.", "w": "en unos años"},
+    {"es": "para 2050", "de": "bis 2050", "ex": "La ciudad tendrá el doble de habitantes para 2050.", "exDe": "Bis 2050 wird die Stadt doppelt so viele Einwohner haben.", "w": "para 2050"}
+   ]
+  }
+ ],
+ "sentences": [
+  {"es": "En 2050 habrá menos carros en el centro.", "de": "2050 wird es im Zentrum weniger Autos geben.", "form": "habrá", "verb": "haber", "tense": "fut", "person": 2},
+  {"es": "Antes había muchos árboles en esta calle.", "de": "Früher gab es in dieser Straße viele Bäume.", "form": "había", "verb": "haber", "tense": "imperf", "person": 2},
+  {"es": "Antes usábamos el carro para todo; en el futuro caminaremos más.", "de": "Früher nahmen wir für alles das Auto; in Zukunft werden wir mehr zu Fuß gehen.", "form": "caminaremos", "verb": "caminar", "tense": "fut", "person": 3},
+  {"es": "Si no llueve pronto, tendremos una sequía terrible.", "de": "Wenn es nicht bald regnet, bekommen wir eine schlimme Dürre.", "form": "tendremos", "verb": "tener", "tense": "fut", "person": 3},
+  {"es": "Si ahorras energía, pagarás menos electricidad.", "de": "Wenn du Energie sparst, zahlst du weniger Strom.", "form": "pagarás", "verb": "pagar", "tense": "fut", "person": 1},
+  {"es": "Si todos reciclamos, produciremos menos residuos.", "de": "Wenn wir alle recyceln, werden wir weniger Abfall erzeugen.", "form": "Si", "hint": "falls / wenn (Bedingung)"},
+  {"es": "Si tienes tiempo, ven a la reunión sobre el medio ambiente.", "de": "Wenn du Zeit hast, komm zum Treffen über die Umwelt.", "form": "ven", "verb": "venir", "tense": "imp", "person": 1},
+  {"es": "Si hace buen tiempo, mañana saldremos a plantar árboles.", "de": "Wenn das Wetter gut ist, gehen wir morgen Bäume pflanzen.", "form": "saldremos", "verb": "salir", "tense": "fut", "person": 3},
+  {"es": "Si no cuidamos el planeta, nuestros hijos no podrán vivir bien.", "de": "Wenn wir nicht auf den Planeten achten, werden unsere Kinder nicht gut leben können.", "form": "podrán", "verb": "poder", "tense": "fut", "person": 5},
+  {"es": "Si quieres ayudar, pon los envases en ese contenedor.", "de": "Wenn du helfen willst, wirf die Verpackungen in diesen Container.", "form": "pon", "verb": "poner", "tense": "imp", "person": 1},
+  {"es": "Si usamos menos el carro, el aire mejorará.", "de": "Wenn wir das Auto weniger benutzen, wird die Luft besser.", "form": "usamos", "verb": "usar", "tense": "pres", "person": 3},
+  {"es": "Si el huracán llega esta noche, cerrarán el aeropuerto.", "de": "Wenn der Hurrikan heute Nacht ankommt, wird der Flughafen geschlossen.", "form": "llega", "verb": "llegar", "tense": "pres", "person": 2},
+  {"es": "Si seguimos contaminando, el aire empeorará.", "de": "Wenn wir weiter verschmutzen, wird die Luft schlechter.", "form": "seguimos", "verb": "seguir", "tense": "pres", "person": 3},
+  {"es": "Te prometo que mañana vendré a ayudarte.", "de": "Ich verspreche dir, dass ich morgen komme und dir helfe.", "form": "vendré", "verb": "venir", "tense": "fut", "person": 0},
+  {"es": "El año que viene pondremos paneles solares en el techo.", "de": "Nächstes Jahr werden wir Solarpaneele aufs Dach setzen.", "form": "pondremos", "verb": "poner", "tense": "fut", "person": 3},
+  {"es": "Dentro de poco sabremos si la sequía dañó la cosecha.", "de": "Bald werden wir wissen, ob die Dürre der Ernte geschadet hat.", "form": "sabremos", "verb": "saber", "tense": "fut", "person": 3},
+  {"es": "Los científicos dirán mañana cuánto aumentó la temperatura.", "de": "Die Wissenschaftler werden morgen sagen, wie stark die Temperatur gestiegen ist.", "form": "dirán", "verb": "decir", "tense": "fut", "person": 5},
+  {"es": "¿Qué harás tú para proteger el medio ambiente?", "de": "Was wirst du tun, um die Umwelt zu schützen?", "form": "harás", "verb": "hacer", "tense": "fut", "person": 1},
+  {"es": "Mis nietos querrán saber qué hicimos por el planeta.", "de": "Meine Enkel werden wissen wollen, was wir für den Planeten getan haben.", "form": "querrán", "verb": "querer", "tense": "fut", "person": 5},
+  {"es": "En el futuro la energía solar será mucho más barata.", "de": "In Zukunft wird Solarenergie viel billiger sein.", "form": "será", "verb": "ser", "tense": "fut", "person": 2},
+  {"es": "Tanta basura no cabrá en ese contenedor tan pequeño.", "de": "So viel Müll wird nicht in diesen kleinen Container passen.", "form": "cabrá", "hint": "caber, Futuro simple (él/ella)"},
+  {"es": "Dentro de unos años el agua valdrá más que el petróleo.", "de": "In einigen Jahren wird Wasser mehr wert sein als Erdöl.", "form": "valdrá", "hint": "valer, Futuro simple (él/ella)"},
+  {"es": "El tren a Cartago sale mañana a las siete en punto.", "de": "Der Zug nach Cartago fährt morgen um Punkt sieben.", "form": "sale", "verb": "salir", "tense": "pres", "person": 2},
+  {"es": "Hay cada vez más inundaciones en esta zona.", "de": "Es gibt in dieser Gegend immer mehr Überschwemmungen.", "form": "cada vez", "hint": "immer (mehr) – Entwicklung"}
+ ],
+ "dialog": {
+  "title": "San José im Jahr 2050",
+  "lines": [
+   {"who": "Daniela", "es": "Esteban, ¿cómo te imaginas San José en 2050?", "de": "Esteban, wie stellst du dir San José im Jahr 2050 vor?"},
+   {"who": "Esteban", "es": "Uy, habrá más carros, más humo y cada vez menos árboles.", "de": "Oje, es wird mehr Autos, mehr Rauch und immer weniger Bäume geben."},
+   {"who": "Daniela", "es": "¡Qué pesimista! Yo creo que casi todos los carros serán eléctricos.", "de": "Wie pessimistisch! Ich glaube, dass fast alle Autos elektrisch sein werden."},
+   {"who": "Esteban", "es": "Puede ser, pero ¿de dónde saldrá tanta electricidad?", "de": "Kann sein, aber woher soll so viel Strom kommen?"},
+   {"who": "Daniela", "es": "De la energía solar. Dentro de unos años será mucho más barata.", "de": "Aus Solarenergie. In einigen Jahren wird sie viel billiger sein."},
+   {"who": "Esteban", "es": "Si nadie cambia nada, tendremos sequías y escasez de agua.", "de": "Wenn niemand etwas ändert, werden wir Dürren und Wasserknappheit haben."},
+   {"who": "Daniela", "es": "Pero la gente cambiará. Antes nadie reciclaba y ahora casi todos lo hacen.", "de": "Aber die Leute werden sich ändern. Früher hat niemand recycelt und jetzt tun es fast alle."},
+   {"who": "Esteban", "es": "Tienes razón, pero seguimos desperdiciando demasiada agua.", "de": "Du hast recht, aber wir verschwenden immer noch zu viel Wasser."},
+   {"who": "Daniela", "es": "Si ponemos eso en la presentación, el público entenderá el problema.", "de": "Wenn wir das in den Vortrag aufnehmen, wird das Publikum das Problem verstehen."},
+   {"who": "Esteban", "es": "Bueno. Yo haré la parte de los riesgos y tú, las soluciones.", "de": "Na gut. Ich mache den Teil über die Risiken und du die Lösungen."},
+   {"who": "Daniela", "es": "Perfecto. Esta noche buscaré datos sobre el consumo de energía.", "de": "Perfekt. Heute Abend suche ich Daten zum Energieverbrauch."},
+   {"who": "Esteban", "es": "Y si terminamos temprano mañana, te invito a un café.", "de": "Und wenn wir morgen zeitig fertig werden, lade ich dich auf einen Kaffee ein."},
+   {"who": "Daniela", "es": "¡Trato hecho! Entonces llegaré a las ocho en punto.", "de": "Abgemacht! Dann komme ich um Punkt acht."}
+  ],
+  "questions": [
+   {"q": "Wie stellt sich Esteban die Stadt im Jahr 2050 vor?", "options": ["Mit mehr Autos, mehr Rauch und weniger Bäumen", "Mit sauberer Luft und vielen Parks", "Genauso wie heute"], "answer": "Mit mehr Autos, mehr Rauch und weniger Bäumen"},
+   {"q": "Warum ist Daniela optimistisch?", "options": ["Weil sich die Menschen schon beim Recycling geändert haben", "Weil die Regierung Autos verbieten wird", "Weil es in Costa Rica nie Dürren gibt"], "answer": "Weil sich die Menschen schon beim Recycling geändert haben"},
+   {"q": "Was passiert laut Esteban, wenn niemand etwas ändert?", "options": ["Es wird Dürren und Wasserknappheit geben", "Der Strom wird billiger", "Alle Autos werden elektrisch sein"], "answer": "Es wird Dürren und Wasserknappheit geben"},
+   {"q": "Wie teilen die beiden den Vortrag auf?", "options": ["Esteban übernimmt die Risiken, Daniela die Lösungen", "Daniela übernimmt die Risiken, Esteban die Lösungen", "Esteban hält den ganzen Vortrag allein"], "answer": "Esteban übernimmt die Risiken, Daniela die Lösungen"}
+  ]
+ }
+}

@@ -1,0 +1,707 @@
+[
+ {
+  "title": "Welche Form passt?",
+  "items": [
+   {
+    "es": "Cuando ___ niño, jugaba mucho al fútbol.",
+    "options": [
+     "fui",
+     "era"
+    ],
+    "answer": "era",
+    "de": "Als ich ein Kind war, habe ich viel Fußball gespielt.",
+    "why": "Imperfecto: Beschreibung eines Zustands in der Vergangenheit ohne klares Ende."
+   },
+   {
+    "es": "Ayer ___ al supermercado y compré fruta.",
+    "options": [
+     "iba",
+     "fui"
+    ],
+    "answer": "fui",
+    "de": "Gestern bin ich zum Supermarkt gegangen und habe Obst gekauft.",
+    "why": "Indefinido: „ayer“ markiert eine einmalige, abgeschlossene Handlung."
+   },
+   {
+    "es": "De niña, siempre ___ con mis primos en el parque.",
+    "options": [
+     "jugaba",
+     "jugué"
+    ],
+    "answer": "jugaba",
+    "de": "Als Kind habe ich immer mit meinen Cousins im Park gespielt.",
+    "why": "Imperfecto: „siempre“ und „de niña“ zeigen eine Gewohnheit in der Vergangenheit."
+   },
+   {
+    "es": "Estaba cocinando cuando ___ el teléfono.",
+    "options": [
+     "sonaba",
+     "sonó"
+    ],
+    "answer": "sonó",
+    "de": "Ich war gerade am Kochen, als das Telefon klingelte.",
+    "why": "Indefinido: Die neu einsetzende Handlung, die eine laufende unterbricht, steht im Indefinido."
+   },
+   {
+    "es": "___ viendo una película cuando llegaste.",
+    "options": [
+     "Estuve",
+     "Estaba"
+    ],
+    "answer": "Estaba",
+    "de": "Ich habe gerade einen Film geschaut, als du gekommen bist.",
+    "why": "Imperfecto: Die laufende Hintergrundhandlung, die unterbrochen wird, steht im Imperfecto."
+   },
+   {
+    "es": "Anoche ___ a las once.",
+    "options": [
+     "me acosté",
+     "me acostaba"
+    ],
+    "answer": "me acosté",
+    "de": "Gestern Abend bin ich um elf ins Bett gegangen.",
+    "why": "Indefinido: „anoche“ mit genauer Uhrzeit ist eine einmalige, abgeschlossene Handlung."
+   },
+   {
+    "es": "Antes ___ en un pueblo, pero ahora vivo en la ciudad.",
+    "options": [
+     "viví",
+     "vivía"
+    ],
+    "answer": "vivía",
+    "de": "Früher habe ich in einem Dorf gewohnt, aber jetzt wohne ich in der Stadt.",
+    "why": "Imperfecto: „antes“ beschreibt, wie es früher war, ohne klaren Anfang oder Endpunkt."
+   },
+   {
+    "es": "El año pasado ___ dos semanas en Chile.",
+    "options": [
+     "pasé",
+     "pasaba"
+    ],
+    "answer": "pasé",
+    "de": "Letztes Jahr habe ich zwei Wochen in Chile verbracht.",
+    "why": "Indefinido: Ein klar begrenzter Zeitraum („dos semanas“) ist abgeschlossen."
+   },
+   {
+    "es": "___ las ocho cuando salimos de casa.",
+    "options": [
+     "Eran",
+     "Fueron"
+    ],
+    "answer": "Eran",
+    "de": "Es war acht Uhr, als wir aus dem Haus gegangen sind.",
+    "why": "Imperfecto: Uhrzeiten in der Vergangenheit stehen immer im Imperfecto."
+   },
+   {
+    "es": "Cuando me desperté, ___ mucho.",
+    "options": [
+     "llovió",
+     "llovía"
+    ],
+    "answer": "llovía",
+    "de": "Als ich aufgewacht bin, hat es stark geregnet.",
+    "why": "Imperfecto: Das Wetter ist hier die Hintergrundbeschreibung zu einem Ereignis."
+   },
+   {
+    "es": "Mi abuelo ___ alto y tenía los ojos verdes.",
+    "options": [
+     "era",
+     "fue"
+    ],
+    "answer": "era",
+    "de": "Mein Opa war groß und hatte grüne Augen.",
+    "why": "Imperfecto: Beschreibungen von Personen in der Vergangenheit stehen im Imperfecto."
+   },
+   {
+    "es": "Cuando ___ diez años, me regalaron una bicicleta.",
+    "options": [
+     "tuve",
+     "tenía"
+    ],
+    "answer": "tenía",
+    "de": "Als ich zehn Jahre alt war, habe ich ein Fahrrad geschenkt bekommen.",
+    "why": "Imperfecto: Das Alter in der Vergangenheit steht immer im Imperfecto."
+   },
+   {
+    "es": "___ cinco años en Berlín, de 2010 a 2015.",
+    "options": [
+     "Vivía",
+     "Viví"
+    ],
+    "answer": "Viví",
+    "de": "Ich habe fünf Jahre in Berlin gelebt, von 2010 bis 2015.",
+    "why": "Indefinido: Ein Zeitraum mit klarem Anfang und Ende gilt als abgeschlossen."
+   },
+   {
+    "es": "De niños, todos los veranos ___ a la playa.",
+    "options": [
+     "íbamos",
+     "fuimos"
+    ],
+    "answer": "íbamos",
+    "de": "Als Kinder sind wir jeden Sommer an den Strand gefahren.",
+    "why": "Imperfecto: „todos los veranos“ zeigt eine regelmäßige Wiederholung in der Vergangenheit."
+   },
+   {
+    "es": "Llegué a casa, ___ y me acosté.",
+    "options": [
+     "cenaba",
+     "cené"
+    ],
+    "answer": "cené",
+    "de": "Ich bin nach Hause gekommen, habe zu Abend gegessen und bin ins Bett gegangen.",
+    "why": "Indefinido: Eine Kette aufeinanderfolgender, abgeschlossener Handlungen steht im Indefinido."
+   },
+   {
+    "es": "Mientras yo ___, mi hermano veía la tele.",
+    "options": [
+     "estudié",
+     "estudiaba"
+    ],
+    "answer": "estudiaba",
+    "de": "Während ich gelernt habe, hat mein Bruder ferngesehen.",
+    "why": "Imperfecto: Zwei gleichzeitig ablaufende Handlungen mit „mientras“ stehen im Imperfecto."
+   },
+   {
+    "es": "En 2019 ___ a mi esposa en una fiesta.",
+    "options": [
+     "conocía",
+     "conocí"
+    ],
+    "answer": "conocí",
+    "de": "2019 habe ich meine Frau auf einer Party kennengelernt.",
+    "why": "Indefinido: Jahreszahl und einmaliges Ereignis; „conocí“ heißt „ich lernte kennen“."
+   },
+   {
+    "es": "La casa de mis abuelos ___ un jardín enorme.",
+    "options": [
+     "tenía",
+     "tuvo"
+    ],
+    "answer": "tenía",
+    "de": "Das Haus meiner Großeltern hatte einen riesigen Garten.",
+    "why": "Imperfecto: Beschreibung von Dingen und Orten in der Vergangenheit."
+   },
+   {
+    "es": "Hace dos años ___ a aprender español.",
+    "options": [
+     "empezaba",
+     "empecé"
+    ],
+    "answer": "empecé",
+    "de": "Vor zwei Jahren habe ich angefangen, Spanisch zu lernen.",
+    "why": "Indefinido: „hace dos años“ nennt einen genauen Zeitpunkt, an dem etwas begann."
+   },
+   {
+    "es": "___ por la calle cuando vi a mi profesor.",
+    "options": [
+     "Caminé",
+     "Caminaba"
+    ],
+    "answer": "Caminaba",
+    "de": "Ich ging gerade die Straße entlang, als ich meinen Lehrer sah.",
+    "why": "Imperfecto: Laufende Handlung als Hintergrund für ein plötzliches Ereignis."
+   },
+   {
+    "es": "Anoche ___ una película muy buena.",
+    "options": [
+     "vi",
+     "veía"
+    ],
+    "answer": "vi",
+    "de": "Gestern Abend habe ich einen sehr guten Film gesehen.",
+    "why": "Indefinido: „anoche“ und eine einmalige, abgeschlossene Handlung."
+   },
+   {
+    "es": "La fiesta de ayer ___ muy divertida.",
+    "options": [
+     "era",
+     "fue"
+    ],
+    "answer": "fue",
+    "de": "Die Party gestern war sehr lustig.",
+    "why": "Indefinido: Die Gesamtbewertung eines abgeschlossenen Ereignisses steht im Indefinido."
+   },
+   {
+    "es": "Antes ___ mucho, pero lo dejé hace un año.",
+    "options": [
+     "fumaba",
+     "fumé"
+    ],
+    "answer": "fumaba",
+    "de": "Früher habe ich viel geraucht, aber vor einem Jahr habe ich aufgehört.",
+    "why": "Imperfecto: „antes“ beschreibt eine frühere Gewohnheit."
+   },
+   {
+    "es": "De repente ___ a llover.",
+    "options": [
+     "empezó",
+     "empezaba"
+    ],
+    "answer": "empezó",
+    "de": "Plötzlich fing es an zu regnen.",
+    "why": "Indefinido: „de repente“ kündigt ein plötzliches, punktuelles Ereignis an."
+   },
+   {
+    "es": "Me levanté, ___ y salí a trabajar.",
+    "options": [
+     "desayunaba",
+     "desayuné"
+    ],
+    "answer": "desayuné",
+    "de": "Ich bin aufgestanden, habe gefrühstückt und bin zur Arbeit gegangen.",
+    "why": "Indefinido: Aufeinanderfolgende abgeschlossene Handlungen stehen alle im Indefinido."
+   },
+   {
+    "es": "Cuando llegué, la puerta ___ abierta.",
+    "options": [
+     "estaba",
+     "estuvo"
+    ],
+    "answer": "estaba",
+    "de": "Als ich ankam, war die Tür offen.",
+    "why": "Imperfecto: Der Zustand, den man bei einem Ereignis vorfindet, steht im Imperfecto."
+   },
+   {
+    "es": "Mi primer carro ___ rojo y muy viejo, pero me encantaba.",
+    "options": [
+     "fue",
+     "era"
+    ],
+    "answer": "era",
+    "de": "Mein erstes Auto war rot und sehr alt, aber ich habe es geliebt.",
+    "why": "Imperfecto: Beschreibung von Eigenschaften in der Vergangenheit."
+   },
+   {
+    "es": "Ayer ___ tres horas en el tráfico.",
+    "options": [
+     "estaba",
+     "estuve"
+    ],
+    "answer": "estuve",
+    "de": "Gestern habe ich drei Stunden im Stau gestanden.",
+    "why": "Indefinido: Eine genau begrenzte Dauer („tres horas“) ist abgeschlossen."
+   },
+   {
+    "es": "Cuando vivía en Lima, ___ ceviche casi todos los días.",
+    "options": [
+     "comía",
+     "comí"
+    ],
+    "answer": "comía",
+    "de": "Als ich in Lima gewohnt habe, habe ich fast jeden Tag Ceviche gegessen.",
+    "why": "Imperfecto: „casi todos los días“ zeigt eine Gewohnheit in der Vergangenheit."
+   },
+   {
+    "es": "¿Qué ___ ayer por la tarde?",
+    "options": [
+     "hacías",
+     "hiciste"
+    ],
+    "answer": "hiciste",
+    "de": "Was hast du gestern Nachmittag gemacht?",
+    "why": "Indefinido: Frage nach abgeschlossenen Handlungen in einem bestimmten Zeitraum („ayer“)."
+   },
+   {
+    "es": "Nos ___ en 2015 y nos casamos dos años después.",
+    "options": [
+     "conocíamos",
+     "conocimos"
+    ],
+    "answer": "conocimos",
+    "de": "Wir haben uns 2015 kennengelernt und zwei Jahre später geheiratet.",
+    "why": "Indefinido: Einmalige Ereignisse mit Jahreszahl in einer Abfolge."
+   },
+   {
+    "es": "Mientras ___ a casa, me llamó mi jefe.",
+    "options": [
+     "volví",
+     "volvía"
+    ],
+    "answer": "volvía",
+    "de": "Während ich auf dem Heimweg war, hat mich mein Chef angerufen.",
+    "why": "Imperfecto: Die laufende Handlung nach „mientras“, in die ein Ereignis hineinfällt."
+   },
+   {
+    "es": "Ella me ___ la verdad anoche.",
+    "options": [
+     "dijo",
+     "decía"
+    ],
+    "answer": "dijo",
+    "de": "Sie hat mir gestern Abend die Wahrheit gesagt.",
+    "why": "Indefinido: „anoche“ und eine einmalige, abgeschlossene Handlung."
+   },
+   {
+    "es": "En esa época no ___ celulares.",
+    "options": [
+     "hubo",
+     "había"
+    ],
+    "answer": "había",
+    "de": "Damals gab es keine Handys.",
+    "why": "Imperfecto: „en esa época“ beschreibt, wie die Dinge früher waren."
+   },
+   {
+    "es": "El sábado ___ una torta para mi mamá.",
+    "options": [
+     "hacía",
+     "hice"
+    ],
+    "answer": "hice",
+    "de": "Am Samstag habe ich eine Torte für meine Mutter gemacht.",
+    "why": "Indefinido: Ein bestimmter Tag und eine einmalige, abgeschlossene Handlung."
+   },
+   {
+    "es": "Cuando era estudiante, casi nunca ___ dinero.",
+    "options": [
+     "tenía",
+     "tuve"
+    ],
+    "answer": "tenía",
+    "de": "Als ich Student war, hatte ich fast nie Geld.",
+    "why": "Imperfecto: Dauerzustand in einer vergangenen Lebensphase."
+   },
+   {
+    "es": "___ la una de la mañana cuando volvieron.",
+    "options": [
+     "Fue",
+     "Era"
+    ],
+    "answer": "Era",
+    "de": "Es war ein Uhr nachts, als sie zurückkamen.",
+    "why": "Imperfecto: Uhrzeiten in der Vergangenheit stehen im Imperfecto."
+   },
+   {
+    "es": "Mi abuela siempre nos ___ cuentos antes de dormir.",
+    "options": [
+     "contaba",
+     "contó"
+    ],
+    "answer": "contaba",
+    "de": "Meine Oma hat uns vor dem Schlafen immer Geschichten erzählt.",
+    "why": "Imperfecto: „siempre“ zeigt eine wiederholte Handlung in der Vergangenheit."
+   },
+   {
+    "es": "Primero ___ la puerta y luego entró.",
+    "options": [
+     "abrió",
+     "abría"
+    ],
+    "answer": "abrió",
+    "de": "Zuerst hat er die Tür geöffnet und dann ist er hineingegangen.",
+    "why": "Indefinido: „primero ... luego“ ordnet abgeschlossene Handlungen nacheinander."
+   },
+   {
+    "es": "Antes ___ al gimnasio tres veces por semana.",
+    "options": [
+     "fui",
+     "iba"
+    ],
+    "answer": "iba",
+    "de": "Früher bin ich dreimal pro Woche ins Fitnessstudio gegangen.",
+    "why": "Imperfecto: „antes“ plus Häufigkeitsangabe beschreibt eine frühere Gewohnheit."
+   },
+   {
+    "es": "¿Alguna vez ___ en México?",
+    "options": [
+     "has estado",
+     "estuviste"
+    ],
+    "answer": "has estado",
+    "de": "Warst du schon einmal in Mexiko?",
+    "why": "Perfecto: „alguna vez“ fragt nach einer Lebenserfahrung ohne bestimmten Zeitpunkt."
+   },
+   {
+    "es": "Ayer ___ con mi jefe.",
+    "options": [
+     "he hablado",
+     "hablé"
+    ],
+    "answer": "hablé",
+    "de": "Gestern habe ich mit meinem Chef gesprochen.",
+    "why": "Indefinido: „ayer“ ist ein abgeschlossener Zeitraum ohne Bezug zur Gegenwart."
+   },
+   {
+    "es": "Todavía no ___ el libro.",
+    "options": [
+     "terminé",
+     "he terminado"
+    ],
+    "answer": "he terminado",
+    "de": "Ich habe das Buch noch nicht zu Ende gelesen.",
+    "why": "Perfecto: „todavía no“ verbindet die Handlung mit der Gegenwart."
+   },
+   {
+    "es": "En 2019 ___ a Argentina.",
+    "options": [
+     "viajamos",
+     "hemos viajado"
+    ],
+    "answer": "viajamos",
+    "de": "2019 sind wir nach Argentinien gereist.",
+    "why": "Indefinido: Eine Jahreszahl in der Vergangenheit verlangt das Indefinido."
+   },
+   {
+    "es": "Esta semana ___ mucho y todavía no es viernes.",
+    "options": [
+     "trabajé",
+     "he trabajado"
+    ],
+    "answer": "he trabajado",
+    "de": "Diese Woche habe ich viel gearbeitet, und es ist noch nicht Freitag.",
+    "why": "Perfecto: „esta semana“ ist ein Zeitraum, der noch nicht abgeschlossen ist."
+   },
+   {
+    "es": "La semana pasada ___ un carro nuevo.",
+    "options": [
+     "he comprado",
+     "compré"
+    ],
+    "answer": "compré",
+    "de": "Letzte Woche habe ich ein neues Auto gekauft.",
+    "why": "Indefinido: „la semana pasada“ ist ein abgeschlossener Zeitraum."
+   },
+   {
+    "es": "Nunca en mi vida ___ comida tan picante.",
+    "options": [
+     "probé",
+     "he probado"
+    ],
+    "answer": "he probado",
+    "de": "Ich habe noch nie in meinem Leben so scharfes Essen probiert.",
+    "why": "Perfecto: „nunca en mi vida“ meint die Erfahrung bis zum jetzigen Moment."
+   },
+   {
+    "es": "Anoche ___ muy mal.",
+    "options": [
+     "dormí",
+     "he dormido"
+    ],
+    "answer": "dormí",
+    "de": "Letzte Nacht habe ich sehr schlecht geschlafen.",
+    "why": "Indefinido: „anoche“ ist ein abgeschlossener Zeitpunkt in der Vergangenheit."
+   },
+   {
+    "es": "Últimamente ___ mucho estrés en el trabajo.",
+    "options": [
+     "tuve",
+     "he tenido"
+    ],
+    "answer": "he tenido",
+    "de": "In letzter Zeit hatte ich viel Stress bei der Arbeit.",
+    "why": "Perfecto: „últimamente“ meint einen Zeitraum, der bis in die Gegenwart reicht."
+   },
+   {
+    "es": "Hace tres años ___ a vivir aquí.",
+    "options": [
+     "he venido",
+     "vine"
+    ],
+    "answer": "vine",
+    "de": "Vor drei Jahren bin ich hierhergezogen.",
+    "why": "Indefinido: „hace tres años“ nennt einen genauen Zeitpunkt in der Vergangenheit."
+   },
+   {
+    "es": "Mi hermano ___ ingeniero.",
+    "options": [
+     "es",
+     "está"
+    ],
+    "answer": "es",
+    "de": "Mein Bruder ist Ingenieur.",
+    "why": "Ser: Berufe und Identität werden mit ser angegeben."
+   },
+   {
+    "es": "Hoy ___ muy cansada.",
+    "options": [
+     "soy",
+     "estoy"
+    ],
+    "answer": "estoy",
+    "de": "Heute bin ich sehr müde.",
+    "why": "Estar: vorübergehende Zustände und Befinden stehen mit estar."
+   },
+   {
+    "es": "La fiesta ___ en casa de Marta.",
+    "options": [
+     "es",
+     "está"
+    ],
+    "answer": "es",
+    "de": "Die Party findet bei Marta statt.",
+    "why": "Ser: Bei Veranstaltungen („stattfinden“) steht ser, auch mit Ortsangabe."
+   },
+   {
+    "es": "El baño ___ al final del pasillo.",
+    "options": [
+     "está",
+     "es"
+    ],
+    "answer": "está",
+    "de": "Das Bad ist am Ende des Flurs.",
+    "why": "Estar: Der Ort von Dingen und Personen wird mit estar angegeben."
+   },
+   {
+    "es": "La sopa ___ fría, ¿la caliento?",
+    "options": [
+     "es",
+     "está"
+    ],
+    "answer": "está",
+    "de": "Die Suppe ist kalt, soll ich sie aufwärmen?",
+    "why": "Estar: Ein momentaner Zustand, der sich ändern kann, steht mit estar."
+   },
+   {
+    "es": "___ las tres y media.",
+    "options": [
+     "Son",
+     "Están"
+    ],
+    "answer": "Son",
+    "de": "Es ist halb vier.",
+    "why": "Ser: Uhrzeiten werden immer mit ser angegeben."
+   },
+   {
+    "es": "Ayer ___ en casa todo el día.",
+    "options": [
+     "fui",
+     "estuve"
+    ],
+    "answer": "estuve",
+    "de": "Gestern war ich den ganzen Tag zu Hause.",
+    "why": "Estar: Aufenthaltsort; „fui“ wäre „ich ging“ oder „ich war“ im Sinne von ser."
+   },
+   {
+    "es": "De niño ___ muy tímido.",
+    "options": [
+     "estaba",
+     "era"
+    ],
+    "answer": "era",
+    "de": "Als Kind war ich sehr schüchtern.",
+    "why": "Ser: Charaktereigenschaften stehen mit ser, auch in der Vergangenheit."
+   },
+   {
+    "es": "Estas manzanas ___ de Chile.",
+    "options": [
+     "son",
+     "están"
+    ],
+    "answer": "son",
+    "de": "Diese Äpfel kommen aus Chile.",
+    "why": "Ser: Herkunft wird mit „ser de“ ausgedrückt."
+   },
+   {
+    "es": "¿Ya ___ lista para salir?",
+    "options": [
+     "eres",
+     "estás"
+    ],
+    "answer": "estás",
+    "de": "Bist du schon fertig zum Losgehen?",
+    "why": "Estar: „estar listo“ heißt „fertig sein“; „ser listo“ bedeutet „schlau sein“."
+   },
+   {
+    "es": "La tienda ___ cerrada cuando llegamos.",
+    "options": [
+     "era",
+     "estaba"
+    ],
+    "answer": "estaba",
+    "de": "Der Laden war geschlossen, als wir ankamen.",
+    "why": "Estar: Das Ergebnis einer Handlung als Zustand (geschlossen) steht mit estar."
+   },
+   {
+    "es": "No tengo nada que hacer, ___ aburrido.",
+    "options": [
+     "soy",
+     "estoy"
+    ],
+    "answer": "estoy",
+    "de": "Ich habe nichts zu tun, mir ist langweilig.",
+    "why": "Estar: „estar aburrido“ heißt „sich langweilen“; „ser aburrido“ bedeutet „langweilig sein“."
+   },
+   {
+    "es": "Este regalo es ___ ti.",
+    "options": [
+     "para",
+     "por"
+    ],
+    "answer": "para",
+    "de": "Dieses Geschenk ist für dich.",
+    "why": "Para: Der Empfänger einer Sache wird mit para angegeben."
+   },
+   {
+    "es": "Gracias ___ tu ayuda.",
+    "options": [
+     "para",
+     "por"
+    ],
+    "answer": "por",
+    "de": "Danke für deine Hilfe.",
+    "why": "Por: Der Grund, wofür man dankt, steht immer mit por."
+   },
+   {
+    "es": "Estudio español ___ viajar por Latinoamérica.",
+    "options": [
+     "por",
+     "para"
+    ],
+    "answer": "para",
+    "de": "Ich lerne Spanisch, um durch Lateinamerika zu reisen.",
+    "why": "Para: Zweck oder Ziel („um zu“) wird mit para plus Infinitiv ausgedrückt."
+   },
+   {
+    "es": "Pagué veinte dólares ___ la camisa.",
+    "options": [
+     "por",
+     "para"
+    ],
+    "answer": "por",
+    "de": "Ich habe zwanzig Dollar für das Hemd bezahlt.",
+    "why": "Por: Preis und Tausch („im Austausch für“) stehen mit por."
+   },
+   {
+    "es": "Necesito el informe ___ el lunes.",
+    "options": [
+     "por",
+     "para"
+    ],
+    "answer": "para",
+    "de": "Ich brauche den Bericht bis Montag.",
+    "why": "Para: Eine Frist oder ein Termin wird mit para angegeben."
+   },
+   {
+    "es": "Caminamos ___ el parque toda la tarde.",
+    "options": [
+     "por",
+     "para"
+    ],
+    "answer": "por",
+    "de": "Wir sind den ganzen Nachmittag durch den Park spaziert.",
+    "why": "Por: Bewegung durch einen Ort hindurch steht mit por."
+   },
+   {
+    "es": "Trabajo ___ una empresa alemana.",
+    "options": [
+     "para",
+     "por"
+    ],
+    "answer": "para",
+    "de": "Ich arbeite für eine deutsche Firma.",
+    "why": "Para: Der Arbeitgeber, für den man arbeitet, steht mit para."
+   },
+   {
+    "es": "Siempre te llamo ___ la tarde.",
+    "options": [
+     "para",
+     "por"
+    ],
+    "answer": "por",
+    "de": "Ich rufe dich immer am Nachmittag an.",
+    "why": "Por: Tageszeiten ohne Uhrzeit („por la mañana, por la tarde“) stehen mit por."
+   }
+  ]
+ }
+]

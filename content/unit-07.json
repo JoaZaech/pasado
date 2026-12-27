@@ -1,0 +1,174 @@
+{
+ "n": 7,
+ "title": "Geschichten erzählen: Natur, Tiere, Ausflüge",
+ "es": "Érase una vez",
+ "level": "A2",
+ "goals": [
+  "Ich kann ein Erlebnis mit Handlung und Hintergrund erzählen.",
+  "Ich kann beschreiben, wie das Wetter und die Umgebung waren, als etwas passierte.",
+  "Ich kann sagen, was gerade im Gang war, als etwas anderes geschah.",
+  "Ich kann über Tiere und Landschaften sprechen."
+ ],
+ "tenses": ["indef", "imperf"],
+ "uses": ["naturaleza"],
+ "grammar": [
+  {
+   "title": "Indefinido oder Imperfecto? Handlung und Hintergrund",
+   "html": "<p>Im Deutschen gibt es diesen Unterschied nicht: „Es regnete“ kann beides sein. Im Spanischen musst du dich bei jedem Verb entscheiden. Stell dir eine Geschichte wie einen Film vor:</p><table><tr><th>Indefinido = Handlung</th><th>Imperfecto = Hintergrund</th></tr><tr><td>Was ist passiert? Einzelne, abgeschlossene Ereignisse, eines nach dem anderen.</td><td>Wie war es? Wetter, Ort, Uhrzeit, Alter, Gefühle, Beschreibungen.</td></tr><tr><td>Einmalig oder klar begrenzt: <i>ayer, de repente, toda la noche, tres veces</i></td><td>Gewohnheit ohne Anfang und Ende: <i>siempre, todos los veranos, de niño</i></td></tr></table><ul><li><i><b>Hacía</b> frío y el cielo <b>estaba</b> nublado. <b>Salimos</b> a las seis y <b>subimos</b> al volcán.</i> – Es war kalt und der Himmel war bewölkt. Wir gingen um sechs los und stiegen auf den Vulkan.</li><li><i>Siempre <b>íbamos</b> a la costa, pero ese año <b>fuimos</b> al sur.</i> – Wir fuhren immer an die Küste, aber in dem Jahr fuhren wir in den Süden.</li><li><i>El perro <b>durmió</b> toda la tarde porque <b>estaba</b> cansado.</i> – Der Hund schlief den ganzen Nachmittag, weil er müde war.</li></ul><h3>Wetter</h3><p>Als Hintergrund steht das Wetter im Imperfecto: <i><b>llovía</b>, <b>hacía</b> calor, <b>había</b> niebla, <b>estaba</b> despejado</i>. Ist der Zeitraum aber abgeschlossen und begrenzt, steht Indefinido: <i><b>Llovió</b> toda la noche.</i> – Es hat die ganze Nacht geregnet. <i>Ayer <b>hizo</b> mucho calor.</i> – Gestern war es sehr heiß.</p><p><b>Typische Fehler:</b> Deutschsprachige nehmen für „war“ fast immer <i>era/estaba</i>. Bei einer Bewertung eines abgeschlossenen Ganzen heißt es aber <i>El viaje <b>fue</b> largo</i>. Und eine Zeitangabe wie <i>toda la noche</i> oder <i>dos horas</i> verlangt Indefinido, auch wenn die Handlung lange dauerte.</p>"
+  },
+  {
+   "title": "Unterbrochene Handlung: cuando und mientras",
+   "html": "<p>Sehr oft läuft etwas gerade, und dann passiert plötzlich etwas anderes. Die laufende Handlung steht im <b>Imperfecto</b> oder, noch deutlicher, mit <b>estaba + gerundio</b>; das neue Ereignis steht im <b>Indefinido</b>, meistens nach <b>cuando</b>.</p><ul><li><i><b>Caminábamos</b> por el sendero cuando <b>empezó</b> a llover.</i> – Wir gingen den Pfad entlang, als es zu regnen anfing.</li><li><i><b>Estaba leyendo</b> en la sombra cuando <b>llegaste</b>.</i> – Ich las gerade im Schatten, als du kamst.</li><li><i>Mientras yo <b>dormía</b>, mi hermano <b>vio</b> un oso.</i> – Während ich schlief, sah mein Bruder einen Bären.</li></ul><table><tr><th>Konnektor</th><th>Zeit</th><th>Bedeutung</th></tr><tr><td><b>mientras</b> + imperfecto</td><td>Rahmen, Dauer</td><td>während etwas lief</td></tr><tr><td><b>mientras</b> + indefinido</td><td>begrenzter Zeitraum</td><td>solange (von Anfang bis Ende)</td></tr><tr><td><b>cuando</b> + indefinido</td><td>Zeitpunkt</td><td>als etwas passierte</td></tr><tr><td><b>cuando</b> + imperfecto</td><td>Lebensphase, Gewohnheit</td><td>als ich klein war; immer wenn</td></tr></table><ul><li><i>Cuando <b>era</b> niño, <b>vivía</b> en una granja.</i> – Als ich ein Kind war, wohnte ich auf einem Bauernhof.</li><li><i>Cuando <b>llegamos</b> a la cima, <b>vimos</b> el mar.</i> – Als wir auf dem Gipfel ankamen, sahen wir das Meer. (zwei Ereignisse nacheinander)</li><li><i>Mientras <b>estuvimos</b> en la costa, no <b>llovió</b>.</i> – Solange wir an der Küste waren, hat es nicht geregnet. (abgeschlossener Zeitraum)</li></ul><p><b>Typische Fehler:</b> Das zeitliche „als“ ist immer <i>cuando</i>, nie <i>como</i> oder <i>si</i>. Nach <i>mientras</i> steht in Erzählungen meistens Imperfecto; Indefinido nur, wenn der ganze Zeitraum abgeschlossen ist. Und <i>estaba + gerundio</i> passt nur für Handlungen, die wirklich im Gang waren, nicht für Zustände: <i>tenía miedo</i>, nicht <i>estaba teniendo miedo</i>.</p>"
+  },
+  {
+   "title": "Bedeutungswechsel und Indefinido mit Vokalwechsel",
+   "html": "<p>Bei einigen Verben übersetzt man Indefinido und Imperfecto im Deutschen mit verschiedenen Wörtern. Das Imperfecto beschreibt den Zustand, das Indefinido den Moment, in dem etwas eintritt oder gelingt.</p><table><tr><th>Imperfecto</th><th>Indefinido</th></tr><tr><td><b>conocía</b> – ich kannte</td><td><b>conocí</b> – ich lernte kennen</td></tr><tr><td><b>sabía</b> – ich wusste</td><td><b>supe</b> – ich erfuhr</td></tr><tr><td><b>quería</b> – ich wollte</td><td><b>quise</b> – ich versuchte; <b>no quise</b> – ich weigerte mich</td></tr><tr><td><b>podía</b> – ich konnte (grundsätzlich)</td><td><b>pude</b> – ich schaffte es; <b>no pude</b> – es gelang mir nicht</td></tr><tr><td><b>tenía</b> – ich hatte</td><td><b>tuve</b> – ich bekam</td></tr></table><ul><li><i><b>Conocí</b> a Laura cuando <b>vivía</b> en la costa.</i> – Ich lernte Laura kennen, als ich an der Küste wohnte.</li><li><i><b>Queríamos</b> subir al volcán, pero no <b>pudimos</b>.</i> – Wir wollten auf den Vulkan steigen, aber wir schafften es nicht.</li><li><i>No <b>sabíamos</b> que había osos; lo <b>supimos</b> en el hotel.</i> – Wir wussten nicht, dass es Bären gab; wir erfuhren es im Hotel.</li></ul><h3>Vokalwechsel in der 3. Person</h3><p>Verben auf <b>-ir</b> mit Stammwechsel im Präsens ändern im Indefinido nur bei <i>él/ella/usted</i> und <i>ellos/ustedes</i> den Vokal: <b>e &gt; i</b>, <b>o &gt; u</b>.</p><table><tr><th>pedir</th><th>dormir</th></tr><tr><td>pedí, pediste, <b>pidió</b>, pedimos, <b>pidieron</b></td><td>dormí, dormiste, <b>durmió</b>, dormimos, <b>durmieron</b></td></tr></table><p>Ebenso: <i>sentir – <b>sintió</b>, seguir – <b>siguió</b>, morir – <b>murió</b>, preferir – <b>prefirió</b></i>. Beispiel: <i>La tortuga <b>murió</b> el año pasado.</i> – Die Schildkröte ist letztes Jahr gestorben.</p><p><b>Typische Fehler:</b> <i>yo pidí</i> oder <i>él pedió</i>: der Wechsel betrifft nur die 3. Person. Verben auf -ar und -er wechseln im Indefinido nie (<i>pensó, volvió</i>).</p>"
+  }
+ ],
+ "vocab": [
+  {
+   "topic": "u07-animales",
+   "title": "Tiere",
+   "kind": "noun",
+   "items": [
+    {"es": "el caballo", "de": "das Pferd", "ex": "Mi abuelo tenía un caballo blanco.", "exDe": "Mein Großvater hatte ein weißes Pferd.", "w": "caballo"},
+    {"es": "la vaca", "de": "die Kuh", "ex": "Las vacas dormían cerca del río.", "exDe": "Die Kühe schliefen in der Nähe des Flusses.", "w": "vacas"},
+    {"es": "la oveja", "de": "das Schaf", "ex": "Vimos muchas ovejas en la montaña.", "exDe": "Wir haben viele Schafe in den Bergen gesehen.", "w": "ovejas"},
+    {"es": "la gallina", "de": "das Huhn, die Henne", "ex": "La gallina puso un huevo esta mañana.", "exDe": "Die Henne hat heute Morgen ein Ei gelegt.", "w": "gallina"},
+    {"es": "el pato", "de": "die Ente", "ex": "Los niños miraban los patos del lago.", "exDe": "Die Kinder schauten den Enten auf dem See zu.", "w": "patos"},
+    {"es": "el conejo", "de": "das Kaninchen", "ex": "De niña yo tenía un conejo gris.", "exDe": "Als Kind hatte ich ein graues Kaninchen.", "w": "conejo"},
+    {"es": "el ratón", "de": "die Maus", "ex": "Anoche vi un ratón en la cocina.", "exDe": "Gestern Abend habe ich eine Maus in der Küche gesehen.", "w": "ratón"},
+    {"es": "el león", "de": "der Löwe", "ex": "El león dormía cuando llegamos al zoológico.", "exDe": "Der Löwe schlief, als wir im Zoo ankamen.", "w": "león"},
+    {"es": "el mono", "de": "der Affe", "ex": "Un mono se comió mi manzana.", "exDe": "Ein Affe hat meinen Apfel aufgegessen.", "w": "mono"},
+    {"es": "el oso", "de": "der Bär", "ex": "En ese bosque viven osos.", "exDe": "In diesem Wald leben Bären.", "w": "osos"},
+    {"es": "el lobo", "de": "der Wolf", "ex": "Por la noche oímos un lobo.", "exDe": "In der Nacht hörten wir einen Wolf.", "w": "lobo"},
+    {"es": "la serpiente", "de": "die Schlange", "ex": "Había una serpiente en el camino.", "exDe": "Auf dem Weg lag eine Schlange.", "w": "serpiente", "alt": "Umgangssprachlich in Lateinamerika oft auch: la culebra."},
+    {"es": "la rana", "de": "der Frosch", "ex": "Las ranas cantaban todas las noches.", "exDe": "Die Frösche quakten jede Nacht.", "w": "ranas"},
+    {"es": "la tortuga", "de": "die Schildkröte", "ex": "La tortuga camina muy despacio.", "exDe": "Die Schildkröte läuft sehr langsam.", "w": "tortuga"},
+    {"es": "el pez", "de": "der Fisch (lebendes Tier)", "ex": "En el río había peces de colores.", "exDe": "Im Fluss gab es bunte Fische.", "w": "peces", "alt": "Als Speise auf dem Teller heißt der Fisch el pescado."},
+    {"es": "el tiburón", "de": "der Hai", "ex": "Ayer vieron un tiburón cerca de la playa.", "exDe": "Gestern wurde in Strandnähe ein Hai gesehen.", "w": "tiburón"},
+    {"es": "la ballena", "de": "der Wal", "ex": "Desde el barco vimos una ballena.", "exDe": "Vom Schiff aus haben wir einen Wal gesehen.", "w": "ballena"},
+    {"es": "la mariposa", "de": "der Schmetterling", "ex": "Una mariposa amarilla entró por la ventana.", "exDe": "Ein gelber Schmetterling kam durchs Fenster herein.", "w": "mariposa"},
+    {"es": "la abeja", "de": "die Biene", "ex": "Hay muchas abejas en las flores del jardín.", "exDe": "An den Blumen im Garten sind viele Bienen.", "w": "abejas"},
+    {"es": "el mosquito", "de": "die Mücke", "ex": "No dormí bien porque había mosquitos.", "exDe": "Ich habe nicht gut geschlafen, weil es Mücken gab.", "w": "mosquitos", "alt": "In Teilen Lateinamerikas auch: el zancudo."},
+    {"es": "la araña", "de": "die Spinne", "ex": "Encontré una araña grande en el baño.", "exDe": "Ich habe im Bad eine große Spinne gefunden.", "w": "araña"},
+    {"es": "la llama", "de": "das Lama", "ex": "Las llamas viven en los Andes.", "exDe": "Lamas leben in den Anden.", "w": "llamas"},
+    {"es": "la cola", "de": "der Schwanz (eines Tieres)", "ex": "El perro movía la cola porque estaba contento.", "exDe": "Der Hund wedelte mit dem Schwanz, weil er sich freute.", "w": "cola"},
+    {"es": "la granja", "de": "der Bauernhof", "ex": "Mis tíos vivían en una granja con muchos animales.", "exDe": "Mein Onkel und meine Tante lebten auf einem Bauernhof mit vielen Tieren.", "w": "granja"}
+   ]
+  },
+  {
+   "topic": "u07-paisaje",
+   "title": "Landschaft, Geografie und Himmel",
+   "kind": "noun",
+   "items": [
+    {"es": "el paisaje", "de": "die Landschaft", "ex": "El paisaje era muy bonito y no había nadie.", "exDe": "Die Landschaft war sehr schön und es war niemand da.", "w": "paisaje"},
+    {"es": "la selva", "de": "der Dschungel, der Regenwald", "ex": "En la selva llovía casi todos los días.", "exDe": "Im Regenwald regnete es fast jeden Tag.", "w": "selva"},
+    {"es": "el desierto", "de": "die Wüste", "ex": "Cruzamos el desierto en carro.", "exDe": "Wir haben die Wüste mit dem Auto durchquert.", "w": "desierto"},
+    {"es": "el volcán", "de": "der Vulkan", "ex": "Subimos al volcán muy temprano.", "exDe": "Wir sind sehr früh auf den Vulkan gestiegen.", "w": "volcán"},
+    {"es": "la costa", "de": "die Küste", "ex": "Pasamos una semana en la costa.", "exDe": "Wir haben eine Woche an der Küste verbracht.", "w": "costa"},
+    {"es": "el valle", "de": "das Tal", "ex": "Desde arriba se veía todo el valle.", "exDe": "Von oben sah man das ganze Tal.", "w": "valle"},
+    {"es": "la cordillera", "de": "die Gebirgskette", "ex": "La cordillera de los Andes es muy larga.", "exDe": "Die Gebirgskette der Anden ist sehr lang.", "w": "cordillera"},
+    {"es": "la cascada", "de": "der Wasserfall", "ex": "Nos bañamos debajo de una cascada.", "exDe": "Wir haben unter einem Wasserfall gebadet.", "w": "cascada"},
+    {"es": "la orilla", "de": "das Ufer", "ex": "Caminábamos por la orilla del lago.", "exDe": "Wir gingen am Seeufer entlang.", "w": "orilla"},
+    {"es": "la cueva", "de": "die Höhle", "ex": "Entramos en la cueva porque llovía mucho.", "exDe": "Wir gingen in die Höhle, weil es stark regnete.", "w": "cueva"},
+    {"es": "la roca", "de": "der Felsen", "ex": "Me senté en una roca para descansar.", "exDe": "Ich setzte mich auf einen Felsen, um mich auszuruhen.", "w": "roca"},
+    {"es": "el sendero", "de": "der Pfad, der Wanderweg", "ex": "El sendero era estrecho y tenía muchas piedras.", "exDe": "Der Pfad war schmal und voller Steine.", "w": "sendero"},
+    {"es": "la cima", "de": "der Gipfel", "ex": "Llegamos a la cima a las doce.", "exDe": "Wir kamen um zwölf auf dem Gipfel an.", "w": "cima"},
+    {"es": "el océano", "de": "der Ozean", "ex": "El océano Pacífico es el más grande.", "exDe": "Der Pazifische Ozean ist der größte.", "w": "océano"},
+    {"es": "la ola", "de": "die Welle", "ex": "Las olas eran muy altas ese día.", "exDe": "Die Wellen waren an dem Tag sehr hoch.", "w": "olas"},
+    {"es": "el norte", "de": "der Norden", "ex": "En el norte del país hace más calor.", "exDe": "Im Norden des Landes ist es wärmer.", "w": "norte"},
+    {"es": "el sur", "de": "der Süden", "ex": "Viajamos al sur de Chile en enero.", "exDe": "Wir sind im Januar in den Süden Chiles gereist.", "w": "sur"},
+    {"es": "el este", "de": "der Osten", "ex": "El sol sale por el este.", "exDe": "Die Sonne geht im Osten auf.", "w": "este"},
+    {"es": "el oeste", "de": "der Westen", "ex": "El pueblo está al oeste de la capital.", "exDe": "Das Dorf liegt westlich der Hauptstadt.", "w": "oeste"},
+    {"es": "el amanecer", "de": "der Sonnenaufgang, der Tagesanbruch", "ex": "Salimos del hotel antes del amanecer.", "exDe": "Wir verließen das Hotel vor Tagesanbruch.", "w": "amanecer"},
+    {"es": "el atardecer", "de": "der Sonnenuntergang, die Abenddämmerung", "ex": "Vimos el atardecer desde la playa.", "exDe": "Wir haben den Sonnenuntergang vom Strand aus gesehen.", "w": "atardecer"},
+    {"es": "la sombra", "de": "der Schatten", "ex": "Hacía calor y buscamos una sombra.", "exDe": "Es war heiß und wir suchten uns einen Schattenplatz.", "w": "sombra"},
+    {"es": "el rayo", "de": "der Blitz", "ex": "Un rayo cayó muy cerca de la casa.", "exDe": "Ein Blitz schlug ganz in der Nähe des Hauses ein.", "w": "rayo"},
+    {"es": "el trueno", "de": "der Donner", "ex": "Me desperté porque oí un trueno.", "exDe": "Ich bin aufgewacht, weil ich einen Donner gehört habe.", "w": "trueno"}
+   ]
+  },
+  {
+   "topic": "u07-ambiente",
+   "title": "Adjektive: Wetter, Landschaft, Stimmung",
+   "kind": "adj",
+   "items": [
+    {"es": "nublado", "de": "bewölkt", "ex": "El cielo estaba nublado cuando salimos.", "exDe": "Der Himmel war bewölkt, als wir losgingen.", "w": "nublado"},
+    {"es": "soleado", "de": "sonnig", "ex": "Fue un día soleado y sin viento.", "exDe": "Es war ein sonniger, windstiller Tag.", "w": "soleado"},
+    {"es": "lluvioso", "de": "regnerisch", "ex": "Abril es un mes muy lluvioso aquí.", "exDe": "Der April ist hier ein sehr regnerischer Monat.", "w": "lluvioso"},
+    {"es": "húmedo", "de": "feucht", "ex": "El clima de la selva es húmedo.", "exDe": "Das Klima im Regenwald ist feucht.", "w": "húmedo"},
+    {"es": "caluroso", "de": "heiß (Wetter, Tag)", "ex": "Era una tarde calurosa de verano.", "exDe": "Es war ein heißer Sommernachmittag.", "w": "calurosa"},
+    {"es": "templado", "de": "mild, gemäßigt", "ex": "Esta región tiene un clima templado.", "exDe": "Diese Region hat ein mildes Klima.", "w": "templado"},
+    {"es": "despejado", "de": "wolkenlos, klar", "ex": "Anoche el cielo estaba despejado.", "exDe": "Gestern Abend war der Himmel wolkenlos.", "w": "despejado"},
+    {"es": "oscuro", "de": "dunkel", "ex": "La cueva estaba oscura y no veíamos nada.", "exDe": "Die Höhle war dunkel und wir sahen nichts.", "w": "oscura"},
+    {"es": "claro", "de": "hell, klar", "ex": "El agua del lago era muy clara.", "exDe": "Das Wasser des Sees war sehr klar.", "w": "clara"},
+    {"es": "empinado", "de": "steil", "ex": "El camino era empinado y subimos despacio.", "exDe": "Der Weg war steil und wir stiegen langsam hinauf.", "w": "empinado"},
+    {"es": "salvaje", "de": "wild (lebend)", "ex": "En la selva viven muchos animales salvajes.", "exDe": "Im Dschungel leben viele wilde Tiere.", "w": "salvajes"},
+    {"es": "doméstico", "de": "Haus- (Tier), zahm", "ex": "El gato es un animal doméstico.", "exDe": "Die Katze ist ein Haustier.", "w": "doméstico"},
+    {"es": "profundo", "de": "tief", "ex": "No nadamos porque el río era profundo.", "exDe": "Wir sind nicht geschwommen, weil der Fluss tief war.", "w": "profundo"},
+    {"es": "enorme", "de": "riesig", "ex": "De repente vimos un oso enorme.", "exDe": "Plötzlich sahen wir einen riesigen Bären.", "w": "enorme"},
+    {"es": "inmenso", "de": "gewaltig, unermesslich groß", "ex": "Desde la cima el mar parecía inmenso.", "exDe": "Vom Gipfel aus wirkte das Meer unermesslich groß.", "w": "inmenso"},
+    {"es": "hermoso", "de": "wunderschön", "ex": "Desde la cima vimos un valle hermoso.", "exDe": "Vom Gipfel aus sahen wir ein wunderschönes Tal.", "w": "hermoso"},
+    {"es": "precioso", "de": "herrlich, bildschön", "ex": "Hizo un día precioso para caminar.", "exDe": "Es war ein herrlicher Tag zum Wandern.", "w": "precioso"},
+    {"es": "mojado", "de": "nass", "ex": "Llegué a casa con los zapatos mojados.", "exDe": "Ich kam mit nassen Schuhen nach Hause.", "w": "mojados"},
+    {"es": "venenoso", "de": "giftig", "ex": "Esa serpiente es venenosa.", "exDe": "Diese Schlange ist giftig.", "w": "venenosa"},
+    {"es": "manso", "de": "zahm, sanft (Tier)", "ex": "El caballo era manso y los niños lo tocaban.", "exDe": "Das Pferd war zahm und die Kinder fassten es an.", "w": "manso"},
+    {"es": "feroz", "de": "wild, gefährlich (Raubtier)", "ex": "El león es un animal feroz.", "exDe": "Der Löwe ist ein wildes, gefährliches Tier.", "w": "feroz"},
+    {"es": "solitario", "de": "einsam, abgelegen", "ex": "Era una playa solitaria, sin hoteles.", "exDe": "Es war ein einsamer Strand ohne Hotels.", "w": "solitaria"},
+    {"es": "silencioso", "de": "still, lautlos", "ex": "El bosque estaba silencioso esa noche.", "exDe": "Der Wald war in jener Nacht still.", "w": "silencioso"},
+    {"es": "misterioso", "de": "geheimnisvoll", "ex": "Contó una historia misteriosa sobre el volcán.", "exDe": "Er erzählte eine geheimnisvolle Geschichte über den Vulkan.", "w": "misteriosa"}
+   ]
+  }
+ ],
+ "sentences": [
+  {"es": "Caminábamos por el sendero cuando empezó a llover.", "de": "Wir gingen den Pfad entlang, als es zu regnen anfing.", "form": "empezó", "verb": "empezar", "tense": "indef", "person": 2},
+  {"es": "Hacía mucho frío, así que volvimos al hotel.", "de": "Es war sehr kalt, also gingen wir zum Hotel zurück.", "form": "Hacía", "verb": "hacer", "tense": "imperf", "person": 2},
+  {"es": "Mientras yo dormía, mi hermano vio un oso.", "de": "Während ich schlief, sah mein Bruder einen Bären.", "form": "dormía", "verb": "dormir", "tense": "imperf", "person": 0},
+  {"es": "Cuando llegamos a la cima, el cielo estaba despejado.", "de": "Als wir auf dem Gipfel ankamen, war der Himmel wolkenlos.", "form": "estaba", "verb": "estar", "tense": "imperf", "person": 2},
+  {"es": "Estaba nublado, pero no llovió en todo el día.", "de": "Es war bewölkt, aber es hat den ganzen Tag nicht geregnet.", "form": "llovió", "hint": "llover: abgeschlossener Zeitraum (ganzer Tag)"},
+  {"es": "Anoche llovía mucho cuando salimos del restaurante.", "de": "Gestern Abend regnete es stark, als wir aus dem Restaurant kamen.", "form": "llovía", "hint": "llover: Hintergrund, als etwas passierte"},
+  {"es": "Siempre íbamos a la costa, pero ese año fuimos al sur.", "de": "Wir fuhren immer an die Küste, aber in dem Jahr fuhren wir in den Süden.", "form": "fuimos", "verb": "ir", "tense": "indef", "person": 3},
+  {"es": "Conocí a Laura cuando yo vivía en la costa.", "de": "Ich lernte Laura kennen, als ich an der Küste wohnte.", "form": "Conocí", "verb": "conocer", "tense": "indef", "person": 0},
+  {"es": "Yo ya conocía el camino, por eso no me perdí.", "de": "Ich kannte den Weg schon, deshalb habe ich mich nicht verlaufen.", "form": "conocía", "verb": "conocer", "tense": "imperf", "person": 0},
+  {"es": "No sabíamos que había osos; lo supimos en el hotel.", "de": "Wir wussten nicht, dass es Bären gab; wir erfuhren es im Hotel.", "form": "supimos", "verb": "saber", "tense": "indef", "person": 3},
+  {"es": "Queríamos subir al volcán, pero no pudimos por la niebla.", "de": "Wir wollten auf den Vulkan steigen, aber wegen des Nebels schafften wir es nicht.", "form": "pudimos", "verb": "poder", "tense": "indef", "person": 3},
+  {"es": "Mi hijo no quiso entrar en la cueva porque estaba oscura.", "de": "Mein Sohn weigerte sich, in die Höhle zu gehen, weil sie dunkel war.", "form": "quiso", "verb": "querer", "tense": "indef", "person": 2},
+  {"es": "Estábamos cenando cuando oímos un trueno muy fuerte.", "de": "Wir aßen gerade zu Abend, als wir einen sehr lauten Donner hörten.", "form": "Estábamos cenando", "hint": "cenar: estar + Gerundio in der Vergangenheit (nosotros)"},
+  {"es": "El perro durmió toda la tarde porque estaba cansado.", "de": "Der Hund schlief den ganzen Nachmittag, weil er müde war.", "form": "durmió", "verb": "dormir", "tense": "indef", "person": 2},
+  {"es": "Ana tenía mucha sed y pidió dos botellas de agua.", "de": "Ana hatte großen Durst und bestellte zwei Flaschen Wasser.", "form": "pidió", "verb": "pedir", "tense": "indef", "person": 2},
+  {"es": "La tortuga era muy vieja y murió el año pasado.", "de": "Die Schildkröte war sehr alt und ist letztes Jahr gestorben.", "form": "murió", "verb": "morir", "tense": "indef", "person": 2},
+  {"es": "Ellos siguieron por el sendero aunque ya era de noche.", "de": "Sie gingen den Pfad weiter, obwohl es schon Nacht war.", "form": "siguieron", "verb": "seguir", "tense": "indef", "person": 5},
+  {"es": "De repente Lucía sintió mucho frío porque tenía la ropa mojada.", "de": "Plötzlich fror Lucía sehr, weil ihre Kleidung nass war.", "form": "sintió", "verb": "sentir", "tense": "indef", "person": 2},
+  {"es": "Mientras ustedes dormían, nosotros vimos el amanecer.", "de": "Während ihr geschlafen habt, haben wir den Sonnenaufgang gesehen.", "form": "dormían", "verb": "dormir", "tense": "imperf", "person": 5},
+  {"es": "¿Qué hacías cuando empezó la tormenta?", "de": "Was hast du gerade gemacht, als das Gewitter anfing?", "form": "hacías", "verb": "hacer", "tense": "imperf", "person": 1},
+  {"es": "Tuve un problema con el carro cuando manejaba por el desierto.", "de": "Ich bekam ein Problem mit dem Auto, als ich durch die Wüste fuhr.", "form": "manejaba", "verb": "manejar", "tense": "imperf", "person": 0},
+  {"es": "Yo estaba leyendo en la sombra cuando llegaste.", "de": "Ich las gerade im Schatten, als du kamst.", "form": "llegaste", "verb": "llegar", "tense": "indef", "person": 1},
+  {"es": "Mientras caminábamos por la orilla, de repente vimos una ballena.", "de": "Während wir am Ufer entlanggingen, sahen wir plötzlich einen Wal.", "form": "Mientras", "hint": "während"},
+  {"es": "Los niños jugaban en el río cuando vieron una rana.", "de": "Die Kinder spielten im Fluss, als sie einen Frosch sahen.", "form": "vieron", "verb": "ver", "tense": "indef", "person": 5}
+ ],
+ "dialog": {
+  "title": "Lamas auf dem Wanderweg",
+  "lines": [
+   {"who": "Mateo", "es": "¿Qué tal el viaje a los Andes? ¿Subieron a la cima?", "de": "Wie war die Reise in die Anden? Seid ihr auf den Gipfel gestiegen?"},
+   {"who": "Lucía", "es": "Casi. Salimos al amanecer; hacía frío, pero el cielo estaba despejado.", "de": "Fast. Wir sind bei Sonnenaufgang losgegangen; es war kalt, aber der Himmel war wolkenlos."},
+   {"who": "Mateo", "es": "¡Qué suerte! ¿Y el sendero era muy empinado?", "de": "Was für ein Glück! Und war der Pfad sehr steil?"},
+   {"who": "Lucía", "es": "Sí, bastante. Caminábamos despacio y el paisaje era hermoso.", "de": "Ja, ziemlich. Wir gingen langsam und die Landschaft war wunderschön."},
+   {"who": "Mateo", "es": "¿Y qué pasó después?", "de": "Und was ist dann passiert?"},
+   {"who": "Lucía", "es": "De repente el tiempo cambió: llegaron nubes oscuras y empezó a llover.", "de": "Plötzlich schlug das Wetter um: Dunkle Wolken zogen auf und es fing an zu regnen."},
+   {"who": "Mateo", "es": "¡Uy! ¿Tenían ropa para la lluvia?", "de": "Oje! Hattet ihr Regenkleidung dabei?"},
+   {"who": "Lucía", "es": "Yo sí, pero Diego no, y terminó completamente mojado.", "de": "Ich schon, aber Diego nicht, und er war am Ende völlig nass."},
+   {"who": "Mateo", "es": "¿Y entonces volvieron al pueblo?", "de": "Und seid ihr dann ins Dorf zurückgegangen?"},
+   {"who": "Lucía", "es": "Queríamos seguir, pero no pudimos: unas veinte llamas estaban en medio del sendero.", "de": "Wir wollten weitergehen, aber es ging nicht: Etwa zwanzig Lamas standen mitten auf dem Pfad."},
+   {"who": "Mateo", "es": "¿En serio? ¿Y qué hicieron ustedes?", "de": "Im Ernst? Und was habt ihr gemacht?"},
+   {"who": "Lucía", "es": "Esperamos media hora mientras las llamas comían tranquilas. Eran muy mansas.", "de": "Wir haben eine halbe Stunde gewartet, während die Lamas in Ruhe fraßen. Sie waren sehr zahm."},
+   {"who": "Mateo", "es": "¿Y al final llegaron a la cima?", "de": "Und seid ihr am Ende auf dem Gipfel angekommen?"},
+   {"who": "Lucía", "es": "No, ya era tarde. Pero conocimos al dueño de las llamas, muy simpático.", "de": "Nein, es war schon spät. Aber wir haben den Besitzer der Lamas kennengelernt, sehr sympathisch."}
+  ],
+  "questions": [
+   {"q": "Wie war das Wetter, als Lucía und Diego losgingen?", "options": ["Kalt, aber wolkenlos", "Regnerisch und neblig", "Warm und sonnig"], "answer": "Kalt, aber wolkenlos"},
+   {"q": "Was passierte mit Diego, als es zu regnen anfing?", "options": ["Er hat sich verlaufen", "Er wurde völlig nass", "Er ging allein ins Dorf zurück"], "answer": "Er wurde völlig nass"},
+   {"q": "Warum konnten die beiden nicht weitergehen?", "options": ["Der Pfad war zu steil", "Es gab ein starkes Gewitter", "Lamas versperrten den Pfad"], "answer": "Lamas versperrten den Pfad"},
+   {"q": "Wen haben sie auf dem Ausflug kennengelernt?", "options": ["Einen Bergführer", "Den Besitzer der Lamas", "Andere Touristen"], "answer": "Den Besitzer der Lamas"}
+  ]
+ }
+}

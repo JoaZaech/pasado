@@ -1,0 +1,174 @@
+{
+ "n": 3,
+ "title": "Wohnen, Haushalt und Orientierung",
+ "es": "Mi casa y mi barrio",
+ "level": "A2",
+ "goals": [
+  "Ich kann meine Wohnung und mein Viertel beschreiben und sagen, wo sich etwas befindet.",
+  "Ich kann sagen, was jemand gerade tut.",
+  "Ich kann Wohnungen, Orte und Dinge vergleichen.",
+  "Ich kann Aufgaben im Haushalt verteilen und einen Weg beschreiben."
+ ],
+ "tenses": ["prog"],
+ "uses": ["casa", "ciudad", "cualidades"],
+ "grammar": [
+  {
+   "title": "hay oder estar? Ortsangaben und Wegbeschreibung",
+   "html": "<p>Beide Verben übersetzt man oft mit „sein“ oder „es gibt“, aber sie haben verschiedene Aufgaben:</p><ul><li><b>hay</b> (unveränderlich, Singular und Plural) sagt, <em>dass etwas existiert</em>. Danach steht etwas Unbestimmtes: <b>un/una</b>, eine Zahl, <b>mucho</b> oder gar kein Artikel.</li><li><b>está / están</b> sagt, <em>wo etwas Bestimmtes ist</em>. Das Subjekt hat <b>el/la</b>, <b>mi/tu</b>, <b>este</b> oder ist ein Name.</li></ul><p><i>En mi barrio <b>hay</b> un mercado.</i> – In meinem Viertel gibt es einen Markt.<br><i>El mercado <b>está</b> enfrente de la farmacia.</i> – Der Markt ist gegenüber der Apotheke.<br><i>¿<b>Hay</b> un baño aquí? – Sí, <b>está</b> al fondo.</i> – Gibt es hier eine Toilette? – Ja, sie ist hinten.<br><i>No <b>hay</b> enchufes en el pasillo.</i> – Im Flur gibt es keine Steckdosen.</p><p>Die meisten Ortsangaben brauchen <b>de</b>: <b>al lado de</b>, <b>enfrente de</b>, <b>detrás de</b>, <b>delante de</b>, <b>encima de</b>, <b>debajo de</b>, <b>cerca de</b>, <b>lejos de</b>. Ohne de stehen <b>entre</b> und <b>junto a</b>. Vor maskulinem Nomen verschmelzen de + el zu <b>del</b> und a + el zu <b>al</b>: <i>al lado <b>del</b> banco</i>, <i>junto <b>al</b> parque</i>.</p><p>Den Weg beschreibst du mit dem Präsens oder mit <b>tener que</b> + Infinitiv: <i><b>Tienes que cruzar</b> la plaza y <b>sigues</b> derecho dos cuadras.</i> – Du musst den Platz überqueren und gehst zwei Blocks geradeaus.</p><p><strong>Typische Fehler:</strong> <i>hay el mercado</i> (nach hay kein bestimmter Artikel), <i>están dos parques</i> statt <i>hay dos parques</i>, das vergessene <b>de</b> (<i>cerca la estación</i>) und <i>de el</i> statt <b>del</b>.</p>"
+  },
+  {
+   "title": "Was passiert gerade? estar + gerundio",
+   "html": "<p>Mit <b>estar + gerundio</b> sagst du, was <em>genau in diesem Moment</em> passiert – wie im Deutschen „gerade“ oder „ich bin am Putzen“. Für Gewohnheiten bleibt das einfache Präsens: <i>Los sábados limpio la casa</i>, aber <i>Ahora <b>estoy limpiando</b> la casa.</i></p><table><tr><th>Infinitiv</th><th>Gerundio</th></tr><tr><td>-ar: limpiar</td><td>limpi<b>ando</b></td></tr><tr><td>-er: barrer</td><td>barr<b>iendo</b></td></tr><tr><td>-ir: abrir</td><td>abr<b>iendo</b></td></tr></table><p>Unregelmäßig sind vor allem:</p><ul><li>Endet der Stamm auf Vokal, wird -iendo zu <b>-yendo</b>: leer – <b>leyendo</b>, oír – <b>oyendo</b>; ebenso ir – <b>yendo</b></li><li>-ir-Verben mit Stammvokalwechsel: pedir – <b>pidiendo</b>, decir – <b>diciendo</b>, seguir – <b>siguiendo</b>, dormir – <b>durmiendo</b></li></ul><p><i>Mi hermano <b>está barriendo</b> el balcón.</i> – Mein Bruder fegt gerade den Balkon.<br><i>¿Qué <b>estás haciendo</b>?</i> – Was machst du gerade?<br><i>Los niños <b>están durmiendo</b>.</i> – Die Kinder schlafen gerade.<br><i>Mi hermana <b>se está bañando</b>.</i> – Meine Schwester badet gerade.</p><p>Bei reflexiven Verben steht das Pronomen vor estar (<i>me estoy duchando</i>) oder hängt am Gerundio (<i>estoy duchándome</i>, dann mit Akzent).</p><p><strong>Typische Fehler:</strong> Das Gerundio ist unveränderlich – nie <i>están limpiandos</i>. Zwischen estar und Gerundio steht nichts: nicht <i>estoy a limpiar</i>. Und für Pläne nimmt man die Verlaufsform nicht: „Morgen putze ich“ heißt <i>Mañana voy a limpiar</i>, nicht <i>Mañana estoy limpiando</i>.</p>"
+  },
+  {
+   "title": "Vergleich, Superlativ und Ordnungszahlen",
+   "html": "<p>So vergleichst du Wohnungen, Viertel und Dinge:</p><table><tr><th>Bedeutung</th><th>Form</th></tr><tr><td>mehr / weniger als</td><td><b>más / menos</b> + Adjektiv + <b>que</b></td></tr><tr><td>so ... wie</td><td><b>tan</b> + Adjektiv + <b>como</b></td></tr><tr><td>so viel(e) ... wie</td><td><b>tanto/a/os/as</b> + Nomen + <b>como</b></td></tr><tr><td>der/die ...-ste</td><td><b>el/la más</b> + Adjektiv + <b>de</b></td></tr></table><p><i>Tu cocina es <b>más grande que</b> la mía.</i> – Deine Küche ist größer als meine.<br><i>Mi cuarto es <b>tan pequeño como</b> el tuyo.</i> – Mein Zimmer ist so klein wie deins.<br><i>Aquí no hay <b>tantas tiendas como</b> en el centro.</i> – Hier gibt es nicht so viele Läden wie im Zentrum.<br><i>Es <b>el edificio más alto de</b> la ciudad.</i> – Es ist das höchste Gebäude der Stadt.<br><i>Este sillón es <b>comodísimo</b>.</i> – Dieser Sessel ist superbequem.</p><p>Unregelmäßig: bueno – <b>mejor</b>, malo – <b>peor</b>, bei Alter <b>mayor</b> (älter) und <b>menor</b> (jünger). Die Endung <b>-ísimo</b> bedeutet „sehr, extrem“ und richtet sich nach dem Nomen: <i>una calle tranquilísima</i>.</p><p>Die Ordnungszahlen <b>primero, segundo, tercero, cuarto, quinto, sexto, séptimo, octavo, noveno, décimo</b> gleichen sich an: <i>la segunda calle</i>. Vor maskulinem Nomen im Singular werden primero und tercero zu <b>primer</b> und <b>tercer</b>: <i>el primer piso, el tercer piso</i>.</p><p><strong>Typische Fehler:</strong> <i>más grande como</i> statt <b>que</b>; <i>más bueno</i> statt <b>mejor</b>; <i>tan muchas tiendas</i> statt <b>tantas</b>; nach dem Superlativ <i>en la ciudad</i> statt <b>de la ciudad</b>; <i>el primero piso</i> statt <b>primer piso</b>.</p>"
+  }
+ ],
+ "vocab": [
+  {
+   "topic": "u03-hogar",
+   "title": "Einrichtung, Geräte und Räume (Aufbau)",
+   "kind": "noun",
+   "items": [
+    {"es": "el lavaplatos", "de": "der Geschirrspüler", "ex": "El lavaplatos está al lado de la estufa.", "exDe": "Der Geschirrspüler steht neben dem Herd.", "w": "lavaplatos", "alt": "In Spanien: el lavavajillas."},
+    {"es": "la estufa", "de": "der Herd", "ex": "La estufa nueva es mejor que la vieja.", "exDe": "Der neue Herd ist besser als der alte.", "w": "estufa", "alt": "In Spanien heißt der Herd la cocina; la estufa ist dort ein Heizofen."},
+    {"es": "el microondas", "de": "die Mikrowelle", "ex": "Estoy calentando la sopa en el microondas.", "exDe": "Ich wärme gerade die Suppe in der Mikrowelle auf.", "w": "microondas"},
+    {"es": "el congelador", "de": "das Gefrierfach, der Gefrierschrank", "ex": "Hay hielo en el congelador.", "exDe": "Im Gefrierfach ist Eis.", "w": "congelador"},
+    {"es": "la cafetera", "de": "die Kaffeemaschine", "ex": "La cafetera está encima de la mesa.", "exDe": "Die Kaffeemaschine steht auf dem Tisch.", "w": "cafetera"},
+    {"es": "la plancha", "de": "das Bügeleisen", "ex": "Necesito la plancha para mi camisa.", "exDe": "Ich brauche das Bügeleisen für mein Hemd.", "w": "plancha"},
+    {"es": "la aspiradora", "de": "der Staubsauger", "ex": "La aspiradora hace muchísimo ruido.", "exDe": "Der Staubsauger macht unglaublich viel Lärm.", "w": "aspiradora"},
+    {"es": "la secadora", "de": "der Wäschetrockner", "ex": "No tenemos secadora en el apartamento.", "exDe": "Wir haben keinen Wäschetrockner in der Wohnung.", "w": "secadora"},
+    {"es": "la almohada", "de": "das Kopfkissen", "ex": "Duermo mejor con dos almohadas.", "exDe": "Ich schlafe besser mit zwei Kopfkissen.", "w": "almohadas"},
+    {"es": "la sábana", "de": "das Bettlaken", "ex": "Voy a cambiar las sábanas de mi cama.", "exDe": "Ich werde die Laken von meinem Bett wechseln.", "w": "sábanas"},
+    {"es": "el colchón", "de": "die Matratze", "ex": "Este colchón es más cómodo que el mío.", "exDe": "Diese Matratze ist bequemer als meine.", "w": "colchón"},
+    {"es": "la cortina", "de": "der Vorhang", "ex": "Mi mamá está colgando las cortinas de la sala.", "exDe": "Meine Mutter hängt gerade die Vorhänge im Wohnzimmer auf.", "w": "cortinas"},
+    {"es": "la alfombra", "de": "der Teppich", "ex": "El gato está durmiendo sobre la alfombra.", "exDe": "Die Katze schläft gerade auf dem Teppich.", "w": "alfombra"},
+    {"es": "el estante", "de": "das Regal, das Regalbrett", "ex": "Mis libros están en el estante de arriba.", "exDe": "Meine Bücher stehen im oberen Regal.", "w": "estante"},
+    {"es": "el cajón", "de": "die Schublade", "ex": "Las llaves están en el primer cajón.", "exDe": "Die Schlüssel sind in der ersten Schublade.", "w": "cajón"},
+    {"es": "el escritorio", "de": "der Schreibtisch", "ex": "Trabajo en el escritorio de mi cuarto.", "exDe": "Ich arbeite am Schreibtisch in meinem Zimmer.", "w": "escritorio"},
+    {"es": "el sillón", "de": "der Sessel", "ex": "Mi abuelo está leyendo en su sillón.", "exDe": "Mein Großvater liest gerade in seinem Sessel.", "w": "sillón"},
+    {"es": "el enchufe", "de": "die Steckdose", "ex": "¿Hay un enchufe cerca de la cama?", "exDe": "Gibt es eine Steckdose in der Nähe des Bettes?", "w": "enchufe"},
+    {"es": "el foco", "de": "die Glühbirne", "ex": "Tengo que cambiar el foco del baño.", "exDe": "Ich muss die Glühbirne im Bad wechseln.", "w": "foco", "alt": "In Spanien: la bombilla."},
+    {"es": "el balcón", "de": "der Balkon", "ex": "Desayunamos en el balcón cuando hace sol.", "exDe": "Wir frühstücken auf dem Balkon, wenn die Sonne scheint.", "w": "balcón"},
+    {"es": "el pasillo", "de": "der Flur", "ex": "El baño está al final del pasillo.", "exDe": "Das Bad ist am Ende des Flurs.", "w": "pasillo"},
+    {"es": "el piso", "de": "das Stockwerk; der Fußboden", "ex": "Vivimos en el quinto piso.", "exDe": "Wir wohnen im fünften Stock.", "w": "piso", "alt": "In Spanien bedeutet el piso auch „die Wohnung“."},
+    {"es": "la escoba", "de": "der Besen", "ex": "La escoba está detrás de la puerta.", "exDe": "Der Besen steht hinter der Tür.", "w": "escoba"},
+    {"es": "el jabón", "de": "die Seife", "ex": "No hay jabón en el baño.", "exDe": "Im Bad ist keine Seife.", "w": "jabón"}
+   ]
+  },
+  {
+   "topic": "u03-tareas",
+   "title": "Verben: Haushalt und Wege",
+   "kind": "verb",
+   "items": [
+    {"es": "barrer", "de": "fegen, kehren", "ex": "Mi hermano está barriendo el patio.", "exDe": "Mein Bruder fegt gerade den Hof.", "w": "barriendo"},
+    {"es": "trapear", "de": "(den Boden) wischen", "ex": "Los sábados trapeo toda la casa.", "exDe": "Samstags wische ich das ganze Haus.", "w": "trapeo", "alt": "In Spanien: fregar el suelo."},
+    {"es": "aspirar", "de": "staubsaugen", "ex": "Tengo que aspirar la alfombra de la sala.", "exDe": "Ich muss den Teppich im Wohnzimmer saugen.", "w": "aspirar", "alt": "Auch: pasar la aspiradora."},
+    {"es": "planchar", "de": "bügeln", "ex": "Mi papá está planchando sus camisas.", "exDe": "Mein Vater bügelt gerade seine Hemden.", "w": "planchando"},
+    {"es": "tender la cama", "de": "das Bett machen", "ex": "Siempre tiendo la cama antes de desayunar.", "exDe": "Ich mache immer das Bett, bevor ich frühstücke.", "w": "tiendo la cama", "alt": "Überall verstanden wird auch: hacer la cama."},
+    {"es": "sacar la basura", "de": "den Müll rausbringen", "ex": "¿Quién va a sacar la basura hoy?", "exDe": "Wer bringt heute den Müll raus?", "w": "sacar la basura"},
+    {"es": "lavar los platos", "de": "das Geschirr spülen", "ex": "Hoy tienes que lavar los platos tú.", "exDe": "Heute musst du das Geschirr spülen.", "w": "lavar los platos"},
+    {"es": "poner la mesa", "de": "den Tisch decken", "ex": "Los niños están poniendo la mesa.", "exDe": "Die Kinder decken gerade den Tisch.", "w": "poniendo la mesa"},
+    {"es": "ordenar", "de": "aufräumen", "ex": "Voy a ordenar mi cuarto este fin de semana.", "exDe": "Ich werde dieses Wochenende mein Zimmer aufräumen.", "w": "ordenar"},
+    {"es": "desordenar", "de": "in Unordnung bringen", "ex": "Mis hijos desordenan la sala todos los días.", "exDe": "Meine Kinder bringen jeden Tag das Wohnzimmer durcheinander.", "w": "desordenan"},
+    {"es": "sacudir", "de": "abstauben; ausschütteln", "ex": "Estoy sacudiendo los muebles de la sala.", "exDe": "Ich staube gerade die Möbel im Wohnzimmer ab.", "w": "sacudiendo", "alt": "Vor allem Mexiko; anderswo: quitar el polvo."},
+    {"es": "regar", "de": "gießen", "ex": "Riego las plantas dos veces por semana.", "exDe": "Ich gieße die Pflanzen zweimal pro Woche.", "w": "Riego"},
+    {"es": "colgar", "de": "aufhängen", "ex": "Vamos a colgar el espejo en el pasillo.", "exDe": "Wir werden den Spiegel im Flur aufhängen.", "w": "colgar"},
+    {"es": "doblar", "de": "falten, zusammenlegen", "ex": "Estoy doblando las toallas limpias.", "exDe": "Ich lege gerade die sauberen Handtücher zusammen.", "w": "doblando", "alt": "Bei Wegbeschreibungen auch „abbiegen“: doblar a la derecha."},
+    {"es": "secar", "de": "abtrocknen, trocknen", "ex": "¿Puedes secar los vasos, por favor?", "exDe": "Kannst du bitte die Gläser abtrocknen?", "w": "secar"},
+    {"es": "tender la ropa", "de": "die Wäsche aufhängen", "ex": "Siempre tiendo la ropa en el balcón.", "exDe": "Ich hänge die Wäsche immer auf dem Balkon auf.", "w": "tiendo la ropa"},
+    {"es": "ensuciar", "de": "schmutzig machen", "ex": "El perro siempre ensucia el piso.", "exDe": "Der Hund macht immer den Boden schmutzig.", "w": "ensucia"},
+    {"es": "abrir", "de": "öffnen, aufmachen", "ex": "¿Puedes abrir la ventana? Hace mucho calor.", "exDe": "Kannst du das Fenster aufmachen? Es ist sehr heiß.", "w": "abrir"},
+    {"es": "cerrar", "de": "schließen, zumachen", "ex": "Siempre cierro la puerta con llave.", "exDe": "Ich schließe die Tür immer ab.", "w": "cierro"},
+    {"es": "pintar", "de": "streichen, malen", "ex": "Estamos pintando las paredes de blanco.", "exDe": "Wir streichen gerade die Wände weiß.", "w": "pintando"},
+    {"es": "reparar", "de": "reparieren", "ex": "El vecino está reparando su bicicleta.", "exDe": "Der Nachbar repariert gerade sein Fahrrad.", "w": "reparando"},
+    {"es": "cruzar", "de": "überqueren", "ex": "Tienes que cruzar la calle en el semáforo.", "exDe": "Du musst die Straße an der Ampel überqueren.", "w": "cruzar"},
+    {"es": "seguir derecho", "de": "geradeaus weitergehen", "ex": "Tienes que seguir derecho hasta la plaza.", "exDe": "Du musst bis zum Platz geradeaus weitergehen.", "w": "seguir derecho", "alt": "In Spanien: seguir recto."},
+    {"es": "dar vuelta", "de": "abbiegen", "ex": "En la esquina tienes que dar vuelta a la izquierda.", "exDe": "An der Ecke musst du links abbiegen.", "w": "dar vuelta", "alt": "Vor allem Mexiko; anderswo doblar oder girar."}
+   ]
+  },
+  {
+   "topic": "u03-ubicacion",
+   "title": "Ortsangaben und Richtungen",
+   "kind": "other",
+   "items": [
+    {"es": "al lado de", "de": "neben", "ex": "La farmacia está al lado de la panadería.", "exDe": "Die Apotheke ist neben der Bäckerei.", "w": "al lado de"},
+    {"es": "enfrente de", "de": "gegenüber von", "ex": "Vivo enfrente de una escuela.", "exDe": "Ich wohne gegenüber einer Schule.", "w": "enfrente de"},
+    {"es": "detrás de", "de": "hinter", "ex": "El jardín está detrás de la casa.", "exDe": "Der Garten ist hinter dem Haus.", "w": "detrás de"},
+    {"es": "delante de", "de": "vor (räumlich)", "ex": "Hay un carro delante de la puerta.", "exDe": "Vor der Tür steht ein Auto.", "w": "delante de"},
+    {"es": "encima de", "de": "auf, über", "ex": "El gato está durmiendo encima de la cama.", "exDe": "Die Katze schläft gerade auf dem Bett.", "w": "encima de"},
+    {"es": "debajo de", "de": "unter", "ex": "Tus zapatos están debajo de la mesa.", "exDe": "Deine Schuhe sind unter dem Tisch.", "w": "debajo de"},
+    {"es": "entre", "de": "zwischen", "ex": "El sofá está entre la ventana y la puerta.", "exDe": "Das Sofa steht zwischen dem Fenster und der Tür.", "w": "entre"},
+    {"es": "cerca de", "de": "in der Nähe von", "ex": "Vivimos cerca de la estación.", "exDe": "Wir wohnen in der Nähe des Bahnhofs.", "w": "cerca de"},
+    {"es": "lejos de", "de": "weit weg von", "ex": "Mi oficina está lejos de mi casa.", "exDe": "Mein Büro ist weit weg von meinem Zuhause.", "w": "lejos de"},
+    {"es": "junto a", "de": "direkt neben, an", "ex": "Hay una lámpara junto a la cama.", "exDe": "Direkt neben dem Bett steht eine Lampe.", "w": "junto a"},
+    {"es": "en medio de", "de": "mitten in, mitten auf", "ex": "Hay una mesa grande en medio de la sala.", "exDe": "Mitten im Wohnzimmer steht ein großer Tisch.", "w": "en medio de"},
+    {"es": "alrededor de", "de": "um ... herum", "ex": "Hay muchos árboles alrededor de la plaza.", "exDe": "Um den Platz herum stehen viele Bäume.", "w": "alrededor de"},
+    {"es": "dentro de", "de": "in, innerhalb von", "ex": "Las llaves están dentro de mi bolso.", "exDe": "Die Schlüssel sind in meiner Handtasche.", "w": "dentro de"},
+    {"es": "fuera de", "de": "außerhalb von", "ex": "Mis tíos viven fuera de la ciudad.", "exDe": "Mein Onkel und meine Tante wohnen außerhalb der Stadt.", "w": "fuera de"},
+    {"es": "arriba", "de": "oben", "ex": "Los cuartos están arriba.", "exDe": "Die Schlafzimmer sind oben.", "w": "arriba"},
+    {"es": "abajo", "de": "unten", "ex": "La cocina y la sala están abajo.", "exDe": "Die Küche und das Wohnzimmer sind unten.", "w": "abajo"},
+    {"es": "afuera", "de": "draußen", "ex": "Los niños están jugando afuera.", "exDe": "Die Kinder spielen gerade draußen.", "w": "afuera", "alt": "In Spanien meist: fuera."},
+    {"es": "al fondo", "de": "hinten, am Ende", "ex": "El baño está al fondo del pasillo.", "exDe": "Das Bad ist hinten am Ende des Flurs.", "w": "al fondo"},
+    {"es": "a la derecha", "de": "rechts, nach rechts", "ex": "La segunda puerta a la derecha es mi cuarto.", "exDe": "Die zweite Tür rechts ist mein Zimmer.", "w": "a la derecha"},
+    {"es": "a la izquierda", "de": "links, nach links", "ex": "El banco está a la izquierda del supermercado.", "exDe": "Die Bank ist links vom Supermarkt.", "w": "a la izquierda"},
+    {"es": "derecho", "de": "geradeaus", "ex": "Para llegar al parque, sigues derecho tres cuadras.", "exDe": "Um zum Park zu kommen, gehst du drei Blocks geradeaus.", "w": "derecho", "alt": "In Spanien: recto, todo recto."},
+    {"es": "aquí", "de": "hier", "ex": "¿Hay un supermercado cerca de aquí?", "exDe": "Gibt es hier in der Nähe einen Supermarkt?", "w": "aquí", "alt": "In Lateinamerika hört man oft auch acá."},
+    {"es": "ahí", "de": "da, dort", "ex": "Tu celular está ahí, encima del escritorio.", "exDe": "Dein Handy ist da, auf dem Schreibtisch.", "w": "ahí"},
+    {"es": "allá", "de": "dort drüben", "ex": "El mercado está allá, cerca del puente.", "exDe": "Der Markt ist dort drüben, in der Nähe der Brücke.", "w": "allá"}
+   ]
+  }
+ ],
+ "sentences": [
+  {"es": "En mi barrio hay dos parques y un mercado.", "de": "In meinem Viertel gibt es zwei Parks und einen Markt.", "form": "hay", "hint": "es gibt: hay oder están?"},
+  {"es": "El supermercado está enfrente de la farmacia.", "de": "Der Supermarkt ist gegenüber der Apotheke.", "form": "está", "verb": "estar", "tense": "pres", "person": 2},
+  {"es": "¿Dónde están las llaves del garaje?", "de": "Wo sind die Schlüssel für die Garage?", "form": "están", "verb": "estar", "tense": "pres", "person": 5},
+  {"es": "Perdón, ¿hay una farmacia cerca de aquí?", "de": "Entschuldigung, gibt es hier in der Nähe eine Apotheke?", "form": "hay", "hint": "gibt es: hay oder está?"},
+  {"es": "Ahora no puedo hablar, estoy limpiando la estufa.", "de": "Ich kann jetzt nicht sprechen, ich putze gerade den Herd.", "form": "estoy limpiando", "verb": "limpiar", "tense": "prog", "person": 0},
+  {"es": "Mi papá está leyendo en el sillón.", "de": "Mein Vater liest gerade im Sessel.", "form": "está leyendo", "verb": "leer", "tense": "prog", "person": 2},
+  {"es": "Los niños ya están durmiendo en el cuarto de arriba.", "de": "Die Kinder schlafen schon im Zimmer oben.", "form": "están durmiendo", "verb": "dormir", "tense": "prog", "person": 5},
+  {"es": "¿Qué estás haciendo en el balcón?", "de": "Was machst du gerade auf dem Balkon?", "form": "estás haciendo", "verb": "hacer", "tense": "prog", "person": 1},
+  {"es": "Estamos pidiendo una pizza porque no hay nada en el refrigerador.", "de": "Wir bestellen gerade eine Pizza, weil nichts im Kühlschrank ist.", "form": "Estamos pidiendo", "verb": "pedir", "tense": "prog", "person": 3},
+  {"es": "Ya estamos yendo a tu casa, llegamos en diez minutos.", "de": "Wir sind schon auf dem Weg zu dir, wir kommen in zehn Minuten an.", "form": "estamos yendo", "verb": "ir", "tense": "prog", "person": 3},
+  {"es": "Mi hermana se está bañando, tienes que esperar.", "de": "Meine Schwester badet gerade, du musst warten.", "form": "se está bañando", "verb": "bañarse", "tense": "prog", "person": 2},
+  {"es": "Estoy poniendo la mesa para la cena.", "de": "Ich decke gerade den Tisch für das Abendessen.", "form": "Estoy poniendo", "verb": "poner", "tense": "prog", "person": 0},
+  {"es": "Tu apartamento es más grande que el mío.", "de": "Deine Wohnung ist größer als meine.", "form": "que", "hint": "als (nach más ...)"},
+  {"es": "Mi cuarto es tan pequeño como el tuyo.", "de": "Mein Zimmer ist so klein wie deins.", "form": "tan", "hint": "so (... wie), vor Adjektiv"},
+  {"es": "Este barrio no tiene tantas tiendas como el centro.", "de": "Dieses Viertel hat nicht so viele Läden wie das Zentrum.", "form": "tantas", "hint": "so viele (... wie), angeglichen an tiendas"},
+  {"es": "Aquí duermo bien: esta calle es menos ruidosa que la avenida.", "de": "Hier schlafe ich gut: Diese Straße ist weniger laut als die Avenida.", "form": "menos", "hint": "weniger (... als)"},
+  {"es": "Es el edificio más alto de la ciudad.", "de": "Es ist das höchste Gebäude der Stadt.", "form": "de", "hint": "Präposition nach dem Superlativ (der höchste ... der Stadt)"},
+  {"es": "Este sillón es comodísimo, no quiero levantarme.", "de": "Dieser Sessel ist superbequem, ich will nicht aufstehen.", "form": "comodísimo", "hint": "cómodo, Superlativ auf -ísimo"},
+  {"es": "Este colchón es malo, pero el otro es todavía peor.", "de": "Diese Matratze ist schlecht, aber die andere ist noch schlechter.", "form": "peor", "hint": "malo, Komparativ (unregelmäßig)"},
+  {"es": "La cafetera nueva hace mejor café que la vieja.", "de": "Die neue Kaffeemaschine macht besseren Kaffee als die alte.", "form": "mejor", "hint": "bueno, Komparativ (unregelmäßig)"},
+  {"es": "Vivimos en el tercer piso, sin ascensor.", "de": "Wir wohnen im dritten Stock, ohne Aufzug.", "form": "tercer", "hint": "3. (Ordnungszahl vor maskulinem Nomen)"},
+  {"es": "Tienes que tomar la segunda calle a la derecha.", "de": "Du musst die zweite Straße rechts nehmen.", "form": "segunda", "hint": "2. (Ordnungszahl, feminin)"},
+  {"es": "El microondas está encima del refrigerador.", "de": "Die Mikrowelle steht auf dem Kühlschrank.", "form": "encima", "hint": "auf, über (... de)"},
+  {"es": "El banco está entre la farmacia y el supermercado.", "de": "Die Bank ist zwischen der Apotheke und dem Supermarkt.", "form": "entre", "hint": "zwischen"}
+ ],
+ "dialog": {
+  "title": "Anruf aus der neuen Wohnung",
+  "lines": [
+   {"who": "Mateo", "es": "¡Hola, Lucía! Te llamo desde mi apartamento nuevo.", "de": "Hallo, Lucía! Ich rufe dich aus meiner neuen Wohnung an."},
+   {"who": "Lucía", "es": "¡Qué bien! ¿Cómo es? ¿Es más grande que el otro?", "de": "Wie schön! Wie ist sie? Ist sie größer als die andere?"},
+   {"who": "Mateo", "es": "Sí, es mucho más grande. Hay dos cuartos y un balcón.", "de": "Ja, sie ist viel größer. Es gibt zwei Zimmer und einen Balkon."},
+   {"who": "Lucía", "es": "¿Y qué es ese ruido? ¿Qué están haciendo?", "de": "Und was ist das für ein Lärm? Was macht ihr gerade?"},
+   {"who": "Mateo", "es": "Mi hermano está pasando la aspiradora y Sofía está colgando las cortinas.", "de": "Mein Bruder saugt gerade Staub und Sofía hängt die Vorhänge auf."},
+   {"who": "Lucía", "es": "¿Y tú? ¿No estás ayudando?", "de": "Und du? Hilfst du nicht mit?"},
+   {"who": "Mateo", "es": "¡Claro! Estoy ordenando los estantes del pasillo.", "de": "Klar! Ich räume gerade die Regale im Flur ein."},
+   {"who": "Lucía", "es": "¿Cómo es el barrio? ¿Hay tiendas cerca?", "de": "Wie ist das Viertel? Gibt es Läden in der Nähe?"},
+   {"who": "Mateo", "es": "Sí, hay un mercado enfrente y una farmacia en la esquina.", "de": "Ja, gegenüber gibt es einen Markt und an der Ecke eine Apotheke."},
+   {"who": "Lucía", "es": "Perfecto. Mañana voy a tu casa. ¿Dónde está el edificio?", "de": "Perfekt. Morgen komme ich zu dir. Wo ist das Gebäude?"},
+   {"who": "Mateo", "es": "Está a tres cuadras del metro. Tienes que cruzar la plaza y seguir derecho.", "de": "Es ist drei Blocks von der Metro entfernt. Du musst den Platz überqueren und geradeaus weitergehen."},
+   {"who": "Lucía", "es": "¿Y cuál es tu edificio?", "de": "Und welches ist dein Gebäude?"},
+   {"who": "Mateo", "es": "Es el más alto de la calle. Vivo en el cuarto piso.", "de": "Es ist das höchste in der Straße. Ich wohne im vierten Stock."},
+   {"who": "Lucía", "es": "Muy bien. ¡Hasta mañana!", "de": "Sehr gut. Bis morgen!"}
+  ],
+  "questions": [
+   {"q": "Wie ist Mateos neue Wohnung im Vergleich zur alten?", "options": ["Sie ist viel größer.", "Sie ist genauso groß.", "Sie ist kleiner, hat aber einen Balkon."], "answer": "Sie ist viel größer."},
+   {"q": "Was macht Sofía gerade?", "options": ["Sie hängt die Vorhänge auf.", "Sie saugt Staub.", "Sie räumt die Regale ein."], "answer": "Sie hängt die Vorhänge auf."},
+   {"q": "Was gibt es gegenüber von Mateos Haus?", "options": ["Einen Markt", "Eine Apotheke", "Eine Metrostation"], "answer": "Einen Markt"},
+   {"q": "In welchem Stock wohnt Mateo?", "options": ["Im vierten Stock", "Im dritten Stock", "Im obersten Stock"], "answer": "Im vierten Stock"}
+  ]
+ }
+}

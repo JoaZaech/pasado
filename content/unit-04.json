@@ -1,0 +1,174 @@
+{
+ "n": 4,
+ "title": "Essen, Trinken und Geschmack",
+ "es": "¡A comer!",
+ "level": "A2",
+ "goals": [
+  "Ich kann über Vorlieben und Abneigungen beim Essen sprechen und zustimmen oder widersprechen.",
+  "Ich kann Lebensmittel mit Mengenangaben einkaufen.",
+  "Ich kann Geschmack und Zubereitungsart beschreiben.",
+  "Ich kann schon genannte Dinge durch lo, la, los, las ersetzen."
+ ],
+ "tenses": ["pres"],
+ "uses": ["comida"],
+ "grammar": [
+  {
+   "title": "Verben wie gustar – und wie man zustimmt oder widerspricht",
+   "html": "<p>Bei <b>gustar</b> ist die Sache, die gefällt, das Subjekt – wie im Deutschen bei „Mir schmeckt der Käse“. Das Verb richtet sich deshalb nach der Sache, nicht nach der Person: <b>gusta</b> vor Singular oder Infinitiv, <b>gustan</b> vor Plural. Die Person steht als Pronomen davor: <b>me, te, le, nos, les</b>.</p><table><tr><th>Wem?</th><th>Singular / Infinitiv</th><th>Plural</th></tr><tr><td>(a mí) me</td><td>gusta el queso</td><td>gustan las fresas</td></tr><tr><td>(a ti) te</td><td>gusta cocinar</td><td>gustan los mariscos</td></tr><tr><td>(a él, a ella, a usted) le</td><td>gusta</td><td>gustan</td></tr><tr><td>(a nosotros) nos</td><td>gusta</td><td>gustan</td></tr><tr><td>(a ellos, a ustedes) les</td><td>gusta</td><td>gustan</td></tr></table><p>Genauso funktionieren <b>encantar</b> (sehr mögen), <b>interesar</b>, <b>parecer</b> (finden), <b>quedar</b> (übrig sein) und <b>faltar</b> (fehlen).</p><ul><li><i>Me encanta el helado de fresa.</i> – Ich liebe Erdbeereis.</li><li><i>A Lucía no le gustan los mariscos.</i> – Lucía mag keine Meeresfrüchte.</li><li><i>¿Qué te parece la sopa?</i> – Wie findest du die Suppe?</li><li><i>Nos falta harina y solo nos quedan dos huevos.</i> – Uns fehlt Mehl und wir haben nur noch zwei Eier.</li></ul><p><b>Zustimmen und widersprechen:</b> <i>Me gusta el ajo.</i> – <i>A mí <b>también</b>.</i> (mir auch) / <i>A mí <b>no</b>.</i> (mir nicht). <i>No me gusta el ajo.</i> – <i>A mí <b>tampoco</b>.</i> (mir auch nicht) / <i>A mí <b>sí</b>.</i> (mir schon).</p><p><b>Typische Fehler:</b> nicht <i>Yo gusto el queso</i>, sondern <i>Me gusta el queso</i>. Das Pronomen bleibt auch, wenn die Person genannt wird: <i><b>A</b> mi hermano <b>le</b> gusta</i>. Vor dem Nomen steht der Artikel: <i>Me gusta <b>el</b> café</i>. Und als Antwort auf einen gustar-Satz nicht <i>Yo también</i>, sondern <i>A mí también</i>.</p>"
+  },
+  {
+   "title": "Direkte Objektpronomen: lo, la, los, las",
+   "html": "<p>Was schon genannt wurde, wiederholt man nicht, sondern ersetzt es durch ein Pronomen. Für das direkte Objekt (wen oder was?) richtet es sich nach Geschlecht und Zahl des Nomens:</p><table><tr><th></th><th>maskulin</th><th>feminin</th></tr><tr><td>Singular</td><td><b>lo</b> (el aguacate)</td><td><b>la</b> (la piña)</td></tr><tr><td>Plural</td><td><b>los</b> (los tomates)</td><td><b>las</b> (las fresas)</td></tr></table><p><b>Stellung:</b> Das Pronomen steht direkt <b>vor</b> dem konjugierten Verb – anders als im Deutschen. Bei Verb + Infinitiv oder estar + Gerundio darf es entweder davor stehen oder hinten angehängt werden; die Bedeutung ist gleich.</p><ul><li><i>¿El pan? <b>Lo</b> compro en el mercado.</i> – Das Brot? Ich kaufe es auf dem Markt.</li><li><i>¿Dónde está la mantequilla? No <b>la</b> encuentro.</i> – Wo ist die Butter? Ich finde sie nicht.</li><li><i>Las fresas están ricas. ¿<b>Las</b> quieres probar? / ¿Quieres probar<b>las</b>?</i> – Die Erdbeeren sind lecker. Willst du sie probieren?</li><li><i>¿Los frijoles? <b>Los</b> estoy cocinando. / Estoy cocinándo<b>los</b>.</i> – Die Bohnen? Ich koche sie gerade.</li></ul><p>Bei der Verneinung steht <b>no</b> vor dem Pronomen: <i>No lo quiero.</i></p><p><b>Typische Fehler:</b> das Pronomen nach deutschem Muster hinter das Verb stellen (<i>Compro lo</i> statt <i>Lo compro</i>); das Geschlecht vom deutschen Wort übernehmen („die Avocado“ ist <i>el aguacate</i>, also <i>lo</i>; „der Salat“ ist <i>la ensalada</i>, also <i>la</i>); das Pronomen ganz weglassen: Auf <i>¿Tienes el aceite?</i> antwortet man <i>Sí, lo tengo</i>, nicht nur <i>Sí, tengo</i>.</p>"
+  },
+  {
+   "title": "Mengen angeben und einkaufen",
+   "html": "<p><b>Mucho</b> (viel), <b>poco</b> (wenig), <b>bastante</b> (ziemlich viel), <b>demasiado</b> (zu viel) und <b>suficiente</b> (genug) stehen vor dem Nomen. <i>Mucho, poco</i> und <i>demasiado</i> gleichen sich in Geschlecht und Zahl an, <i>bastante</i> und <i>suficiente</i> nur in der Zahl. Bei einem Verb oder Adjektiv bleiben sie unverändert.</p><ul><li><i>Como <b>mucha</b> fruta y <b>pocos</b> dulces.</i> – Ich esse viel Obst und wenig Süßes.</li><li><i>La sopa tiene <b>demasiada</b> sal.</i> – Die Suppe hat zu viel Salz.</li><li><i>La salsa es <b>demasiado</b> picante.</i> – Die Soße ist zu scharf.</li></ul><p>Nach Maß- und Mengenangaben folgt <b>de</b> ohne Artikel: <i>un kilo <b>de</b> tomates, un poco <b>de</b> sal, una botella <b>de</b> aceite</i>.</p><p><b>Algo de</b> (etwas) und <b>nada de</b> (überhaupt kein) stehen bei Unzählbarem: <i>¿Queda algo de queso? – No, no queda nada de queso.</i> Bei Zählbarem nimmt man <b>algún / alguna</b> und <b>ningún / ninguna</b>: <i>¿Tiene algún pastel sin huevo? – No tengo ninguno.</i> Vor einem maskulinen Nomen heißt es <i>algún, ningún</i>; allein stehend <i>alguno, ninguno</i>. Steht <i>ningún</i> oder <i>nada</i> hinter dem Verb, braucht der Satz zusätzlich <b>no</b>: <i><b>No</b> tengo <b>ningún</b> limón.</i></p><p><b>Einkaufen und bestellen:</b> <i><b>Quiero</b> medio kilo de uvas. ¿Me <b>da</b> una docena de huevos? <b>Prefiero</b> el pescado al horno. ¿<b>Puedo</b> probar? ¿A cuánto está el kilo? – A treinta y cinco pesos.</i> Ab 200 gleichen sich die Hunderter an das Nomen an: <i>doscient<b>os</b> pesos</i>, aber <i>doscient<b>as</b> botellas</i>.</p><p><b>Typische Fehler:</b> <i>un kilo tomates</i> ohne <i>de</i>; <i>mucho</i> nicht angleichen (<i>mucho sal</i> statt <i>mucha sal</i>); <i>un poco sal</i> statt <i>un poco de sal</i>; die doppelte Verneinung vergessen (<i>Tengo ningún limón</i>).</p>"
+  }
+ ],
+ "vocab": [
+  {
+   "topic": "u04-alimentos",
+   "title": "Lebensmittel (Aufbau)",
+   "kind": "noun",
+   "items": [
+    {"es": "la fresa", "de": "die Erdbeere", "ex": "Me encanta el helado de fresa.", "exDe": "Ich liebe Erdbeereis.", "w": "fresa", "alt": "In Argentinien, Chile und Uruguay: la frutilla."},
+    {"es": "la naranja", "de": "die Orange", "ex": "Cada mañana tomo jugo de naranja.", "exDe": "Jeden Morgen trinke ich Orangensaft.", "w": "naranja"},
+    {"es": "el plátano", "de": "die Banane", "ex": "Siempre llevo un plátano al trabajo.", "exDe": "Ich nehme immer eine Banane mit zur Arbeit.", "w": "plátano", "alt": "Je nach Land auch: la banana, el banano."},
+    {"es": "la piña", "de": "die Ananas", "ex": "La piña de este mercado es muy dulce.", "exDe": "Die Ananas von diesem Markt ist sehr süß.", "w": "piña", "alt": "In Argentinien und Uruguay: el ananá."},
+    {"es": "la uva", "de": "die Weintraube", "ex": "¿Me da medio kilo de uvas verdes?", "exDe": "Geben Sie mir ein halbes Kilo grüne Trauben?", "w": "uvas"},
+    {"es": "el limón", "de": "die Zitrone", "ex": "Siempre tomo el té con limón.", "exDe": "Ich trinke den Tee immer mit Zitrone.", "w": "limón", "alt": "In Mexiko ist el limón meist die kleine grüne Limette."},
+    {"es": "el aguacate", "de": "die Avocado", "ex": "Este aguacate todavía no está maduro.", "exDe": "Diese Avocado ist noch nicht reif.", "w": "aguacate", "alt": "In Chile, Peru und Argentinien: la palta."},
+    {"es": "el tomate", "de": "die Tomate", "ex": "Necesito tres tomates para la ensalada.", "exDe": "Ich brauche drei Tomaten für den Salat.", "w": "tomates", "alt": "In Mexiko heißt die rote Tomate meist el jitomate."},
+    {"es": "la cebolla", "de": "die Zwiebel", "ex": "No me gusta la cebolla cruda.", "exDe": "Ich mag keine rohe Zwiebel.", "w": "cebolla"},
+    {"es": "el ajo", "de": "der Knoblauch", "ex": "Mi abuela cocina todo con mucho ajo.", "exDe": "Meine Oma kocht alles mit viel Knoblauch.", "w": "ajo"},
+    {"es": "la zanahoria", "de": "die Karotte, die Möhre", "ex": "El niño está comiendo una zanahoria.", "exDe": "Der Junge isst gerade eine Karotte.", "w": "zanahoria"},
+    {"es": "la lechuga", "de": "der Kopfsalat, der Blattsalat", "ex": "Voy a lavar la lechuga para la ensalada.", "exDe": "Ich werde den Kopfsalat für den Salat waschen.", "w": "lechuga"},
+    {"es": "el chile", "de": "die Chili, die Chilischote", "ex": "Este chile pica muchísimo.", "exDe": "Diese Chili ist extrem scharf.", "w": "chile", "alt": "In Südamerika: el ají; in Spanien: la guindilla."},
+    {"es": "el maíz", "de": "der Mais", "ex": "Las tortillas de maíz me gustan más.", "exDe": "Die Maistortillas schmecken mir besser.", "w": "maíz"},
+    {"es": "el frijol", "de": "die Bohne", "ex": "Hoy vamos a comer arroz con frijoles.", "exDe": "Heute essen wir Reis mit Bohnen.", "w": "frijoles", "alt": "In Spanien: la judía, la alubia; im Süden Südamerikas: el poroto."},
+    {"es": "el cerdo", "de": "das Schwein, das Schweinefleisch", "ex": "Mi vecino no come carne de cerdo.", "exDe": "Mein Nachbar isst kein Schweinefleisch.", "w": "cerdo"},
+    {"es": "el jamón", "de": "der Schinken", "ex": "¿Quieres un pan con jamón y queso?", "exDe": "Möchtest du ein Brot mit Schinken und Käse?", "w": "jamón"},
+    {"es": "los mariscos", "de": "die Meeresfrüchte", "ex": "En la playa siempre pedimos mariscos.", "exDe": "Am Strand bestellen wir immer Meeresfrüchte.", "w": "mariscos"},
+    {"es": "la harina", "de": "das Mehl", "ex": "Nos falta harina para el pastel.", "exDe": "Uns fehlt Mehl für den Kuchen.", "w": "harina"},
+    {"es": "el aceite", "de": "das Öl", "ex": "Este aceite de oliva es carísimo.", "exDe": "Dieses Olivenöl ist sehr teuer.", "w": "aceite"},
+    {"es": "la mantequilla", "de": "die Butter", "ex": "Desayuno pan con mantequilla y café.", "exDe": "Ich frühstücke Brot mit Butter und Kaffee.", "w": "mantequilla", "alt": "In Argentinien und Uruguay: la manteca."},
+    {"es": "el pastel", "de": "der Kuchen, die Torte", "ex": "Mi tía está preparando un pastel de chocolate.", "exDe": "Meine Tante macht gerade einen Schokoladenkuchen.", "w": "pastel", "alt": "Je nach Land auch: la torta; in Spanien: la tarta."},
+    {"es": "el helado", "de": "das Eis, das Speiseeis", "ex": "Los niños quieren helado de postre.", "exDe": "Die Kinder möchten Eis zum Nachtisch.", "w": "helado"},
+    {"es": "el té", "de": "der Tee", "ex": "¿Prefieres té o café?", "exDe": "Möchtest du lieber Tee oder Kaffee?", "w": "té"}
+   ]
+  },
+  {
+   "topic": "u04-sabores",
+   "title": "Adjektive: Geschmack und Zubereitung",
+   "kind": "adj",
+   "items": [
+    {"es": "dulce", "de": "süß", "ex": "Este pastel está demasiado dulce para mí.", "exDe": "Dieser Kuchen ist mir zu süß.", "w": "dulce"},
+    {"es": "salado", "de": "salzig", "ex": "La sopa está muy salada.", "exDe": "Die Suppe ist sehr salzig.", "w": "salada"},
+    {"es": "amargo", "de": "bitter", "ex": "El café sin azúcar me parece amargo.", "exDe": "Kaffee ohne Zucker finde ich bitter.", "w": "amargo"},
+    {"es": "ácido", "de": "sauer", "ex": "Estas naranjas están un poco ácidas.", "exDe": "Diese Orangen sind ein bisschen sauer.", "w": "ácidas"},
+    {"es": "picante", "de": "scharf", "ex": "¿La salsa es muy picante?", "exDe": "Ist die Soße sehr scharf?", "w": "picante"},
+    {"es": "crudo", "de": "roh", "ex": "No puedo comer pescado crudo.", "exDe": "Ich kann keinen rohen Fisch essen.", "w": "crudo"},
+    {"es": "cocido", "de": "gekocht, gar", "ex": "Prefiero las zanahorias cocidas.", "exDe": "Ich mag Karotten lieber gekocht.", "w": "cocidas"},
+    {"es": "frito", "de": "frittiert, in Öl gebraten", "ex": "Hoy vamos a cenar pollo frito.", "exDe": "Heute essen wir frittiertes Hähnchen zu Abend.", "w": "frito"},
+    {"es": "asado", "de": "gegrillt, gebraten", "ex": "Los domingos comemos carne asada en el jardín.", "exDe": "Sonntags essen wir gegrilltes Fleisch im Garten.", "w": "asada"},
+    {"es": "hervido", "de": "gekocht (in Wasser), abgekocht", "ex": "Aquí solo tomamos agua hervida.", "exDe": "Hier trinken wir nur abgekochtes Wasser.", "w": "hervida"},
+    {"es": "maduro", "de": "reif", "ex": "Busco un aguacate maduro para hoy.", "exDe": "Ich suche eine reife Avocado für heute.", "w": "maduro"},
+    {"es": "rico", "de": "lecker (auch: reich)", "ex": "¡Qué rica está la sopa!", "exDe": "Wie lecker die Suppe ist!", "w": "rica"},
+    {"es": "sabroso", "de": "schmackhaft, lecker", "ex": "La comida de mi mamá es muy sabrosa.", "exDe": "Das Essen meiner Mama ist sehr schmackhaft.", "w": "sabrosa"},
+    {"es": "delicioso", "de": "köstlich", "ex": "Este helado de fresa está delicioso.", "exDe": "Dieses Erdbeereis ist köstlich.", "w": "delicioso"},
+    {"es": "asqueroso", "de": "eklig, widerlich", "ex": "Para mí, el pescado crudo es asqueroso.", "exDe": "Für mich ist roher Fisch eklig.", "w": "asqueroso"},
+    {"es": "soso", "de": "fad, ungesalzen", "ex": "La pasta está sosa, le falta sal.", "exDe": "Die Nudeln sind fad, es fehlt Salz.", "w": "sosa", "alt": "In Lateinamerika oft auch: desabrido, insípido."},
+    {"es": "vegetariano", "de": "vegetarisch", "ex": "Mi hermana es vegetariana y no come carne.", "exDe": "Meine Schwester ist Vegetarierin und isst kein Fleisch.", "w": "vegetariana"},
+    {"es": "congelado", "de": "tiefgefroren", "ex": "Casi nunca compro verdura congelada.", "exDe": "Ich kaufe fast nie tiefgefrorenes Gemüse.", "w": "congelada"},
+    {"es": "casero", "de": "hausgemacht", "ex": "Aquí venden un pan casero buenísimo.", "exDe": "Hier verkaufen sie ein richtig gutes hausgemachtes Brot.", "w": "casero"},
+    {"es": "grasoso", "de": "fettig", "ex": "No me gusta la comida grasosa.", "exDe": "Ich mag kein fettiges Essen.", "w": "grasosa", "alt": "In Spanien eher: grasiento."},
+    {"es": "quemado", "de": "verbrannt, angebrannt", "ex": "El pan está quemado, no lo puedo comer.", "exDe": "Das Brot ist verbrannt, ich kann es nicht essen.", "w": "quemado"},
+    {"es": "fresco", "de": "frisch", "ex": "En este mercado el pescado siempre está fresco.", "exDe": "Auf diesem Markt ist der Fisch immer frisch.", "w": "fresco"},
+    {"es": "tibio", "de": "lauwarm", "ex": "Prefiero tomar la leche tibia.", "exDe": "Ich trinke die Milch lieber lauwarm.", "w": "tibia"},
+    {"es": "al horno", "de": "im Ofen gebacken, aus dem Ofen", "ex": "Voy a pedir el pollo al horno.", "exDe": "Ich werde das Hähnchen aus dem Ofen bestellen.", "w": "al horno"}
+   ]
+  },
+  {
+   "topic": "u04-cantidades",
+   "title": "Mengen, Maße und Verpackungen",
+   "kind": "other",
+   "items": [
+    {"es": "un kilo de", "de": "ein Kilo", "ex": "Quiero un kilo de tomates, por favor.", "exDe": "Ich möchte bitte ein Kilo Tomaten.", "w": "un kilo de"},
+    {"es": "medio kilo de", "de": "ein halbes Kilo, ein Pfund", "ex": "¿Me da medio kilo de fresas?", "exDe": "Geben Sie mir ein halbes Kilo Erdbeeren?", "w": "medio kilo de"},
+    {"es": "cien gramos de", "de": "hundert Gramm", "ex": "Necesito cien gramos de jamón.", "exDe": "Ich brauche hundert Gramm Schinken.", "w": "cien gramos de"},
+    {"es": "un litro de", "de": "ein Liter", "ex": "Cada día tomo un litro de agua.", "exDe": "Ich trinke jeden Tag einen Liter Wasser.", "w": "un litro de"},
+    {"es": "una docena de", "de": "ein Dutzend", "ex": "Una docena de huevos cuesta treinta pesos.", "exDe": "Ein Dutzend Eier kostet dreißig Pesos.", "w": "Una docena de"},
+    {"es": "un pedazo de", "de": "ein Stück", "ex": "¿Quieres un pedazo de pastel?", "exDe": "Möchtest du ein Stück Kuchen?", "w": "un pedazo de", "alt": "Gleichbedeutend, vor allem in Spanien: un trozo de."},
+    {"es": "una rebanada de", "de": "eine Scheibe", "ex": "Desayuno una rebanada de pan con mantequilla.", "exDe": "Ich frühstücke eine Scheibe Brot mit Butter.", "w": "una rebanada de", "alt": "Bei Wurst und Käse in Spanien: una loncha de."},
+    {"es": "una lata de", "de": "eine Dose", "ex": "Voy a abrir una lata de frijoles.", "exDe": "Ich mache eine Dose Bohnen auf.", "w": "una lata de"},
+    {"es": "un paquete de", "de": "eine Packung, ein Päckchen", "ex": "Tenemos que comprar un paquete de harina.", "exDe": "Wir müssen eine Packung Mehl kaufen.", "w": "un paquete de"},
+    {"es": "una bolsa de", "de": "eine Tüte, ein Beutel", "ex": "Los niños quieren una bolsa de papas fritas.", "exDe": "Die Kinder möchten eine Tüte Chips.", "w": "una bolsa de"},
+    {"es": "una botella de", "de": "eine Flasche", "ex": "Vamos a llevar una botella de vino.", "exDe": "Wir bringen eine Flasche Wein mit.", "w": "una botella de"},
+    {"es": "una taza de", "de": "eine Tasse", "ex": "¿Tomas una taza de té conmigo?", "exDe": "Trinkst du eine Tasse Tee mit mir?", "w": "una taza de"},
+    {"es": "un poco de", "de": "ein bisschen, etwas", "ex": "A la sopa le falta un poco de sal.", "exDe": "Der Suppe fehlt ein bisschen Salz.", "w": "un poco de"},
+    {"es": "bastante", "de": "ziemlich viel, genug; ziemlich", "ex": "Hay bastante comida para todos.", "exDe": "Es gibt genug Essen für alle.", "w": "bastante"},
+    {"es": "demasiado", "de": "zu viel; zu (sehr)", "ex": "Siempre cocinas demasiado arroz.", "exDe": "Du kochst immer zu viel Reis.", "w": "demasiado"},
+    {"es": "suficiente", "de": "genug, ausreichend", "ex": "No tenemos suficiente leche para el café.", "exDe": "Wir haben nicht genug Milch für den Kaffee.", "w": "suficiente"},
+    {"es": "la mitad de", "de": "die Hälfte von", "ex": "Solo quiero la mitad de la piña.", "exDe": "Ich möchte nur die Hälfte der Ananas.", "w": "la mitad de"},
+    {"es": "el doble", "de": "das Doppelte, doppelt so viel", "ex": "En el supermercado las fresas cuestan el doble.", "exDe": "Im Supermarkt kosten die Erdbeeren das Doppelte.", "w": "el doble"},
+    {"es": "casi", "de": "fast, beinahe", "ex": "La botella de aceite está casi vacía.", "exDe": "Die Ölflasche ist fast leer.", "w": "casi"},
+    {"es": "más o menos", "de": "ungefähr, mehr oder weniger", "ex": "Necesitamos más o menos dos kilos de carne.", "exDe": "Wir brauchen ungefähr zwei Kilo Fleisch.", "w": "más o menos"},
+    {"es": "por lo menos", "de": "mindestens, wenigstens", "ex": "Hay que comprar por lo menos diez limones.", "exDe": "Man muss mindestens zehn Zitronen kaufen.", "w": "por lo menos"},
+    {"es": "un par de", "de": "ein paar, zwei oder drei", "ex": "Voy a comprar un par de aguacates.", "exDe": "Ich kaufe ein paar Avocados.", "w": "un par de"},
+    {"es": "varios", "de": "mehrere, verschiedene", "ex": "En este mercado venden varios tipos de chile.", "exDe": "Auf diesem Markt verkaufen sie mehrere Sorten Chili.", "w": "varios"},
+    {"es": "¿a cuánto está?", "de": "Was kostet (heute) …?", "ex": "Disculpe, ¿a cuánto está el kilo de uvas?", "exDe": "Entschuldigung, was kostet das Kilo Trauben?", "w": "a cuánto está", "alt": "Für Waren mit schwankendem Tagespreis; sonst: ¿cuánto cuesta?"}
+   ]
+  }
+ ],
+ "sentences": [
+  {"es": "A mi hermano no le gustan los mariscos.", "de": "Mein Bruder mag keine Meeresfrüchte.", "form": "gustan", "hint": "gustar, Präsens"},
+  {"es": "A mis padres les encantan las naranjas maduras.", "de": "Meine Eltern lieben reife Orangen.", "form": "les", "hint": "ihnen (Pronomen bei encantar)"},
+  {"es": "—No me gusta el ajo. —A mí tampoco.", "de": "– Ich mag keinen Knoblauch. – Ich auch nicht.", "form": "tampoco", "hint": "Zustimmung zu einer verneinten Aussage"},
+  {"es": "—Me encanta la piña. —A mí también.", "de": "– Ich liebe Ananas. – Ich auch.", "form": "también", "hint": "Zustimmung zu einer bejahten Aussage"},
+  {"es": "—No me gusta el té. —A mí sí.", "de": "– Ich mag keinen Tee. – Ich schon.", "form": "sí", "hint": "Widerspruch: mir schon"},
+  {"es": "—Me gustan las cebollas crudas. —A mí no.", "de": "– Ich mag rohe Zwiebeln. – Ich nicht.", "form": "no", "hint": "Widerspruch: mir nicht"},
+  {"es": "¿Qué te parece este pastel de zanahoria?", "de": "Wie findest du diesen Karottenkuchen?", "form": "parece", "verb": "parecer", "tense": "pres", "person": 2},
+  {"es": "Estos tomates me parecen muy caros.", "de": "Diese Tomaten finde ich sehr teuer.", "form": "parecen", "verb": "parecer", "tense": "pres", "person": 5},
+  {"es": "Nos falta aceite para la ensalada.", "de": "Uns fehlt Öl für den Salat.", "form": "falta", "hint": "faltar, Präsens"},
+  {"es": "Solo nos quedan dos limones.", "de": "Wir haben nur noch zwei Zitronen.", "form": "quedan", "hint": "quedar (übrig sein), Präsens"},
+  {"es": "¿A ustedes les interesa la cocina vegetariana?", "de": "Interessiert ihr euch für vegetarische Küche?", "form": "interesa", "hint": "interesar, Präsens"},
+  {"es": "¿El aguacate? Lo compro en el mercado.", "de": "Die Avocado? Die kaufe ich auf dem Markt.", "form": "Lo", "hint": "direktes Objektpronomen für el aguacate"},
+  {"es": "¿Dónde está mi harina? No la encuentro.", "de": "Wo ist mein Mehl? Ich finde es nicht.", "form": "la", "hint": "direktes Objektpronomen für la harina"},
+  {"es": "Estas fresas están muy ricas, siempre las compro aquí.", "de": "Diese Erdbeeren sind sehr lecker, ich kaufe sie immer hier.", "form": "las", "hint": "direktes Objektpronomen für las fresas"},
+  {"es": "Me encantan estos frijoles, los como con arroz.", "de": "Ich liebe diese Bohnen, ich esse sie mit Reis.", "form": "los", "hint": "direktes Objektpronomen für los frijoles"},
+  {"es": "Este jamón es delicioso, ¿quieres probarlo?", "de": "Dieser Schinken ist köstlich, willst du ihn probieren?", "form": "probarlo", "hint": "probar + Pronomen für el jamón (angehängt)"},
+  {"es": "Esta sopa tiene demasiada sal.", "de": "Diese Suppe hat zu viel Salz.", "form": "demasiada", "hint": "zu viel (an la sal angeglichen)"},
+  {"es": "¿Me da un poco de queso para probar?", "de": "Geben Sie mir ein bisschen Käse zum Probieren?", "form": "un poco de", "hint": "ein bisschen (drei Wörter)"},
+  {"es": "No queda nada de mantequilla en el refrigerador.", "de": "Es ist überhaupt keine Butter mehr im Kühlschrank.", "form": "nada de", "hint": "überhaupt kein (bei Unzählbarem)"},
+  {"es": "¿Tiene algún pastel sin huevo?", "de": "Haben Sie irgendeinen Kuchen ohne Ei?", "form": "algún", "hint": "irgendein (vor maskulinem Nomen)"},
+  {"es": "No tengo ningún limón en casa.", "de": "Ich habe keine einzige Zitrone zu Hause.", "form": "ningún", "hint": "kein einziger (vor maskulinem Nomen)"},
+  {"es": "Quiero una docena de huevos, por favor.", "de": "Ich möchte bitte ein Dutzend Eier.", "form": "Quiero", "verb": "querer", "tense": "pres", "person": 0},
+  {"es": "¿Prefieres el pescado frito o al horno?", "de": "Möchtest du den Fisch lieber frittiert oder aus dem Ofen?", "form": "Prefieres", "verb": "preferir", "tense": "pres", "person": 1},
+  {"es": "¿Puedo probar un pedazo de piña?", "de": "Kann ich ein Stück Ananas probieren?", "form": "Puedo", "verb": "poder", "tense": "pres", "person": 0}
+ ],
+ "dialog": {
+  "title": "Auf dem Markt in Oaxaca",
+  "lines": [
+   {"who": "Lucía", "es": "Buenos días, don Ramón. ¿A cuánto está el kilo de tomates?", "de": "Guten Morgen, Don Ramón. Was kostet das Kilo Tomaten?"},
+   {"who": "Ramón", "es": "A veinticinco pesos, señora. Están muy frescos y bien maduros.", "de": "Fünfundzwanzig Pesos, Señora. Sie sind ganz frisch und schön reif."},
+   {"who": "Lucía", "es": "Entonces quiero dos kilos. ¿Tiene también aguacates para hoy?", "de": "Dann möchte ich zwei Kilo. Haben Sie auch Avocados für heute?"},
+   {"who": "Ramón", "es": "Claro, estos están perfectos. ¿Cuántos necesita?", "de": "Klar, diese hier sind perfekt. Wie viele brauchen Sie?"},
+   {"who": "Lucía", "es": "Media docena. Los quiero para una cena con seis invitados.", "de": "Ein halbes Dutzend. Ich möchte sie für ein Abendessen mit sechs Gästen."},
+   {"who": "Ramón", "es": "¿Y chiles? A los oaxaqueños nos encanta la comida picante.", "de": "Und Chilis? Wir aus Oaxaca lieben scharfes Essen."},
+   {"who": "Lucía", "es": "A mí también, pero a mis invitados no les gusta nada.", "de": "Ich auch, aber meinen Gästen schmeckt es überhaupt nicht."},
+   {"who": "Ramón", "es": "Entonces solo un par de chiles. ¿Quiere probar este queso casero?", "de": "Dann nur ein paar Chilis. Möchten Sie diesen hausgemachten Käse probieren?"},
+   {"who": "Lucía", "es": "Mmm, ¡qué rico! Está un poco salado, pero me encanta.", "de": "Mmm, wie lecker! Er ist ein bisschen salzig, aber ich finde ihn toll."},
+   {"who": "Ramón", "es": "¿Lo lleva? Tengo pedazos de medio kilo.", "de": "Nehmen Sie ihn? Ich habe Stücke von einem halben Kilo."},
+   {"who": "Lucía", "es": "Sí, lo llevo. ¿Y no tiene ninguna piña dulce?", "de": "Ja, ich nehme ihn. Und haben Sie keine süße Ananas?"},
+   {"who": "Ramón", "es": "Hoy no me queda ninguna, pero las fresas están deliciosas.", "de": "Heute habe ich keine mehr, aber die Erdbeeren sind köstlich."},
+   {"who": "Lucía", "es": "Perfecto, medio kilo de fresas para el postre. ¿Cuánto es todo?", "de": "Perfekt, ein halbes Kilo Erdbeeren für den Nachtisch. Was macht alles zusammen?"},
+   {"who": "Ramón", "es": "Son doscientos diez pesos. ¡Buen provecho, señora!", "de": "Das macht zweihundertzehn Pesos. Guten Appetit, Señora!"}
+  ],
+  "questions": [
+   {"q": "Wofür kauft Lucía ein?", "options": ["Für ein Abendessen mit sechs Gästen", "Für ein Frühstück mit ihrer Familie", "Für ihr eigenes Restaurant"], "answer": "Für ein Abendessen mit sechs Gästen"},
+   {"q": "Wie finden Lucías Gäste scharfes Essen?", "options": ["Sie lieben es", "Sie mögen es überhaupt nicht", "Sie essen es nur mit Käse"], "answer": "Sie mögen es überhaupt nicht"},
+   {"q": "Wie schmeckt Lucía der hausgemachte Käse?", "options": ["Er ist ihr zu fad", "Er ist ihr zu süß", "Etwas salzig, aber sehr gut"], "answer": "Etwas salzig, aber sehr gut"},
+   {"q": "Was nimmt Lucía für den Nachtisch, weil es keine Ananas gibt?", "options": ["Ein Kilo Trauben", "Ein halbes Kilo Erdbeeren", "Ein Stück Kuchen"], "answer": "Ein halbes Kilo Erdbeeren"}
+  ]
+ }
+}

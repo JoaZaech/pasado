@@ -1,0 +1,174 @@
+{
+ "n": 14,
+ "title": "Wohnungssuche, Zusammenleben und höfliche Bitten",
+ "es": "Me gustaría vivir aquí",
+ "level": "B1",
+ "goals": [
+  "Ich kann höflich um etwas bitten und um Erlaubnis fragen.",
+  "Ich kann Wünsche äußern und sagen, was ich an jemandes Stelle tun würde.",
+  "Ich kann eine Wohnung besichtigen, Bedingungen erfragen und Wohnungen vergleichen.",
+  "Ich kann Probleme im Zusammenleben ansprechen und Vorschläge machen."
+ ],
+ "tenses": ["cond"],
+ "uses": [],
+ "grammar": [
+  {
+   "title": "Condicional simple: Formen",
+   "html": "<p>Das <b>condicional simple</b> entspricht dem deutschen „würde + Infinitiv“ (bzw. „wäre, hätte, könnte“). Du brauchst es für höfliche Bitten, Ratschläge, Wünsche und für alles, was nur vorgestellt ist.</p><p>Die Bildung ist einfach: Wie beim Futuro hängst du die Endungen an den <b>ganzen Infinitiv</b>. Die Endungen sind für -ar, -er und -ir gleich – es sind die Imperfecto-Endungen der Verben auf -er/-ir.</p><table><tr><th></th><th>hablar</th><th>vivir</th></tr><tr><td>yo</td><td>hablar<b>ía</b></td><td>vivir<b>ía</b></td></tr><tr><td>tú</td><td>hablar<b>ías</b></td><td>vivir<b>ías</b></td></tr><tr><td>él, ella, usted</td><td>hablar<b>ía</b></td><td>vivir<b>ía</b></td></tr><tr><td>nosotros</td><td>hablar<b>íamos</b></td><td>vivir<b>íamos</b></td></tr><tr><td>ellos, ustedes</td><td>hablar<b>ían</b></td><td>vivir<b>ían</b></td></tr></table><p>Unregelmäßig sind genau die zwölf Stämme, die du vom Futuro kennst: <b>tendría, pondría, saldría, vendría, podría, sabría, habría, querría, haría, diría, cabría, valdría</b>.</p><ul><li><i>Con más dinero, <b>viviríamos</b> en el centro.</i> – Mit mehr Geld würden wir im Zentrum wohnen.</li><li><i>¿Qué <b>harías</b> tú?</i> – Was würdest du tun?</li><li><i>Yo no <b>diría</b> nada.</i> – Ich würde nichts sagen.</li><li><i>Mis padres <b>vendrían</b> a ayudarnos.</i> – Meine Eltern würden kommen, um uns zu helfen.</li></ul><p><b>Typische Fehler:</b> Alle Formen tragen einen Akzent auf dem <b>í</b> (<i>comería</i>, nicht <i>comeria</i>). Die yo-Form und die Form für él/ella/usted sind gleich – im Zweifel das Pronomen dazusetzen. Verwechsle <i>querría</i> (ich würde wollen) nicht mit <i>quería</i> (ich wollte) und <i>haría</i> nicht mit <i>hacía</i>. Und: Futuro ist ein festes Vorhaben, Condicional nur eine Vorstellung: <i>Lo <b>haré</b> mañana</i> (ich werde es tun) gegenüber <i>Lo <b>haría</b>, pero no tengo tiempo</i> (ich würde es tun, aber …).</p>"
+  },
+  {
+   "title": "Höfliche Bitten, Ratschläge und Wünsche",
+   "html": "<p>Mit dem Condicional klingt eine Bitte sofort weicher als im Präsens – genau wie „könntest du“ statt „kannst du“.</p><h3>Bitten und Erlaubnis</h3><ul><li><i>¿<b>Podrías</b> bajar la música?</i> – Könntest du die Musik leiser machen?</li><li><i>¿<b>Podría</b> decirme cuánto cuesta?</i> – Könnten Sie mir sagen, wie viel es kostet?</li><li><i>¿<b>Te importaría</b> cerrar la puerta?</i> – Würde es dir etwas ausmachen, die Tür zu schließen?</li><li><i>¿<b>Sería posible</b> ver el departamento hoy?</i> – Wäre es möglich, die Wohnung heute zu sehen?</li></ul><p>Nach <i>¿te importaría …?</i> und <i>¿le molestaría …?</i> steht der Infinitiv. Vorsicht bei der Antwort: Wer einverstanden ist, sagt <i>No, claro que no</i> („nein, das macht mir nichts aus“).</p><h3>Wünsche</h3><p><b>Me gustaría</b> + Infinitiv heißt „ich würde gern“, <b>me encantaría</b> „ich würde sehr gern“. Im Geschäft oder am Telefon ist <b>quisiera</b> die übliche höfliche Form von querer („ich hätte gern, ich möchte“); <i>querría</i> ist korrekt, aber seltener.</p><ul><li><i><b>Me gustaría</b> vivir cerca del mar.</i> – Ich würde gern am Meer wohnen.</li><li><i><b>Quisiera</b> hablar con el dueño.</i> – Ich möchte mit dem Vermieter sprechen.</li><li><i><b>Sería</b> genial tener un balcón.</i> – Es wäre toll, einen Balkon zu haben.</li></ul><h3>Ratschläge</h3><ul><li><i><b>Deberías</b> hablar con ella.</i> – Du solltest mit ihr reden.</li><li><i><b>Tendrías que</b> avisar antes.</i> – Du müsstest vorher Bescheid sagen.</li><li><i><b>Podrías</b> poner un anuncio.</i> – Du könntest eine Anzeige aufgeben.</li><li><i><b>Yo que tú</b> / <b>Yo en tu lugar</b>, buscaría otro cuarto.</i> – Ich an deiner Stelle würde ein anderes Zimmer suchen.</li></ul><p><b>Typische Fehler:</b> „Ich möchte“ ist nicht <i>yo quiero</i> (das klingt fordernd), sondern <i>me gustaría</i> oder <i>quisiera</i>. Bei <i>me gustaría</i> bleibt das Verb in der 3. Person, auch wenn „ich“ gemeint ist – nie <i>yo gustaría</i>. Und „an deiner Stelle“ heißt <i>yo que tú</i>, nicht <i>yo como tú</i>.</p>"
+  },
+  {
+   "title": "lo + Adjektiv und Wohnungen vergleichen",
+   "html": "<p>Mit dem neutralen Artikel <b>lo</b> + Adjektiv (immer maskulin Singular) machst du aus einer Eigenschaft eine Sache: „das Gute“, „das Schlechte“, „das Wichtigste“. Das ist ideal, um Vor- und Nachteile einer Wohnung abzuwägen. Danach folgt meist <i>es</i> + Nomen/Infinitiv oder <i>es que</i> + Satz.</p><ul><li><i><b>Lo bueno</b> es la zona.</i> – Das Gute ist die Gegend.</li><li><i><b>Lo malo</b> es que no hay elevador.</i> – Das Schlechte ist, dass es keinen Aufzug gibt.</li><li><i><b>Lo mejor</b> del departamento es la vista.</i> – Das Beste an der Wohnung ist die Aussicht.</li><li><i><b>Lo más importante</b> para mí es el precio.</i> – Das Wichtigste für mich ist der Preis.</li></ul><p><b>Typischer Fehler:</b> „das Gute“ ist nicht <i>el bueno</i> – das hieße „der Gute“ (eine Person oder ein bestimmtes Ding). Und „das Beste an“ heißt <b>lo mejor de</b>, nicht <i>en</i>.</p><h3>Wiederholung: Vergleich und Superlativ</h3><ul><li><i>Este cuarto es <b>más</b> luminoso <b>que</b> el otro.</i> – Dieses Zimmer ist heller als das andere.</li><li><i>No es <b>tan</b> céntrico <b>como</b> el tuyo.</i> – Es liegt nicht so zentral wie deins.</li><li><i>Es el departamento <b>más</b> amplio <b>del</b> edificio.</i> – Es ist die geräumigste Wohnung im Haus.</li></ul><p>Unregelmäßig bleiben <b>mejor, peor, mayor, menor</b>. Nach dem Superlativ steht <b>de</b> (nicht <i>en</i>).</p><h3>Wie war die alte Wohnung?</h3><p>Beschreibungen in der Vergangenheit stehen im <b>imperfecto</b>, der Wunsch für heute im Condicional:</p><ul><li><i>Mi departamento anterior <b>era</b> oscuro y no <b>tenía</b> calefacción; ahora <b>me gustaría</b> algo más acogedor.</i> – Meine vorherige Wohnung war dunkel und hatte keine Heizung; jetzt hätte ich gern etwas Gemütlicheres.</li></ul>"
+  }
+ ],
+ "vocab": [
+  {
+   "topic": "u14-vivienda",
+   "title": "Mieten, Wohnformen und Zusammenleben",
+   "kind": "noun",
+   "items": [
+    {"es": "el inquilino", "de": "der Mieter", "ex": "El inquilino anterior se fue en marzo.", "exDe": "Der vorherige Mieter ist im März ausgezogen.", "w": "inquilino"},
+    {"es": "el propietario", "de": "der Eigentümer", "ex": "Yo que tú, hablaría con el propietario.", "exDe": "Ich an deiner Stelle würde mit dem Eigentümer sprechen.", "w": "propietario"},
+    {"es": "el dueño", "de": "der Besitzer, der Vermieter", "ex": "El dueño nos subió el alquiler el año pasado.", "exDe": "Der Vermieter hat uns letztes Jahr die Miete erhöht.", "w": "dueño"},
+    {"es": "la renta", "de": "die Miete", "ex": "¿Cuánto pagarías de renta por este lugar?", "exDe": "Wie viel Miete würdest du für diese Wohnung zahlen?", "w": "renta", "alt": "vor allem Mexiko; sonst meist el alquiler"},
+    {"es": "el depósito", "de": "die Kaution", "ex": "Pagamos dos meses de depósito al firmar.", "exDe": "Wir haben bei der Unterschrift zwei Monatsmieten Kaution gezahlt.", "w": "depósito", "alt": "Lateinamerika; in Spanien: la fianza"},
+    {"es": "la fianza", "de": "die Kaution", "ex": "¿Me devolverían la fianza al final?", "exDe": "Würden Sie mir die Kaution am Ende zurückgeben?", "w": "fianza", "alt": "Spanien; in Lateinamerika meist el depósito"},
+    {"es": "la hipoteca", "de": "die Hypothek", "ex": "Mis padres terminaron de pagar la hipoteca en 2020.", "exDe": "Meine Eltern haben die Hypothek 2020 abbezahlt.", "w": "hipoteca"},
+    {"es": "los servicios", "de": "die Nebenkosten (Strom, Wasser, Gas)", "ex": "¿Los servicios están incluidos en el precio?", "exDe": "Sind die Nebenkosten im Preis inbegriffen?", "w": "servicios", "alt": "Lateinamerika; in Spanien: los gastos"},
+    {"es": "la luz", "de": "der Strom, das Licht", "ex": "Este mes pagamos muchísimo de luz.", "exDe": "Diesen Monat haben wir sehr viel für Strom bezahlt.", "w": "luz"},
+    {"es": "la calefacción", "de": "die Heizung", "ex": "En mi antiguo apartamento no había calefacción.", "exDe": "In meiner alten Wohnung gab es keine Heizung.", "w": "calefacción"},
+    {"es": "el aire acondicionado", "de": "die Klimaanlage", "ex": "Me gustaría tener aire acondicionado en la habitación.", "exDe": "Ich hätte gern eine Klimaanlage im Zimmer.", "w": "aire acondicionado"},
+    {"es": "el elevador", "de": "der Aufzug", "ex": "El elevador no funcionaba y subimos a pie.", "exDe": "Der Aufzug funktionierte nicht und wir sind zu Fuß hochgegangen.", "w": "elevador", "alt": "Mexiko; in Spanien und Südamerika: el ascensor"},
+    {"es": "la mudanza", "de": "der Umzug", "ex": "¿Podrías ayudarme con la mudanza el sábado?", "exDe": "Könntest du mir am Samstag beim Umzug helfen?", "w": "mudanza"},
+    {"es": "el anuncio", "de": "die Anzeige", "ex": "Vi el anuncio en internet y llamé enseguida.", "exDe": "Ich habe die Anzeige im Internet gesehen und sofort angerufen.", "w": "anuncio"},
+    {"es": "el ruido", "de": "der Lärm", "ex": "Había tanto ruido que no podía dormir.", "exDe": "Es war so laut, dass ich nicht schlafen konnte.", "w": "ruido"},
+    {"es": "la queja", "de": "die Beschwerde", "ex": "Los vecinos presentaron una queja por la música.", "exDe": "Die Nachbarn haben eine Beschwerde wegen der Musik eingereicht.", "w": "queja"},
+    {"es": "el compañero de cuarto", "de": "der Mitbewohner", "ex": "Mi compañero de cuarto nunca lavaba los platos.", "exDe": "Mein Mitbewohner hat nie das Geschirr gespült.", "w": "compañero de cuarto", "alt": "in Spanien: el compañero de piso"},
+    {"es": "la vivienda", "de": "die Wohnung, der Wohnraum", "ex": "Encontrar vivienda en el centro sería muy difícil.", "exDe": "Im Zentrum Wohnraum zu finden wäre sehr schwierig.", "w": "vivienda"},
+    {"es": "el hogar", "de": "das Zuhause", "ex": "Por fin este lugar se siente como un hogar.", "exDe": "Endlich fühlt sich dieser Ort wie ein Zuhause an.", "w": "hogar"},
+    {"es": "el departamento", "de": "die Wohnung", "ex": "Ayer visitamos un departamento cerca del parque.", "exDe": "Gestern haben wir eine Wohnung in der Nähe des Parks besichtigt.", "w": "departamento", "alt": "Mexiko, Argentinien, Chile; sonst el apartamento, in Spanien el piso"},
+    {"es": "la zona", "de": "die Gegend", "ex": "Lo bueno es que la zona es muy tranquila.", "exDe": "Das Gute ist, dass die Gegend sehr ruhig ist.", "w": "zona"},
+    {"es": "las afueras", "de": "der Stadtrand", "ex": "Antes vivíamos en las afueras de la ciudad.", "exDe": "Früher wohnten wir am Stadtrand.", "w": "afueras"},
+    {"es": "la vista", "de": "die Aussicht", "ex": "Lo mejor del apartamento era la vista al mar.", "exDe": "Das Beste an der Wohnung war der Meerblick.", "w": "vista"},
+    {"es": "la reparación", "de": "die Reparatur", "ex": "El dueño pagará la reparación de la ducha.", "exDe": "Der Vermieter wird die Reparatur der Dusche bezahlen.", "w": "reparación"}
+   ]
+  },
+  {
+   "topic": "u14-cortesia",
+   "title": "Höfliche Bitten, Ratschläge und Reaktionen",
+   "kind": "other",
+   "items": [
+    {"es": "¿podrías ...?", "de": "könntest du ...?", "ex": "¿Podrías bajar un poco la música?", "exDe": "Könntest du die Musik etwas leiser machen?", "w": "Podrías"},
+    {"es": "¿te importaría ...?", "de": "würde es dir etwas ausmachen, ...?", "ex": "¿Te importaría cerrar la ventana?", "exDe": "Würde es dir etwas ausmachen, das Fenster zu schließen?", "w": "Te importaría"},
+    {"es": "¿sería posible ...?", "de": "wäre es möglich, ...?", "ex": "¿Sería posible ver el apartamento mañana?", "exDe": "Wäre es möglich, die Wohnung morgen zu besichtigen?", "w": "Sería posible"},
+    {"es": "me gustaría", "de": "ich würde gern", "ex": "Me gustaría vivir más cerca del trabajo.", "exDe": "Ich würde gern näher an der Arbeit wohnen.", "w": "Me gustaría"},
+    {"es": "quisiera", "de": "ich hätte gern, ich möchte", "ex": "Quisiera hablar con el dueño, por favor.", "exDe": "Ich möchte bitte mit dem Vermieter sprechen.", "w": "Quisiera"},
+    {"es": "yo que tú", "de": "ich an deiner Stelle", "ex": "Yo que tú, buscaría otro apartamento.", "exDe": "Ich an deiner Stelle würde eine andere Wohnung suchen.", "w": "Yo que tú"},
+    {"es": "yo en tu lugar", "de": "ich an deiner Stelle", "ex": "Yo en tu lugar, firmaría el contrato hoy.", "exDe": "Ich an deiner Stelle würde den Vertrag heute unterschreiben.", "w": "Yo en tu lugar"},
+    {"es": "deberías", "de": "du solltest", "ex": "Deberías hablar con tu compañero de cuarto.", "exDe": "Du solltest mit deinem Mitbewohner reden.", "w": "Deberías"},
+    {"es": "tendrías que", "de": "du müsstest", "ex": "Tendrías que avisar antes de hacer una fiesta.", "exDe": "Du müsstest Bescheid sagen, bevor du eine Party machst.", "w": "Tendrías que"},
+    {"es": "sería mejor", "de": "es wäre besser", "ex": "Sería mejor preguntar primero al propietario.", "exDe": "Es wäre besser, zuerst den Eigentümer zu fragen.", "w": "Sería mejor"},
+    {"es": "¿te molesta si ...?", "de": "stört es dich, wenn ...?", "ex": "¿Te molesta si abro la ventana?", "exDe": "Stört es dich, wenn ich das Fenster aufmache?", "w": "Te molesta si"},
+    {"es": "¿me permite?", "de": "gestatten Sie?, darf ich?", "ex": "¿Me permite? Quisiera ver la cocina.", "exDe": "Gestatten Sie? Ich würde gern die Küche sehen.", "w": "Me permite"},
+    {"es": "por favor", "de": "bitte", "ex": "¿Me pasas la llave, por favor?", "exDe": "Gibst du mir bitte den Schlüssel?", "w": "por favor"},
+    {"es": "con mucho gusto", "de": "sehr gern", "ex": "Con mucho gusto te ayudo con las cajas.", "exDe": "Ich helfe dir sehr gern mit den Kisten.", "w": "Con mucho gusto"},
+    {"es": "por supuesto", "de": "selbstverständlich, natürlich", "ex": "Por supuesto, puede traer a su gato.", "exDe": "Selbstverständlich können Sie Ihre Katze mitbringen.", "w": "Por supuesto"},
+    {"es": "claro que sí", "de": "aber klar, na klar", "ex": "Claro que sí, puedes usar mi lavadora.", "exDe": "Na klar, du kannst meine Waschmaschine benutzen.", "w": "Claro que sí"},
+    {"es": "no hay problema", "de": "kein Problem", "ex": "No hay problema, yo saco la basura hoy.", "exDe": "Kein Problem, ich bringe heute den Müll raus.", "w": "No hay problema"},
+    {"es": "de acuerdo", "de": "einverstanden, in Ordnung", "ex": "De acuerdo, nos vemos el lunes a las seis.", "exDe": "Einverstanden, wir sehen uns am Montag um sechs.", "w": "De acuerdo"},
+    {"es": "está bien", "de": "ist gut, in Ordnung", "ex": "Está bien, pagaré el depósito mañana.", "exDe": "In Ordnung, ich werde die Kaution morgen bezahlen.", "w": "Está bien"},
+    {"es": "con permiso", "de": "darf ich mal (vorbei)?, Verzeihung", "ex": "Con permiso, necesito pasar a la cocina.", "exDe": "Darf ich mal? Ich muss in die Küche.", "w": "Con permiso"},
+    {"es": "disculpe", "de": "entschuldigen Sie", "ex": "Disculpe, ¿sabe dónde vive el señor Ruiz?", "exDe": "Entschuldigen Sie, wissen Sie, wo Herr Ruiz wohnt?", "w": "Disculpe"},
+    {"es": "te lo agradezco", "de": "ich danke dir dafür", "ex": "Me ayudaste mucho ayer, te lo agradezco.", "exDe": "Du hast mir gestern sehr geholfen, ich danke dir dafür.", "w": "te lo agradezco"},
+    {"es": "no te preocupes", "de": "mach dir keine Sorgen", "ex": "No te preocupes, ya hablé con los vecinos.", "exDe": "Mach dir keine Sorgen, ich habe schon mit den Nachbarn gesprochen.", "w": "No te preocupes"},
+    {"es": "¿qué te parece si ...?", "de": "wie wäre es, wenn ...?", "ex": "¿Qué te parece si limpiamos juntos el sábado?", "exDe": "Wie wäre es, wenn wir am Samstag zusammen putzen?", "w": "Qué te parece si"}
+   ]
+  },
+  {
+   "topic": "u14-espacios",
+   "title": "Adjektive: Wohnungen und Wohnlage",
+   "kind": "adj",
+   "items": [
+    {"es": "amplio", "de": "weitläufig, großzügig", "ex": "La sala era amplia y tenía dos ventanas.", "exDe": "Das Wohnzimmer war großzügig und hatte zwei Fenster.", "w": "amplia"},
+    {"es": "luminoso", "de": "hell (lichtdurchflutet)", "ex": "Me gustaría un cuarto más luminoso.", "exDe": "Ich hätte gern ein helleres Zimmer.", "w": "luminoso"},
+    {"es": "amueblado", "de": "möbliert", "ex": "Alquilé un apartamento amueblado por seis meses.", "exDe": "Ich habe für sechs Monate eine möblierte Wohnung gemietet.", "w": "amueblado"},
+    {"es": "céntrico", "de": "zentral gelegen", "ex": "Buscábamos algo céntrico, pero todo era carísimo.", "exDe": "Wir suchten etwas Zentrales, aber alles war sehr teuer.", "w": "céntrico"},
+    {"es": "acogedor", "de": "gemütlich", "ex": "Su casa era pequeña pero muy acogedora.", "exDe": "Ihr Haus war klein, aber sehr gemütlich.", "w": "acogedora"},
+    {"es": "espacioso", "de": "geräumig", "ex": "La cocina nueva es mucho más espaciosa.", "exDe": "Die neue Küche ist viel geräumiger.", "w": "espaciosa"},
+    {"es": "exterior", "de": "zur Straße gelegen, Außen-", "ex": "Preferiría una habitación exterior con balcón.", "exDe": "Ich würde ein Zimmer zur Straße mit Balkon bevorzugen.", "w": "exterior"},
+    {"es": "interior", "de": "zum Innenhof gelegen, Innen-", "ex": "El cuarto interior no tenía ventana a la calle.", "exDe": "Das Zimmer zum Hof hatte kein Fenster zur Straße.", "w": "interior"},
+    {"es": "compartido", "de": "geteilt, gemeinsam", "ex": "Vivía en un apartamento compartido con tres estudiantes.", "exDe": "Ich wohnte in einer WG mit drei Studenten.", "w": "compartido"},
+    {"es": "propio", "de": "eigen", "ex": "Me encantaría tener mi propio baño.", "exDe": "Ich hätte sehr gern mein eigenes Bad.", "w": "propio"},
+    {"es": "remodelado", "de": "renoviert", "ex": "El edificio es viejo, pero está remodelado.", "exDe": "Das Gebäude ist alt, aber renoviert.", "w": "remodelado", "alt": "Lateinamerika; in Spanien: reformado"},
+    {"es": "lujoso", "de": "luxuriös", "ex": "No necesitamos un lugar lujoso, solo limpio.", "exDe": "Wir brauchen keine luxuriöse Wohnung, nur eine saubere.", "w": "lujoso"},
+    {"es": "económico", "de": "günstig, preiswert", "ex": "Encontré un cuarto económico cerca de la universidad.", "exDe": "Ich habe ein günstiges Zimmer in der Nähe der Uni gefunden.", "w": "económico"},
+    {"es": "accesible", "de": "erschwinglich; gut erreichbar", "ex": "Los precios eran más accesibles hace diez años.", "exDe": "Die Preise waren vor zehn Jahren erschwinglicher.", "w": "accesibles"},
+    {"es": "ventilado", "de": "belüftet, luftig", "ex": "El baño no estaba bien ventilado y olía mal.", "exDe": "Das Bad war nicht gut belüftet und roch schlecht.", "w": "ventilado"},
+    {"es": "incluido", "de": "inbegriffen", "ex": "El agua está incluida, pero la luz no.", "exDe": "Das Wasser ist inbegriffen, der Strom aber nicht.", "w": "incluida"},
+    {"es": "mensual", "de": "monatlich", "ex": "El pago mensual subió cien euros en enero.", "exDe": "Die monatliche Zahlung ist im Januar um hundert Euro gestiegen.", "w": "mensual"},
+    {"es": "anual", "de": "jährlich", "ex": "Firmamos un contrato anual con la dueña.", "exDe": "Wir haben mit der Vermieterin einen Jahresvertrag unterschrieben.", "w": "anual"},
+    {"es": "deteriorado", "de": "heruntergekommen, abgenutzt", "ex": "Los muebles estaban muy deteriorados.", "exDe": "Die Möbel waren sehr abgenutzt.", "w": "deteriorados"},
+    {"es": "descuidado", "de": "ungepflegt, vernachlässigt", "ex": "El jardín estaba descuidado y lleno de basura.", "exDe": "Der Garten war ungepflegt und voller Müll.", "w": "descuidado"},
+    {"es": "residencial", "de": "Wohn- (z. B. Wohngegend)", "ex": "Se mudaron a una zona residencial muy tranquila.", "exDe": "Sie sind in eine sehr ruhige Wohngegend gezogen.", "w": "residencial"},
+    {"es": "alejado", "de": "abgelegen, weit entfernt", "ex": "El apartamento es bonito, pero está muy alejado.", "exDe": "Die Wohnung ist schön, aber sehr abgelegen.", "w": "alejado"},
+    {"es": "razonable", "de": "vernünftig, angemessen", "ex": "Yo que tú, pediría un precio más razonable.", "exDe": "Ich an deiner Stelle würde einen angemesseneren Preis verlangen.", "w": "razonable"},
+    {"es": "respetuoso", "de": "respektvoll, rücksichtsvoll", "ex": "Deberíamos ser más respetuosos con los vecinos.", "exDe": "Wir sollten rücksichtsvoller gegenüber den Nachbarn sein.", "w": "respetuosos"}
+   ]
+  }
+ ],
+ "sentences": [
+  {"es": "¿Podrías bajar la música, por favor?", "de": "Könntest du bitte die Musik leiser machen?", "form": "Podrías", "verb": "poder", "tense": "cond", "person": 1},
+  {"es": "Señora, ¿podría decirme de cuánto es la renta mensual?", "de": "Entschuldigen Sie, könnten Sie mir sagen, wie hoch die Monatsmiete ist?", "form": "podría", "verb": "poder", "tense": "cond", "person": 2},
+  {"es": "Yo que tú, hablaría con el propietario hoy mismo.", "de": "Ich an deiner Stelle würde noch heute mit dem Eigentümer sprechen.", "form": "hablaría", "verb": "hablar", "tense": "cond", "person": 0},
+  {"es": "Deberías avisar a los vecinos antes de la fiesta.", "de": "Du solltest den Nachbarn vor der Party Bescheid sagen.", "form": "Deberías", "verb": "deber", "tense": "cond", "person": 1},
+  {"es": "Yo en tu lugar, buscaría un departamento más céntrico.", "de": "Ich an deiner Stelle würde eine zentralere Wohnung suchen.", "form": "buscaría", "verb": "buscar", "tense": "cond", "person": 0},
+  {"es": "Con más dinero, viviríamos en un departamento más amplio.", "de": "Mit mehr Geld würden wir in einer größeren Wohnung wohnen.", "form": "viviríamos", "verb": "vivir", "tense": "cond", "person": 3},
+  {"es": "¿Qué harías tú con un compañero de cuarto tan desordenado?", "de": "Was würdest du mit einem so unordentlichen Mitbewohner machen?", "form": "harías", "verb": "hacer", "tense": "cond", "person": 1},
+  {"es": "Para alquilarlo, tendrías que pagar dos meses de depósito.", "de": "Um sie zu mieten, müsstest du zwei Monatsmieten Kaution zahlen.", "form": "tendrías", "verb": "tener", "tense": "cond", "person": 1},
+  {"es": "Me gustaría ver el departamento antes del viernes.", "de": "Ich würde die Wohnung gern vor Freitag besichtigen.", "form": "gustaría", "hint": "gustar, Condicional (ich würde gern)"},
+  {"es": "¿Te importaría sacar la basura esta noche?", "de": "Würde es dir etwas ausmachen, heute Abend den Müll rauszubringen?", "form": "importaría", "hint": "importar, Condicional (würde es dir etwas ausmachen?)"},
+  {"es": "Sería genial tener un balcón con vista al mar.", "de": "Es wäre toll, einen Balkon mit Meerblick zu haben.", "form": "Sería", "verb": "ser", "tense": "cond", "person": 2},
+  {"es": "Mis padres dirían que esta zona está demasiado alejada.", "de": "Meine Eltern würden sagen, dass diese Gegend zu abgelegen ist.", "form": "dirían", "verb": "decir", "tense": "cond", "person": 5},
+  {"es": "Con un elevador, mi abuela saldría más de casa.", "de": "Mit einem Aufzug würde meine Oma öfter aus dem Haus gehen.", "form": "saldría", "verb": "salir", "tense": "cond", "person": 2},
+  {"es": "Yo que tú, pondría una queja por el ruido.", "de": "Ich an deiner Stelle würde eine Beschwerde wegen des Lärms einreichen.", "form": "pondría", "verb": "poner", "tense": "cond", "person": 0},
+  {"es": "¿Vendrías a ayudarme con la mudanza el sábado?", "de": "Würdest du am Samstag kommen und mir beim Umzug helfen?", "form": "Vendrías", "verb": "venir", "tense": "cond", "person": 1},
+  {"es": "Nosotros nunca nos mudaríamos a las afueras.", "de": "Wir würden niemals an den Stadtrand ziehen.", "form": "nos mudaríamos", "verb": "mudarse", "tense": "cond", "person": 3},
+  {"es": "Yo le pediría al dueño una renta más razonable.", "de": "Ich würde den Vermieter um eine angemessenere Miete bitten.", "form": "pediría", "verb": "pedir", "tense": "cond", "person": 0},
+  {"es": "Me encantaría mudarme ya, pero lo haré en verano.", "de": "Ich würde sehr gern sofort umziehen, aber ich werde es im Sommer tun.", "form": "haré", "verb": "hacer", "tense": "fut", "person": 0},
+  {"es": "Hoy no puedo, pero mañana llamaré al dueño.", "de": "Heute kann ich nicht, aber morgen werde ich den Vermieter anrufen.", "form": "llamaré", "verb": "llamar", "tense": "fut", "person": 0},
+  {"es": "Si no sube la renta, nos quedaremos un año más.", "de": "Wenn die Miete nicht steigt, bleiben wir noch ein Jahr.", "form": "nos quedaremos", "verb": "quedarse", "tense": "fut", "person": 3},
+  {"es": "Lo mejor de este departamento es la calefacción.", "de": "Das Beste an dieser Wohnung ist die Heizung.", "form": "Lo mejor", "hint": "das Beste (neutraler Artikel + Adjektiv)"},
+  {"es": "Lo malo es que el edificio no tiene elevador.", "de": "Das Schlechte ist, dass das Gebäude keinen Aufzug hat.", "form": "Lo malo", "hint": "das Schlechte (neutraler Artikel + Adjektiv)"},
+  {"es": "Yo que tú, no pagaría tanto por ese cuarto.", "de": "Ich an deiner Stelle würde nicht so viel für dieses Zimmer zahlen.", "form": "que", "hint": "ich an deiner Stelle: yo ... tú"},
+  {"es": "Quisiera hacerle una pregunta sobre la fianza.", "de": "Ich möchte Ihnen eine Frage zur Kaution stellen.", "form": "Quisiera", "hint": "querer, sehr höfliche Form auf -iera (ich möchte)"}
+ ],
+ "dialog": {
+  "title": "Wohnungsbesichtigung in Valencia",
+  "lines": [
+   {"who": "Laura", "es": "Buenos días, señor Ferrer. Me gustaría ver el apartamento del anuncio.", "de": "Guten Tag, Herr Ferrer. Ich würde gern die Wohnung aus der Anzeige sehen."},
+   {"who": "Sr. Ferrer", "es": "Por supuesto, adelante. Es amplio, luminoso y está recién remodelado.", "de": "Selbstverständlich, kommen Sie herein. Sie ist großzügig, hell und frisch renoviert."},
+   {"who": "Laura", "es": "¿Podría decirme cuánto cuesta al mes?", "de": "Könnten Sie mir sagen, wie viel sie im Monat kostet?"},
+   {"who": "Sr. Ferrer", "es": "Son 750 euros. La calefacción está incluida, pero la luz no.", "de": "Es sind 750 Euro. Die Heizung ist inbegriffen, der Strom aber nicht."},
+   {"who": "Laura", "es": "¿Y tendría que pagar fianza?", "de": "Und müsste ich eine Kaution zahlen?"},
+   {"who": "Sr. Ferrer", "es": "Sí, dos meses. Se la devolvería al final del contrato.", "de": "Ja, zwei Monatsmieten. Ich würde sie Ihnen am Ende des Vertrags zurückgeben."},
+   {"who": "Laura", "es": "Tengo una gata muy tranquila. ¿Sería posible traerla?", "de": "Ich habe eine sehr ruhige Katze. Wäre es möglich, sie mitzubringen?"},
+   {"who": "Sr. Ferrer", "es": "No hay problema, pero debería avisar a los vecinos.", "de": "Kein Problem, aber Sie sollten den Nachbarn Bescheid sagen."},
+   {"who": "Laura", "es": "Muy amable. Lo pensaré y mañana lo llamaré.", "de": "Sehr freundlich. Ich werde es mir überlegen und Sie morgen anrufen."},
+   {"who": "Laura", "es": "Diego, ya vi el apartamento. Lo bueno es la zona; lo malo, el precio.", "de": "Diego, ich habe die Wohnung gesehen. Das Gute ist die Gegend, das Schlechte der Preis."},
+   {"who": "Diego", "es": "Tu apartamento anterior era más barato, pero oscuro y muy alejado.", "de": "Deine vorherige Wohnung war billiger, aber dunkel und sehr abgelegen."},
+   {"who": "Laura", "es": "Es verdad. ¿Tú qué harías en mi lugar?", "de": "Das stimmt. Was würdest du an meiner Stelle tun?"},
+   {"who": "Diego", "es": "Yo que tú, lo alquilaría. Sería difícil encontrar algo mejor.", "de": "Ich an deiner Stelle würde sie mieten. Es wäre schwer, etwas Besseres zu finden."},
+   {"who": "Laura", "es": "Tienes razón. Mañana firmaré el contrato.", "de": "Du hast recht. Morgen werde ich den Vertrag unterschreiben."}
+  ],
+  "questions": [
+   {"q": "Was ist in der Miete von 750 Euro inbegriffen?", "options": ["Die Heizung", "Der Strom", "Heizung und Strom"], "answer": "Die Heizung"},
+   {"q": "Was sagt Herr Ferrer zu Lauras Katze?", "options": ["Sie darf mitkommen, aber Laura sollte die Nachbarn informieren.", "Haustiere sind im Haus nicht erlaubt.", "Die Katze kostet eine zusätzliche Kaution."], "answer": "Sie darf mitkommen, aber Laura sollte die Nachbarn informieren."},
+   {"q": "Was findet Laura an der Wohnung nicht so gut?", "options": ["Den Preis", "Die Gegend", "Dass sie dunkel ist"], "answer": "Den Preis"},
+   {"q": "Was würde Diego an Lauras Stelle tun?", "options": ["Die Wohnung mieten", "Weiter nach etwas Besserem suchen", "In der alten Wohnung bleiben"], "answer": "Die Wohnung mieten"}
+  ]
+ }
+}

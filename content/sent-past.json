@@ -1,0 +1,1466 @@
+[
+ {
+  "group": "indef",
+  "title": "Indefinido: abgeschlossene Handlungen",
+  "items": [
+   {
+    "es": "Ayer comí tacos con mis amigos.",
+    "de": "Gestern habe ich mit meinen Freunden Tacos gegessen.",
+    "verb": "comer",
+    "tense": "indef",
+    "person": 0,
+    "form": "comí"
+   },
+   {
+    "es": "El sábado fui al cine con mi hermana.",
+    "de": "Am Samstag bin ich mit meiner Schwester ins Kino gegangen.",
+    "verb": "ir",
+    "tense": "indef",
+    "person": 0,
+    "form": "fui"
+   },
+   {
+    "es": "El verano pasado fuimos a México.",
+    "de": "Letzten Sommer sind wir nach Mexiko gefahren.",
+    "verb": "ir",
+    "tense": "indef",
+    "person": 3,
+    "form": "fuimos"
+   },
+   {
+    "es": "Anoche fueron a una fiesta en el centro.",
+    "de": "Gestern Abend sind sie auf eine Party im Zentrum gegangen.",
+    "verb": "ir",
+    "tense": "indef",
+    "person": 5,
+    "form": "fueron"
+   },
+   {
+    "es": "La fiesta de anoche fue muy divertida.",
+    "de": "Die Party gestern Abend war sehr lustig.",
+    "verb": "ser",
+    "tense": "indef",
+    "person": 2,
+    "form": "fue"
+   },
+   {
+    "es": "Fui profesor durante cinco años.",
+    "de": "Ich war fünf Jahre lang Lehrer.",
+    "verb": "ser",
+    "tense": "indef",
+    "person": 0,
+    "form": "fui"
+   },
+   {
+    "es": "Ayer estuve todo el día en casa.",
+    "de": "Gestern war ich den ganzen Tag zu Hause.",
+    "verb": "estar",
+    "tense": "indef",
+    "person": 0,
+    "form": "estuve"
+   },
+   {
+    "es": "¿Dónde estuviste ayer por la tarde?",
+    "de": "Wo warst du gestern Nachmittag?",
+    "verb": "estar",
+    "tense": "indef",
+    "person": 1,
+    "form": "estuviste"
+   },
+   {
+    "es": "El año pasado estuvimos dos semanas en Colombia.",
+    "de": "Letztes Jahr waren wir zwei Wochen in Kolumbien.",
+    "verb": "estar",
+    "tense": "indef",
+    "person": 3,
+    "form": "estuvimos"
+   },
+   {
+    "es": "Ayer tuve mucho trabajo en la oficina.",
+    "de": "Gestern hatte ich viel Arbeit im Büro.",
+    "verb": "tener",
+    "tense": "indef",
+    "person": 0,
+    "form": "tuve"
+   },
+   {
+    "es": "Mi hermano tuvo un accidente la semana pasada.",
+    "de": "Mein Bruder hatte letzte Woche einen Unfall.",
+    "verb": "tener",
+    "tense": "indef",
+    "person": 2,
+    "form": "tuvo"
+   },
+   {
+    "es": "Ayer hice la tarea después de cenar.",
+    "de": "Gestern habe ich nach dem Abendessen die Hausaufgaben gemacht.",
+    "verb": "hacer",
+    "tense": "indef",
+    "person": 0,
+    "form": "hice"
+   },
+   {
+    "es": "¿Qué hiciste el fin de semana pasado?",
+    "de": "Was hast du letztes Wochenende gemacht?",
+    "verb": "hacer",
+    "tense": "indef",
+    "person": 1,
+    "form": "hiciste"
+   },
+   {
+    "es": "Ayer hizo mucho calor en la ciudad.",
+    "de": "Gestern war es in der Stadt sehr heiß.",
+    "verb": "hacer",
+    "tense": "indef",
+    "person": 2,
+    "form": "hizo"
+   },
+   {
+    "es": "Mis amigos hicieron una fiesta el viernes.",
+    "de": "Meine Freunde haben am Freitag eine Party gemacht.",
+    "verb": "hacer",
+    "tense": "indef",
+    "person": 5,
+    "form": "hicieron"
+   },
+   {
+    "es": "Anoche no pude dormir por el ruido.",
+    "de": "Letzte Nacht konnte ich wegen des Lärms nicht schlafen.",
+    "verb": "poder",
+    "tense": "indef",
+    "person": 0,
+    "form": "pude"
+   },
+   {
+    "es": "Ella no pudo venir a la reunión ayer.",
+    "de": "Sie konnte gestern nicht zur Besprechung kommen.",
+    "verb": "poder",
+    "tense": "indef",
+    "person": 2,
+    "form": "pudo"
+   },
+   {
+    "es": "Ayer le dije la verdad a mi mamá.",
+    "de": "Gestern habe ich meiner Mama die Wahrheit gesagt.",
+    "verb": "decir",
+    "tense": "indef",
+    "person": 0,
+    "form": "dije"
+   },
+   {
+    "es": "Mi jefe me dijo eso la semana pasada.",
+    "de": "Mein Chef hat mir das letzte Woche gesagt.",
+    "verb": "decir",
+    "tense": "indef",
+    "person": 2,
+    "form": "dijo"
+   },
+   {
+    "es": "Ayer me dijeron que hoy no hay clase.",
+    "de": "Gestern haben sie mir gesagt, dass heute kein Unterricht ist.",
+    "verb": "decir",
+    "tense": "indef",
+    "person": 5,
+    "form": "dijeron"
+   },
+   {
+    "es": "Ayer vine al trabajo en bicicleta.",
+    "de": "Gestern bin ich mit dem Fahrrad zur Arbeit gekommen.",
+    "verb": "venir",
+    "tense": "indef",
+    "person": 0,
+    "form": "vine"
+   },
+   {
+    "es": "Mi primo vino a visitarnos el mes pasado.",
+    "de": "Mein Cousin ist uns letzten Monat besuchen gekommen.",
+    "verb": "venir",
+    "tense": "indef",
+    "person": 2,
+    "form": "vino"
+   },
+   {
+    "es": "Mis papás vinieron a mi casa el domingo.",
+    "de": "Meine Eltern sind am Sonntag zu mir nach Hause gekommen.",
+    "verb": "venir",
+    "tense": "indef",
+    "person": 5,
+    "form": "vinieron"
+   },
+   {
+    "es": "Anoche puse las llaves sobre la mesa.",
+    "de": "Gestern Abend habe ich die Schlüssel auf den Tisch gelegt.",
+    "verb": "poner",
+    "tense": "indef",
+    "person": 0,
+    "form": "puse"
+   },
+   {
+    "es": "Ayer ella puso música durante la cena.",
+    "de": "Gestern hat sie beim Abendessen Musik angemacht.",
+    "verb": "poner",
+    "tense": "indef",
+    "person": 2,
+    "form": "puso"
+   },
+   {
+    "es": "Ayer le di un regalo a mi novia.",
+    "de": "Gestern habe ich meiner Freundin ein Geschenk gegeben.",
+    "verb": "dar",
+    "tense": "indef",
+    "person": 0,
+    "form": "di"
+   },
+   {
+    "es": "El profesor nos dio mucha tarea ayer.",
+    "de": "Der Lehrer hat uns gestern viele Hausaufgaben gegeben.",
+    "verb": "dar",
+    "tense": "indef",
+    "person": 2,
+    "form": "dio"
+   },
+   {
+    "es": "Anoche vi una película muy buena.",
+    "de": "Gestern Abend habe ich einen sehr guten Film gesehen.",
+    "verb": "ver",
+    "tense": "indef",
+    "person": 0,
+    "form": "vi"
+   },
+   {
+    "es": "Ayer vimos a tu hermano en el supermercado.",
+    "de": "Gestern haben wir deinen Bruder im Supermarkt gesehen.",
+    "verb": "ver",
+    "tense": "indef",
+    "person": 3,
+    "form": "vimos"
+   },
+   {
+    "es": "Ayer supe la noticia por un amigo.",
+    "de": "Gestern habe ich die Nachricht von einem Freund erfahren.",
+    "verb": "saber",
+    "tense": "indef",
+    "person": 0,
+    "form": "supe"
+   },
+   {
+    "es": "Ayer quise llamarte, pero no tuve tiempo.",
+    "de": "Gestern wollte ich dich anrufen, aber ich hatte keine Zeit.",
+    "verb": "querer",
+    "tense": "indef",
+    "person": 0,
+    "form": "quise"
+   },
+   {
+    "es": "Mi hijo no quiso comer la sopa anoche.",
+    "de": "Mein Sohn wollte gestern Abend die Suppe nicht essen.",
+    "verb": "querer",
+    "tense": "indef",
+    "person": 2,
+    "form": "quiso"
+   },
+   {
+    "es": "Ayer traje pan fresco de la panadería.",
+    "de": "Gestern habe ich frisches Brot vom Bäcker mitgebracht.",
+    "verb": "traer",
+    "tense": "indef",
+    "person": 0,
+    "form": "traje"
+   },
+   {
+    "es": "Mis amigos trajeron vino a la cena anoche.",
+    "de": "Meine Freunde haben gestern Abend Wein zum Essen mitgebracht.",
+    "verb": "traer",
+    "tense": "indef",
+    "person": 5,
+    "form": "trajeron"
+   },
+   {
+    "es": "Mi papá condujo toda la noche hasta la playa.",
+    "de": "Mein Papa ist die ganze Nacht bis zum Strand gefahren.",
+    "verb": "conducir",
+    "tense": "indef",
+    "person": 2,
+    "form": "condujo"
+   },
+   {
+    "es": "El domingo anduvimos por el centro toda la tarde.",
+    "de": "Am Sonntag sind wir den ganzen Nachmittag durchs Zentrum gelaufen.",
+    "verb": "andar",
+    "tense": "indef",
+    "person": 3,
+    "form": "anduvimos"
+   },
+   {
+    "es": "Ayer hablé con mi jefe sobre las vacaciones.",
+    "de": "Gestern habe ich mit meinem Chef über den Urlaub gesprochen.",
+    "verb": "hablar",
+    "tense": "indef",
+    "person": 0,
+    "form": "hablé"
+   },
+   {
+    "es": "Viví tres años en Buenos Aires.",
+    "de": "Ich habe drei Jahre in Buenos Aires gelebt.",
+    "verb": "vivir",
+    "tense": "indef",
+    "person": 0,
+    "form": "viví"
+   },
+   {
+    "es": "La semana pasada compré una computadora nueva.",
+    "de": "Letzte Woche habe ich einen neuen Computer gekauft.",
+    "verb": "comprar",
+    "tense": "indef",
+    "person": 0,
+    "form": "compré"
+   },
+   {
+    "es": "¿Llamaste a tu abuela ayer por la tarde?",
+    "de": "Hast du gestern Nachmittag deine Oma angerufen?",
+    "verb": "llamar",
+    "tense": "indef",
+    "person": 1,
+    "form": "llamaste"
+   },
+   {
+    "es": "Conocí a mi mejor amigo hace diez años.",
+    "de": "Ich habe meinen besten Freund vor zehn Jahren kennengelernt.",
+    "verb": "conocer",
+    "tense": "indef",
+    "person": 0,
+    "form": "conocí"
+   },
+   {
+    "es": "Ayer llegué tarde al trabajo por el tráfico.",
+    "de": "Gestern bin ich wegen des Verkehrs zu spät zur Arbeit gekommen.",
+    "verb": "llegar",
+    "tense": "indef",
+    "person": 0,
+    "form": "llegué"
+   },
+   {
+    "es": "Anoche pagué la cuenta del restaurante.",
+    "de": "Gestern Abend habe ich die Rechnung im Restaurant bezahlt.",
+    "verb": "pagar",
+    "tense": "indef",
+    "person": 0,
+    "form": "pagué"
+   },
+   {
+    "es": "El domingo jugué fútbol con mis primos.",
+    "de": "Am Sonntag habe ich mit meinen Cousins Fußball gespielt.",
+    "verb": "jugar",
+    "tense": "indef",
+    "person": 0,
+    "form": "jugué"
+   },
+   {
+    "es": "Ayer busqué mi celular por toda la casa.",
+    "de": "Gestern habe ich mein Handy im ganzen Haus gesucht.",
+    "verb": "buscar",
+    "tense": "indef",
+    "person": 0,
+    "form": "busqué"
+   },
+   {
+    "es": "Empecé a estudiar español hace dos años.",
+    "de": "Ich habe vor zwei Jahren angefangen, Spanisch zu lernen.",
+    "verb": "empezar",
+    "tense": "indef",
+    "person": 0,
+    "form": "empecé"
+   },
+   {
+    "es": "Ayer almorzamos en un restaurante peruano.",
+    "de": "Gestern haben wir in einem peruanischen Restaurant zu Mittag gegessen.",
+    "verb": "almorzar",
+    "tense": "indef",
+    "person": 3,
+    "form": "almorzamos"
+   },
+   {
+    "es": "Mi hermana leyó ese libro en dos días.",
+    "de": "Meine Schwester hat dieses Buch in zwei Tagen gelesen.",
+    "verb": "leer",
+    "tense": "indef",
+    "person": 2,
+    "form": "leyó"
+   },
+   {
+    "es": "Anoche los vecinos oyeron un ruido extraño.",
+    "de": "Letzte Nacht haben die Nachbarn ein seltsames Geräusch gehört.",
+    "verb": "oír",
+    "tense": "indef",
+    "person": 5,
+    "form": "oyeron"
+   },
+   {
+    "es": "Anoche cayó mucha nieve en las montañas.",
+    "de": "Letzte Nacht ist in den Bergen viel Schnee gefallen.",
+    "verb": "caer",
+    "tense": "indef",
+    "person": 2,
+    "form": "cayó"
+   },
+   {
+    "es": "El bebé durmió toda la noche sin llorar.",
+    "de": "Das Baby hat die ganze Nacht geschlafen, ohne zu weinen.",
+    "verb": "dormir",
+    "tense": "indef",
+    "person": 2,
+    "form": "durmió"
+   },
+   {
+    "es": "Mi abuelo murió hace tres años.",
+    "de": "Mein Opa ist vor drei Jahren gestorben.",
+    "verb": "morir",
+    "tense": "indef",
+    "person": 2,
+    "form": "murió"
+   },
+   {
+    "es": "Ella pidió una pizza para todos anoche.",
+    "de": "Sie hat gestern Abend eine Pizza für alle bestellt.",
+    "verb": "pedir",
+    "tense": "indef",
+    "person": 2,
+    "form": "pidió"
+   },
+   {
+    "es": "Ayer él sintió un dolor fuerte en la espalda.",
+    "de": "Gestern hat er einen starken Schmerz im Rücken gespürt.",
+    "verb": "sentir",
+    "tense": "indef",
+    "person": 2,
+    "form": "sintió"
+   },
+   {
+    "es": "En la boda sirvieron una comida deliciosa.",
+    "de": "Auf der Hochzeit haben sie ein köstliches Essen serviert.",
+    "verb": "servir",
+    "tense": "indef",
+    "person": 5,
+    "form": "sirvieron"
+   },
+   {
+    "es": "El profesor repitió la pregunta dos veces.",
+    "de": "Der Lehrer hat die Frage zweimal wiederholt.",
+    "verb": "repetir",
+    "tense": "indef",
+    "person": 2,
+    "form": "repitió"
+   },
+   {
+    "es": "Ayer encontré veinte dólares en la calle.",
+    "de": "Gestern habe ich zwanzig Dollar auf der Straße gefunden.",
+    "verb": "encontrar",
+    "tense": "indef",
+    "person": 0,
+    "form": "encontré"
+   },
+   {
+    "es": "Anoche salí con mis amigos a bailar.",
+    "de": "Gestern Abend bin ich mit meinen Freunden tanzen gegangen.",
+    "verb": "salir",
+    "tense": "indef",
+    "person": 0,
+    "form": "salí"
+   },
+   {
+    "es": "Volvimos a casa muy tarde el sábado.",
+    "de": "Wir sind am Samstag sehr spät nach Hause zurückgekommen.",
+    "verb": "volver",
+    "tense": "indef",
+    "person": 3,
+    "form": "volvimos"
+   },
+   {
+    "es": "Ayer perdí mi cartera en el metro.",
+    "de": "Gestern habe ich in der U-Bahn meinen Geldbeutel verloren.",
+    "verb": "perder",
+    "tense": "indef",
+    "person": 0,
+    "form": "perdí"
+   },
+   {
+    "es": "Ella me escribió un mensaje anoche.",
+    "de": "Sie hat mir gestern Abend eine Nachricht geschrieben.",
+    "verb": "escribir",
+    "tense": "indef",
+    "person": 2,
+    "form": "escribió"
+   },
+   {
+    "es": "El año pasado abrieron un restaurante nuevo aquí.",
+    "de": "Letztes Jahr haben sie hier ein neues Restaurant eröffnet.",
+    "verb": "abrir",
+    "tense": "indef",
+    "person": 5,
+    "form": "abrieron"
+   },
+   {
+    "es": "La tienda cerró a las ocho anoche.",
+    "de": "Der Laden hat gestern Abend um acht geschlossen.",
+    "verb": "cerrar",
+    "tense": "indef",
+    "person": 2,
+    "form": "cerró"
+   },
+   {
+    "es": "Ayer me levanté a las seis de la mañana.",
+    "de": "Gestern bin ich um sechs Uhr morgens aufgestanden.",
+    "verb": "levantarse",
+    "tense": "indef",
+    "person": 0,
+    "form": "me levanté"
+   },
+   {
+    "es": "El fin de semana pasado nos quedamos en casa.",
+    "de": "Letztes Wochenende sind wir zu Hause geblieben.",
+    "verb": "quedarse",
+    "tense": "indef",
+    "person": 3,
+    "form": "nos quedamos"
+   },
+   {
+    "es": "Anoche mi hijo se acostó muy tarde.",
+    "de": "Gestern Abend ist mein Sohn sehr spät ins Bett gegangen.",
+    "verb": "acostarse",
+    "tense": "indef",
+    "person": 2,
+    "form": "se acostó"
+   },
+   {
+    "es": "Ayer me desperté con dolor de cabeza.",
+    "de": "Gestern bin ich mit Kopfschmerzen aufgewacht.",
+    "verb": "despertarse",
+    "tense": "indef",
+    "person": 0,
+    "form": "me desperté"
+   },
+   {
+    "es": "Los niños se divirtieron mucho en la fiesta ayer.",
+    "de": "Die Kinder hatten gestern auf der Party viel Spaß.",
+    "verb": "divertirse",
+    "tense": "indef",
+    "person": 5,
+    "form": "se divirtieron"
+   },
+   {
+    "es": "Mi hermano se fue a España el mes pasado.",
+    "de": "Mein Bruder ist letzten Monat nach Spanien gegangen.",
+    "verb": "irse",
+    "tense": "indef",
+    "person": 2,
+    "form": "se fue"
+   },
+   {
+    "es": "El año pasado decidimos mudarnos a otra ciudad.",
+    "de": "Letztes Jahr haben wir beschlossen, in eine andere Stadt zu ziehen.",
+    "verb": "decidir",
+    "tense": "indef",
+    "person": 3,
+    "form": "decidimos"
+   }
+  ]
+ },
+ {
+  "group": "imperf",
+  "title": "Imperfecto: Gewohnheiten & Beschreibungen",
+  "items": [
+   {
+    "es": "De niño era muy tímido.",
+    "de": "Als Kind war ich sehr schüchtern.",
+    "verb": "ser",
+    "tense": "imperf",
+    "person": 0,
+    "form": "era"
+   },
+   {
+    "es": "Mi abuela era una mujer muy alegre.",
+    "de": "Meine Oma war eine sehr fröhliche Frau.",
+    "verb": "ser",
+    "tense": "imperf",
+    "person": 2,
+    "form": "era"
+   },
+   {
+    "es": "Antes las casas eran mucho más baratas.",
+    "de": "Früher waren die Häuser viel billiger.",
+    "verb": "ser",
+    "tense": "imperf",
+    "person": 5,
+    "form": "eran"
+   },
+   {
+    "es": "En la escuela éramos muy buenos amigos.",
+    "de": "In der Schule waren wir sehr gute Freunde.",
+    "verb": "ser",
+    "tense": "imperf",
+    "person": 3,
+    "form": "éramos"
+   },
+   {
+    "es": "De niño iba a la playa cada verano.",
+    "de": "Als Kind bin ich jeden Sommer an den Strand gefahren.",
+    "verb": "ir",
+    "tense": "imperf",
+    "person": 0,
+    "form": "iba"
+   },
+   {
+    "es": "Antes íbamos al cine todos los viernes.",
+    "de": "Früher sind wir jeden Freitag ins Kino gegangen.",
+    "verb": "ir",
+    "tense": "imperf",
+    "person": 3,
+    "form": "íbamos"
+   },
+   {
+    "es": "Mis papás iban al mercado cada domingo.",
+    "de": "Meine Eltern sind jeden Sonntag auf den Markt gegangen.",
+    "verb": "ir",
+    "tense": "imperf",
+    "person": 5,
+    "form": "iban"
+   },
+   {
+    "es": "De niño veía dibujos animados todas las mañanas.",
+    "de": "Als Kind habe ich jeden Morgen Zeichentrickfilme geschaut.",
+    "verb": "ver",
+    "tense": "imperf",
+    "person": 0,
+    "form": "veía"
+   },
+   {
+    "es": "Antes nos veíamos casi todos los días.",
+    "de": "Früher haben wir uns fast jeden Tag gesehen.",
+    "verb": "ver",
+    "tense": "imperf",
+    "person": 3,
+    "form": "veíamos"
+   },
+   {
+    "es": "Ayer a esa hora estaba en el trabajo.",
+    "de": "Gestern um diese Zeit war ich bei der Arbeit.",
+    "verb": "estar",
+    "tense": "imperf",
+    "person": 0,
+    "form": "estaba"
+   },
+   {
+    "es": "La puerta estaba abierta cuando llegué.",
+    "de": "Die Tür war offen, als ich ankam.",
+    "verb": "estar",
+    "tense": "imperf",
+    "person": 2,
+    "form": "estaba"
+   },
+   {
+    "es": "Mis amigos estaban muy cansados después del viaje.",
+    "de": "Meine Freunde waren nach der Reise sehr müde.",
+    "verb": "estar",
+    "tense": "imperf",
+    "person": 5,
+    "form": "estaban"
+   },
+   {
+    "es": "Cuando tenía diez años, vivía en un pueblo.",
+    "de": "Als ich zehn Jahre alt war, wohnte ich in einem Dorf.",
+    "verb": "tener",
+    "tense": "imperf",
+    "person": 0,
+    "form": "tenía"
+   },
+   {
+    "es": "Mi primera casa tenía un jardín enorme.",
+    "de": "Mein erstes Haus hatte einen riesigen Garten.",
+    "verb": "tener",
+    "tense": "imperf",
+    "person": 2,
+    "form": "tenía"
+   },
+   {
+    "es": "Antes teníamos un perro que se llamaba Max.",
+    "de": "Früher hatten wir einen Hund, der Max hieß.",
+    "verb": "tener",
+    "tense": "imperf",
+    "person": 3,
+    "form": "teníamos"
+   },
+   {
+    "es": "Ese día hacía mucho frío en la montaña.",
+    "de": "An dem Tag war es in den Bergen sehr kalt.",
+    "verb": "hacer",
+    "tense": "imperf",
+    "person": 2,
+    "form": "hacía"
+   },
+   {
+    "es": "Antes hacía deporte tres veces por semana.",
+    "de": "Früher habe ich dreimal pro Woche Sport gemacht.",
+    "verb": "hacer",
+    "tense": "imperf",
+    "person": 0,
+    "form": "hacía"
+   },
+   {
+    "es": "De niño no podía dormir sin luz.",
+    "de": "Als Kind konnte ich ohne Licht nicht schlafen.",
+    "verb": "poder",
+    "tense": "imperf",
+    "person": 0,
+    "form": "podía"
+   },
+   {
+    "es": "Antes podíamos jugar en la calle sin problema.",
+    "de": "Früher konnten wir problemlos auf der Straße spielen.",
+    "verb": "poder",
+    "tense": "imperf",
+    "person": 3,
+    "form": "podíamos"
+   },
+   {
+    "es": "Mi abuelo siempre decía cosas muy sabias.",
+    "de": "Mein Opa hat immer sehr weise Dinge gesagt.",
+    "verb": "decir",
+    "tense": "imperf",
+    "person": 2,
+    "form": "decía"
+   },
+   {
+    "es": "Mis primos venían a casa cada Navidad.",
+    "de": "Meine Cousins kamen jedes Weihnachten zu uns nach Hause.",
+    "verb": "venir",
+    "tense": "imperf",
+    "person": 5,
+    "form": "venían"
+   },
+   {
+    "es": "Mi mamá siempre ponía música mientras cocinaba.",
+    "de": "Meine Mama hat beim Kochen immer Musik angemacht.",
+    "verb": "poner",
+    "tense": "imperf",
+    "person": 2,
+    "form": "ponía"
+   },
+   {
+    "es": "Mi abuela siempre me daba dulces a escondidas.",
+    "de": "Meine Oma hat mir immer heimlich Süßigkeiten gegeben.",
+    "verb": "dar",
+    "tense": "imperf",
+    "person": 2,
+    "form": "daba"
+   },
+   {
+    "es": "Lo siento, no sabía que estabas enfermo.",
+    "de": "Tut mir leid, ich wusste nicht, dass du krank warst.",
+    "verb": "saber",
+    "tense": "imperf",
+    "person": 0,
+    "form": "sabía"
+   },
+   {
+    "es": "¿No sabías que hoy es mi cumpleaños?",
+    "de": "Wusstest du nicht, dass heute mein Geburtstag ist?",
+    "verb": "saber",
+    "tense": "imperf",
+    "person": 1,
+    "form": "sabías"
+   },
+   {
+    "es": "De niño quería ser piloto.",
+    "de": "Als Kind wollte ich Pilot werden.",
+    "verb": "querer",
+    "tense": "imperf",
+    "person": 0,
+    "form": "quería"
+   },
+   {
+    "es": "Mis papás querían vivir cerca del mar.",
+    "de": "Meine Eltern wollten in der Nähe des Meeres wohnen.",
+    "verb": "querer",
+    "tense": "imperf",
+    "person": 5,
+    "form": "querían"
+   },
+   {
+    "es": "Había mucha gente en el concierto anoche.",
+    "de": "Gestern Abend waren viele Leute auf dem Konzert.",
+    "verb": "haber",
+    "tense": "imperf",
+    "person": 2,
+    "form": "había"
+   },
+   {
+    "es": "Antes hablábamos por teléfono todas las noches.",
+    "de": "Früher haben wir jeden Abend telefoniert.",
+    "verb": "hablar",
+    "tense": "imperf",
+    "person": 3,
+    "form": "hablábamos"
+   },
+   {
+    "es": "Antes comía carne casi todos los días.",
+    "de": "Früher habe ich fast jeden Tag Fleisch gegessen.",
+    "verb": "comer",
+    "tense": "imperf",
+    "person": 0,
+    "form": "comía"
+   },
+   {
+    "es": "En esa época vivíamos en un apartamento pequeño.",
+    "de": "Damals wohnten wir in einer kleinen Wohnung.",
+    "verb": "vivir",
+    "tense": "imperf",
+    "person": 3,
+    "form": "vivíamos"
+   },
+   {
+    "es": "Mi papá trabajaba en un banco cuando yo era niño.",
+    "de": "Mein Papa arbeitete in einer Bank, als ich ein Kind war.",
+    "verb": "trabajar",
+    "tense": "imperf",
+    "person": 2,
+    "form": "trabajaba"
+   },
+   {
+    "es": "De niños jugábamos fútbol en el parque cada tarde.",
+    "de": "Als Kinder haben wir jeden Nachmittag im Park Fußball gespielt.",
+    "verb": "jugar",
+    "tense": "imperf",
+    "person": 3,
+    "form": "jugábamos"
+   },
+   {
+    "es": "Antes leía un libro cada semana.",
+    "de": "Früher habe ich jede Woche ein Buch gelesen.",
+    "verb": "leer",
+    "tense": "imperf",
+    "person": 0,
+    "form": "leía"
+   },
+   {
+    "es": "El bebé dormía cuando sonó el teléfono.",
+    "de": "Das Baby schlief, als das Telefon klingelte.",
+    "verb": "dormir",
+    "tense": "imperf",
+    "person": 2,
+    "form": "dormía"
+   },
+   {
+    "es": "Mis abuelos tomaban café todas las tardes.",
+    "de": "Meine Großeltern haben jeden Nachmittag Kaffee getrunken.",
+    "verb": "tomar",
+    "tense": "imperf",
+    "person": 5,
+    "form": "tomaban"
+   },
+   {
+    "es": "¿Qué estudiabas cuando vivías en Madrid?",
+    "de": "Was hast du studiert, als du in Madrid gewohnt hast?",
+    "verb": "estudiar",
+    "tense": "imperf",
+    "person": 1,
+    "form": "estudiabas"
+   },
+   {
+    "es": "Antes viajaba mucho por mi trabajo.",
+    "de": "Früher bin ich wegen meiner Arbeit viel gereist.",
+    "verb": "viajar",
+    "tense": "imperf",
+    "person": 0,
+    "form": "viajaba"
+   },
+   {
+    "es": "Cada mañana caminábamos juntos a la escuela.",
+    "de": "Jeden Morgen sind wir zusammen zur Schule gelaufen.",
+    "verb": "caminar",
+    "tense": "imperf",
+    "person": 3,
+    "form": "caminábamos"
+   },
+   {
+    "es": "Antes me levantaba a las cinco todos los días.",
+    "de": "Früher bin ich jeden Tag um fünf aufgestanden.",
+    "verb": "levantarse",
+    "tense": "imperf",
+    "person": 0,
+    "form": "me levantaba"
+   },
+   {
+    "es": "De niños se acostaban siempre a las ocho.",
+    "de": "Als Kinder sind sie immer um acht ins Bett gegangen.",
+    "verb": "acostarse",
+    "tense": "imperf",
+    "person": 5,
+    "form": "se acostaban"
+   },
+   {
+    "es": "Ayer me sentía mal y por eso no salí.",
+    "de": "Gestern fühlte ich mich schlecht und bin deshalb nicht ausgegangen.",
+    "verb": "sentirse",
+    "tense": "imperf",
+    "person": 0,
+    "form": "me sentía"
+   },
+   {
+    "es": "Mi mamá me llamaba todos los domingos.",
+    "de": "Meine Mama hat mich jeden Sonntag angerufen.",
+    "verb": "llamar",
+    "tense": "imperf",
+    "person": 2,
+    "form": "llamaba"
+   },
+   {
+    "es": "De niño creía en los fantasmas.",
+    "de": "Als Kind habe ich an Gespenster geglaubt.",
+    "verb": "creer",
+    "tense": "imperf",
+    "person": 0,
+    "form": "creía"
+   },
+   {
+    "es": "Pensaba en ti mientras manejaba al trabajo.",
+    "de": "Ich habe an dich gedacht, während ich zur Arbeit fuhr.",
+    "verb": "pensar",
+    "tense": "imperf",
+    "person": 0,
+    "form": "pensaba"
+   },
+   {
+    "es": "No conocía a nadie cuando llegué a esta ciudad.",
+    "de": "Ich kannte niemanden, als ich in diese Stadt kam.",
+    "verb": "conocer",
+    "tense": "imperf",
+    "person": 0,
+    "form": "conocía"
+   },
+   {
+    "es": "Siempre escuchábamos la radio en el carro.",
+    "de": "Wir haben im Auto immer Radio gehört.",
+    "verb": "escuchar",
+    "tense": "imperf",
+    "person": 3,
+    "form": "escuchábamos"
+   },
+   {
+    "es": "Mi tío bebía demasiado cuando era joven.",
+    "de": "Mein Onkel hat zu viel getrunken, als er jung war.",
+    "verb": "beber",
+    "tense": "imperf",
+    "person": 2,
+    "form": "bebía"
+   },
+   {
+    "es": "Antes mis amigos salían a bailar cada sábado.",
+    "de": "Früher sind meine Freunde jeden Samstag tanzen gegangen.",
+    "verb": "salir",
+    "tense": "imperf",
+    "person": 5,
+    "form": "salían"
+   },
+   {
+    "es": "Mi abuela cocinaba mientras nosotros poníamos la mesa.",
+    "de": "Meine Oma kochte, während wir den Tisch deckten.",
+    "verb": "cocinar",
+    "tense": "imperf",
+    "person": 2,
+    "form": "cocinaba"
+   }
+  ]
+ },
+ {
+  "group": "perf",
+  "title": "Perfecto: he hecho",
+  "items": [
+   {
+    "es": "Hoy he hecho mucho ejercicio.",
+    "de": "Heute habe ich viel Sport gemacht.",
+    "verb": "hacer",
+    "tense": "perf",
+    "person": 0,
+    "form": "he hecho"
+   },
+   {
+    "es": "¿Has visto mis llaves esta mañana?",
+    "de": "Hast du heute Morgen meine Schlüssel gesehen?",
+    "verb": "ver",
+    "tense": "perf",
+    "person": 1,
+    "form": "has visto"
+   },
+   {
+    "es": "¿Has estado alguna vez en Argentina?",
+    "de": "Warst du schon einmal in Argentinien?",
+    "verb": "estar",
+    "tense": "perf",
+    "person": 1,
+    "form": "has estado"
+   },
+   {
+    "es": "Todavía no he comido nada hoy.",
+    "de": "Ich habe heute noch nichts gegessen.",
+    "verb": "comer",
+    "tense": "perf",
+    "person": 0,
+    "form": "he comido"
+   },
+   {
+    "es": "Este año hemos ido dos veces a la playa.",
+    "de": "Dieses Jahr sind wir zweimal an den Strand gefahren.",
+    "verb": "ir",
+    "tense": "perf",
+    "person": 3,
+    "form": "hemos ido"
+   },
+   {
+    "es": "Mi jefe ya me ha dicho la fecha.",
+    "de": "Mein Chef hat mir das Datum schon gesagt.",
+    "verb": "decir",
+    "tense": "perf",
+    "person": 2,
+    "form": "ha dicho"
+   },
+   {
+    "es": "Ya he puesto la mesa para la cena.",
+    "de": "Ich habe den Tisch fürs Abendessen schon gedeckt.",
+    "verb": "poner",
+    "tense": "perf",
+    "person": 0,
+    "form": "he puesto"
+   },
+   {
+    "es": "Ella todavía no ha escrito el correo.",
+    "de": "Sie hat die E-Mail noch nicht geschrieben.",
+    "verb": "escribir",
+    "tense": "perf",
+    "person": 2,
+    "form": "ha escrito"
+   },
+   {
+    "es": "Hoy han abierto una tienda nueva en mi calle.",
+    "de": "Heute haben sie in meiner Straße einen neuen Laden eröffnet.",
+    "verb": "abrir",
+    "tense": "perf",
+    "person": 5,
+    "form": "han abierto"
+   },
+   {
+    "es": "¡Ay, has roto mi vaso favorito!",
+    "de": "Oh nein, du hast mein Lieblingsglas kaputt gemacht!",
+    "verb": "romper",
+    "tense": "perf",
+    "person": 1,
+    "form": "has roto"
+   },
+   {
+    "es": "Mis papás todavía no han vuelto del viaje.",
+    "de": "Meine Eltern sind noch nicht von der Reise zurückgekommen.",
+    "verb": "volver",
+    "tense": "perf",
+    "person": 5,
+    "form": "han vuelto"
+   },
+   {
+    "es": "Esta semana he tenido muchas reuniones.",
+    "de": "Diese Woche hatte ich viele Besprechungen.",
+    "verb": "tener",
+    "tense": "perf",
+    "person": 0,
+    "form": "he tenido"
+   },
+   {
+    "es": "Hoy ha sido un día muy largo.",
+    "de": "Heute war ein sehr langer Tag.",
+    "verb": "ser",
+    "tense": "perf",
+    "person": 2,
+    "form": "ha sido"
+   },
+   {
+    "es": "Todavía no hemos podido hablar con el doctor.",
+    "de": "Wir konnten noch nicht mit dem Arzt sprechen.",
+    "verb": "poder",
+    "tense": "perf",
+    "person": 3,
+    "form": "hemos podido"
+   },
+   {
+    "es": "Mi hermana ha venido a verme esta semana.",
+    "de": "Meine Schwester ist mich diese Woche besuchen gekommen.",
+    "verb": "venir",
+    "tense": "perf",
+    "person": 2,
+    "form": "ha venido"
+   },
+   {
+    "es": "Ya me han dado los resultados del examen.",
+    "de": "Sie haben mir die Prüfungsergebnisse schon gegeben.",
+    "verb": "dar",
+    "tense": "perf",
+    "person": 5,
+    "form": "han dado"
+   },
+   {
+    "es": "Nunca he sabido cocinar bien.",
+    "de": "Ich konnte noch nie gut kochen.",
+    "verb": "saber",
+    "tense": "perf",
+    "person": 0,
+    "form": "he sabido"
+   },
+   {
+    "es": "Siempre he querido aprender a bailar tango.",
+    "de": "Ich wollte schon immer Tango tanzen lernen.",
+    "verb": "querer",
+    "tense": "perf",
+    "person": 0,
+    "form": "he querido"
+   },
+   {
+    "es": "Hoy he trabajado diez horas sin parar.",
+    "de": "Heute habe ich zehn Stunden ohne Pause gearbeitet.",
+    "verb": "trabajar",
+    "tense": "perf",
+    "person": 0,
+    "form": "he trabajado"
+   },
+   {
+    "es": "¿Ya has hablado con tu mamá hoy?",
+    "de": "Hast du heute schon mit deiner Mama gesprochen?",
+    "verb": "hablar",
+    "tense": "perf",
+    "person": 1,
+    "form": "has hablado"
+   },
+   {
+    "es": "¿Has leído alguna vez un libro en español?",
+    "de": "Hast du schon einmal ein Buch auf Spanisch gelesen?",
+    "verb": "leer",
+    "tense": "perf",
+    "person": 1,
+    "form": "has leído"
+   },
+   {
+    "es": "¡Qué horror, he perdido mi pasaporte!",
+    "de": "Wie schrecklich, ich habe meinen Reisepass verloren!",
+    "verb": "perder",
+    "tense": "perf",
+    "person": 0,
+    "form": "he perdido"
+   },
+   {
+    "es": "Los invitados ya han llegado a la fiesta.",
+    "de": "Die Gäste sind schon auf der Party angekommen.",
+    "verb": "llegar",
+    "tense": "perf",
+    "person": 5,
+    "form": "han llegado"
+   },
+   {
+    "es": "Este mes hemos aprendido muchas palabras nuevas.",
+    "de": "Diesen Monat haben wir viele neue Wörter gelernt.",
+    "verb": "aprender",
+    "tense": "perf",
+    "person": 3,
+    "form": "hemos aprendido"
+   },
+   {
+    "es": "Hoy ha muerto un actor muy famoso.",
+    "de": "Heute ist ein sehr berühmter Schauspieler gestorben.",
+    "verb": "morir",
+    "tense": "perf",
+    "person": 2,
+    "form": "ha muerto"
+   },
+   {
+    "es": "Hoy me he levantado muy temprano.",
+    "de": "Heute bin ich sehr früh aufgestanden.",
+    "verb": "levantarse",
+    "tense": "perf",
+    "person": 0,
+    "form": "me he levantado"
+   },
+   {
+    "es": "Mi hijo se ha quedado en casa hoy.",
+    "de": "Mein Sohn ist heute zu Hause geblieben.",
+    "verb": "quedarse",
+    "tense": "perf",
+    "person": 2,
+    "form": "se ha quedado"
+   },
+   {
+    "es": "¿Por qué te has despertado tan tarde hoy?",
+    "de": "Warum bist du heute so spät aufgewacht?",
+    "verb": "despertarse",
+    "tense": "perf",
+    "person": 1,
+    "form": "te has despertado"
+   },
+   {
+    "es": "Creo que he olvidado mi celular en casa.",
+    "de": "Ich glaube, ich habe mein Handy zu Hause vergessen.",
+    "verb": "olvidar",
+    "tense": "perf",
+    "person": 0,
+    "form": "he olvidado"
+   },
+   {
+    "es": "Nunca he conocido a nadie tan amable.",
+    "de": "Ich habe noch nie jemanden kennengelernt, der so nett ist.",
+    "verb": "conocer",
+    "tense": "perf",
+    "person": 0,
+    "form": "he conocido"
+   },
+   {
+    "es": "Esta semana he dormido muy poco.",
+    "de": "Diese Woche habe ich sehr wenig geschlafen.",
+    "verb": "dormir",
+    "tense": "perf",
+    "person": 0,
+    "form": "he dormido"
+   },
+   {
+    "es": "¿Ya has pagado la cuenta de la luz?",
+    "de": "Hast du die Stromrechnung schon bezahlt?",
+    "verb": "pagar",
+    "tense": "perf",
+    "person": 1,
+    "form": "has pagado"
+   },
+   {
+    "es": "Hoy ya he tomado tres cafés.",
+    "de": "Heute habe ich schon drei Kaffee getrunken.",
+    "verb": "tomar",
+    "tense": "perf",
+    "person": 0,
+    "form": "he tomado"
+   },
+   {
+    "es": "El tren todavía no ha salido de la estación.",
+    "de": "Der Zug ist noch nicht aus dem Bahnhof abgefahren.",
+    "verb": "salir",
+    "tense": "perf",
+    "person": 2,
+    "form": "ha salido"
+   },
+   {
+    "es": "Ya han cerrado el banco por hoy.",
+    "de": "Sie haben die Bank für heute schon geschlossen.",
+    "verb": "cerrar",
+    "tense": "perf",
+    "person": 5,
+    "form": "han cerrado"
+   }
+  ]
+ },
+ {
+  "group": "plus",
+  "title": "Pluscuamperfecto: había hecho",
+  "items": [
+   {
+    "es": "Cuando llegué, el tren ya había salido.",
+    "de": "Als ich ankam, war der Zug schon abgefahren.",
+    "verb": "salir",
+    "tense": "plus",
+    "person": 2,
+    "form": "había salido"
+   },
+   {
+    "es": "No tenía hambre porque ya había comido.",
+    "de": "Ich hatte keinen Hunger, weil ich schon gegessen hatte.",
+    "verb": "comer",
+    "tense": "plus",
+    "person": 0,
+    "form": "había comido"
+   },
+   {
+    "es": "Nunca había visto una playa tan bonita.",
+    "de": "Ich hatte noch nie einen so schönen Strand gesehen.",
+    "verb": "ver",
+    "tense": "plus",
+    "person": 0,
+    "form": "había visto"
+   },
+   {
+    "es": "Cuando llegué, ya habían hecho la cena.",
+    "de": "Als ich ankam, hatten sie das Abendessen schon gemacht.",
+    "verb": "hacer",
+    "tense": "plus",
+    "person": 5,
+    "form": "habían hecho"
+   },
+   {
+    "es": "Cuando llamé, mis amigos ya se habían ido.",
+    "de": "Als ich anrief, waren meine Freunde schon gegangen.",
+    "verb": "irse",
+    "tense": "plus",
+    "person": 5,
+    "form": "se habían ido"
+   },
+   {
+    "es": "Ya me habías dicho eso antes de la reunión.",
+    "de": "Das hattest du mir schon vor der Besprechung gesagt.",
+    "verb": "decir",
+    "tense": "plus",
+    "person": 1,
+    "form": "habías dicho"
+   },
+   {
+    "es": "Antes de ese viaje nunca había estado en Chile.",
+    "de": "Vor dieser Reise war ich noch nie in Chile gewesen.",
+    "verb": "estar",
+    "tense": "plus",
+    "person": 0,
+    "form": "había estado"
+   },
+   {
+    "es": "No encontré las llaves donde ella las había puesto.",
+    "de": "Ich habe die Schlüssel nicht dort gefunden, wo sie sie hingelegt hatte.",
+    "verb": "poner",
+    "tense": "plus",
+    "person": 2,
+    "form": "había puesto"
+   },
+   {
+    "es": "Ya había escrito el correo cuando me llamaste.",
+    "de": "Ich hatte die E-Mail schon geschrieben, als du mich angerufen hast.",
+    "verb": "escribir",
+    "tense": "plus",
+    "person": 0,
+    "form": "había escrito"
+   },
+   {
+    "es": "Cuando empezó a llover, ya habíamos vuelto a casa.",
+    "de": "Als es anfing zu regnen, waren wir schon nach Hause zurückgekommen.",
+    "verb": "volver",
+    "tense": "plus",
+    "person": 3,
+    "form": "habíamos vuelto"
+   },
+   {
+    "es": "Llegamos temprano y todavía no habían abierto la tienda.",
+    "de": "Wir kamen früh an und sie hatten den Laden noch nicht geöffnet.",
+    "verb": "abrir",
+    "tense": "plus",
+    "person": 5,
+    "form": "habían abierto"
+   },
+   {
+    "es": "Mi hijo lloraba porque había roto su juguete.",
+    "de": "Mein Sohn weinte, weil er sein Spielzeug kaputt gemacht hatte.",
+    "verb": "romper",
+    "tense": "plus",
+    "person": 2,
+    "form": "había roto"
+   },
+   {
+    "es": "Aprobé el examen porque había estudiado mucho.",
+    "de": "Ich habe die Prüfung bestanden, weil ich viel gelernt hatte.",
+    "verb": "estudiar",
+    "tense": "plus",
+    "person": 0,
+    "form": "había estudiado"
+   },
+   {
+    "es": "Volví a casa porque había olvidado mi cartera.",
+    "de": "Ich bin nach Hause zurückgegangen, weil ich meinen Geldbeutel vergessen hatte.",
+    "verb": "olvidar",
+    "tense": "plus",
+    "person": 0,
+    "form": "había olvidado"
+   },
+   {
+    "es": "Cuando empezó la película, todavía no habían llegado.",
+    "de": "Als der Film anfing, waren sie noch nicht angekommen.",
+    "verb": "llegar",
+    "tense": "plus",
+    "person": 5,
+    "form": "habían llegado"
+   },
+   {
+    "es": "Hasta ese día nunca había tenido un carro.",
+    "de": "Bis zu diesem Tag hatte ich noch nie ein Auto gehabt.",
+    "verb": "tener",
+    "tense": "plus",
+    "person": 0,
+    "form": "había tenido"
+   },
+   {
+    "es": "Estaba triste porque había perdido su trabajo.",
+    "de": "Er war traurig, weil er seine Arbeit verloren hatte.",
+    "verb": "perder",
+    "tense": "plus",
+    "person": 2,
+    "form": "había perdido"
+   },
+   {
+    "es": "Conocíamos el camino porque ya habíamos ido antes.",
+    "de": "Wir kannten den Weg, weil wir schon einmal dort gewesen waren.",
+    "verb": "ir",
+    "tense": "plus",
+    "person": 3,
+    "form": "habíamos ido"
+   },
+   {
+    "es": "Cuando llamaste, ya me había acostado.",
+    "de": "Als du angerufen hast, war ich schon ins Bett gegangen.",
+    "verb": "acostarse",
+    "tense": "plus",
+    "person": 0,
+    "form": "me había acostado"
+   },
+   {
+    "es": "Nos habíamos conocido un año antes de la boda.",
+    "de": "Wir hatten uns ein Jahr vor der Hochzeit kennengelernt.",
+    "verb": "conocer",
+    "tense": "plus",
+    "person": 3,
+    "form": "habíamos conocido"
+   },
+   {
+    "es": "Estaba cansado porque había dormido muy poco.",
+    "de": "Ich war müde, weil ich sehr wenig geschlafen hatte.",
+    "verb": "dormir",
+    "tense": "plus",
+    "person": 0,
+    "form": "había dormido"
+   },
+   {
+    "es": "Cuando nací, mi abuelo ya había muerto.",
+    "de": "Als ich geboren wurde, war mein Opa schon gestorben.",
+    "verb": "morir",
+    "tense": "plus",
+    "person": 2,
+    "form": "había muerto"
+   },
+   {
+    "es": "Perdí el reloj que mi papá me había dado.",
+    "de": "Ich habe die Uhr verloren, die mir mein Papa gegeben hatte.",
+    "verb": "dar",
+    "tense": "plus",
+    "person": 2,
+    "form": "había dado"
+   },
+   {
+    "es": "¿Ya habías leído el libro antes de ver la película?",
+    "de": "Hattest du das Buch schon gelesen, bevor du den Film gesehen hast?",
+    "verb": "leer",
+    "tense": "plus",
+    "person": 1,
+    "form": "habías leído"
+   },
+   {
+    "es": "Siempre había querido conocer Machu Picchu.",
+    "de": "Ich hatte schon immer Machu Picchu sehen wollen.",
+    "verb": "querer",
+    "tense": "plus",
+    "person": 0,
+    "form": "había querido"
+   }
+  ]
+ }
+]

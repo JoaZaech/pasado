@@ -1,0 +1,848 @@
+{
+ "n": 18,
+ "title": "Gefühle und Beziehungen",
+ "es": "Me alegra que estés aquí",
+ "level": "B1",
+ "goals": [
+  "Ich kann sagen, was mich freut, stört, traurig macht oder beunruhigt.",
+  "Ich kann Verhalten bewerten und sagen, was wichtig, normal oder ungerecht ist.",
+  "Ich kann über Beziehungen und Konflikte sprechen und mich entschuldigen.",
+  "Ich kann beschreiben, wie sich jemand verändert hat."
+ ],
+ "tenses": [
+  "subj"
+ ],
+ "uses": [
+  "ideas"
+ ],
+ "grammar": [
+  {
+   "title": "Gefühle ausdrücken: me alegra que + subjuntivo",
+   "html": "<p>Wenn du sagst, wie du etwas findest, was <b>eine andere Person</b> tut, steht nach <b>que</b> der Subjuntivo. Der Nebensatz teilt nichts Neues mit, er wird nur gefühlsmäßig bewertet.</p><ul><li><i>Me alegra que <b>estés</b> aquí.</i> – Es freut mich, dass du hier bist.</li><li><i>Me molesta que nunca me <b>escuches</b>.</i> – Es stört mich, dass du mir nie zuhörst.</li><li><i>Nos preocupa que no <b>duerma</b> bien.</i> – Es beunruhigt uns, dass er nicht gut schläft.</li><li><i>Siento que no <b>puedan</b> venir.</i> – Ich bedaure, dass ihr nicht kommen könnt.</li><li><i>Es una lástima que te <b>vayas</b>.</i> – Schade, dass du gehst.</li></ul><p>Viele dieser Verben funktionieren wie <i>gustar</i>: Die Person steht als indirektes Objekt (<b>me, te, le, nos, les</b>), das Verb richtet sich nach dem, was das Gefühl auslöst.</p><table><tr><th>Ausdruck</th><th>Bedeutung</th></tr><tr><td>me alegra, me encanta</td><td>es freut mich, ich finde es toll</td></tr><tr><td>me molesta / me molestan</td><td>es stört / sie stören mich</td></tr><tr><td>me preocupa, me importa</td><td>es beunruhigt mich, es ist mir wichtig</td></tr><tr><td>me da miedo / pena / igual</td><td>es macht mir Angst / tut mir leid / ist mir egal</td></tr><tr><td>me cae bien / mal</td><td>ich finde ihn/sie sympathisch / unsympathisch</td></tr></table><p><i>A Carla le <b>molestan</b> los celos de su novio.</i> – Carla stört die Eifersucht ihres Freundes.</p><p><b>Gleiches Subjekt?</b> Dann Infinitiv: <i>Me molesta <b>llegar</b> tarde</i> (ich komme zu spät) gegenüber <i>Me molesta que <b>llegues</b> tarde</i> (du kommst zu spät).</p><p><b>Typische Fehler:</b> Im Deutschen steht nach „dass“ der Indikativ, deshalb sagen Deutsche oft <i>me alegra que estás</i>. Richtig ist nur <i>que estés</i>. Und: nicht <i>yo molesto que ...</i>, sondern <i>me molesta que ...</i>. Achtung auch bei <i>sentir</i>: <i>siento que</i> + Subjuntivo heißt „ich bedaure“, <i>me siento</i> + Adjektiv „ich fühle mich“.</p>"
+  },
+  {
+   "title": "Bewerten: es + Adjektiv + que + subjuntivo",
+   "html": "<p>Mit <b>es + Adjektiv + que</b> bewertest du, was jemand tut oder tun sollte. Nach fast allen wertenden Adjektiven steht der Subjuntivo: <i>importante, necesario, normal, lógico, raro, mejor, justo, injusto, posible, probable, ridículo</i> ... Ebenso nach <i>es una lástima que</i> und <i>es una pena que</i>.</p><ul><li><i>Es importante que le <b>digas</b> la verdad.</i> – Es ist wichtig, dass du ihm die Wahrheit sagst.</li><li><i>Es normal que te <b>sientas</b> triste.</i> – Es ist normal, dass du traurig bist.</li><li><i>No es justo que yo siempre <b>haga</b> todo.</i> – Es ist nicht gerecht, dass immer ich alles mache.</li><li><i>Es mejor que <b>hablemos</b> mañana.</i> – Es ist besser, wenn wir morgen reden.</li></ul><h3>Infinitiv oder que + subjuntivo?</h3><table><tr><th>allgemein, ohne bestimmtes Subjekt</th><th>bestimmte Person</th></tr><tr><td><i>Es importante <b>pedir</b> perdón.</i><br>Es ist wichtig, um Verzeihung zu bitten.</td><td><i>Es importante que <b>pidas</b> perdón.</i><br>Es ist wichtig, dass du um Verzeihung bittest.</td></tr><tr><td><i>Es mejor <b>esperar</b>.</i><br>Es ist besser zu warten.</td><td><i>Es mejor que <b>esperen</b>.</i><br>Es ist besser, wenn ihr wartet.</td></tr></table><p><b>Typische Fehler:</b></p><ul><li>Kein <i>de</i> vor dem Infinitiv: <i>es importante <b>hablar</b></i>, nicht <i>es importante de hablar</i>.</li><li>Deutsches „wenn“ wird hier nicht zu <i>si</i>: „Es ist besser, wenn du gehst“ heißt <i>Es mejor que te <b>vayas</b></i>.</li><li>Immer <b>es</b>, nie <i>está</i>: <i>es necesario que ...</i></li><li>Ausdrücke der Gewissheit wie <i>es verdad que</i> oder <i>está claro que</i> bewerten nicht, sie stellen fest – dort bleibt der Indikativ (mehr dazu in Lektion 19).</li></ul>"
+  },
+  {
+   "title": "Werden: ponerse, volverse, hacerse, quedarse – und reziproke Verben",
+   "html": "<p>Für das deutsche „werden“ gibt es im Spanischen kein einzelnes Verb. Man wählt je nach Art der Veränderung:</p><table><tr><th>Verb</th><th>Art der Veränderung</th><th>Beispiel</th></tr><tr><td><b>ponerse</b> + Adjektiv</td><td>plötzlich, vorübergehend (Stimmung, Aussehen)</td><td><i>Se puso rojo.</i> – Er wurde rot.</td></tr><tr><td><b>volverse</b> + Adjektiv</td><td>dauerhafter Wandel des Charakters</td><td><i>Se volvió muy serio.</i> – Er ist sehr ernst geworden.</td></tr><tr><td><b>hacerse</b> + Nomen/Adjektiv</td><td>Entwicklung, oft durch eigenes Zutun (Beruf, Freundschaft)</td><td><i>Se hizo médica.</i> – Sie wurde Ärztin.</td></tr><tr><td><b>quedarse</b> + Adjektiv</td><td>Ergebnis, Zustand danach</td><td><i>Me quedé sorprendida.</i> – Ich war überrascht.</td></tr></table><p><i>Se pone nervioso cuando hablamos de dinero.</i> – Er wird nervös, wenn wir über Geld reden.<br><i>Nos hicimos amigos en la universidad.</i> – Wir wurden an der Uni Freunde.</p><h3>Reziproke Verben: einander</h3><p>Mit <b>nos</b> und <b>se</b> im Plural drückst du „einander, sich gegenseitig“ aus: <i>conocerse, quererse, llevarse bien / mal, pelearse, hablarse, reconciliarse</i>.</p><ul><li><i>Nos conocimos en una fiesta.</i> – Wir haben uns auf einer Party kennengelernt.</li><li><i>Antes se llevaban bien, pero un día se pelearon.</i> – Früher verstanden sie sich gut, aber eines Tages stritten sie sich.</li><li><i>Cuando llegué, ya se habían reconciliado.</i> – Als ich ankam, hatten sie sich schon versöhnt.</li></ul><p>In solchen Beziehungsgeschichten brauchst du alle Vergangenheitszeiten: Imperfecto für den Hintergrund, Indefinido für das Ereignis, Pluscuamperfecto für das, was schon vorher passiert war.</p><p><b>Typische Fehler:</b> <i>ser</i> oder <i>estar</i> für „werden“ benutzen (<i>fue nervioso</i> statt <i>se puso nervioso</i>) und das Pronomen vergessen: <i>nos conocimos</i>, nicht <i>conocimos</i>.</p>"
+  }
+ ],
+ "vocab": [
+  {
+   "topic": "u18-emociones",
+   "title": "Gefühle und Beziehungen",
+   "kind": "noun",
+   "items": [
+    {
+     "es": "la rabia",
+     "de": "die Wut",
+     "ex": "Me da rabia que siempre llegues tarde.",
+     "exDe": "Es macht mich wütend, dass du immer zu spät kommst.",
+     "w": "rabia"
+    },
+    {
+     "es": "el enojo",
+     "de": "der Ärger",
+     "ex": "Se le pasó el enojo después de un rato.",
+     "exDe": "Nach einer Weile verging sein Ärger.",
+     "w": "enojo",
+     "alt": "in Spanien eher: el enfado"
+    },
+    {
+     "es": "los celos",
+     "de": "die Eifersucht",
+     "ex": "Rompieron por los celos de Tomás.",
+     "exDe": "Sie haben sich wegen Tomás' Eifersucht getrennt.",
+     "w": "celos"
+    },
+    {
+     "es": "la vergüenza",
+     "de": "die Scham, die Peinlichkeit",
+     "ex": "Me dio vergüenza hablar frente a todos.",
+     "exDe": "Es war mir peinlich, vor allen zu sprechen.",
+     "w": "vergüenza",
+     "alt": "in Mexiko und Kolumbien dafür oft: me dio pena"
+    },
+    {
+     "es": "la envidia",
+     "de": "der Neid",
+     "ex": "Sentía envidia de su hermana mayor.",
+     "exDe": "Er war neidisch auf seine ältere Schwester.",
+     "w": "envidia"
+    },
+    {
+     "es": "el orgullo",
+     "de": "der Stolz",
+     "ex": "Mis padres hablaban de mí con orgullo.",
+     "exDe": "Meine Eltern sprachen voller Stolz von mir.",
+     "w": "orgullo"
+    },
+    {
+     "es": "la confianza",
+     "de": "das Vertrauen",
+     "ex": "Es fundamental que haya confianza en una pareja.",
+     "exDe": "Es ist grundlegend, dass es in einer Partnerschaft Vertrauen gibt.",
+     "w": "confianza"
+    },
+    {
+     "es": "el respeto",
+     "de": "der Respekt",
+     "ex": "Sin respeto no hay amor.",
+     "exDe": "Ohne Respekt gibt es keine Liebe.",
+     "w": "respeto"
+    },
+    {
+     "es": "el cariño",
+     "de": "die Zuneigung",
+     "ex": "Mi abuela nos trataba con mucho cariño.",
+     "exDe": "Meine Großmutter behandelte uns sehr liebevoll.",
+     "w": "cariño"
+    },
+    {
+     "es": "la amistad",
+     "de": "die Freundschaft",
+     "ex": "Nuestra amistad empezó en la escuela.",
+     "exDe": "Unsere Freundschaft begann in der Schule.",
+     "w": "amistad"
+    },
+    {
+     "es": "la soledad",
+     "de": "die Einsamkeit",
+     "ex": "A mi abuelo le da miedo la soledad.",
+     "exDe": "Meinem Großvater macht die Einsamkeit Angst.",
+     "w": "soledad"
+    },
+    {
+     "es": "la pena",
+     "de": "der Kummer; (in Wendungen) schade",
+     "ex": "Es una pena que no puedas venir.",
+     "exDe": "Es ist schade, dass du nicht kommen kannst.",
+     "w": "pena"
+    },
+    {
+     "es": "la preocupación",
+     "de": "die Sorge",
+     "ex": "Mi mayor preocupación era perder a mis amigos.",
+     "exDe": "Meine größte Sorge war, meine Freunde zu verlieren.",
+     "w": "preocupación"
+    },
+    {
+     "es": "el estrés",
+     "de": "der Stress",
+     "ex": "Tenía mucho estrés y se enojaba por todo.",
+     "exDe": "Er hatte viel Stress und ärgerte sich über alles.",
+     "w": "estrés"
+    },
+    {
+     "es": "la ilusión",
+     "de": "die Vorfreude, die freudige Erwartung",
+     "ex": "Me hace mucha ilusión que vengas a verme.",
+     "exDe": "Ich freue mich sehr darauf, dass du mich besuchen kommst.",
+     "w": "ilusión",
+     "alt": "„me hace ilusión“ vor allem in Spanien; in Lateinamerika eher: me emociona"
+    },
+    {
+     "es": "la decepción",
+     "de": "die Enttäuschung",
+     "ex": "Fue una gran decepción para toda la familia.",
+     "exDe": "Es war eine große Enttäuschung für die ganze Familie.",
+     "w": "decepción"
+    },
+    {
+     "es": "la felicidad",
+     "de": "das Glück (Glücklichsein)",
+     "ex": "Les deseo mucha felicidad en su nueva casa.",
+     "exDe": "Ich wünsche euch viel Glück in eurem neuen Haus.",
+     "w": "felicidad"
+    },
+    {
+     "es": "el humor",
+     "de": "die Laune; der Humor",
+     "ex": "Hoy mi jefe está de mal humor.",
+     "exDe": "Heute hat mein Chef schlechte Laune.",
+     "w": "humor"
+    },
+    {
+     "es": "la relación",
+     "de": "die Beziehung",
+     "ex": "Tuvieron una relación de cinco años.",
+     "exDe": "Sie hatten eine fünfjährige Beziehung.",
+     "w": "relación"
+    },
+    {
+     "es": "la pelea",
+     "de": "der Streit",
+     "ex": "Después de la pelea no se hablaron más.",
+     "exDe": "Nach dem Streit haben sie nicht mehr miteinander gesprochen.",
+     "w": "pelea"
+    },
+    {
+     "es": "la discusión",
+     "de": "die Auseinandersetzung, der Wortwechsel",
+     "ex": "Tuvimos una discusión muy fuerte por dinero.",
+     "exDe": "Wir hatten eine heftige Auseinandersetzung wegen Geld.",
+     "w": "discusión"
+    },
+    {
+     "es": "el consejo",
+     "de": "der Rat, der Ratschlag",
+     "ex": "Mi amiga me dio un buen consejo.",
+     "exDe": "Meine Freundin hat mir einen guten Rat gegeben.",
+     "w": "consejo"
+    },
+    {
+     "es": "el apoyo",
+     "de": "die Unterstützung",
+     "ex": "Gracias por tu apoyo en este momento difícil.",
+     "exDe": "Danke für deine Unterstützung in diesem schwierigen Moment.",
+     "w": "apoyo"
+    },
+    {
+     "es": "la paciencia",
+     "de": "die Geduld",
+     "ex": "Es necesario que tengas paciencia con él.",
+     "exDe": "Du musst unbedingt Geduld mit ihm haben.",
+     "w": "paciencia"
+    }
+   ]
+  },
+  {
+   "topic": "u18-relaciones",
+   "title": "Verben: Gefühle auslösen, Beziehungen leben",
+   "kind": "verb",
+   "items": [
+    {
+     "es": "molestar",
+     "de": "stören, ärgern",
+     "ex": "Me molesta que fumes en la casa.",
+     "exDe": "Es stört mich, dass du im Haus rauchst.",
+     "w": "molesta"
+    },
+    {
+     "es": "importar",
+     "de": "wichtig sein, etwas ausmachen",
+     "ex": "No me importa que llegues un poco tarde.",
+     "exDe": "Es macht mir nichts aus, dass du etwas später kommst.",
+     "w": "importa"
+    },
+    {
+     "es": "preocupar",
+     "de": "beunruhigen, Sorgen machen",
+     "ex": "Me preocupa que mi hijo no tenga amigos.",
+     "exDe": "Es beunruhigt mich, dass mein Sohn keine Freunde hat.",
+     "w": "preocupa"
+    },
+    {
+     "es": "dar miedo",
+     "de": "Angst machen",
+     "ex": "Le daba miedo quedarse sola en casa.",
+     "exDe": "Es machte ihr Angst, allein zu Hause zu bleiben.",
+     "w": "daba miedo"
+    },
+    {
+     "es": "dar pena",
+     "de": "leidtun, traurig machen",
+     "ex": "Me da pena que se vayan tan pronto.",
+     "exDe": "Es tut mir leid, dass ihr so bald geht.",
+     "w": "da pena",
+     "alt": "in Mexiko und Kolumbien auch: peinlich sein"
+    },
+    {
+     "es": "dar igual",
+     "de": "egal sein",
+     "ex": "A Luis le daba igual la opinión de los demás.",
+     "exDe": "Luis war die Meinung anderer egal.",
+     "w": "daba igual"
+    },
+    {
+     "es": "caer bien",
+     "de": "sympathisch sein",
+     "ex": "Tu novia me cayó bien desde el principio.",
+     "exDe": "Deine Freundin war mir von Anfang an sympathisch.",
+     "w": "cayó bien"
+    },
+    {
+     "es": "caer mal",
+     "de": "unsympathisch sein",
+     "ex": "Su jefe le cae mal a todo el equipo.",
+     "exDe": "Das ganze Team findet seinen Chef unsympathisch.",
+     "w": "cae mal"
+    },
+    {
+     "es": "llevarse bien",
+     "de": "sich gut verstehen",
+     "ex": "Mis hermanos y yo nos llevamos bien.",
+     "exDe": "Meine Geschwister und ich verstehen uns gut.",
+     "w": "nos llevamos bien"
+    },
+    {
+     "es": "pelearse",
+     "de": "sich streiten",
+     "ex": "Se pelearon por una tontería.",
+     "exDe": "Sie haben sich wegen einer Kleinigkeit gestritten.",
+     "w": "Se pelearon"
+    },
+    {
+     "es": "reconciliarse",
+     "de": "sich versöhnen",
+     "ex": "Por suerte se reconciliaron al día siguiente.",
+     "exDe": "Zum Glück haben sie sich am nächsten Tag versöhnt.",
+     "w": "se reconciliaron"
+    },
+    {
+     "es": "confiar",
+     "de": "vertrauen",
+     "ex": "Confío en ti, eres mi mejor amiga.",
+     "exDe": "Ich vertraue dir, du bist meine beste Freundin.",
+     "w": "Confío"
+    },
+    {
+     "es": "apoyar",
+     "de": "unterstützen",
+     "ex": "Mi familia siempre me apoyó en todo.",
+     "exDe": "Meine Familie hat mich immer in allem unterstützt.",
+     "w": "apoyó"
+    },
+    {
+     "es": "respetar",
+     "de": "respektieren",
+     "ex": "Es importante que respetes sus decisiones.",
+     "exDe": "Es ist wichtig, dass du ihre Entscheidungen respektierst.",
+     "w": "respetes"
+    },
+    {
+     "es": "aguantar",
+     "de": "aushalten, ertragen",
+     "ex": "Ya no aguanto sus mentiras.",
+     "exDe": "Ich ertrage seine Lügen nicht mehr.",
+     "w": "aguanto"
+    },
+    {
+     "es": "perdonar",
+     "de": "verzeihen",
+     "ex": "Nunca le perdonó aquella mentira.",
+     "exDe": "Sie hat ihm diese Lüge nie verziehen.",
+     "w": "perdonó"
+    },
+    {
+     "es": "disculparse",
+     "de": "sich entschuldigen",
+     "ex": "Se disculpó conmigo por lo de ayer.",
+     "exDe": "Er hat sich bei mir für die Sache von gestern entschuldigt.",
+     "w": "Se disculpó"
+    },
+    {
+     "es": "romper con",
+     "de": "Schluss machen mit",
+     "ex": "Lucía rompió con su novio en marzo.",
+     "exDe": "Lucía hat im März mit ihrem Freund Schluss gemacht.",
+     "w": "rompió con",
+     "alt": "in Lateinamerika auch: terminar con"
+    },
+    {
+     "es": "salir con",
+     "de": "ausgehen mit, zusammen sein mit",
+     "ex": "Sale con Andrés desde hace un año.",
+     "exDe": "Sie ist seit einem Jahr mit Andrés zusammen.",
+     "w": "Sale con"
+    },
+    {
+     "es": "lamentar",
+     "de": "bedauern",
+     "ex": "Lamento mucho que estés pasando por esto.",
+     "exDe": "Ich bedaure sehr, dass du das durchmachst.",
+     "w": "Lamento"
+    },
+    {
+     "es": "arrepentirse",
+     "de": "bereuen",
+     "ex": "Me arrepentí de mis palabras enseguida.",
+     "exDe": "Ich habe meine Worte sofort bereut.",
+     "w": "Me arrepentí"
+    },
+    {
+     "es": "ponerse",
+     "de": "werden (plötzlich, vorübergehend)",
+     "ex": "Se puso roja cuando lo vio.",
+     "exDe": "Sie wurde rot, als sie ihn sah.",
+     "w": "Se puso"
+    },
+    {
+     "es": "volverse",
+     "de": "werden (dauerhafte Veränderung)",
+     "ex": "Con el tiempo se volvió más tranquilo.",
+     "exDe": "Mit der Zeit ist er ruhiger geworden.",
+     "w": "se volvió"
+    },
+    {
+     "es": "hacerse",
+     "de": "werden (Beruf, Entwicklung)",
+     "ex": "Se hicieron amigos en el primer semestre.",
+     "exDe": "Sie wurden im ersten Semester Freunde.",
+     "w": "Se hicieron"
+    }
+   ]
+  },
+  {
+   "topic": "u18-valoraciones",
+   "title": "Adjektive: Situationen bewerten (es ... que)",
+   "kind": "adj",
+   "items": [
+    {
+     "es": "necesario",
+     "de": "nötig, notwendig",
+     "ex": "Es necesario que hablemos de esto.",
+     "exDe": "Wir müssen unbedingt darüber reden.",
+     "w": "necesario"
+    },
+    {
+     "es": "normal",
+     "de": "normal",
+     "ex": "Es normal que estés nerviosa hoy.",
+     "exDe": "Es ist normal, dass du heute nervös bist.",
+     "w": "normal"
+    },
+    {
+     "es": "lógico",
+     "de": "logisch, verständlich",
+     "ex": "Es lógico que no quiera verte.",
+     "exDe": "Es ist verständlich, dass sie dich nicht sehen will.",
+     "w": "lógico"
+    },
+    {
+     "es": "raro",
+     "de": "seltsam, komisch",
+     "ex": "Es raro que no conteste el teléfono.",
+     "exDe": "Es ist seltsam, dass er nicht ans Telefon geht.",
+     "w": "raro"
+    },
+    {
+     "es": "extraño",
+     "de": "merkwürdig, fremd",
+     "ex": "Fue un día muy extraño para todos.",
+     "exDe": "Es war für alle ein sehr merkwürdiger Tag.",
+     "w": "extraño"
+    },
+    {
+     "es": "injusto",
+     "de": "ungerecht",
+     "ex": "Fue muy injusto con su hermano menor.",
+     "exDe": "Er war sehr ungerecht zu seinem jüngeren Bruder.",
+     "w": "injusto"
+    },
+    {
+     "es": "justo",
+     "de": "gerecht, fair",
+     "ex": "No es justo que siempre pague yo.",
+     "exDe": "Es ist nicht fair, dass immer ich bezahle.",
+     "w": "justo"
+    },
+    {
+     "es": "fantástico",
+     "de": "fantastisch, toll",
+     "ex": "Es fantástico que se lleven tan bien.",
+     "exDe": "Es ist toll, dass ihr euch so gut versteht.",
+     "w": "fantástico"
+    },
+    {
+     "es": "bueno",
+     "de": "gut",
+     "ex": "Es bueno que hables de tus sentimientos.",
+     "exDe": "Es ist gut, dass du über deine Gefühle sprichst.",
+     "w": "bueno"
+    },
+    {
+     "es": "malo",
+     "de": "schlecht, schlimm",
+     "ex": "No es malo que llores de vez en cuando.",
+     "exDe": "Es ist nicht schlimm, wenn du ab und zu weinst.",
+     "w": "malo"
+    },
+    {
+     "es": "mejor",
+     "de": "besser",
+     "ex": "Es mejor que se lo digas tú.",
+     "exDe": "Es ist besser, wenn du es ihm sagst.",
+     "w": "mejor"
+    },
+    {
+     "es": "peor",
+     "de": "schlimmer, schlechter",
+     "ex": "Lo peor fue que ni se disculpó.",
+     "exDe": "Das Schlimmste war, dass er sich nicht einmal entschuldigt hat.",
+     "w": "peor"
+    },
+    {
+     "es": "posible",
+     "de": "möglich",
+     "ex": "Es posible que Ana todavía esté enojada.",
+     "exDe": "Es ist möglich, dass Ana noch verärgert ist.",
+     "w": "posible"
+    },
+    {
+     "es": "imposible",
+     "de": "unmöglich",
+     "ex": "Era imposible hablar con él sin discutir.",
+     "exDe": "Es war unmöglich, mit ihm zu reden, ohne zu streiten.",
+     "w": "imposible"
+    },
+    {
+     "es": "probable",
+     "de": "wahrscheinlich",
+     "ex": "Es probable que vuelvan a ser amigos.",
+     "exDe": "Wahrscheinlich werden sie wieder Freunde.",
+     "w": "probable"
+    },
+    {
+     "es": "conveniente",
+     "de": "ratsam, angebracht",
+     "ex": "No es conveniente que lo llames ahora.",
+     "exDe": "Es ist nicht ratsam, dass du ihn jetzt anrufst.",
+     "w": "conveniente"
+    },
+    {
+     "es": "fundamental",
+     "de": "grundlegend, ganz wesentlich",
+     "ex": "La confianza siempre fue fundamental para nosotros.",
+     "exDe": "Vertrauen war für uns immer ganz wesentlich.",
+     "w": "fundamental"
+    },
+    {
+     "es": "ridículo",
+     "de": "lächerlich",
+     "ex": "Es ridículo que se peleen por eso.",
+     "exDe": "Es ist lächerlich, dass ihr euch deswegen streitet.",
+     "w": "ridículo"
+    },
+    {
+     "es": "vergonzoso",
+     "de": "beschämend, peinlich",
+     "ex": "Lo que hizo en la fiesta fue vergonzoso.",
+     "exDe": "Was er auf der Party gemacht hat, war beschämend.",
+     "w": "vergonzoso"
+    },
+    {
+     "es": "preocupante",
+     "de": "besorgniserregend",
+     "ex": "Es preocupante que casi no salga de casa.",
+     "exDe": "Es ist besorgniserregend, dass er kaum aus dem Haus geht.",
+     "w": "preocupante"
+    },
+    {
+     "es": "sorprendente",
+     "de": "überraschend, erstaunlich",
+     "ex": "Su reacción fue sorprendente para todos.",
+     "exDe": "Seine Reaktion war für alle überraschend.",
+     "w": "sorprendente"
+    },
+    {
+     "es": "lamentable",
+     "de": "bedauerlich",
+     "ex": "Es lamentable que ya no se hablen.",
+     "exDe": "Es ist bedauerlich, dass sie nicht mehr miteinander reden.",
+     "w": "lamentable"
+    },
+    {
+     "es": "natural",
+     "de": "natürlich",
+     "ex": "Es natural que extrañes a tu familia.",
+     "exDe": "Es ist natürlich, dass du deine Familie vermisst.",
+     "w": "natural"
+    },
+    {
+     "es": "absurdo",
+     "de": "absurd, unsinnig",
+     "ex": "Al final todo fue un malentendido absurdo.",
+     "exDe": "Am Ende war alles ein absurdes Missverständnis.",
+     "w": "absurdo"
+    }
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "es": "Me alegra que estés aquí conmigo.",
+   "de": "Es freut mich, dass du hier bei mir bist.",
+   "form": "estés",
+   "verb": "estar",
+   "tense": "subj",
+   "person": 1
+  },
+  {
+   "es": "Me molesta que nunca me escuches.",
+   "de": "Es stört mich, dass du mir nie zuhörst.",
+   "form": "escuches",
+   "verb": "escuchar",
+   "tense": "subj",
+   "person": 1
+  },
+  {
+   "es": "Me preocupa que mi hermana no duerma bien.",
+   "de": "Es beunruhigt mich, dass meine Schwester nicht gut schläft.",
+   "form": "duerma",
+   "verb": "dormir",
+   "tense": "subj",
+   "person": 2
+  },
+  {
+   "es": "Siento mucho que no puedan venir a la boda.",
+   "de": "Es tut mir sehr leid, dass ihr nicht zur Hochzeit kommen könnt.",
+   "form": "puedan",
+   "verb": "poder",
+   "tense": "subj",
+   "person": 5
+  },
+  {
+   "es": "Es una lástima que te vayas tan pronto.",
+   "de": "Es ist schade, dass du so bald gehst.",
+   "form": "te vayas",
+   "verb": "irse",
+   "tense": "subj",
+   "person": 1
+  },
+  {
+   "es": "Es importante que le digas la verdad a tu novio.",
+   "de": "Es ist wichtig, dass du deinem Freund die Wahrheit sagst.",
+   "form": "digas",
+   "verb": "decir",
+   "tense": "subj",
+   "person": 1
+  },
+  {
+   "es": "Es normal que te sientas triste después de una pelea.",
+   "de": "Es ist normal, dass du dich nach einem Streit traurig fühlst.",
+   "form": "te sientas",
+   "verb": "sentirse",
+   "tense": "subj",
+   "person": 1
+  },
+  {
+   "es": "No es justo que yo siempre haga todo en casa.",
+   "de": "Es ist nicht gerecht, dass immer ich alles im Haushalt mache.",
+   "form": "haga",
+   "verb": "hacer",
+   "tense": "subj",
+   "person": 0
+  },
+  {
+   "es": "Es mejor que hablemos mañana con calma.",
+   "de": "Es ist besser, wenn wir morgen in Ruhe reden.",
+   "form": "hablemos",
+   "verb": "hablar",
+   "tense": "subj",
+   "person": 3
+  },
+  {
+   "es": "Es raro que Marta no conteste mis mensajes.",
+   "de": "Es ist seltsam, dass Marta nicht auf meine Nachrichten antwortet.",
+   "form": "conteste",
+   "verb": "contestar",
+   "tense": "subj",
+   "person": 2
+  },
+  {
+   "es": "Me encanta que mis amigos me cuenten sus problemas.",
+   "de": "Ich finde es toll, dass meine Freunde mir von ihren Problemen erzählen.",
+   "form": "cuenten",
+   "verb": "contar",
+   "tense": "subj",
+   "person": 5
+  },
+  {
+   "es": "¿Te importa que abra la ventana un momento?",
+   "de": "Macht es dir etwas aus, wenn ich kurz das Fenster öffne?",
+   "form": "abra",
+   "verb": "abrir",
+   "tense": "subj",
+   "person": 0
+  },
+  {
+   "es": "A mí me molesta llegar tarde a una cita.",
+   "de": "Mich stört es, zu spät zu einer Verabredung zu kommen.",
+   "form": "llegar",
+   "hint": "llegar – Infinitiv oder Subjuntivo? (ich selbst komme zu spät)"
+  },
+  {
+   "es": "Es importante pedir perdón después de una discusión.",
+   "de": "Es ist wichtig, nach einer Auseinandersetzung um Verzeihung zu bitten.",
+   "form": "pedir",
+   "hint": "pedir – Infinitiv oder Subjuntivo? (allgemeine Aussage)"
+  },
+  {
+   "es": "Me da pena ver a mi abuela tan sola.",
+   "de": "Es tut mir weh, meine Großmutter so allein zu sehen.",
+   "form": "ver",
+   "hint": "ver – Infinitiv oder Subjuntivo? (ich selbst sehe sie)"
+  },
+  {
+   "es": "Siento no poder ayudarte con tu problema.",
+   "de": "Es tut mir leid, dir bei deinem Problem nicht helfen zu können.",
+   "form": "poder",
+   "hint": "poder – Infinitiv oder Subjuntivo? (ich selbst kann nicht)"
+  },
+  {
+   "es": "A mis padres les cae muy bien mi novio.",
+   "de": "Meine Eltern finden meinen Freund sehr sympathisch.",
+   "form": "les",
+   "hint": "ihnen (indirektes Objekt, Plural)"
+  },
+  {
+   "es": "A Carla le molestan los celos de su novio.",
+   "de": "Carla stört die Eifersucht ihres Freundes.",
+   "form": "molestan",
+   "hint": "molestar, Präsens (Subjekt: los celos)"
+  },
+  {
+   "es": "Mi jefe se puso furioso cuando leyó el mensaje.",
+   "de": "Mein Chef wurde wütend, als er die Nachricht las.",
+   "form": "se puso",
+   "verb": "ponerse",
+   "tense": "indef",
+   "person": 2
+  },
+  {
+   "es": "Con los años, mi tío se volvió muy serio.",
+   "de": "Mit den Jahren ist mein Onkel sehr ernst geworden.",
+   "form": "se volvió",
+   "hint": "volverse, Indefinido (dauerhafte Veränderung)"
+  },
+  {
+   "es": "Mi prima se hizo médica y ahora vive en Chile.",
+   "de": "Meine Cousine wurde Ärztin und lebt jetzt in Chile.",
+   "form": "se hizo",
+   "hint": "hacerse, Indefinido (Beruf als Ergebnis einer Entwicklung)"
+  },
+  {
+   "es": "Me quedé sorprendida cuando Luis me pidió perdón.",
+   "de": "Ich war überrascht, als Luis mich um Verzeihung bat.",
+   "form": "Me quedé",
+   "verb": "quedarse",
+   "tense": "indef",
+   "person": 0
+  },
+  {
+   "es": "Nos conocimos en la universidad y nos hicimos amigos.",
+   "de": "Wir haben uns an der Uni kennengelernt und sind Freunde geworden.",
+   "form": "conocimos",
+   "verb": "conocer",
+   "tense": "indef",
+   "person": 3
+  },
+  {
+   "es": "Antes se llevaban muy bien, pero ya no se hablan.",
+   "de": "Früher verstanden sie sich sehr gut, aber sie reden nicht mehr miteinander.",
+   "form": "se llevaban",
+   "hint": "llevarse, Imperfecto (ellos)"
+  }
+ ],
+ "dialog": {
+  "title": "Im Café in Medellín: Er hört mir nie zu",
+  "lines": [
+   {
+    "who": "Camila",
+    "es": "¿Qué te pasa, Vale? Tienes mala cara.",
+    "de": "Was ist los mit dir, Vale? Du siehst nicht gut aus."
+   },
+   {
+    "who": "Valentina",
+    "es": "Estoy harta. Me molesta que Andrés nunca me escuche.",
+    "de": "Ich habe es satt. Es stört mich, dass Andrés mir nie zuhört."
+   },
+   {
+    "who": "Camila",
+    "es": "¿Se pelearon otra vez? Antes se llevaban tan bien...",
+    "de": "Habt ihr euch wieder gestritten? Früher habt ihr euch so gut verstanden ..."
+   },
+   {
+    "who": "Valentina",
+    "es": "Sí. Ayer le conté un problema y él siguió mirando el celular.",
+    "de": "Ja. Gestern habe ich ihm von einem Problem erzählt und er hat weiter aufs Handy geschaut."
+   },
+   {
+    "who": "Camila",
+    "es": "Con razón estás enojada. Es normal que eso te duela.",
+    "de": "Kein Wunder, dass du sauer bist. Es ist normal, dass dir das wehtut."
+   },
+   {
+    "who": "Valentina",
+    "es": "Lo peor es que se pone nervioso cuando quiero hablar del tema.",
+    "de": "Das Schlimmste ist, dass er nervös wird, wenn ich über das Thema reden will."
+   },
+   {
+    "who": "Camila",
+    "es": "Es importante que le digas cómo te sientes, pero con calma.",
+    "de": "Es ist wichtig, dass du ihm sagst, wie du dich fühlst, aber in Ruhe."
+   },
+   {
+    "who": "Valentina",
+    "es": "Me da miedo que se enoje y rompa conmigo.",
+    "de": "Ich habe Angst, dass er sich ärgert und mit mir Schluss macht."
+   },
+   {
+    "who": "Camila",
+    "es": "No creo. Él te quiere, pero se ha vuelto muy distraído.",
+    "de": "Das glaube ich nicht. Er liebt dich, aber er ist sehr zerstreut geworden."
+   },
+   {
+    "who": "Valentina",
+    "es": "Es verdad. Desde que cambió de trabajo, vive con mucho estrés.",
+    "de": "Das stimmt. Seit er den Job gewechselt hat, steht er ständig unter Stress."
+   },
+   {
+    "who": "Camila",
+    "es": "Entonces es mejor que hablen este fin de semana, sin celulares.",
+    "de": "Dann ist es besser, wenn ihr am Wochenende redet, ohne Handys."
+   },
+   {
+    "who": "Valentina",
+    "es": "Tienes razón. Me alegra que estés aquí; ya me siento mejor.",
+    "de": "Du hast recht. Ich bin froh, dass du da bist; ich fühle mich schon besser."
+   },
+   {
+    "who": "Camila",
+    "es": "Para eso están las amigas. Llámame después y me cuentas.",
+    "de": "Dafür sind Freundinnen da. Ruf mich danach an und erzähl es mir."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Worüber ärgert sich Valentina?",
+    "options": [
+     "Dass Andrés ihr nie zuhört",
+     "Dass Andrés zu viel arbeitet und nie zu Hause ist",
+     "Dass Andrés eifersüchtig ist"
+    ],
+    "answer": "Dass Andrés ihr nie zuhört"
+   },
+   {
+    "q": "Was hat Andrés gestern gemacht, als Valentina von einem Problem erzählte?",
+    "options": [
+     "Er hat weiter auf sein Handy geschaut",
+     "Er ist wütend aus dem Zimmer gegangen",
+     "Er hat ihr einen schlechten Rat gegeben"
+    ],
+    "answer": "Er hat weiter auf sein Handy geschaut"
+   },
+   {
+    "q": "Wovor hat Valentina Angst?",
+    "options": [
+     "Dass Andrés sich ärgert und mit ihr Schluss macht",
+     "Dass Andrés seine Arbeit verliert",
+     "Dass Camila Andrés alles erzählt"
+    ],
+    "answer": "Dass Andrés sich ärgert und mit ihr Schluss macht"
+   },
+   {
+    "q": "Was rät Camila ihrer Freundin?",
+    "options": [
+     "In Ruhe zu sagen, wie sie sich fühlt, am Wochenende und ohne Handys",
+     "Eine Zeit lang nicht mit Andrés zu sprechen",
+     "Andrés noch heute Abend anzurufen und sich zu entschuldigen"
+    ],
+    "answer": "In Ruhe zu sagen, wie sie sich fühlt, am Wochenende und ohne Handys"
+   }
+  ]
+ }
+}

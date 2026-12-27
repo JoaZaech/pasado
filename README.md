@@ -1,0 +1,39 @@
+# Pasado
+
+Spanisch lernen von A2 zu B1, als installierbare Web-App (PWA). Jeden Tag ein paar Minuten: Wortschatz, Verben im Satz, Zeiten, Dialoge, Hören und Sprechen, mit Wiederholung in wachsenden Abständen.
+
+## Was drin ist
+
+- **Kurs mit 24 Lektionen** (1 bis 8 A2, 9 bis 24 B1), aufgebaut wie ein Lehrbuch: Lernziele, Grammatik-Erklärungen, Wortfelder, Übungssätze, ein Dialog mit Verständnisfragen.
+- **Verben immer im Satz**: 121 Verben in 11 Zeiten (Presente, estar + gerundio, Indefinido, Imperfecto, Perfecto, Pluscuamperfecto, Futuro, Condicional, Imperativo, Subjuntivo, Futuro perfecto), jede Form mit echten Beispielsätzen.
+- **13 Aufgabentypen**: auswählen, Lücke füllen, Satz bauen, übersetzen, Diktat, vorlesen, frei sprechen.
+- **Spaced Repetition** (SM-2-artig), Tagesziel, XP, Level, Serie, Erfolge, Statistik.
+- Verb-Trainer, Wörterbuch, Paare-Spiel, Grammatik-Übersicht, Sicherung als Datei.
+- Läuft offline; der Fortschritt liegt nur im Browser des Geräts.
+
+## Technik
+
+React 19, Vite, Tailwind CSS 4, shadcn/ui (Base UI). Kein Server, keine Konten.
+
+| Pfad | Inhalt |
+|---|---|
+| `content/*.json` | Lerninhalte (Wortfelder, Sätze, Verb-Kontexte, Lektionen) |
+| `tools/build.cjs` | prüft die Inhalte und schreibt `src/data/data.js`; jede Verbform wird gegen den Konjugator gerechnet |
+| `js/conj.js`, `js/core.js` | Konjugator und Lernlogik (Abstände, Antwortprüfung), von App und Prüfwerkzeug gemeinsam genutzt |
+| `src/lib/engine.ts` | Speicher, Katalog, Lernrunden, Navigation, Sprache |
+| `src/views/` | Ansichten, gebaut aus `src/components/ui` (shadcn) |
+
+```bash
+npm install
+npm run dev      # Entwicklungsserver
+npm test         # Konjugator und Lernlogik
+npm run build    # Inhalte prüfen, Typen prüfen, nach dist/ bauen
+```
+
+## Veröffentlichen
+
+`.github/workflows/deploy.yml` baut bei jedem Push auf `main` und veröffentlicht `dist/` auf GitHub Pages (im Repository unter Settings → Pages als Quelle „GitHub Actions“ wählen).
+
+## Auf Android installieren
+
+Seite in Chrome öffnen → Menü ⋮ → „App installieren“ (oder „Zum Startbildschirm hinzufügen“). Sprech-Aufgaben brauchen Internet und die Mikrofon-Erlaubnis.

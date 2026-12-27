@@ -1,0 +1,173 @@
+{
+ "n": 19,
+ "title": "Meinungen, Gesellschaft und Politik",
+ "es": "Yo no creo que...",
+ "level": "B1",
+ "goals": [
+  "Ich kann meine Meinung äußern und begründen.",
+  "Ich kann zustimmen, widersprechen und Zweifel ausdrücken.",
+  "Ich kann Vor- und Nachteile abwägen und eine Argumentation gliedern.",
+  "Ich kann über aktuelle gesellschaftliche Themen sprechen."
+ ],
+ "tenses": ["subj"],
+ "uses": [],
+ "grammar": [
+  {
+   "title": "Meinung, Gewissheit und Zweifel: Indikativ oder Subjuntivo?",
+   "html": "<p>Wenn du etwas als deine Meinung oder als Tatsache hinstellst, steht nach <b>que</b> der <b>Indikativ</b>. Sobald du die Aussage verneinst oder anzweifelst, steht der <b>Subjuntivo</b>, denn dann behauptest du den Inhalt des Nebensatzes nicht mehr.</p><table><tr><th>+ Indikativ</th><th>+ Subjuntivo</th></tr><tr><td><b>creo / pienso / opino que</b></td><td><b>no creo / no pienso que</b></td></tr><tr><td><b>me parece que</b></td><td><b>no me parece que</b></td></tr><tr><td><b>es verdad / es cierto que</b></td><td><b>no es verdad / no es cierto que</b></td></tr><tr><td><b>está claro que</b></td><td><b>dudo que</b></td></tr><tr><td></td><td><b>es posible que, puede que</b></td></tr></table><ul><li><i>Creo que el gobierno <b>tiene</b> razón.</i> – Ich glaube, dass die Regierung recht hat.</li><li><i>No creo que el gobierno <b>tenga</b> razón.</i> – Ich glaube nicht, dass die Regierung recht hat.</li><li><i>Es verdad que <b>hay</b> mucha pobreza.</i> – Es stimmt, dass es viel Armut gibt.</li><li><i>No es verdad que todos <b>sean</b> corruptos.</i> – Es stimmt nicht, dass alle korrupt sind.</li><li><i>Puede que <b>ganen</b> las elecciones.</i> – Kann sein, dass sie die Wahlen gewinnen.</li></ul><p><b>Typische Fehler:</b> Im Deutschen ändert sich nach „ich glaube nicht, dass“ nichts, im Spanischen schon. Umgekehrt steht nach bejahtem <i>creo que</i> nie der Subjuntivo, auch wenn du unsicher bist. <i>Es posible que</i> und <i>puede que</i> verlangen immer den Subjuntivo, auch ohne Verneinung. Und: <i>me parece que</i> (Meinung, Indikativ) ist nicht dasselbe wie <i>me parece bien / mal que</i> (Bewertung, Subjuntivo).</p>"
+  },
+  {
+   "title": "Zustimmen, widersprechen, einräumen und gliedern",
+   "html": "<p><b>Zustimmung und Widerspruch:</b> <i>Estoy de acuerdo <b>con</b> Ana / contigo</i> (mit Ana / mit dir einverstanden), <i>Estoy de acuerdo <b>en</b> que hay un problema</i> (einig, dass es ein Problem gibt), <i>Tienes razón</i> (du hast recht). Höflich widersprechen: <i>No estoy de acuerdo</i> (ich bin nicht einverstanden), <i>Yo no lo veo así</i> (ich sehe das nicht so). Achtung: Es heißt <b>estoy</b> de acuerdo und <b>tengo</b> razón, nie <i>soy de acuerdo</i> oder <i>estoy razón</i>.</p><p><b>Einräumen und Entgegensetzen:</b></p><ul><li><b>aunque</b> + Indikativ (obwohl, bei Tatsachen): <i>Aunque es caro, vale la pena.</i> – Obwohl es teuer ist, lohnt es sich.</li><li><b>a pesar de</b> + Nomen / Infinitiv (trotz): <i>A pesar de la crisis, la gente sale.</i> – Trotz der Krise gehen die Leute aus. / <i>A pesar de ganar poco, es feliz.</i> – Obwohl er wenig verdient, ist er glücklich.</li><li><b>sin embargo</b> (trotzdem, jedoch) und <b>en cambio</b> (dagegen) stehen zwischen zwei Sätzen: <i>Yo voté; mi hermano, en cambio, no.</i> – Ich habe gewählt, mein Bruder dagegen nicht.</li></ul><p>Nach <i>a pesar de</i> folgt kein konjugiertes Verb, nach <i>aunque</i> kein Infinitiv.</p><p><b>Eine Argumentation gliedern:</b> <i>en primer lugar … en segundo lugar</i> (erstens … zweitens), <i>además</i> (außerdem), <i>por un lado … por otro (lado)</i> (einerseits … andererseits), <i>por lo tanto</i> (folglich), <i>en resumen</i> (kurz gesagt).</p><p><b>lo que + Verb</b> bedeutet „das, was“ und hebt einen Punkt hervor:</p><ul><li><i><b>Lo que</b> más me preocupa es la violencia.</i> – Was mir am meisten Sorgen macht, ist die Gewalt.</li><li><i>No entiendo <b>lo que</b> propone el ministro.</i> – Ich verstehe nicht, was der Minister vorschlägt.</li></ul><p>Deutsche sagen hier oft fälschlich <i>qué</i> oder nur <i>que</i>. <i>Qué</i> mit Akzent steht nur in (indirekten) Fragen.</p>"
+  },
+  {
+   "title": "Unbestimmte Wörter und doppelte Verneinung",
+   "html": "<table><tr><th>bejaht</th><th>verneint</th></tr><tr><td><b>alguien</b> (jemand)</td><td><b>nadie</b> (niemand)</td></tr><tr><td><b>algo</b> (etwas)</td><td><b>nada</b> (nichts)</td></tr><tr><td><b>algún, alguna</b> (irgendein)</td><td><b>ningún, ninguna</b> (kein)</td></tr><tr><td><b>siempre</b> (immer)</td><td><b>nunca</b> (nie)</td></tr><tr><td><b>también</b> (auch)</td><td><b>tampoco</b> (auch nicht)</td></tr><tr><td><b>o … o</b> (entweder … oder)</td><td><b>ni … ni</b> (weder … noch)</td></tr></table><p>Steht das Verneinungswort <b>hinter</b> dem Verb, braucht das Verb zusätzlich <b>no</b>. Diese doppelte Verneinung ist im Spanischen Pflicht und hebt sich nicht auf. Steht das Wort <b>vor</b> dem Verb, entfällt <i>no</i>.</p><ul><li><i><b>No</b> vino <b>nadie</b>.</i> = <i><b>Nadie</b> vino.</i> – Niemand ist gekommen.</li><li><i>El gobierno <b>no</b> ha hecho <b>nada</b>.</i> – Die Regierung hat nichts getan.</li><li><i><b>No</b> conozco a <b>ningún</b> político.</i> – Ich kenne keinen Politiker.</li><li><i><b>No</b> me gusta <b>ni</b> este partido <b>ni</b> el otro.</i> – Mir gefällt weder diese Partei noch die andere.</li><li><i>Yo <b>tampoco</b> voté.</i> – Ich habe auch nicht gewählt.</li></ul><p><b>Typische Fehler:</b> <i>Vino nadie</i> oder <i>He hecho nada</i> ohne <i>no</i> sind falsch. Vor maskulinen Nomen heißt es <b>algún</b> und <b>ningún</b> (verkürzt, mit Akzent), allein stehend <i>alguno, ninguno</i>. <i>Ningún</i> steht fast immer im Singular: <i>ningún problema</i>. Personen als Objekt brauchen <b>a</b>: <i>No vi a nadie.</i></p><p><b>cualquier</b> + Nomen bedeutet „jeder beliebige“: <i>Cualquier ciudadano puede votar.</i> – Jeder Bürger kann wählen. <b>todo</b> richtet sich nach dem Nomen: <i>todo el país</i> (das ganze Land), <i>todas las personas</i> (alle Menschen).</p>"
+  }
+ ],
+ "vocab": [
+  {
+   "topic": "u19-sociedad",
+   "title": "Gesellschaft, Politik und Rechte",
+   "kind": "noun",
+   "items": [
+    {"es": "el gobierno", "de": "die Regierung", "ex": "No creo que el gobierno baje los precios.", "exDe": "Ich glaube nicht, dass die Regierung die Preise senkt.", "w": "gobierno"},
+    {"es": "el presidente", "de": "der Präsident", "ex": "El presidente habló anoche por televisión.", "exDe": "Der Präsident hat gestern Abend im Fernsehen gesprochen.", "w": "presidente"},
+    {"es": "el partido político", "de": "die (politische) Partei", "ex": "Ella fundó un partido político en 2015.", "exDe": "Sie hat 2015 eine Partei gegründet.", "w": "partido político"},
+    {"es": "las elecciones", "de": "die Wahlen", "ex": "Las últimas elecciones fueron en octubre.", "exDe": "Die letzten Wahlen waren im Oktober.", "w": "elecciones"},
+    {"es": "el voto", "de": "die Stimme (bei einer Wahl)", "ex": "Cada voto cuenta, aunque muchos no lo creen.", "exDe": "Jede Stimme zählt, obwohl viele das nicht glauben.", "w": "voto"},
+    {"es": "el político", "de": "der Politiker", "ex": "Ese político prometió mucho y no hizo nada.", "exDe": "Dieser Politiker hat viel versprochen und nichts getan.", "w": "político"},
+    {"es": "el ciudadano", "de": "der Bürger", "ex": "Cualquier ciudadano puede participar en el debate.", "exDe": "Jeder Bürger kann an der Debatte teilnehmen.", "w": "ciudadano"},
+    {"es": "la democracia", "de": "die Demokratie", "ex": "La democracia volvió al país en 1983.", "exDe": "Die Demokratie kehrte 1983 in das Land zurück.", "w": "democracia"},
+    {"es": "la dictadura", "de": "die Diktatur", "ex": "Mis abuelos vivieron muchos años bajo una dictadura.", "exDe": "Meine Großeltern haben viele Jahre unter einer Diktatur gelebt.", "w": "dictadura"},
+    {"es": "el derecho", "de": "das Recht", "ex": "Todos tenemos derecho a decir lo que pensamos.", "exDe": "Wir alle haben das Recht zu sagen, was wir denken.", "w": "derecho"},
+    {"es": "la igualdad", "de": "die Gleichheit, die Gleichberechtigung", "ex": "Luchaban por la igualdad entre hombres y mujeres.", "exDe": "Sie kämpften für die Gleichberechtigung von Männern und Frauen.", "w": "igualdad"},
+    {"es": "la libertad", "de": "die Freiheit", "ex": "Sin libertad de prensa no hay democracia.", "exDe": "Ohne Pressefreiheit gibt es keine Demokratie.", "w": "libertad"},
+    {"es": "la justicia", "de": "die Gerechtigkeit; die Justiz", "ex": "La gente salió a la calle a pedir justicia.", "exDe": "Die Leute gingen auf die Straße, um Gerechtigkeit zu fordern.", "w": "justicia"},
+    {"es": "la pobreza", "de": "die Armut", "ex": "Es verdad que la pobreza ha aumentado.", "exDe": "Es stimmt, dass die Armut zugenommen hat.", "w": "pobreza"},
+    {"es": "la riqueza", "de": "der Reichtum", "ex": "La riqueza del país está en muy pocas manos.", "exDe": "Der Reichtum des Landes liegt in sehr wenigen Händen.", "w": "riqueza"},
+    {"es": "la inmigración", "de": "die Einwanderung", "ex": "La inmigración era el tema principal del debate.", "exDe": "Die Einwanderung war das Hauptthema der Debatte.", "w": "inmigración"},
+    {"es": "la violencia", "de": "die Gewalt", "ex": "No creo que la violencia sea la solución.", "exDe": "Ich glaube nicht, dass Gewalt die Lösung ist.", "w": "violencia"},
+    {"es": "la corrupción", "de": "die Korruption", "ex": "El ministro renunció por un caso de corrupción.", "exDe": "Der Minister ist wegen eines Korruptionsfalls zurückgetreten.", "w": "corrupción"},
+    {"es": "la paz", "de": "der Frieden", "ex": "Los dos países firmaron la paz en 1998.", "exDe": "Die beiden Länder schlossen 1998 Frieden.", "w": "paz"},
+    {"es": "la guerra", "de": "der Krieg", "ex": "Su abuelo lo perdió todo durante la guerra.", "exDe": "Sein Großvater hat im Krieg alles verloren.", "w": "guerra"},
+    {"es": "la manifestación", "de": "die Demonstration", "ex": "Ayer hubo una manifestación enorme en el centro.", "exDe": "Gestern gab es eine riesige Demonstration im Zentrum.", "w": "manifestación"},
+    {"es": "la crisis", "de": "die Krise", "ex": "Durante la crisis mucha gente perdió su trabajo.", "exDe": "Während der Krise haben viele Leute ihre Arbeit verloren.", "w": "crisis"},
+    {"es": "la sociedad", "de": "die Gesellschaft", "ex": "Dudo que la sociedad cambie tan rápido.", "exDe": "Ich bezweifle, dass sich die Gesellschaft so schnell ändert.", "w": "sociedad"},
+    {"es": "la mayoría", "de": "die Mehrheit", "ex": "La mayoría votó en contra de la reforma.", "exDe": "Die Mehrheit hat gegen die Reform gestimmt.", "w": "mayoría"}
+   ]
+  },
+  {
+   "topic": "u19-opinion",
+   "title": "Meinung, Zustimmung und Argumentation",
+   "kind": "other",
+   "items": [
+    {"es": "en mi opinión", "de": "meiner Meinung nach", "ex": "En mi opinión, el gobierno lo hizo mal.", "exDe": "Meiner Meinung nach hat die Regierung es schlecht gemacht.", "w": "En mi opinión"},
+    {"es": "desde mi punto de vista", "de": "aus meiner Sicht", "ex": "Desde mi punto de vista, fue un error.", "exDe": "Aus meiner Sicht war es ein Fehler.", "w": "Desde mi punto de vista"},
+    {"es": "para mí", "de": "für mich, meiner Ansicht nach", "ex": "Para mí, la educación es lo más importante.", "exDe": "Für mich ist die Bildung das Wichtigste.", "w": "Para mí"},
+    {"es": "estoy de acuerdo", "de": "ich bin einverstanden, ich stimme zu", "ex": "Estoy de acuerdo contigo en casi todo.", "exDe": "Ich stimme dir in fast allem zu.", "w": "Estoy de acuerdo"},
+    {"es": "no estoy de acuerdo", "de": "ich bin nicht einverstanden, ich stimme nicht zu", "ex": "Lo siento, pero no estoy de acuerdo con eso.", "exDe": "Tut mir leid, aber damit bin ich nicht einverstanden.", "w": "no estoy de acuerdo"},
+    {"es": "tienes razón", "de": "du hast recht", "ex": "Tienes razón, no lo había pensado así.", "exDe": "Du hast recht, so hatte ich das nicht gesehen.", "w": "Tienes razón"},
+    {"es": "estoy a favor de", "de": "ich bin für", "ex": "Estoy a favor de cerrar el centro a los carros.", "exDe": "Ich bin dafür, das Zentrum für Autos zu sperren.", "w": "Estoy a favor de"},
+    {"es": "estoy en contra de", "de": "ich bin gegen", "ex": "Estoy en contra de esa ley desde el principio.", "exDe": "Ich bin von Anfang an gegen dieses Gesetz.", "w": "Estoy en contra de"},
+    {"es": "por un lado", "de": "einerseits", "ex": "Por un lado me gusta, pero es carísimo.", "exDe": "Einerseits gefällt es mir, aber es ist sehr teuer.", "w": "Por un lado"},
+    {"es": "por otro lado", "de": "andererseits", "ex": "El carro es cómodo; por otro lado, contamina mucho.", "exDe": "Das Auto ist bequem; andererseits verschmutzt es die Luft sehr.", "w": "por otro lado"},
+    {"es": "en primer lugar", "de": "erstens, zunächst", "ex": "En primer lugar, quiero darles las gracias a todos.", "exDe": "Zunächst möchte ich Ihnen allen danken.", "w": "En primer lugar"},
+    {"es": "en segundo lugar", "de": "zweitens", "ex": "En segundo lugar, nadie nos pidió nuestra opinión.", "exDe": "Zweitens hat uns niemand nach unserer Meinung gefragt.", "w": "En segundo lugar"},
+    {"es": "en cambio", "de": "dagegen, hingegen", "ex": "Yo voté; mi hermano, en cambio, se quedó en casa.", "exDe": "Ich habe gewählt; mein Bruder dagegen ist zu Hause geblieben.", "w": "en cambio"},
+    {"es": "por lo tanto", "de": "folglich, daher", "ex": "Nadie ganó; por lo tanto, repitieron las elecciones.", "exDe": "Niemand hat gewonnen; folglich wurden die Wahlen wiederholt.", "w": "por lo tanto"},
+    {"es": "es decir", "de": "das heißt", "ex": "Perdieron la mayoría, es decir, cambió el gobierno.", "exDe": "Sie haben die Mehrheit verloren, das heißt, die Regierung hat gewechselt.", "w": "es decir"},
+    {"es": "en resumen", "de": "kurz gesagt, zusammenfassend", "ex": "En resumen, nadie quedó contento con la reforma.", "exDe": "Kurz gesagt: Niemand war mit der Reform zufrieden.", "w": "En resumen"},
+    {"es": "de hecho", "de": "tatsächlich, in der Tat", "ex": "No es caro; de hecho, es casi gratis.", "exDe": "Es ist nicht teuer; tatsächlich ist es fast umsonst.", "w": "de hecho"},
+    {"es": "en realidad", "de": "in Wirklichkeit, eigentlich", "ex": "Parecía muy seguro, pero en realidad tenía dudas.", "exDe": "Er wirkte sehr sicher, aber in Wirklichkeit hatte er Zweifel.", "w": "en realidad"},
+    {"es": "sobre todo", "de": "vor allem", "ex": "La crisis afectó sobre todo a los jóvenes.", "exDe": "Die Krise hat vor allem die jungen Leute getroffen.", "w": "sobre todo"},
+    {"es": "al contrario", "de": "im Gegenteil", "ex": "No me molesta; al contrario, me parece bien.", "exDe": "Es stört mich nicht; im Gegenteil, ich finde es gut.", "w": "al contrario"},
+    {"es": "depende de", "de": "es hängt ab von, es kommt an auf", "ex": "Todo depende de quién gane las elecciones.", "exDe": "Alles hängt davon ab, wer die Wahlen gewinnt.", "w": "depende de"},
+    {"es": "a pesar de", "de": "trotz", "ex": "Salieron a protestar a pesar de la lluvia.", "exDe": "Sie gingen trotz des Regens protestieren.", "w": "a pesar de"},
+    {"es": "sin duda", "de": "zweifellos, ohne Zweifel", "ex": "Fue, sin duda, el mejor presidente del siglo.", "exDe": "Er war zweifellos der beste Präsident des Jahrhunderts.", "w": "sin duda"},
+    {"es": "la verdad es que", "de": "ehrlich gesagt, eigentlich", "ex": "La verdad es que no entiendo de política.", "exDe": "Ehrlich gesagt verstehe ich nichts von Politik.", "w": "La verdad es que"}
+   ]
+  },
+  {
+   "topic": "u19-publico",
+   "title": "Adjektive: Gesellschaft und öffentliches Leben",
+   "kind": "adj",
+   "items": [
+    {"es": "político", "de": "politisch", "ex": "Fue una decisión política, no personal.", "exDe": "Es war eine politische Entscheidung, keine persönliche.", "w": "política"},
+    {"es": "social", "de": "sozial, gesellschaftlich", "ex": "La pobreza es un problema social muy serio.", "exDe": "Die Armut ist ein sehr ernstes gesellschaftliches Problem.", "w": "social"},
+    {"es": "público", "de": "öffentlich", "ex": "El transporte público mejoró mucho el año pasado.", "exDe": "Der öffentliche Verkehr ist letztes Jahr viel besser geworden.", "w": "público"},
+    {"es": "privado", "de": "privat", "ex": "Estudió en un colegio privado de Lima.", "exDe": "Er ist in Lima auf eine Privatschule gegangen.", "w": "privado"},
+    {"es": "nacional", "de": "national, landesweit", "ex": "Ayer hubo una huelga nacional de maestros.", "exDe": "Gestern gab es einen landesweiten Lehrerstreik.", "w": "nacional"},
+    {"es": "internacional", "de": "international", "ex": "Trabajaba para una organización internacional en Ginebra.", "exDe": "Sie arbeitete für eine internationale Organisation in Genf.", "w": "internacional"},
+    {"es": "extranjero", "de": "ausländisch", "ex": "Muchas empresas extranjeras llegaron en los años noventa.", "exDe": "Viele ausländische Firmen kamen in den Neunzigerjahren.", "w": "extranjeras"},
+    {"es": "local", "de": "lokal, örtlich", "ex": "No creo que el gobierno local tenga suficiente dinero.", "exDe": "Ich glaube nicht, dass die Lokalregierung genug Geld hat.", "w": "local"},
+    {"es": "mundial", "de": "weltweit, Welt-", "ex": "El hambre sigue siendo un problema mundial.", "exDe": "Der Hunger ist weiterhin ein weltweites Problem.", "w": "mundial"},
+    {"es": "pobre", "de": "arm", "ex": "Mi abuela creció en un barrio muy pobre.", "exDe": "Meine Großmutter ist in einem sehr armen Viertel aufgewachsen.", "w": "pobre"},
+    {"es": "libre", "de": "frei", "ex": "Por fin hubo elecciones libres en el país.", "exDe": "Endlich gab es freie Wahlen im Land.", "w": "libres"},
+    {"es": "igual", "de": "gleich", "ex": "Todos somos iguales ante la ley.", "exDe": "Vor dem Gesetz sind wir alle gleich.", "w": "iguales"},
+    {"es": "democrático", "de": "demokratisch", "ex": "Dudo que ese país sea realmente democrático.", "exDe": "Ich bezweifle, dass dieses Land wirklich demokratisch ist.", "w": "democrático"},
+    {"es": "corrupto", "de": "korrupt", "ex": "Dicen que el presidente anterior era corrupto.", "exDe": "Man sagt, der vorige Präsident sei korrupt gewesen.", "w": "corrupto"},
+    {"es": "pacífico", "de": "friedlich", "ex": "La manifestación de ayer fue totalmente pacífica.", "exDe": "Die Demonstration gestern war völlig friedlich.", "w": "pacífica"},
+    {"es": "violento", "de": "gewalttätig, gewaltsam", "ex": "Es posible que la protesta se vuelva violenta.", "exDe": "Es ist möglich, dass der Protest gewalttätig wird.", "w": "violenta"},
+    {"es": "actual", "de": "gegenwärtig, derzeitig", "ex": "El gobierno actual ganó con muy pocos votos.", "exDe": "Die derzeitige Regierung hat mit sehr wenigen Stimmen gewonnen.", "w": "actual", "alt": "Falscher Freund: „aktuell“ ja, aber nie „eigentlich“ (engl. actual)."},
+    {"es": "solidario", "de": "solidarisch, hilfsbereit", "ex": "Después del terremoto la gente fue muy solidaria.", "exDe": "Nach dem Erdbeben waren die Leute sehr solidarisch.", "w": "solidaria"},
+    {"es": "tolerante", "de": "tolerant", "ex": "Mis abuelos eran menos tolerantes que mis padres.", "exDe": "Meine Großeltern waren weniger tolerant als meine Eltern.", "w": "tolerantes"},
+    {"es": "conservador", "de": "konservativ", "ex": "Mi tío siempre votó por el partido conservador.", "exDe": "Mein Onkel hat immer die konservative Partei gewählt.", "w": "conservador"},
+    {"es": "liberal", "de": "liberal", "ex": "No me parece que sea un político liberal.", "exDe": "Ich finde nicht, dass er ein liberaler Politiker ist.", "w": "liberal"},
+    {"es": "oficial", "de": "offiziell, amtlich", "ex": "Todavía no hay resultados oficiales de las elecciones.", "exDe": "Es gibt noch keine offiziellen Wahlergebnisse.", "w": "oficiales"},
+    {"es": "polémico", "de": "umstritten", "ex": "El presidente firmó una ley muy polémica.", "exDe": "Der Präsident hat ein sehr umstrittenes Gesetz unterzeichnet.", "w": "polémica"},
+    {"es": "humano", "de": "menschlich, Menschen-", "ex": "Hay que respetar siempre los derechos humanos.", "exDe": "Man muss die Menschenrechte immer achten.", "w": "humanos"}
+   ]
+  }
+ ],
+ "sentences": [
+  {"es": "Creo que el gobierno tiene que hacer mucho más.", "de": "Ich glaube, dass die Regierung viel mehr tun muss.", "form": "tiene", "verb": "tener", "tense": "pres", "person": 2},
+  {"es": "No creo que el gobierno tenga la culpa de todo.", "de": "Ich glaube nicht, dass die Regierung an allem schuld ist.", "form": "tenga", "verb": "tener", "tense": "subj", "person": 2},
+  {"es": "Pienso que los políticos hablan demasiado y hacen poco.", "de": "Ich denke, dass die Politiker zu viel reden und wenig tun.", "form": "hablan", "verb": "hablar", "tense": "pres", "person": 5},
+  {"es": "No pienso que los políticos hablen claro con la gente.", "de": "Ich denke nicht, dass die Politiker mit den Leuten Klartext reden.", "form": "hablen", "verb": "hablar", "tense": "subj", "person": 5},
+  {"es": "Me parece que la corrupción es un problema enorme.", "de": "Mir scheint, dass die Korruption ein riesiges Problem ist.", "form": "es", "verb": "ser", "tense": "pres", "person": 2},
+  {"es": "No me parece que la reforma sea una buena idea.", "de": "Ich finde nicht, dass die Reform eine gute Idee ist.", "form": "sea", "verb": "ser", "tense": "subj", "person": 2},
+  {"es": "Es verdad que mucha gente vive en la pobreza.", "de": "Es stimmt, dass viele Menschen in Armut leben.", "form": "vive", "verb": "vivir", "tense": "pres", "person": 2},
+  {"es": "No es verdad que todos los políticos sean corruptos.", "de": "Es stimmt nicht, dass alle Politiker korrupt sind.", "form": "sean", "verb": "ser", "tense": "subj", "person": 5},
+  {"es": "Es posible que mañana haya una manifestación en el centro.", "de": "Es ist möglich, dass es morgen im Zentrum eine Demonstration gibt.", "form": "haya", "verb": "haber", "tense": "subj", "person": 2},
+  {"es": "Dudo que ese partido gane las próximas elecciones.", "de": "Ich bezweifle, dass diese Partei die nächsten Wahlen gewinnt.", "form": "gane", "verb": "ganar", "tense": "subj", "person": 2},
+  {"es": "Está claro que necesitamos un cambio en este país.", "de": "Es ist klar, dass wir in diesem Land einen Wandel brauchen.", "form": "necesitamos", "verb": "necesitar", "tense": "pres", "person": 3},
+  {"es": "Puede que el presidente cambie de opinión esta semana.", "de": "Kann sein, dass der Präsident diese Woche seine Meinung ändert.", "form": "cambie", "verb": "cambiar", "tense": "subj", "person": 2},
+  {"es": "Aunque es un país rico, hay mucha pobreza.", "de": "Obwohl es ein reiches Land ist, gibt es viel Armut.", "form": "Aunque", "hint": "obwohl (1 Wort)"},
+  {"es": "A pesar de la crisis, la gente sigue siendo solidaria.", "de": "Trotz der Krise sind die Leute weiterhin solidarisch.", "form": "A pesar de", "hint": "trotz (3 Wörter)"},
+  {"es": "No estoy de acuerdo con lo que dijo el ministro.", "de": "Ich bin nicht einverstanden mit dem, was der Minister gesagt hat.", "form": "con", "hint": "einverstanden mit (Präposition)"},
+  {"es": "Lo que más me preocupa es la violencia.", "de": "Was mir am meisten Sorgen macht, ist die Gewalt.", "form": "Lo que", "hint": "das, was"},
+  {"es": "No conozco a nadie de ese partido político.", "de": "Ich kenne niemanden aus dieser Partei.", "form": "nadie", "hint": "niemand(en)"},
+  {"es": "El gobierno no ha hecho nada contra la corrupción.", "de": "Die Regierung hat nichts gegen die Korruption getan.", "form": "nada", "hint": "nichts"},
+  {"es": "Ningún político dijo la verdad en el debate de anoche.", "de": "Kein Politiker hat gestern Abend in der Debatte die Wahrheit gesagt.", "form": "Ningún", "hint": "kein (vor maskulinem Nomen)"},
+  {"es": "Yo no voté el domingo, y mi hermana tampoco.", "de": "Ich habe am Sonntag nicht gewählt, und meine Schwester auch nicht.", "form": "tampoco", "hint": "auch nicht"},
+  {"es": "Cualquier ciudadano puede participar en la manifestación.", "de": "Jeder (beliebige) Bürger kann an der Demonstration teilnehmen.", "form": "Cualquier", "hint": "jeder beliebige"},
+  {"es": "Por un lado es más seguro; por otro, es carísimo.", "de": "Einerseits ist es sicherer; andererseits ist es sehr teuer.", "form": "Por un lado", "hint": "einerseits"},
+  {"es": "En primer lugar, hay que escuchar a los ciudadanos.", "de": "Erstens muss man den Bürgern zuhören.", "form": "En primer lugar", "hint": "erstens (3 Wörter)"},
+  {"es": "Somos libres; por lo tanto, cada uno decide su voto.", "de": "Wir sind frei; folglich entscheidet jeder selbst über seine Stimme.", "form": "por lo tanto", "hint": "folglich (3 Wörter)"}
+ ],
+ "dialog": {
+  "title": "Ein Zentrum ohne Autos?",
+  "lines": [
+   {"who": "Lucía", "es": "¿Has leído que quieren cerrar el centro a los coches?", "de": "Hast du gelesen, dass sie das Zentrum für Autos sperren wollen?"},
+   {"who": "Javier", "es": "Sí, y en mi opinión es una idea excelente. Hay demasiada contaminación.", "de": "Ja, und meiner Meinung nach ist das eine ausgezeichnete Idee. Es gibt zu viel Luftverschmutzung."},
+   {"who": "Lucía", "es": "Yo no lo veo así. No creo que sea justo para las tiendas.", "de": "Ich sehe das nicht so. Ich glaube nicht, dass das den Geschäften gegenüber fair ist."},
+   {"who": "Javier", "es": "Es verdad que al principio pierden clientes, pero luego la gente vuelve a pie.", "de": "Es stimmt, dass sie am Anfang Kunden verlieren, aber dann kommen die Leute zu Fuß wieder."},
+   {"who": "Lucía", "es": "Dudo que la gente mayor pueda caminar tanto. ¿Y los que viven lejos?", "de": "Ich bezweifle, dass ältere Leute so viel laufen können. Und die, die weit weg wohnen?"},
+   {"who": "Javier", "es": "En eso tienes razón. Sin embargo, el transporte público funciona bastante bien.", "de": "Da hast du recht. Trotzdem funktioniert der öffentliche Verkehr ziemlich gut."},
+   {"who": "Lucía", "es": "Puede que funcione bien aquí, pero en las afueras no pasa ningún autobús.", "de": "Kann sein, dass er hier gut funktioniert, aber am Stadtrand fährt kein einziger Bus."},
+   {"who": "Javier", "es": "Por un lado es incómodo; por otro lado, respiramos mejor. Depende de las prioridades.", "de": "Einerseits ist es unbequem; andererseits atmen wir bessere Luft. Es kommt auf die Prioritäten an."},
+   {"who": "Lucía", "es": "Lo que más me molesta es que nadie ha preguntado a los vecinos.", "de": "Was mich am meisten stört, ist, dass niemand die Anwohner gefragt hat."},
+   {"who": "Javier", "es": "Estoy de acuerdo contigo. A pesar de eso, creo que la medida es necesaria.", "de": "Da stimme ich dir zu. Trotzdem glaube ich, dass die Maßnahme notwendig ist."},
+   {"who": "Lucía", "es": "Aunque no me convence del todo, acepto que algo tiene que cambiar.", "de": "Obwohl es mich nicht ganz überzeugt, sehe ich ein, dass sich etwas ändern muss."},
+   {"who": "Javier", "es": "En resumen: menos coches, sí, pero con mejor transporte para todos.", "de": "Kurz gesagt: weniger Autos, ja, aber mit besserem Nahverkehr für alle."},
+   {"who": "Lucía", "es": "Exacto. ¡Por fin estamos de acuerdo en algo! ¿Pedimos el postre?", "de": "Genau. Endlich sind wir uns in etwas einig! Bestellen wir den Nachtisch?"}
+  ],
+  "questions": [
+   {"q": "Warum findet Javier die Sperrung des Zentrums gut?", "options": ["Weil es zu viel Luftverschmutzung gibt.", "Weil er selbst kein Auto hat.", "Weil die Geschäfte dann mehr verkaufen."], "answer": "Weil es zu viel Luftverschmutzung gibt."},
+   {"q": "Was bezweifelt Lucía?", "options": ["Dass es im Zentrum Luftverschmutzung gibt.", "Dass ältere Menschen so viel zu Fuß gehen können.", "Dass die Geschäfte am Anfang Kunden verlieren."], "answer": "Dass ältere Menschen so viel zu Fuß gehen können."},
+   {"q": "Was stört Lucía am meisten?", "options": ["Dass die Busse im Zentrum zu teuer sind.", "Dass Javier ihr nie recht gibt.", "Dass niemand die Anwohner gefragt hat."], "answer": "Dass niemand die Anwohner gefragt hat."},
+   {"q": "Worauf einigen sich die beiden am Ende?", "options": ["Alles soll so bleiben, wie es ist.", "Weniger Autos, aber mit besserem Nahverkehr für alle.", "Das Zentrum soll nur am Wochenende gesperrt werden."], "answer": "Weniger Autos, aber mit besserem Nahverkehr für alle."}
+  ]
+ }
+}

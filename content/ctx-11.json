@@ -1,0 +1,1768 @@
+[
+ {
+  "group": "ctx",
+  "title": "Verben im Kontext",
+  "items": [
+   {
+    "es": "Toco la guitarra en una banda los fines de semana.",
+    "de": "Ich spiele am Wochenende in einer Band Gitarre.",
+    "verb": "tocar",
+    "tense": "pres",
+    "person": 0,
+    "form": "Toco"
+   },
+   {
+    "es": "Mis hijos tocan el piano todos los días después de clase.",
+    "de": "Meine Kinder spielen jeden Tag nach dem Unterricht Klavier.",
+    "verb": "tocar",
+    "tense": "pres",
+    "person": 5,
+    "form": "tocan"
+   },
+   {
+    "es": "Ahora mismo mi hermana está tocando el violín en su cuarto.",
+    "de": "Meine Schwester spielt gerade in ihrem Zimmer Geige.",
+    "verb": "tocar",
+    "tense": "prog",
+    "person": 2,
+    "form": "está tocando"
+   },
+   {
+    "es": "Los músicos están tocando mi canción favorita ahora mismo.",
+    "de": "Die Musiker spielen gerade mein Lieblingslied.",
+    "verb": "tocar",
+    "tense": "prog",
+    "person": 5,
+    "form": "están tocando"
+   },
+   {
+    "es": "Anoche toqué la puerta, pero nadie abrió.",
+    "de": "Gestern Abend habe ich an die Tür geklopft, aber niemand hat aufgemacht.",
+    "verb": "tocar",
+    "tense": "indef",
+    "person": 0,
+    "form": "toqué"
+   },
+   {
+    "es": "El sábado pasado tocamos en la boda de mi prima.",
+    "de": "Letzten Samstag haben wir auf der Hochzeit meiner Cousine gespielt.",
+    "verb": "tocar",
+    "tense": "indef",
+    "person": 3,
+    "form": "tocamos"
+   },
+   {
+    "es": "De niño tocabas la flauta en la escuela, ¿verdad?",
+    "de": "Als Kind hast du in der Schule Flöte gespielt, oder?",
+    "verb": "tocar",
+    "tense": "imperf",
+    "person": 1,
+    "form": "tocabas"
+   },
+   {
+    "es": "Mi abuelo siempre tocaba el acordeón en las fiestas.",
+    "de": "Mein Großvater spielte auf den Festen immer Akkordeon.",
+    "verb": "tocar",
+    "tense": "imperf",
+    "person": 2,
+    "form": "tocaba"
+   },
+   {
+    "es": "Nunca he tocado un instrumento en mi vida.",
+    "de": "Ich habe in meinem Leben noch nie ein Instrument gespielt.",
+    "verb": "tocar",
+    "tense": "perf",
+    "person": 0,
+    "form": "he tocado"
+   },
+   {
+    "es": "¿Alguna vez has tocado una serpiente?",
+    "de": "Hast du schon einmal eine Schlange angefasst?",
+    "verb": "tocar",
+    "tense": "perf",
+    "person": 1,
+    "form": "has tocado"
+   },
+   {
+    "es": "Cuando llegamos, los músicos ya habían tocado tres canciones.",
+    "de": "Als wir ankamen, hatten die Musiker schon drei Lieder gespielt.",
+    "verb": "tocar",
+    "tense": "plus",
+    "person": 5,
+    "form": "habían tocado"
+   },
+   {
+    "es": "Antes de ese concierto, yo nunca había tocado frente a tanta gente.",
+    "de": "Vor diesem Konzert hatte ich noch nie vor so vielen Leuten gespielt.",
+    "verb": "tocar",
+    "tense": "plus",
+    "person": 0,
+    "form": "había tocado"
+   },
+   {
+    "es": "Mañana tocaremos en un bar del centro.",
+    "de": "Morgen werden wir in einer Bar in der Innenstadt spielen.",
+    "verb": "tocar",
+    "tense": "fut",
+    "person": 3,
+    "form": "tocaremos"
+   },
+   {
+    "es": "El próximo mes la banda tocará en Bogotá.",
+    "de": "Nächsten Monat wird die Band in Bogotá spielen.",
+    "verb": "tocar",
+    "tense": "fut",
+    "person": 2,
+    "form": "tocará"
+   },
+   {
+    "es": "Yo en tu lugar no tocaría ese cable.",
+    "de": "Ich an deiner Stelle würde dieses Kabel nicht anfassen.",
+    "verb": "tocar",
+    "tense": "cond",
+    "person": 0,
+    "form": "tocaría"
+   },
+   {
+    "es": "¿Tocarías una canción para mi abuela, por favor?",
+    "de": "Würdest du bitte ein Lied für meine Großmutter spielen?",
+    "verb": "tocar",
+    "tense": "cond",
+    "person": 1,
+    "form": "Tocarías"
+   },
+   {
+    "es": "Toca el timbre dos veces, por favor.",
+    "de": "Klingle bitte zweimal.",
+    "verb": "tocar",
+    "tense": "imp",
+    "person": 1,
+    "form": "Toca"
+   },
+   {
+    "es": "Toquen algo alegre para la fiesta.",
+    "de": "Spielt etwas Fröhliches für die Party.",
+    "verb": "tocar",
+    "tense": "imp",
+    "person": 5,
+    "form": "Toquen"
+   },
+   {
+    "es": "No quiero que el niño toque la estufa caliente.",
+    "de": "Ich will nicht, dass das Kind den heißen Herd anfasst.",
+    "verb": "tocar",
+    "tense": "subj",
+    "person": 2,
+    "form": "toque"
+   },
+   {
+    "es": "Ojalá toquen mi canción favorita esta noche.",
+    "de": "Hoffentlich spielen sie heute Abend mein Lieblingslied.",
+    "verb": "tocar",
+    "tense": "subj",
+    "person": 5,
+    "form": "toquen"
+   },
+   {
+    "es": "Al final de la gira ya habremos tocado en diez ciudades.",
+    "de": "Bis zum Ende der Tournee werden wir schon in zehn Städten gespielt haben.",
+    "verb": "tocar",
+    "tense": "futp",
+    "person": 3,
+    "form": "habremos tocado"
+   },
+   {
+    "es": "Para las once ya habré tocado todas mis canciones.",
+    "de": "Bis elf Uhr werde ich schon alle meine Lieder gespielt haben.",
+    "verb": "tocar",
+    "tense": "futp",
+    "person": 0,
+    "form": "habré tocado"
+   },
+   {
+    "es": "Entro a trabajar a las ocho todos los días.",
+    "de": "Ich fange jeden Tag um acht Uhr an zu arbeiten.",
+    "verb": "entrar",
+    "tense": "pres",
+    "person": 0,
+    "form": "Entro"
+   },
+   {
+    "es": "Los niños entran a la escuela a las siete y media.",
+    "de": "Die Kinder gehen um halb acht in die Schule.",
+    "verb": "entrar",
+    "tense": "pres",
+    "person": 5,
+    "form": "entran"
+   },
+   {
+    "es": "Ahora mismo estamos entrando al cine, te llamo después.",
+    "de": "Wir gehen gerade ins Kino, ich rufe dich später an.",
+    "verb": "entrar",
+    "tense": "prog",
+    "person": 3,
+    "form": "estamos entrando"
+   },
+   {
+    "es": "Mira, el tren está entrando a la estación en este momento.",
+    "de": "Schau, der Zug fährt gerade in den Bahnhof ein.",
+    "verb": "entrar",
+    "tense": "prog",
+    "person": 2,
+    "form": "está entrando"
+   },
+   {
+    "es": "Ayer entré a la tienda y compré unos zapatos.",
+    "de": "Gestern bin ich in den Laden gegangen und habe Schuhe gekauft.",
+    "verb": "entrar",
+    "tense": "indef",
+    "person": 0,
+    "form": "entré"
+   },
+   {
+    "es": "Anoche unos ladrones entraron a la casa de mi vecino.",
+    "de": "Letzte Nacht sind Einbrecher in das Haus meines Nachbarn eingedrungen.",
+    "verb": "entrar",
+    "tense": "indef",
+    "person": 5,
+    "form": "entraron"
+   },
+   {
+    "es": "Antes mi papá entraba al trabajo a las seis.",
+    "de": "Früher fing mein Vater um sechs Uhr mit der Arbeit an.",
+    "verb": "entrar",
+    "tense": "imperf",
+    "person": 2,
+    "form": "entraba"
+   },
+   {
+    "es": "De niños siempre entrábamos por la ventana de la cocina.",
+    "de": "Als Kinder sind wir immer durch das Küchenfenster hineingeklettert.",
+    "verb": "entrar",
+    "tense": "imperf",
+    "person": 3,
+    "form": "entrábamos"
+   },
+   {
+    "es": "¿Ya has entrado a ese museo nuevo del centro?",
+    "de": "Warst du schon in diesem neuen Museum in der Innenstadt?",
+    "verb": "entrar",
+    "tense": "perf",
+    "person": 1,
+    "form": "has entrado"
+   },
+   {
+    "es": "Todavía no he entrado a la página del banco.",
+    "de": "Ich bin noch nicht auf die Seite der Bank gegangen.",
+    "verb": "entrar",
+    "tense": "perf",
+    "person": 0,
+    "form": "he entrado"
+   },
+   {
+    "es": "Cuando llegué al teatro, todos ya habían entrado a la sala.",
+    "de": "Als ich am Theater ankam, waren alle schon in den Saal gegangen.",
+    "verb": "entrar",
+    "tense": "plus",
+    "person": 5,
+    "form": "habían entrado"
+   },
+   {
+    "es": "Cuando me mudé, mi hermana ya había entrado a la universidad.",
+    "de": "Als ich umzog, hatte meine Schwester schon mit dem Studium begonnen.",
+    "verb": "entrar",
+    "tense": "plus",
+    "person": 2,
+    "form": "había entrado"
+   },
+   {
+    "es": "El próximo año entraré a la universidad.",
+    "de": "Nächstes Jahr werde ich an die Universität gehen.",
+    "verb": "entrar",
+    "tense": "fut",
+    "person": 0,
+    "form": "entraré"
+   },
+   {
+    "es": "Mañana entrarás gratis al museo con este boleto.",
+    "de": "Morgen wirst du mit diesem Ticket kostenlos ins Museum kommen.",
+    "verb": "entrar",
+    "tense": "fut",
+    "person": 1,
+    "form": "entrarás"
+   },
+   {
+    "es": "Yo en tu lugar no entraría a ese barrio de noche.",
+    "de": "Ich an deiner Stelle würde nachts nicht in dieses Viertel gehen.",
+    "verb": "entrar",
+    "tense": "cond",
+    "person": 0,
+    "form": "entraría"
+   },
+   {
+    "es": "Con más dinero entraríamos a ese restaurante tan elegante.",
+    "de": "Mit mehr Geld würden wir in dieses elegante Restaurant gehen.",
+    "verb": "entrar",
+    "tense": "cond",
+    "person": 3,
+    "form": "entraríamos"
+   },
+   {
+    "es": "Entre por la puerta principal, por favor.",
+    "de": "Kommen Sie bitte durch den Haupteingang herein.",
+    "verb": "entrar",
+    "tense": "imp",
+    "person": 2,
+    "form": "Entre"
+   },
+   {
+    "es": "Entren rápido, que hace mucho frío afuera.",
+    "de": "Kommt schnell herein, draußen ist es sehr kalt.",
+    "verb": "entrar",
+    "tense": "imp",
+    "person": 5,
+    "form": "Entren"
+   },
+   {
+    "es": "Espero que entres a la universidad que quieres.",
+    "de": "Ich hoffe, dass du an die Universität kommst, die du dir wünschst.",
+    "verb": "entrar",
+    "tense": "subj",
+    "person": 1,
+    "form": "entres"
+   },
+   {
+    "es": "Abre la ventana para que entren el aire y la luz.",
+    "de": "Mach das Fenster auf, damit Luft und Licht hereinkommen.",
+    "verb": "entrar",
+    "tense": "subj",
+    "person": 5,
+    "form": "entren"
+   },
+   {
+    "es": "Para las nueve ya habrá entrado toda la gente al estadio.",
+    "de": "Bis neun Uhr werden schon alle Leute ins Stadion gegangen sein.",
+    "verb": "entrar",
+    "tense": "futp",
+    "person": 2,
+    "form": "habrá entrado"
+   },
+   {
+    "es": "Para septiembre ya habremos entrado a clases.",
+    "de": "Bis September wird für uns der Unterricht schon begonnen haben.",
+    "verb": "entrar",
+    "tense": "futp",
+    "person": 3,
+    "form": "habremos entrado"
+   },
+   {
+    "es": "Limpio el baño todos los sábados por la mañana.",
+    "de": "Ich putze jeden Samstagmorgen das Bad.",
+    "verb": "limpiar",
+    "tense": "pres",
+    "person": 0,
+    "form": "Limpio"
+   },
+   {
+    "es": "Mi esposo limpia la cocina después de cenar.",
+    "de": "Mein Mann macht nach dem Abendessen die Küche sauber.",
+    "verb": "limpiar",
+    "tense": "pres",
+    "person": 2,
+    "form": "limpia"
+   },
+   {
+    "es": "Ahora no puedo salir, estoy limpiando toda la casa.",
+    "de": "Ich kann jetzt nicht rausgehen, ich putze gerade das ganze Haus.",
+    "verb": "limpiar",
+    "tense": "prog",
+    "person": 0,
+    "form": "estoy limpiando"
+   },
+   {
+    "es": "Mis hijos están limpiando el carro ahora mismo.",
+    "de": "Meine Kinder machen gerade das Auto sauber.",
+    "verb": "limpiar",
+    "tense": "prog",
+    "person": 5,
+    "form": "están limpiando"
+   },
+   {
+    "es": "Ayer limpiamos el garaje durante toda la tarde.",
+    "de": "Gestern haben wir den ganzen Nachmittag die Garage sauber gemacht.",
+    "verb": "limpiar",
+    "tense": "indef",
+    "person": 3,
+    "form": "limpiamos"
+   },
+   {
+    "es": "¿Limpiaste tu cuarto el fin de semana pasado?",
+    "de": "Hast du letztes Wochenende dein Zimmer geputzt?",
+    "verb": "limpiar",
+    "tense": "indef",
+    "person": 1,
+    "form": "Limpiaste"
+   },
+   {
+    "es": "Mi abuela limpiaba la casa todos los días sin falta.",
+    "de": "Meine Großmutter putzte ausnahmslos jeden Tag das Haus.",
+    "verb": "limpiar",
+    "tense": "imperf",
+    "person": 2,
+    "form": "limpiaba"
+   },
+   {
+    "es": "Cuando vivía solo, yo limpiaba el apartamento cada domingo.",
+    "de": "Als ich allein wohnte, putzte ich jeden Sonntag die Wohnung.",
+    "verb": "limpiar",
+    "tense": "imperf",
+    "person": 0,
+    "form": "limpiaba"
+   },
+   {
+    "es": "Ya he limpiado las ventanas, ahora falta el piso.",
+    "de": "Ich habe die Fenster schon geputzt, jetzt fehlt noch der Boden.",
+    "verb": "limpiar",
+    "tense": "perf",
+    "person": 0,
+    "form": "he limpiado"
+   },
+   {
+    "es": "Todavía no han limpiado la habitación del hotel.",
+    "de": "Sie haben das Hotelzimmer noch nicht sauber gemacht.",
+    "verb": "limpiar",
+    "tense": "perf",
+    "person": 5,
+    "form": "han limpiado"
+   },
+   {
+    "es": "Cuando llegué a casa, mi hermano ya había limpiado todo.",
+    "de": "Als ich nach Hause kam, hatte mein Bruder schon alles geputzt.",
+    "verb": "limpiar",
+    "tense": "plus",
+    "person": 2,
+    "form": "había limpiado"
+   },
+   {
+    "es": "Ya habíamos limpiado la mesa cuando llegaron los invitados.",
+    "de": "Wir hatten den Tisch schon abgewischt, als die Gäste kamen.",
+    "verb": "limpiar",
+    "tense": "plus",
+    "person": 3,
+    "form": "habíamos limpiado"
+   },
+   {
+    "es": "Mañana limpiaré el refrigerador, te lo prometo.",
+    "de": "Morgen werde ich den Kühlschrank sauber machen, das verspreche ich dir.",
+    "verb": "limpiar",
+    "tense": "fut",
+    "person": 0,
+    "form": "limpiaré"
+   },
+   {
+    "es": "El lunes limpiarán las oficinas del tercer piso.",
+    "de": "Am Montag werden sie die Büros im dritten Stock reinigen.",
+    "verb": "limpiar",
+    "tense": "fut",
+    "person": 5,
+    "form": "limpiarán"
+   },
+   {
+    "es": "¿Limpiarías la mesa mientras yo preparo el café?",
+    "de": "Würdest du den Tisch abwischen, während ich den Kaffee mache?",
+    "verb": "limpiar",
+    "tense": "cond",
+    "person": 1,
+    "form": "Limpiarías"
+   },
+   {
+    "es": "Con más tiempo, yo limpiaría el balcón también.",
+    "de": "Mit mehr Zeit würde ich auch den Balkon putzen.",
+    "verb": "limpiar",
+    "tense": "cond",
+    "person": 0,
+    "form": "limpiaría"
+   },
+   {
+    "es": "Limpia tus zapatos antes de entrar, por favor.",
+    "de": "Mach bitte deine Schuhe sauber, bevor du hereinkommst.",
+    "verb": "limpiar",
+    "tense": "imp",
+    "person": 1,
+    "form": "Limpia"
+   },
+   {
+    "es": "Limpie bien la herida con agua y jabón.",
+    "de": "Reinigen Sie die Wunde gründlich mit Wasser und Seife.",
+    "verb": "limpiar",
+    "tense": "imp",
+    "person": 2,
+    "form": "Limpie"
+   },
+   {
+    "es": "Quiero que limpies tu cuarto antes de salir.",
+    "de": "Ich möchte, dass du dein Zimmer putzt, bevor du gehst.",
+    "verb": "limpiar",
+    "tense": "subj",
+    "person": 1,
+    "form": "limpies"
+   },
+   {
+    "es": "Es importante que limpiemos la cocina después de cocinar.",
+    "de": "Es ist wichtig, dass wir nach dem Kochen die Küche sauber machen.",
+    "verb": "limpiar",
+    "tense": "subj",
+    "person": 3,
+    "form": "limpiemos"
+   },
+   {
+    "es": "Para el mediodía ya habré limpiado toda la casa.",
+    "de": "Bis zum Mittag werde ich schon das ganze Haus geputzt haben.",
+    "verb": "limpiar",
+    "tense": "futp",
+    "person": 0,
+    "form": "habré limpiado"
+   },
+   {
+    "es": "Para cuando llegues, ya habrán limpiado tu habitación.",
+    "de": "Bis du ankommst, werden sie dein Zimmer schon sauber gemacht haben.",
+    "verb": "limpiar",
+    "tense": "futp",
+    "person": 5,
+    "form": "habrán limpiado"
+   },
+   {
+    "es": "Normalmente cenamos a las ocho en mi casa.",
+    "de": "Normalerweise essen wir bei mir zu Hause um acht zu Abend.",
+    "verb": "cenar",
+    "tense": "pres",
+    "person": 3,
+    "form": "cenamos"
+   },
+   {
+    "es": "¿A qué hora cenas entre semana?",
+    "de": "Um wie viel Uhr isst du unter der Woche zu Abend?",
+    "verb": "cenar",
+    "tense": "pres",
+    "person": 1,
+    "form": "cenas"
+   },
+   {
+    "es": "Ahora mismo estoy cenando con mis papás, te llamo luego.",
+    "de": "Ich esse gerade mit meinen Eltern zu Abend, ich rufe dich später an.",
+    "verb": "cenar",
+    "tense": "prog",
+    "person": 0,
+    "form": "estoy cenando"
+   },
+   {
+    "es": "Mis amigos están cenando en la terraza en este momento.",
+    "de": "Meine Freunde essen in diesem Moment auf der Terrasse zu Abend.",
+    "verb": "cenar",
+    "tense": "prog",
+    "person": 5,
+    "form": "están cenando"
+   },
+   {
+    "es": "Anoche cené sopa porque estaba un poco enfermo.",
+    "de": "Gestern Abend habe ich Suppe gegessen, weil ich ein bisschen krank war.",
+    "verb": "cenar",
+    "tense": "indef",
+    "person": 0,
+    "form": "cené"
+   },
+   {
+    "es": "El viernes pasado cenamos en un restaurante peruano.",
+    "de": "Letzten Freitag haben wir in einem peruanischen Restaurant zu Abend gegessen.",
+    "verb": "cenar",
+    "tense": "indef",
+    "person": 3,
+    "form": "cenamos"
+   },
+   {
+    "es": "De niños siempre cenábamos todos juntos en familia.",
+    "de": "Als Kinder aßen wir immer alle zusammen als Familie zu Abend.",
+    "verb": "cenar",
+    "tense": "imperf",
+    "person": 3,
+    "form": "cenábamos"
+   },
+   {
+    "es": "Antes mi abuelo cenaba muy temprano, a las seis.",
+    "de": "Früher aß mein Großvater sehr früh zu Abend, um sechs.",
+    "verb": "cenar",
+    "tense": "imperf",
+    "person": 2,
+    "form": "cenaba"
+   },
+   {
+    "es": "¿Ya has cenado o quieres comer algo conmigo?",
+    "de": "Hast du schon zu Abend gegessen oder möchtest du etwas mit mir essen?",
+    "verb": "cenar",
+    "tense": "perf",
+    "person": 1,
+    "form": "has cenado"
+   },
+   {
+    "es": "Todavía no he cenado y tengo muchísima hambre.",
+    "de": "Ich habe noch nicht zu Abend gegessen und habe riesigen Hunger.",
+    "verb": "cenar",
+    "tense": "perf",
+    "person": 0,
+    "form": "he cenado"
+   },
+   {
+    "es": "Cuando llegué a casa, mis hijos ya habían cenado.",
+    "de": "Als ich nach Hause kam, hatten meine Kinder schon zu Abend gegessen.",
+    "verb": "cenar",
+    "tense": "plus",
+    "person": 5,
+    "form": "habían cenado"
+   },
+   {
+    "es": "Yo ya había cenado cuando me invitaron a salir.",
+    "de": "Ich hatte schon zu Abend gegessen, als sie mich zum Ausgehen einluden.",
+    "verb": "cenar",
+    "tense": "plus",
+    "person": 0,
+    "form": "había cenado"
+   },
+   {
+    "es": "Mañana cenaremos con los papás de mi novia.",
+    "de": "Morgen werden wir mit den Eltern meiner Freundin zu Abend essen.",
+    "verb": "cenar",
+    "tense": "fut",
+    "person": 3,
+    "form": "cenaremos"
+   },
+   {
+    "es": "Esta noche mi jefe cenará con unos clientes importantes.",
+    "de": "Heute Abend wird mein Chef mit wichtigen Kunden zu Abend essen.",
+    "verb": "cenar",
+    "tense": "fut",
+    "person": 2,
+    "form": "cenará"
+   },
+   {
+    "es": "Con este calor, yo cenaría solo una ensalada.",
+    "de": "Bei dieser Hitze würde ich abends nur einen Salat essen.",
+    "verb": "cenar",
+    "tense": "cond",
+    "person": 0,
+    "form": "cenaría"
+   },
+   {
+    "es": "¿Cenarías conmigo el sábado por la noche?",
+    "de": "Würdest du am Samstagabend mit mir essen gehen?",
+    "verb": "cenar",
+    "tense": "cond",
+    "person": 1,
+    "form": "Cenarías"
+   },
+   {
+    "es": "Cena algo ligero si quieres dormir bien.",
+    "de": "Iss abends etwas Leichtes, wenn du gut schlafen willst.",
+    "verb": "cenar",
+    "tense": "imp",
+    "person": 1,
+    "form": "Cena"
+   },
+   {
+    "es": "Cenen con nosotros esta noche, hay comida para todos.",
+    "de": "Esst heute Abend mit uns, es gibt Essen für alle.",
+    "verb": "cenar",
+    "tense": "imp",
+    "person": 5,
+    "form": "Cenen"
+   },
+   {
+    "es": "Mi mamá quiere que ustedes cenen en casa el domingo.",
+    "de": "Meine Mutter möchte, dass ihr am Sonntag bei uns zu Abend esst.",
+    "verb": "cenar",
+    "tense": "subj",
+    "person": 5,
+    "form": "cenen"
+   },
+   {
+    "es": "El médico no quiere que yo cene tan tarde.",
+    "de": "Der Arzt will nicht, dass ich so spät zu Abend esse.",
+    "verb": "cenar",
+    "tense": "subj",
+    "person": 0,
+    "form": "cene"
+   },
+   {
+    "es": "Para las diez ya habremos cenado y podremos ver la película.",
+    "de": "Bis zehn Uhr werden wir schon gegessen haben und können den Film sehen.",
+    "verb": "cenar",
+    "tense": "futp",
+    "person": 3,
+    "form": "habremos cenado"
+   },
+   {
+    "es": "Para cuando llegue tu vuelo, ya habrás cenado en el avión.",
+    "de": "Bis dein Flug ankommt, wirst du schon im Flugzeug zu Abend gegessen haben.",
+    "verb": "cenar",
+    "tense": "futp",
+    "person": 1,
+    "form": "habrás cenado"
+   },
+   {
+    "es": "Siempre desayuno café con pan tostado.",
+    "de": "Ich frühstücke immer Kaffee mit Toast.",
+    "verb": "desayunar",
+    "tense": "pres",
+    "person": 0,
+    "form": "desayuno"
+   },
+   {
+    "es": "Mis hijos desayunan cereal antes de ir a la escuela.",
+    "de": "Meine Kinder frühstücken Müsli, bevor sie zur Schule gehen.",
+    "verb": "desayunar",
+    "tense": "pres",
+    "person": 5,
+    "form": "desayunan"
+   },
+   {
+    "es": "Ahora mismo estamos desayunando en el hotel.",
+    "de": "Wir frühstücken gerade im Hotel.",
+    "verb": "desayunar",
+    "tense": "prog",
+    "person": 3,
+    "form": "estamos desayunando"
+   },
+   {
+    "es": "Mi papá está desayunando en la cocina en este momento.",
+    "de": "Mein Vater frühstückt in diesem Moment in der Küche.",
+    "verb": "desayunar",
+    "tense": "prog",
+    "person": 2,
+    "form": "está desayunando"
+   },
+   {
+    "es": "Esta mañana desayuné huevos con frijoles.",
+    "de": "Heute Morgen habe ich Eier mit Bohnen gefrühstückt.",
+    "verb": "desayunar",
+    "tense": "indef",
+    "person": 0,
+    "form": "desayuné"
+   },
+   {
+    "es": "¿Qué desayunaste ayer antes del examen?",
+    "de": "Was hast du gestern vor der Prüfung gefrühstückt?",
+    "verb": "desayunar",
+    "tense": "indef",
+    "person": 1,
+    "form": "desayunaste"
+   },
+   {
+    "es": "De niño, yo desayunaba chocolate caliente todos los días.",
+    "de": "Als Kind trank ich jeden Tag heiße Schokolade zum Frühstück.",
+    "verb": "desayunar",
+    "tense": "imperf",
+    "person": 0,
+    "form": "desayunaba"
+   },
+   {
+    "es": "En las vacaciones siempre desayunábamos frente al mar.",
+    "de": "Im Urlaub frühstückten wir immer direkt am Meer.",
+    "verb": "desayunar",
+    "tense": "imperf",
+    "person": 3,
+    "form": "desayunábamos"
+   },
+   {
+    "es": "Mi hija todavía no ha desayunado y ya es tarde.",
+    "de": "Meine Tochter hat noch nicht gefrühstückt und es ist schon spät.",
+    "verb": "desayunar",
+    "tense": "perf",
+    "person": 2,
+    "form": "ha desayunado"
+   },
+   {
+    "es": "¿Ya han desayunado o les preparo algo?",
+    "de": "Habt ihr schon gefrühstückt oder soll ich euch etwas machen?",
+    "verb": "desayunar",
+    "tense": "perf",
+    "person": 5,
+    "form": "han desayunado"
+   },
+   {
+    "es": "Cuando sonó el teléfono, yo ya había desayunado.",
+    "de": "Als das Telefon klingelte, hatte ich schon gefrühstückt.",
+    "verb": "desayunar",
+    "tense": "plus",
+    "person": 0,
+    "form": "había desayunado"
+   },
+   {
+    "es": "Ya habíamos desayunado cuando abrió la cafetería del hotel.",
+    "de": "Wir hatten schon gefrühstückt, als das Hotelcafé aufmachte.",
+    "verb": "desayunar",
+    "tense": "plus",
+    "person": 3,
+    "form": "habíamos desayunado"
+   },
+   {
+    "es": "Mañana desayunarás en el avión, no te preocupes.",
+    "de": "Morgen wirst du im Flugzeug frühstücken, mach dir keine Sorgen.",
+    "verb": "desayunar",
+    "tense": "fut",
+    "person": 1,
+    "form": "desayunarás"
+   },
+   {
+    "es": "El domingo desayunaremos en casa de mis abuelos.",
+    "de": "Am Sonntag werden wir bei meinen Großeltern frühstücken.",
+    "verb": "desayunar",
+    "tense": "fut",
+    "person": 3,
+    "form": "desayunaremos"
+   },
+   {
+    "es": "Yo en tu lugar desayunaría algo antes de correr.",
+    "de": "Ich an deiner Stelle würde vor dem Laufen etwas frühstücken.",
+    "verb": "desayunar",
+    "tense": "cond",
+    "person": 0,
+    "form": "desayunaría"
+   },
+   {
+    "es": "Con más tiempo, mis papás desayunarían en la terraza.",
+    "de": "Mit mehr Zeit würden meine Eltern auf der Terrasse frühstücken.",
+    "verb": "desayunar",
+    "tense": "cond",
+    "person": 5,
+    "form": "desayunarían"
+   },
+   {
+    "es": "Desayuna bien, hoy tienes un día muy largo.",
+    "de": "Frühstücke ordentlich, du hast heute einen sehr langen Tag.",
+    "verb": "desayunar",
+    "tense": "imp",
+    "person": 1,
+    "form": "Desayuna"
+   },
+   {
+    "es": "Desayune antes de tomar esta medicina, por favor.",
+    "de": "Frühstücken Sie bitte, bevor Sie dieses Medikament nehmen.",
+    "verb": "desayunar",
+    "tense": "imp",
+    "person": 2,
+    "form": "Desayune"
+   },
+   {
+    "es": "Es importante que desayunes antes de ir al trabajo.",
+    "de": "Es ist wichtig, dass du frühstückst, bevor du zur Arbeit gehst.",
+    "verb": "desayunar",
+    "tense": "subj",
+    "person": 1,
+    "form": "desayunes"
+   },
+   {
+    "es": "Ojalá desayunemos juntos el día de tu cumpleaños.",
+    "de": "Hoffentlich frühstücken wir an deinem Geburtstag zusammen.",
+    "verb": "desayunar",
+    "tense": "subj",
+    "person": 3,
+    "form": "desayunemos"
+   },
+   {
+    "es": "Para las ocho ya habré desayunado y estaré listo.",
+    "de": "Bis acht Uhr werde ich schon gefrühstückt haben und fertig sein.",
+    "verb": "desayunar",
+    "tense": "futp",
+    "person": 0,
+    "form": "habré desayunado"
+   },
+   {
+    "es": "Cuando lleguemos, los niños ya habrán desayunado.",
+    "de": "Wenn wir ankommen, werden die Kinder schon gefrühstückt haben.",
+    "verb": "desayunar",
+    "tense": "futp",
+    "person": 5,
+    "form": "habrán desayunado"
+   },
+   {
+    "es": "Los domingos descanso y no contesto correos del trabajo.",
+    "de": "Sonntags ruhe ich mich aus und beantworte keine Arbeitsmails.",
+    "verb": "descansar",
+    "tense": "pres",
+    "person": 0,
+    "form": "descanso"
+   },
+   {
+    "es": "Mi mamá descansa un rato después del almuerzo.",
+    "de": "Meine Mutter ruht sich nach dem Mittagessen eine Weile aus.",
+    "verb": "descansar",
+    "tense": "pres",
+    "person": 2,
+    "form": "descansa"
+   },
+   {
+    "es": "No hagas ruido, el bebé está descansando ahora.",
+    "de": "Mach keinen Lärm, das Baby ruht sich gerade aus.",
+    "verb": "descansar",
+    "tense": "prog",
+    "person": 2,
+    "form": "está descansando"
+   },
+   {
+    "es": "Estoy descansando en el sofá porque me duele la espalda.",
+    "de": "Ich ruhe mich gerade auf dem Sofa aus, weil mir der Rücken wehtut.",
+    "verb": "descansar",
+    "tense": "prog",
+    "person": 0,
+    "form": "Estoy descansando"
+   },
+   {
+    "es": "Ayer descansamos todo el día en la playa.",
+    "de": "Gestern haben wir uns den ganzen Tag am Strand ausgeruht.",
+    "verb": "descansar",
+    "tense": "indef",
+    "person": 3,
+    "form": "descansamos"
+   },
+   {
+    "es": "¿Descansaste bien anoche en el hotel?",
+    "de": "Hast du dich letzte Nacht im Hotel gut erholt?",
+    "verb": "descansar",
+    "tense": "indef",
+    "person": 1,
+    "form": "Descansaste"
+   },
+   {
+    "es": "Antes mis abuelos descansaban en el patio todas las tardes.",
+    "de": "Früher ruhten sich meine Großeltern jeden Nachmittag im Innenhof aus.",
+    "verb": "descansar",
+    "tense": "imperf",
+    "person": 5,
+    "form": "descansaban"
+   },
+   {
+    "es": "Cuando trabajaba de noche, yo descansaba muy poco.",
+    "de": "Als ich nachts arbeitete, ruhte ich mich sehr wenig aus.",
+    "verb": "descansar",
+    "tense": "imperf",
+    "person": 0,
+    "form": "descansaba"
+   },
+   {
+    "es": "Esta semana no he descansado nada.",
+    "de": "Diese Woche habe ich mich überhaupt nicht ausgeruht.",
+    "verb": "descansar",
+    "tense": "perf",
+    "person": 0,
+    "form": "he descansado"
+   },
+   {
+    "es": "¿Ya has descansado lo suficiente después del viaje?",
+    "de": "Hast du dich nach der Reise schon genug ausgeruht?",
+    "verb": "descansar",
+    "tense": "perf",
+    "person": 1,
+    "form": "has descansado"
+   },
+   {
+    "es": "Por suerte ya habíamos descansado antes de subir la montaña.",
+    "de": "Zum Glück hatten wir uns schon ausgeruht, bevor wir auf den Berg stiegen.",
+    "verb": "descansar",
+    "tense": "plus",
+    "person": 3,
+    "form": "habíamos descansado"
+   },
+   {
+    "es": "El jugador perdió porque no había descansado bien antes del partido.",
+    "de": "Der Spieler verlor, weil er sich vor dem Spiel nicht gut ausgeruht hatte.",
+    "verb": "descansar",
+    "tense": "plus",
+    "person": 2,
+    "form": "había descansado"
+   },
+   {
+    "es": "Este fin de semana descansaré en casa de mis papás.",
+    "de": "Dieses Wochenende werde ich mich bei meinen Eltern ausruhen.",
+    "verb": "descansar",
+    "tense": "fut",
+    "person": 0,
+    "form": "descansaré"
+   },
+   {
+    "es": "Después del examen, los estudiantes descansarán dos semanas.",
+    "de": "Nach der Prüfung werden sich die Studenten zwei Wochen lang erholen.",
+    "verb": "descansar",
+    "tense": "fut",
+    "person": 5,
+    "form": "descansarán"
+   },
+   {
+    "es": "Yo en tu lugar descansaría unos días antes de volver.",
+    "de": "Ich an deiner Stelle würde mich ein paar Tage ausruhen, bevor ich zurückkomme.",
+    "verb": "descansar",
+    "tense": "cond",
+    "person": 0,
+    "form": "descansaría"
+   },
+   {
+    "es": "Con menos trabajo, mi jefa descansaría mucho mejor.",
+    "de": "Mit weniger Arbeit würde sich meine Chefin viel besser erholen.",
+    "verb": "descansar",
+    "tense": "cond",
+    "person": 2,
+    "form": "descansaría"
+   },
+   {
+    "es": "Descansa un poco, te ves muy cansado.",
+    "de": "Ruh dich ein bisschen aus, du siehst sehr müde aus.",
+    "verb": "descansar",
+    "tense": "imp",
+    "person": 1,
+    "form": "Descansa"
+   },
+   {
+    "es": "Descansen bien esta noche, mañana salimos temprano.",
+    "de": "Ruht euch heute Nacht gut aus, morgen fahren wir früh los.",
+    "verb": "descansar",
+    "tense": "imp",
+    "person": 5,
+    "form": "Descansen"
+   },
+   {
+    "es": "El doctor quiere que descanses toda la semana.",
+    "de": "Der Arzt möchte, dass du dich die ganze Woche ausruhst.",
+    "verb": "descansar",
+    "tense": "subj",
+    "person": 1,
+    "form": "descanses"
+   },
+   {
+    "es": "Espero que descansen mucho en sus vacaciones.",
+    "de": "Ich hoffe, dass ihr euch im Urlaub gut erholt.",
+    "verb": "descansar",
+    "tense": "subj",
+    "person": 5,
+    "form": "descansen"
+   },
+   {
+    "es": "Para el lunes ya habremos descansado lo suficiente.",
+    "de": "Bis Montag werden wir uns schon genug ausgeruht haben.",
+    "verb": "descansar",
+    "tense": "futp",
+    "person": 3,
+    "form": "habremos descansado"
+   },
+   {
+    "es": "Para el domingo ya habré descansado y tendré más energía.",
+    "de": "Bis Sonntag werde ich mich schon ausgeruht haben und mehr Energie haben.",
+    "verb": "descansar",
+    "tense": "futp",
+    "person": 0,
+    "form": "habré descansado"
+   },
+   {
+    "es": "Mi esposa enseña matemáticas en una escuela pública.",
+    "de": "Meine Frau unterrichtet Mathematik an einer öffentlichen Schule.",
+    "verb": "enseñar",
+    "tense": "pres",
+    "person": 2,
+    "form": "enseña"
+   },
+   {
+    "es": "Enseño alemán a adultos dos veces por semana.",
+    "de": "Ich unterrichte zweimal pro Woche Erwachsene in Deutsch.",
+    "verb": "enseñar",
+    "tense": "pres",
+    "person": 0,
+    "form": "Enseño"
+   },
+   {
+    "es": "Este verano le estoy enseñando a nadar a mi hijo.",
+    "de": "Diesen Sommer bringe ich meinem Sohn gerade das Schwimmen bei.",
+    "verb": "enseñar",
+    "tense": "prog",
+    "person": 0,
+    "form": "estoy enseñando"
+   },
+   {
+    "es": "Ahora mis tíos le están enseñando su casa nueva a la familia.",
+    "de": "Mein Onkel und meine Tante zeigen der Familie gerade ihr neues Haus.",
+    "verb": "enseñar",
+    "tense": "prog",
+    "person": 5,
+    "form": "están enseñando"
+   },
+   {
+    "es": "Mi abuela me enseñó a cocinar cuando yo tenía diez años.",
+    "de": "Meine Großmutter hat mir das Kochen beigebracht, als ich zehn war.",
+    "verb": "enseñar",
+    "tense": "indef",
+    "person": 2,
+    "form": "enseñó"
+   },
+   {
+    "es": "Ayer mis amigos me enseñaron las fotos de su boda.",
+    "de": "Gestern haben mir meine Freunde die Fotos von ihrer Hochzeit gezeigt.",
+    "verb": "enseñar",
+    "tense": "indef",
+    "person": 5,
+    "form": "enseñaron"
+   },
+   {
+    "es": "Antes yo enseñaba inglés en una academia pequeña.",
+    "de": "Früher unterrichtete ich Englisch an einer kleinen Sprachschule.",
+    "verb": "enseñar",
+    "tense": "imperf",
+    "person": 0,
+    "form": "enseñaba"
+   },
+   {
+    "es": "De jóvenes enseñábamos fútbol a los niños del barrio.",
+    "de": "Als junge Leute brachten wir den Kindern im Viertel Fußball bei.",
+    "verb": "enseñar",
+    "tense": "imperf",
+    "person": 3,
+    "form": "enseñábamos"
+   },
+   {
+    "es": "¿Ya le has enseñado tu nuevo apartamento a tu mamá?",
+    "de": "Hast du deiner Mutter schon deine neue Wohnung gezeigt?",
+    "verb": "enseñar",
+    "tense": "perf",
+    "person": 1,
+    "form": "has enseñado"
+   },
+   {
+    "es": "Este viaje me ha enseñado muchas cosas sobre mí mismo.",
+    "de": "Diese Reise hat mich vieles über mich selbst gelehrt.",
+    "verb": "enseñar",
+    "tense": "perf",
+    "person": 2,
+    "form": "ha enseñado"
+   },
+   {
+    "es": "Antes de ese curso, yo nunca había enseñado a niños.",
+    "de": "Vor diesem Kurs hatte ich noch nie Kinder unterrichtet.",
+    "verb": "enseñar",
+    "tense": "plus",
+    "person": 0,
+    "form": "había enseñado"
+   },
+   {
+    "es": "Mis papás ya me habían enseñado a manejar cuando cumplí dieciocho.",
+    "de": "Meine Eltern hatten mir schon das Autofahren beigebracht, als ich achtzehn wurde.",
+    "verb": "enseñar",
+    "tense": "plus",
+    "person": 5,
+    "form": "habían enseñado"
+   },
+   {
+    "es": "Mañana te enseñaré el centro de la ciudad.",
+    "de": "Morgen werde ich dir die Innenstadt zeigen.",
+    "verb": "enseñar",
+    "tense": "fut",
+    "person": 0,
+    "form": "enseñaré"
+   },
+   {
+    "es": "El próximo año enseñaremos español en una escuela de Berlín.",
+    "de": "Nächstes Jahr werden wir an einer Schule in Berlin Spanisch unterrichten.",
+    "verb": "enseñar",
+    "tense": "fut",
+    "person": 3,
+    "form": "enseñaremos"
+   },
+   {
+    "es": "¿Me enseñarías a bailar salsa algún día?",
+    "de": "Würdest du mir irgendwann Salsa tanzen beibringen?",
+    "verb": "enseñar",
+    "tense": "cond",
+    "person": 1,
+    "form": "enseñarías"
+   },
+   {
+    "es": "Con gusto te enseñaría mi ciudad, pero estoy enfermo.",
+    "de": "Ich würde dir gern meine Stadt zeigen, aber ich bin krank.",
+    "verb": "enseñar",
+    "tense": "cond",
+    "person": 0,
+    "form": "enseñaría"
+   },
+   {
+    "es": "Enseña tu pasaporte al policía, por favor.",
+    "de": "Zeig dem Polizisten bitte deinen Reisepass.",
+    "verb": "enseñar",
+    "tense": "imp",
+    "person": 1,
+    "form": "Enseña"
+   },
+   {
+    "es": "Enseñe su boleto en la entrada, por favor.",
+    "de": "Zeigen Sie bitte Ihr Ticket am Eingang vor.",
+    "verb": "enseñar",
+    "tense": "imp",
+    "person": 2,
+    "form": "Enseñe"
+   },
+   {
+    "es": "Quiero que mi hermano me enseñe a tocar la guitarra.",
+    "de": "Ich möchte, dass mein Bruder mir das Gitarrespielen beibringt.",
+    "verb": "enseñar",
+    "tense": "subj",
+    "person": 2,
+    "form": "enseñe"
+   },
+   {
+    "es": "Es importante que los papás enseñen respeto a sus hijos.",
+    "de": "Es ist wichtig, dass Eltern ihren Kindern Respekt beibringen.",
+    "verb": "enseñar",
+    "tense": "subj",
+    "person": 5,
+    "form": "enseñen"
+   },
+   {
+    "es": "Para diciembre la maestra ya habrá enseñado todo el libro.",
+    "de": "Bis Dezember wird die Lehrerin schon das ganze Buch durchgenommen haben.",
+    "verb": "enseñar",
+    "tense": "futp",
+    "person": 2,
+    "form": "habrá enseñado"
+   },
+   {
+    "es": "Para el verano ya le habrás enseñado a nadar a tu hija.",
+    "de": "Bis zum Sommer wirst du deiner Tochter schon das Schwimmen beigebracht haben.",
+    "verb": "enseñar",
+    "tense": "futp",
+    "person": 1,
+    "form": "habrás enseñado"
+   },
+   {
+    "es": "Mi jefe no permite celulares en las reuniones.",
+    "de": "Mein Chef erlaubt keine Handys in den Besprechungen.",
+    "verb": "permitir",
+    "tense": "pres",
+    "person": 2,
+    "form": "permite"
+   },
+   {
+    "es": "En este hotel no permiten mascotas.",
+    "de": "In diesem Hotel erlauben sie keine Haustiere.",
+    "verb": "permitir",
+    "tense": "pres",
+    "person": 5,
+    "form": "permiten"
+   },
+   {
+    "es": "Este mes el gobierno está permitiendo más vuelos internacionales.",
+    "de": "Diesen Monat lässt die Regierung gerade mehr internationale Flüge zu.",
+    "verb": "permitir",
+    "tense": "prog",
+    "person": 2,
+    "form": "está permitiendo"
+   },
+   {
+    "es": "Últimamente están permitiendo perros en muchos restaurantes.",
+    "de": "In letzter Zeit erlauben sie in vielen Restaurants Hunde.",
+    "verb": "permitir",
+    "tense": "prog",
+    "person": 5,
+    "form": "están permitiendo"
+   },
+   {
+    "es": "Ayer le permití a mi hijo usar mi carro.",
+    "de": "Gestern habe ich meinem Sohn erlaubt, mein Auto zu benutzen.",
+    "verb": "permitir",
+    "tense": "indef",
+    "person": 0,
+    "form": "permití"
+   },
+   {
+    "es": "Al final mis papás me permitieron ir al concierto.",
+    "de": "Am Ende haben mir meine Eltern erlaubt, zum Konzert zu gehen.",
+    "verb": "permitir",
+    "tense": "indef",
+    "person": 5,
+    "form": "permitieron"
+   },
+   {
+    "es": "Antes mi mamá no me permitía ver televisión de noche.",
+    "de": "Früher erlaubte mir meine Mutter nicht, abends fernzusehen.",
+    "verb": "permitir",
+    "tense": "imperf",
+    "person": 2,
+    "form": "permitía"
+   },
+   {
+    "es": "Cuando era niño, mis abuelos me permitían comer muchos dulces.",
+    "de": "Als ich ein Kind war, erlaubten mir meine Großeltern, viele Süßigkeiten zu essen.",
+    "verb": "permitir",
+    "tense": "imperf",
+    "person": 5,
+    "form": "permitían"
+   },
+   {
+    "es": "El médico me ha permitido volver a hacer deporte.",
+    "de": "Der Arzt hat mir erlaubt, wieder Sport zu machen.",
+    "verb": "permitir",
+    "tense": "perf",
+    "person": 2,
+    "form": "ha permitido"
+   },
+   {
+    "es": "Nunca he permitido faltas de respeto en mi clase.",
+    "de": "Ich habe in meinem Unterricht noch nie Respektlosigkeit geduldet.",
+    "verb": "permitir",
+    "tense": "perf",
+    "person": 0,
+    "form": "he permitido"
+   },
+   {
+    "es": "Nunca habíamos permitido perros en casa antes de Toby.",
+    "de": "Vor Toby hatten wir noch nie Hunde im Haus erlaubt.",
+    "verb": "permitir",
+    "tense": "plus",
+    "person": 3,
+    "form": "habíamos permitido"
+   },
+   {
+    "es": "Cuando empezó la pandemia, mi empresa ya había permitido trabajar desde casa.",
+    "de": "Als die Pandemie begann, hatte meine Firma das Arbeiten von zu Hause schon erlaubt.",
+    "verb": "permitir",
+    "tense": "plus",
+    "person": 2,
+    "form": "había permitido"
+   },
+   {
+    "es": "No permitiré más retrasos en este proyecto.",
+    "de": "Ich werde in diesem Projekt keine weiteren Verzögerungen zulassen.",
+    "verb": "permitir",
+    "tense": "fut",
+    "person": 0,
+    "form": "permitiré"
+   },
+   {
+    "es": "A partir de mañana permitirán visitas en el hospital.",
+    "de": "Ab morgen werden sie im Krankenhaus Besuche erlauben.",
+    "verb": "permitir",
+    "tense": "fut",
+    "person": 5,
+    "form": "permitirán"
+   },
+   {
+    "es": "¿Me permitirías usar tu computadora un momento?",
+    "de": "Würdest du mir erlauben, kurz deinen Computer zu benutzen?",
+    "verb": "permitir",
+    "tense": "cond",
+    "person": 1,
+    "form": "permitirías"
+   },
+   {
+    "es": "Yo nunca permitiría algo así en mi casa.",
+    "de": "Ich würde so etwas in meinem Haus niemals erlauben.",
+    "verb": "permitir",
+    "tense": "cond",
+    "person": 0,
+    "form": "permitiría"
+   },
+   {
+    "es": "Permite que tus hijos cometan sus propios errores.",
+    "de": "Erlaube deinen Kindern, ihre eigenen Fehler zu machen.",
+    "verb": "permitir",
+    "tense": "imp",
+    "person": 1,
+    "form": "Permite"
+   },
+   {
+    "es": "Permitan que los niños jueguen un rato más.",
+    "de": "Erlaubt den Kindern, noch eine Weile zu spielen.",
+    "verb": "permitir",
+    "tense": "imp",
+    "person": 5,
+    "form": "Permitan"
+   },
+   {
+    "es": "No creo que permitamos eso en nuestro equipo.",
+    "de": "Ich glaube nicht, dass wir das in unserem Team erlauben.",
+    "verb": "permitir",
+    "tense": "subj",
+    "person": 3,
+    "form": "permitamos"
+   },
+   {
+    "es": "Ojalá permitan fotos dentro del museo.",
+    "de": "Hoffentlich erlauben sie Fotos im Museum.",
+    "verb": "permitir",
+    "tense": "subj",
+    "person": 5,
+    "form": "permitan"
+   },
+   {
+    "es": "Para el verano ya habrán permitido los vuelos directos.",
+    "de": "Bis zum Sommer werden sie die Direktflüge schon erlaubt haben.",
+    "verb": "permitir",
+    "tense": "futp",
+    "person": 5,
+    "form": "habrán permitido"
+   },
+   {
+    "es": "Para el viernes el director ya habrá permitido el cambio.",
+    "de": "Bis Freitag wird der Direktor die Änderung schon genehmigt haben.",
+    "verb": "permitir",
+    "tense": "futp",
+    "person": 2,
+    "form": "habrá permitido"
+   },
+   {
+    "es": "Comparto un apartamento con dos amigos en el centro.",
+    "de": "Ich teile mir mit zwei Freunden eine Wohnung in der Innenstadt.",
+    "verb": "compartir",
+    "tense": "pres",
+    "person": 0,
+    "form": "Comparto"
+   },
+   {
+    "es": "Mi hermana y yo compartimos el mismo cuarto.",
+    "de": "Meine Schwester und ich teilen uns dasselbe Zimmer.",
+    "verb": "compartir",
+    "tense": "pres",
+    "person": 3,
+    "form": "compartimos"
+   },
+   {
+    "es": "Ahora mismo estoy compartiendo mi pantalla, ¿la ven?",
+    "de": "Ich teile gerade meinen Bildschirm, seht ihr ihn?",
+    "verb": "compartir",
+    "tense": "prog",
+    "person": 0,
+    "form": "estoy compartiendo"
+   },
+   {
+    "es": "Mis primos están compartiendo fotos del viaje en el grupo.",
+    "de": "Meine Cousins teilen gerade Fotos von der Reise in der Gruppe.",
+    "verb": "compartir",
+    "tense": "prog",
+    "person": 5,
+    "form": "están compartiendo"
+   },
+   {
+    "es": "¿Compartiste el video que te mandé ayer?",
+    "de": "Hast du das Video geteilt, das ich dir gestern geschickt habe?",
+    "verb": "compartir",
+    "tense": "indef",
+    "person": 1,
+    "form": "Compartiste"
+   },
+   {
+    "es": "Anoche mi amiga compartió su pizza conmigo.",
+    "de": "Gestern Abend hat meine Freundin ihre Pizza mit mir geteilt.",
+    "verb": "compartir",
+    "tense": "indef",
+    "person": 2,
+    "form": "compartió"
+   },
+   {
+    "es": "En la universidad yo compartía el cuarto con un chico colombiano.",
+    "de": "An der Uni teilte ich mir das Zimmer mit einem Kolumbianer.",
+    "verb": "compartir",
+    "tense": "imperf",
+    "person": 0,
+    "form": "compartía"
+   },
+   {
+    "es": "De niños compartíamos todos los juguetes.",
+    "de": "Als Kinder teilten wir alle Spielsachen.",
+    "verb": "compartir",
+    "tense": "imperf",
+    "person": 3,
+    "form": "compartíamos"
+   },
+   {
+    "es": "Ya he compartido el documento con todo el equipo.",
+    "de": "Ich habe das Dokument schon mit dem ganzen Team geteilt.",
+    "verb": "compartir",
+    "tense": "perf",
+    "person": 0,
+    "form": "he compartido"
+   },
+   {
+    "es": "Mis amigos todavía no han compartido las fotos de la fiesta.",
+    "de": "Meine Freunde haben die Fotos von der Party noch nicht geteilt.",
+    "verb": "compartir",
+    "tense": "perf",
+    "person": 5,
+    "form": "han compartido"
+   },
+   {
+    "es": "Cuando te llamé, ya habías compartido la noticia con todos.",
+    "de": "Als ich dich anrief, hattest du die Neuigkeit schon mit allen geteilt.",
+    "verb": "compartir",
+    "tense": "plus",
+    "person": 1,
+    "form": "habías compartido"
+   },
+   {
+    "es": "Ella nunca había compartido casa con nadie antes de casarse.",
+    "de": "Sie hatte vor ihrer Hochzeit noch nie mit jemandem zusammengewohnt.",
+    "verb": "compartir",
+    "tense": "plus",
+    "person": 2,
+    "form": "había compartido"
+   },
+   {
+    "es": "Mañana compartiré la receta con ustedes.",
+    "de": "Morgen werde ich das Rezept mit euch teilen.",
+    "verb": "compartir",
+    "tense": "fut",
+    "person": 0,
+    "form": "compartiré"
+   },
+   {
+    "es": "En el viaje compartiremos una habitación para ahorrar dinero.",
+    "de": "Auf der Reise werden wir uns ein Zimmer teilen, um Geld zu sparen.",
+    "verb": "compartir",
+    "tense": "fut",
+    "person": 3,
+    "form": "compartiremos"
+   },
+   {
+    "es": "¿Compartirías un taxi conmigo hasta el aeropuerto?",
+    "de": "Würdest du dir mit mir ein Taxi zum Flughafen teilen?",
+    "verb": "compartir",
+    "tense": "cond",
+    "person": 1,
+    "form": "Compartirías"
+   },
+   {
+    "es": "Yo compartiría el postre, es demasiado grande para mí.",
+    "de": "Ich würde den Nachtisch teilen, er ist zu groß für mich.",
+    "verb": "compartir",
+    "tense": "cond",
+    "person": 0,
+    "form": "compartiría"
+   },
+   {
+    "es": "Comparte los dulces con tu hermano.",
+    "de": "Teile die Süßigkeiten mit deinem Bruder.",
+    "verb": "compartir",
+    "tense": "imp",
+    "person": 1,
+    "form": "Comparte"
+   },
+   {
+    "es": "Compartan sus ideas con el grupo, por favor.",
+    "de": "Teilt bitte eure Ideen mit der Gruppe.",
+    "verb": "compartir",
+    "tense": "imp",
+    "person": 5,
+    "form": "Compartan"
+   },
+   {
+    "es": "Quiero que los niños compartan sus juguetes.",
+    "de": "Ich möchte, dass die Kinder ihre Spielsachen teilen.",
+    "verb": "compartir",
+    "tense": "subj",
+    "person": 5,
+    "form": "compartan"
+   },
+   {
+    "es": "Espero que compartas tus fotos del viaje conmigo.",
+    "de": "Ich hoffe, dass du deine Reisefotos mit mir teilst.",
+    "verb": "compartir",
+    "tense": "subj",
+    "person": 1,
+    "form": "compartas"
+   },
+   {
+    "es": "Para mañana ya habré compartido el informe con mi jefa.",
+    "de": "Bis morgen werde ich den Bericht schon mit meiner Chefin geteilt haben.",
+    "verb": "compartir",
+    "tense": "futp",
+    "person": 0,
+    "form": "habré compartido"
+   },
+   {
+    "es": "Para el viernes ya habremos compartido los resultados con el cliente.",
+    "de": "Bis Freitag werden wir die Ergebnisse schon mit dem Kunden geteilt haben.",
+    "verb": "compartir",
+    "tense": "futp",
+    "person": 3,
+    "form": "habremos compartido"
+   },
+   {
+    "es": "Corro cinco kilómetros tres veces por semana.",
+    "de": "Ich laufe dreimal pro Woche fünf Kilometer.",
+    "verb": "correr",
+    "tense": "pres",
+    "person": 0,
+    "form": "Corro"
+   },
+   {
+    "es": "Mi perro corre por el parque todas las mañanas.",
+    "de": "Mein Hund rennt jeden Morgen durch den Park.",
+    "verb": "correr",
+    "tense": "pres",
+    "person": 2,
+    "form": "corre"
+   },
+   {
+    "es": "Mira, los niños están corriendo detrás de la pelota.",
+    "de": "Schau, die Kinder rennen gerade dem Ball hinterher.",
+    "verb": "correr",
+    "tense": "prog",
+    "person": 5,
+    "form": "están corriendo"
+   },
+   {
+    "es": "No puedo hablar ahora, estoy corriendo en el parque.",
+    "de": "Ich kann jetzt nicht reden, ich laufe gerade im Park.",
+    "verb": "correr",
+    "tense": "prog",
+    "person": 0,
+    "form": "estoy corriendo"
+   },
+   {
+    "es": "Ayer corrí diez kilómetros y hoy me duelen las piernas.",
+    "de": "Gestern bin ich zehn Kilometer gelaufen und heute tun mir die Beine weh.",
+    "verb": "correr",
+    "tense": "indef",
+    "person": 0,
+    "form": "corrí"
+   },
+   {
+    "es": "Esta mañana corrimos para no perder el autobús.",
+    "de": "Heute Morgen sind wir gerannt, um den Bus nicht zu verpassen.",
+    "verb": "correr",
+    "tense": "indef",
+    "person": 3,
+    "form": "corrimos"
+   },
+   {
+    "es": "Antes corrías todos los días, ¿por qué ya no?",
+    "de": "Früher bist du jeden Tag gelaufen, warum jetzt nicht mehr?",
+    "verb": "correr",
+    "tense": "imperf",
+    "person": 1,
+    "form": "corrías"
+   },
+   {
+    "es": "De joven, yo corría por la playa antes de desayunar.",
+    "de": "Als junger Mensch lief ich vor dem Frühstück am Strand entlang.",
+    "verb": "correr",
+    "tense": "imperf",
+    "person": 0,
+    "form": "corría"
+   },
+   {
+    "es": "Mi hermano ha corrido tres maratones este año.",
+    "de": "Mein Bruder ist dieses Jahr drei Marathons gelaufen.",
+    "verb": "correr",
+    "tense": "perf",
+    "person": 2,
+    "form": "ha corrido"
+   },
+   {
+    "es": "¿Alguna vez has corrido bajo la lluvia?",
+    "de": "Bist du schon einmal im Regen gelaufen?",
+    "verb": "correr",
+    "tense": "perf",
+    "person": 1,
+    "form": "has corrido"
+   },
+   {
+    "es": "Yo nunca había corrido tanto antes de ese día.",
+    "de": "Ich war vor diesem Tag noch nie so viel gelaufen.",
+    "verb": "correr",
+    "tense": "plus",
+    "person": 0,
+    "form": "había corrido"
+   },
+   {
+    "es": "Cuando empezó a llover, ya habían corrido medio maratón.",
+    "de": "Als es zu regnen begann, waren sie schon einen halben Marathon gelaufen.",
+    "verb": "correr",
+    "tense": "plus",
+    "person": 5,
+    "form": "habían corrido"
+   },
+   {
+    "es": "El domingo correremos juntos la carrera de la ciudad.",
+    "de": "Am Sonntag werden wir zusammen den Stadtlauf laufen.",
+    "verb": "correr",
+    "tense": "fut",
+    "person": 3,
+    "form": "correremos"
+   },
+   {
+    "es": "El próximo año mi hija correrá su primer maratón.",
+    "de": "Nächstes Jahr wird meine Tochter ihren ersten Marathon laufen.",
+    "verb": "correr",
+    "tense": "fut",
+    "person": 2,
+    "form": "correrá"
+   },
+   {
+    "es": "Con mejores zapatos, yo correría mucho más rápido.",
+    "de": "Mit besseren Schuhen würde ich viel schneller laufen.",
+    "verb": "correr",
+    "tense": "cond",
+    "person": 0,
+    "form": "correría"
+   },
+   {
+    "es": "Con este calor, ellos no correrían ni un kilómetro.",
+    "de": "Bei dieser Hitze würden sie nicht einmal einen Kilometer laufen.",
+    "verb": "correr",
+    "tense": "cond",
+    "person": 5,
+    "form": "correrían"
+   },
+   {
+    "es": "Corre, que el tren sale en dos minutos.",
+    "de": "Lauf, der Zug fährt in zwei Minuten ab.",
+    "verb": "correr",
+    "tense": "imp",
+    "person": 1,
+    "form": "Corre"
+   },
+   {
+    "es": "Corran hasta el árbol y vuelvan caminando.",
+    "de": "Rennt bis zum Baum und geht dann zurück.",
+    "verb": "correr",
+    "tense": "imp",
+    "person": 5,
+    "form": "Corran"
+   },
+   {
+    "es": "No quiero que el niño corra cerca de la piscina.",
+    "de": "Ich will nicht, dass das Kind in der Nähe des Pools rennt.",
+    "verb": "correr",
+    "tense": "subj",
+    "person": 2,
+    "form": "corra"
+   },
+   {
+    "es": "El entrenador quiere que corramos más despacio al principio.",
+    "de": "Der Trainer möchte, dass wir am Anfang langsamer laufen.",
+    "verb": "correr",
+    "tense": "subj",
+    "person": 3,
+    "form": "corramos"
+   },
+   {
+    "es": "Para diciembre ya habré corrido mi primer maratón.",
+    "de": "Bis Dezember werde ich schon meinen ersten Marathon gelaufen sein.",
+    "verb": "correr",
+    "tense": "futp",
+    "person": 0,
+    "form": "habré corrido"
+   },
+   {
+    "es": "Para las siete ya habrás corrido tus diez kilómetros.",
+    "de": "Bis sieben Uhr wirst du deine zehn Kilometer schon gelaufen sein.",
+    "verb": "correr",
+    "tense": "futp",
+    "person": 1,
+    "form": "habrás corrido"
+   }
+  ]
+ }
+]

@@ -1,0 +1,1656 @@
+[
+ {
+  "group": "ctx",
+  "title": "Verben im Kontext",
+  "items": [
+   {
+    "es": "Siempre mando mensajes de voz a mis amigos.",
+    "de": "Ich schicke meinen Freunden immer Sprachnachrichten.",
+    "verb": "mandar",
+    "tense": "pres",
+    "person": 0,
+    "form": "mando"
+   },
+   {
+    "es": "Mis padres mandan un paquete cada Navidad.",
+    "de": "Meine Eltern schicken jedes Jahr zu Weihnachten ein Paket.",
+    "verb": "mandar",
+    "tense": "pres",
+    "person": 5,
+    "form": "mandan"
+   },
+   {
+    "es": "Ahora mismo estoy mandando un correo a mi jefe.",
+    "de": "Ich schicke gerade eine E-Mail an meinen Chef.",
+    "verb": "mandar",
+    "tense": "prog",
+    "person": 0,
+    "form": "estoy mandando"
+   },
+   {
+    "es": "Mi hermana está mandando fotos de su viaje.",
+    "de": "Meine Schwester schickt gerade Fotos von ihrer Reise.",
+    "verb": "mandar",
+    "tense": "prog",
+    "person": 2,
+    "form": "está mandando"
+   },
+   {
+    "es": "Ayer mandé mi currículum a tres empresas.",
+    "de": "Gestern habe ich meinen Lebenslauf an drei Firmen geschickt.",
+    "verb": "mandar",
+    "tense": "indef",
+    "person": 0,
+    "form": "mandé"
+   },
+   {
+    "es": "Anoche mi tía mandó flores al hospital.",
+    "de": "Gestern Abend hat meine Tante Blumen ins Krankenhaus geschickt.",
+    "verb": "mandar",
+    "tense": "indef",
+    "person": 2,
+    "form": "mandó"
+   },
+   {
+    "es": "Antes mandábamos postales desde cada ciudad.",
+    "de": "Früher schickten wir aus jeder Stadt Postkarten.",
+    "verb": "mandar",
+    "tense": "imperf",
+    "person": 3,
+    "form": "mandábamos"
+   },
+   {
+    "es": "De niño mandabas cartas a tu abuela, ¿verdad?",
+    "de": "Als Kind hast du deiner Oma Briefe geschickt, oder?",
+    "verb": "mandar",
+    "tense": "imperf",
+    "person": 1,
+    "form": "mandabas"
+   },
+   {
+    "es": "Ya les he mandado la invitación a todos.",
+    "de": "Ich habe die Einladung schon an alle geschickt.",
+    "verb": "mandar",
+    "tense": "perf",
+    "person": 0,
+    "form": "he mandado"
+   },
+   {
+    "es": "¿Todavía no has mandado el informe al cliente?",
+    "de": "Hast du den Bericht noch nicht an den Kunden geschickt?",
+    "verb": "mandar",
+    "tense": "perf",
+    "person": 1,
+    "form": "has mandado"
+   },
+   {
+    "es": "Cuando llamé, ella ya había mandado el paquete.",
+    "de": "Als ich anrief, hatte sie das Paket schon abgeschickt.",
+    "verb": "mandar",
+    "tense": "plus",
+    "person": 2,
+    "form": "había mandado"
+   },
+   {
+    "es": "Cuando llegué, ya habían mandado la comida a casa.",
+    "de": "Als ich ankam, hatten sie das Essen schon nach Hause geschickt.",
+    "verb": "mandar",
+    "tense": "plus",
+    "person": 5,
+    "form": "habían mandado"
+   },
+   {
+    "es": "Mañana mandaré el dinero por transferencia.",
+    "de": "Morgen werde ich das Geld überweisen.",
+    "verb": "mandar",
+    "tense": "fut",
+    "person": 0,
+    "form": "mandaré"
+   },
+   {
+    "es": "El próximo lunes mandaremos la respuesta definitiva.",
+    "de": "Nächsten Montag werden wir die endgültige Antwort schicken.",
+    "verb": "mandar",
+    "tense": "fut",
+    "person": 3,
+    "form": "mandaremos"
+   },
+   {
+    "es": "Yo en tu lugar mandaría una queja al hotel.",
+    "de": "Ich an deiner Stelle würde dem Hotel eine Beschwerde schicken.",
+    "verb": "mandar",
+    "tense": "cond",
+    "person": 0,
+    "form": "mandaría"
+   },
+   {
+    "es": "¿Mandarías este paquete por mí, por favor?",
+    "de": "Würdest du bitte dieses Paket für mich verschicken?",
+    "verb": "mandar",
+    "tense": "cond",
+    "person": 1,
+    "form": "mandarías"
+   },
+   {
+    "es": "Manda un mensaje cuando llegues a casa.",
+    "de": "Schick eine Nachricht, wenn du zu Hause ankommst.",
+    "verb": "mandar",
+    "tense": "imp",
+    "person": 1,
+    "form": "manda"
+   },
+   {
+    "es": "Manden las fotos al grupo de la familia.",
+    "de": "Schickt die Fotos in die Familiengruppe.",
+    "verb": "mandar",
+    "tense": "imp",
+    "person": 5,
+    "form": "manden"
+   },
+   {
+    "es": "Quiero que mandes la dirección por mensaje.",
+    "de": "Ich möchte, dass du die Adresse per Nachricht schickst.",
+    "verb": "mandar",
+    "tense": "subj",
+    "person": 1,
+    "form": "mandes"
+   },
+   {
+    "es": "Espero que manden pronto los resultados del examen.",
+    "de": "Ich hoffe, dass sie die Prüfungsergebnisse bald schicken.",
+    "verb": "mandar",
+    "tense": "subj",
+    "person": 5,
+    "form": "manden"
+   },
+   {
+    "es": "Para el viernes ya habré mandado todas las facturas.",
+    "de": "Bis Freitag werde ich alle Rechnungen verschickt haben.",
+    "verb": "mandar",
+    "tense": "futp",
+    "person": 0,
+    "form": "habré mandado"
+   },
+   {
+    "es": "Para mañana ya habrán mandado el pedido.",
+    "de": "Bis morgen werden sie die Bestellung schon verschickt haben.",
+    "verb": "mandar",
+    "tense": "futp",
+    "person": 5,
+    "form": "habrán mandado"
+   },
+   {
+    "es": "La profesora explica muy bien la gramática.",
+    "de": "Die Lehrerin erklärt die Grammatik sehr gut.",
+    "verb": "explicar",
+    "tense": "pres",
+    "person": 2,
+    "form": "explica"
+   },
+   {
+    "es": "Siempre explico las reglas del juego antes de empezar.",
+    "de": "Ich erkläre immer die Spielregeln, bevor wir anfangen.",
+    "verb": "explicar",
+    "tense": "pres",
+    "person": 0,
+    "form": "explico"
+   },
+   {
+    "es": "El guía está explicando la historia de la catedral.",
+    "de": "Der Reiseführer erklärt gerade die Geschichte der Kathedrale.",
+    "verb": "explicar",
+    "tense": "prog",
+    "person": 2,
+    "form": "está explicando"
+   },
+   {
+    "es": "Ahora mismo estoy explicando la tarea a mi hijo.",
+    "de": "Ich erkläre meinem Sohn gerade die Hausaufgabe.",
+    "verb": "explicar",
+    "tense": "prog",
+    "person": 0,
+    "form": "estoy explicando"
+   },
+   {
+    "es": "Ayer expliqué el problema al mecánico.",
+    "de": "Gestern habe ich dem Mechaniker das Problem erklärt.",
+    "verb": "explicar",
+    "tense": "indef",
+    "person": 0,
+    "form": "expliqué"
+   },
+   {
+    "es": "Ayer el médico explicó el tratamiento con mucha paciencia.",
+    "de": "Gestern hat der Arzt die Behandlung sehr geduldig erklärt.",
+    "verb": "explicar",
+    "tense": "indef",
+    "person": 2,
+    "form": "explicó"
+   },
+   {
+    "es": "Mi abuelo siempre explicaba todo con ejemplos.",
+    "de": "Mein Opa erklärte immer alles mit Beispielen.",
+    "verb": "explicar",
+    "tense": "imperf",
+    "person": 2,
+    "form": "explicaba"
+   },
+   {
+    "es": "Antes los maestros explicaban todo en la pizarra.",
+    "de": "Früher erklärten die Lehrer alles an der Tafel.",
+    "verb": "explicar",
+    "tense": "imperf",
+    "person": 5,
+    "form": "explicaban"
+   },
+   {
+    "es": "¿Ya has explicado la situación a tus padres?",
+    "de": "Hast du deinen Eltern die Situation schon erklärt?",
+    "verb": "explicar",
+    "tense": "perf",
+    "person": 1,
+    "form": "has explicado"
+   },
+   {
+    "es": "Todavía no hemos explicado el plan al equipo.",
+    "de": "Wir haben dem Team den Plan noch nicht erklärt.",
+    "verb": "explicar",
+    "tense": "perf",
+    "person": 3,
+    "form": "hemos explicado"
+   },
+   {
+    "es": "Yo ya había explicado todo cuando llegó el jefe.",
+    "de": "Ich hatte schon alles erklärt, als der Chef kam.",
+    "verb": "explicar",
+    "tense": "plus",
+    "person": 0,
+    "form": "había explicado"
+   },
+   {
+    "es": "Cuando entré, el profesor ya había explicado el examen.",
+    "de": "Als ich hereinkam, hatte der Lehrer die Prüfung schon erklärt.",
+    "verb": "explicar",
+    "tense": "plus",
+    "person": 2,
+    "form": "había explicado"
+   },
+   {
+    "es": "Mañana explicaré mi decisión en la reunión.",
+    "de": "Morgen werde ich meine Entscheidung in der Besprechung erklären.",
+    "verb": "explicar",
+    "tense": "fut",
+    "person": 0,
+    "form": "explicaré"
+   },
+   {
+    "es": "Después del desayuno, la guía explicará el recorrido.",
+    "de": "Nach dem Frühstück wird die Reiseführerin die Route erklären.",
+    "verb": "explicar",
+    "tense": "fut",
+    "person": 2,
+    "form": "explicará"
+   },
+   {
+    "es": "¿Explicarías otra vez la última parte, por favor?",
+    "de": "Würdest du bitte den letzten Teil noch einmal erklären?",
+    "verb": "explicar",
+    "tense": "cond",
+    "person": 1,
+    "form": "explicarías"
+   },
+   {
+    "es": "Yo explicaría el problema directamente al dueño.",
+    "de": "Ich würde das Problem direkt dem Besitzer erklären.",
+    "verb": "explicar",
+    "tense": "cond",
+    "person": 0,
+    "form": "explicaría"
+   },
+   {
+    "es": "Explica el problema con calma, por favor.",
+    "de": "Erklär das Problem bitte in Ruhe.",
+    "verb": "explicar",
+    "tense": "imp",
+    "person": 1,
+    "form": "explica"
+   },
+   {
+    "es": "Explique su idea al equipo, por favor.",
+    "de": "Erklären Sie dem Team bitte Ihre Idee.",
+    "verb": "explicar",
+    "tense": "imp",
+    "person": 2,
+    "form": "explique"
+   },
+   {
+    "es": "Necesito que expliques el camino al taxista.",
+    "de": "Du musst dem Taxifahrer den Weg erklären.",
+    "verb": "explicar",
+    "tense": "subj",
+    "person": 1,
+    "form": "expliques"
+   },
+   {
+    "es": "Es importante que el médico explique bien los riesgos.",
+    "de": "Es ist wichtig, dass der Arzt die Risiken gut erklärt.",
+    "verb": "explicar",
+    "tense": "subj",
+    "person": 2,
+    "form": "explique"
+   },
+   {
+    "es": "Para el lunes ya les habré explicado el proyecto a todos.",
+    "de": "Bis Montag werde ich allen das Projekt erklärt haben.",
+    "verb": "explicar",
+    "tense": "futp",
+    "person": 0,
+    "form": "habré explicado"
+   },
+   {
+    "es": "Para entonces la maestra ya habrá explicado ese tema.",
+    "de": "Bis dahin wird die Lehrerin dieses Thema schon erklärt haben.",
+    "verb": "explicar",
+    "tense": "futp",
+    "person": 2,
+    "form": "habrá explicado"
+   },
+   {
+    "es": "Siempre cuento el cambio antes de salir de la tienda.",
+    "de": "Ich zähle immer das Wechselgeld, bevor ich den Laden verlasse.",
+    "verb": "contar",
+    "tense": "pres",
+    "person": 0,
+    "form": "cuento"
+   },
+   {
+    "es": "Mi abuela cuenta historias increíbles de su juventud.",
+    "de": "Meine Oma erzählt unglaubliche Geschichten aus ihrer Jugend.",
+    "verb": "contar",
+    "tense": "pres",
+    "person": 2,
+    "form": "cuenta"
+   },
+   {
+    "es": "¿Otra vez estás contando las calorías de la cena?",
+    "de": "Zählst du schon wieder die Kalorien vom Abendessen?",
+    "verb": "contar",
+    "tense": "prog",
+    "person": 1,
+    "form": "estás contando"
+   },
+   {
+    "es": "Ahora mismo estamos contando el dinero de la caja.",
+    "de": "Wir zählen gerade das Geld in der Kasse.",
+    "verb": "contar",
+    "tense": "prog",
+    "person": 3,
+    "form": "estamos contando"
+   },
+   {
+    "es": "Anoche conté un cuento a mis sobrinos.",
+    "de": "Gestern Abend habe ich meinen Neffen eine Geschichte erzählt.",
+    "verb": "contar",
+    "tense": "indef",
+    "person": 0,
+    "form": "conté"
+   },
+   {
+    "es": "Ayer mis amigos contaron chistes toda la noche.",
+    "de": "Gestern haben meine Freunde die ganze Nacht Witze erzählt.",
+    "verb": "contar",
+    "tense": "indef",
+    "person": 5,
+    "form": "contaron"
+   },
+   {
+    "es": "Cuando éramos niños, mi papá contaba cuentos cada noche.",
+    "de": "Als wir Kinder waren, erzählte mein Papa jeden Abend Geschichten.",
+    "verb": "contar",
+    "tense": "imperf",
+    "person": 2,
+    "form": "contaba"
+   },
+   {
+    "es": "Antes yo contaba los días para las vacaciones.",
+    "de": "Früher zählte ich die Tage bis zu den Ferien.",
+    "verb": "contar",
+    "tense": "imperf",
+    "person": 0,
+    "form": "contaba"
+   },
+   {
+    "es": "¿Ya has contado la noticia a tu familia?",
+    "de": "Hast du deiner Familie die Neuigkeit schon erzählt?",
+    "verb": "contar",
+    "tense": "perf",
+    "person": 1,
+    "form": "has contado"
+   },
+   {
+    "es": "Nunca he contado este secreto a nadie.",
+    "de": "Ich habe dieses Geheimnis noch nie jemandem erzählt.",
+    "verb": "contar",
+    "tense": "perf",
+    "person": 0,
+    "form": "he contado"
+   },
+   {
+    "es": "Cuando llegué, Ana ya había contado toda la historia.",
+    "de": "Als ich ankam, hatte Ana schon die ganze Geschichte erzählt.",
+    "verb": "contar",
+    "tense": "plus",
+    "person": 2,
+    "form": "había contado"
+   },
+   {
+    "es": "Ya habían contado los votos cuando empezó el noticiero.",
+    "de": "Sie hatten die Stimmen schon ausgezählt, als die Nachrichten anfingen.",
+    "verb": "contar",
+    "tense": "plus",
+    "person": 5,
+    "form": "habían contado"
+   },
+   {
+    "es": "Mañana contaré todo en la cena familiar.",
+    "de": "Morgen werde ich beim Familienessen alles erzählen.",
+    "verb": "contar",
+    "tense": "fut",
+    "person": 0,
+    "form": "contaré"
+   },
+   {
+    "es": "El domingo contaremos cuántas personas vienen a la boda.",
+    "de": "Am Sonntag werden wir zählen, wie viele Leute zur Hochzeit kommen.",
+    "verb": "contar",
+    "tense": "fut",
+    "person": 3,
+    "form": "contaremos"
+   },
+   {
+    "es": "Yo en tu lugar contaría la verdad.",
+    "de": "Ich an deiner Stelle würde die Wahrheit erzählen.",
+    "verb": "contar",
+    "tense": "cond",
+    "person": 0,
+    "form": "contaría"
+   },
+   {
+    "es": "¿Contarías esa historia otra vez para los niños?",
+    "de": "Würdest du diese Geschichte noch einmal für die Kinder erzählen?",
+    "verb": "contar",
+    "tense": "cond",
+    "person": 1,
+    "form": "contarías"
+   },
+   {
+    "es": "Cuenta hasta diez antes de responder.",
+    "de": "Zähl bis zehn, bevor du antwortest.",
+    "verb": "contar",
+    "tense": "imp",
+    "person": 1,
+    "form": "cuenta"
+   },
+   {
+    "es": "Cuenten conmigo para la fiesta del sábado.",
+    "de": "Rechnet bei der Party am Samstag mit mir.",
+    "verb": "contar",
+    "tense": "imp",
+    "person": 5,
+    "form": "cuenten"
+   },
+   {
+    "es": "Quiero que cuentes cómo fue tu viaje a Perú.",
+    "de": "Ich möchte, dass du erzählst, wie deine Reise nach Peru war.",
+    "verb": "contar",
+    "tense": "subj",
+    "person": 1,
+    "form": "cuentes"
+   },
+   {
+    "es": "Ojalá cuenten bien los votos esta vez.",
+    "de": "Hoffentlich zählen sie die Stimmen diesmal richtig.",
+    "verb": "contar",
+    "tense": "subj",
+    "person": 5,
+    "form": "cuenten"
+   },
+   {
+    "es": "Para mañana mi hermano ya les habrá contado el chisme a todos.",
+    "de": "Bis morgen wird mein Bruder den Klatsch schon allen erzählt haben.",
+    "verb": "contar",
+    "tense": "futp",
+    "person": 2,
+    "form": "habrá contado"
+   },
+   {
+    "es": "Para las ocho ya habremos contado todo el dinero.",
+    "de": "Bis acht Uhr werden wir das ganze Geld gezählt haben.",
+    "verb": "contar",
+    "tense": "futp",
+    "person": 3,
+    "form": "habremos contado"
+   },
+   {
+    "es": "Siempre muestro mi boleto al subir al tren.",
+    "de": "Ich zeige immer mein Ticket, wenn ich in den Zug steige.",
+    "verb": "mostrar",
+    "tense": "pres",
+    "person": 0,
+    "form": "muestro"
+   },
+   {
+    "es": "Este mapa muestra todas las líneas del metro.",
+    "de": "Diese Karte zeigt alle U-Bahn-Linien.",
+    "verb": "mostrar",
+    "tense": "pres",
+    "person": 2,
+    "form": "muestra"
+   },
+   {
+    "es": "La vendedora está mostrando los zapatos nuevos a una clienta.",
+    "de": "Die Verkäuferin zeigt gerade einer Kundin die neuen Schuhe.",
+    "verb": "mostrar",
+    "tense": "prog",
+    "person": 2,
+    "form": "está mostrando"
+   },
+   {
+    "es": "Ahora mismo estoy mostrando la ciudad a mis primos.",
+    "de": "Ich zeige gerade meinen Cousins die Stadt.",
+    "verb": "mostrar",
+    "tense": "prog",
+    "person": 0,
+    "form": "estoy mostrando"
+   },
+   {
+    "es": "Ayer mostré las fotos del viaje a mis padres.",
+    "de": "Gestern habe ich meinen Eltern die Reisefotos gezeigt.",
+    "verb": "mostrar",
+    "tense": "indef",
+    "person": 0,
+    "form": "mostré"
+   },
+   {
+    "es": "El sábado mis vecinos les mostraron su casa nueva a todos.",
+    "de": "Am Samstag haben meine Nachbarn allen ihr neues Haus gezeigt.",
+    "verb": "mostrar",
+    "tense": "indef",
+    "person": 5,
+    "form": "mostraron"
+   },
+   {
+    "es": "Mi abuelo siempre mostraba sus fotos viejas con orgullo.",
+    "de": "Mein Opa zeigte immer stolz seine alten Fotos.",
+    "verb": "mostrar",
+    "tense": "imperf",
+    "person": 2,
+    "form": "mostraba"
+   },
+   {
+    "es": "Antes mostrábamos el pasaporte en cada frontera.",
+    "de": "Früher zeigten wir an jeder Grenze den Reisepass.",
+    "verb": "mostrar",
+    "tense": "imperf",
+    "person": 3,
+    "form": "mostrábamos"
+   },
+   {
+    "es": "¿Ya has mostrado el contrato a un abogado?",
+    "de": "Hast du den Vertrag schon einem Anwalt gezeigt?",
+    "verb": "mostrar",
+    "tense": "perf",
+    "person": 1,
+    "form": "has mostrado"
+   },
+   {
+    "es": "Todavía no he mostrado mi departamento nuevo a nadie.",
+    "de": "Ich habe meine neue Wohnung noch niemandem gezeigt.",
+    "verb": "mostrar",
+    "tense": "perf",
+    "person": 0,
+    "form": "he mostrado"
+   },
+   {
+    "es": "Cuando llegamos, el agente ya había mostrado la casa.",
+    "de": "Als wir ankamen, hatte der Makler das Haus schon gezeigt.",
+    "verb": "mostrar",
+    "tense": "plus",
+    "person": 2,
+    "form": "había mostrado"
+   },
+   {
+    "es": "Yo ya había mostrado mi boleto cuando pidieron el pasaporte.",
+    "de": "Ich hatte mein Ticket schon gezeigt, als sie den Pass verlangten.",
+    "verb": "mostrar",
+    "tense": "plus",
+    "person": 0,
+    "form": "había mostrado"
+   },
+   {
+    "es": "Mañana mostraré mi presentación al equipo.",
+    "de": "Morgen werde ich dem Team meine Präsentation zeigen.",
+    "verb": "mostrar",
+    "tense": "fut",
+    "person": 0,
+    "form": "mostraré"
+   },
+   {
+    "es": "El próximo mes mostrarán el nuevo modelo en la feria.",
+    "de": "Nächsten Monat werden sie das neue Modell auf der Messe zeigen.",
+    "verb": "mostrar",
+    "tense": "fut",
+    "person": 5,
+    "form": "mostrarán"
+   },
+   {
+    "es": "¿Mostrarías tus apuntes a un compañero nuevo?",
+    "de": "Würdest du einem neuen Mitschüler deine Notizen zeigen?",
+    "verb": "mostrar",
+    "tense": "cond",
+    "person": 1,
+    "form": "mostrarías"
+   },
+   {
+    "es": "Con más tiempo, yo mostraría toda la ciudad a mis amigos.",
+    "de": "Mit mehr Zeit würde ich meinen Freunden die ganze Stadt zeigen.",
+    "verb": "mostrar",
+    "tense": "cond",
+    "person": 0,
+    "form": "mostraría"
+   },
+   {
+    "es": "Muestra tu pasaporte en la entrada.",
+    "de": "Zeig am Eingang deinen Reisepass.",
+    "verb": "mostrar",
+    "tense": "imp",
+    "person": 1,
+    "form": "muestra"
+   },
+   {
+    "es": "Muestre su boleto al conductor, por favor.",
+    "de": "Zeigen Sie dem Fahrer bitte Ihr Ticket.",
+    "verb": "mostrar",
+    "tense": "imp",
+    "person": 2,
+    "form": "muestre"
+   },
+   {
+    "es": "Espero que el guía muestre también el barrio antiguo.",
+    "de": "Ich hoffe, dass der Reiseführer auch die Altstadt zeigt.",
+    "verb": "mostrar",
+    "tense": "subj",
+    "person": 2,
+    "form": "muestre"
+   },
+   {
+    "es": "Es importante que muestres interés en la entrevista.",
+    "de": "Es ist wichtig, dass du im Vorstellungsgespräch Interesse zeigst.",
+    "verb": "mostrar",
+    "tense": "subj",
+    "person": 1,
+    "form": "muestres"
+   },
+   {
+    "es": "Para el viernes ya habremos mostrado el proyecto al cliente.",
+    "de": "Bis Freitag werden wir dem Kunden das Projekt gezeigt haben.",
+    "verb": "mostrar",
+    "tense": "futp",
+    "person": 3,
+    "form": "habremos mostrado"
+   },
+   {
+    "es": "Para entonces la agencia ya habrá mostrado el departamento.",
+    "de": "Bis dahin wird die Agentur die Wohnung schon gezeigt haben.",
+    "verb": "mostrar",
+    "tense": "futp",
+    "person": 2,
+    "form": "habrá mostrado"
+   },
+   {
+    "es": "Casi siempre consigo boletos baratos por internet.",
+    "de": "Ich bekomme fast immer günstige Tickets im Internet.",
+    "verb": "conseguir",
+    "tense": "pres",
+    "person": 0,
+    "form": "consigo"
+   },
+   {
+    "es": "Mi hermano siempre consigue lo que quiere.",
+    "de": "Mein Bruder bekommt immer, was er will.",
+    "verb": "conseguir",
+    "tense": "pres",
+    "person": 2,
+    "form": "consigue"
+   },
+   {
+    "es": "Este mes estoy consiguiendo mejores resultados en el gimnasio.",
+    "de": "Diesen Monat erziele ich im Fitnessstudio bessere Ergebnisse.",
+    "verb": "conseguir",
+    "tense": "prog",
+    "person": 0,
+    "form": "estoy consiguiendo"
+   },
+   {
+    "es": "Ahora mismo estamos consiguiendo los boletos por internet.",
+    "de": "Wir besorgen gerade die Tickets im Internet.",
+    "verb": "conseguir",
+    "tense": "prog",
+    "person": 3,
+    "form": "estamos consiguiendo"
+   },
+   {
+    "es": "Ayer por fin conseguí una cita con el dentista.",
+    "de": "Gestern habe ich endlich einen Termin beim Zahnarzt bekommen.",
+    "verb": "conseguir",
+    "tense": "indef",
+    "person": 0,
+    "form": "conseguí"
+   },
+   {
+    "es": "Mi prima consiguió trabajo en Madrid hace dos meses.",
+    "de": "Meine Cousine hat vor zwei Monaten Arbeit in Madrid gefunden.",
+    "verb": "conseguir",
+    "tense": "indef",
+    "person": 2,
+    "form": "consiguió"
+   },
+   {
+    "es": "Antes conseguíamos fruta fresca en ese mercado.",
+    "de": "Früher bekamen wir auf diesem Markt frisches Obst.",
+    "verb": "conseguir",
+    "tense": "imperf",
+    "person": 3,
+    "form": "conseguíamos"
+   },
+   {
+    "es": "De jóvenes, mis padres conseguían entradas gratis para el teatro.",
+    "de": "Als junge Leute bekamen meine Eltern Freikarten fürs Theater.",
+    "verb": "conseguir",
+    "tense": "imperf",
+    "person": 5,
+    "form": "conseguían"
+   },
+   {
+    "es": "Todavía no he conseguido un departamento en el centro.",
+    "de": "Ich habe noch keine Wohnung im Zentrum gefunden.",
+    "verb": "conseguir",
+    "tense": "perf",
+    "person": 0,
+    "form": "he conseguido"
+   },
+   {
+    "es": "¿Ya has conseguido el permiso de trabajo?",
+    "de": "Hast du die Arbeitserlaubnis schon bekommen?",
+    "verb": "conseguir",
+    "tense": "perf",
+    "person": 1,
+    "form": "has conseguido"
+   },
+   {
+    "es": "Cuando llamé a Luis, él ya había conseguido otro empleo.",
+    "de": "Als ich Luis anrief, hatte er schon eine andere Stelle gefunden.",
+    "verb": "conseguir",
+    "tense": "plus",
+    "person": 2,
+    "form": "había conseguido"
+   },
+   {
+    "es": "Cuando llegamos, ya habían conseguido una mesa en el restaurante.",
+    "de": "Als wir ankamen, hatten sie schon einen Tisch im Restaurant bekommen.",
+    "verb": "conseguir",
+    "tense": "plus",
+    "person": 5,
+    "form": "habían conseguido"
+   },
+   {
+    "es": "El próximo año conseguiré un trabajo mejor.",
+    "de": "Nächstes Jahr werde ich eine bessere Arbeit finden.",
+    "verb": "conseguir",
+    "tense": "fut",
+    "person": 0,
+    "form": "conseguiré"
+   },
+   {
+    "es": "Con paciencia conseguirás hablar español con fluidez.",
+    "de": "Mit Geduld wirst du es schaffen, fließend Spanisch zu sprechen.",
+    "verb": "conseguir",
+    "tense": "fut",
+    "person": 1,
+    "form": "conseguirás"
+   },
+   {
+    "es": "Con más experiencia, yo conseguiría un sueldo mejor.",
+    "de": "Mit mehr Erfahrung würde ich ein besseres Gehalt bekommen.",
+    "verb": "conseguir",
+    "tense": "cond",
+    "person": 0,
+    "form": "conseguiría"
+   },
+   {
+    "es": "Con un carro conseguiríamos llegar antes de la noche.",
+    "de": "Mit einem Auto würden wir es schaffen, vor der Nacht anzukommen.",
+    "verb": "conseguir",
+    "tense": "cond",
+    "person": 3,
+    "form": "conseguiríamos"
+   },
+   {
+    "es": "Consigue un buen abogado antes de firmar.",
+    "de": "Besorg dir einen guten Anwalt, bevor du unterschreibst.",
+    "verb": "conseguir",
+    "tense": "imp",
+    "person": 1,
+    "form": "consigue"
+   },
+   {
+    "es": "Consigan boletos para el concierto del sábado.",
+    "de": "Besorgt Karten für das Konzert am Samstag.",
+    "verb": "conseguir",
+    "tense": "imp",
+    "person": 5,
+    "form": "consigan"
+   },
+   {
+    "es": "Ojalá consigas el puesto que quieres.",
+    "de": "Hoffentlich bekommst du die Stelle, die du willst.",
+    "verb": "conseguir",
+    "tense": "subj",
+    "person": 1,
+    "form": "consigas"
+   },
+   {
+    "es": "Espero que mi hija consiga la beca.",
+    "de": "Ich hoffe, dass meine Tochter das Stipendium bekommt.",
+    "verb": "conseguir",
+    "tense": "subj",
+    "person": 2,
+    "form": "consiga"
+   },
+   {
+    "es": "Para diciembre ya habré conseguido la visa.",
+    "de": "Bis Dezember werde ich das Visum bekommen haben.",
+    "verb": "conseguir",
+    "tense": "futp",
+    "person": 0,
+    "form": "habré conseguido"
+   },
+   {
+    "es": "Para el verano ya habrán conseguido el dinero para el viaje.",
+    "de": "Bis zum Sommer werden sie das Geld für die Reise schon zusammenbekommen haben.",
+    "verb": "conseguir",
+    "tense": "futp",
+    "person": 5,
+    "form": "habrán conseguido"
+   },
+   {
+    "es": "Siempre ofrezco café a mis invitados.",
+    "de": "Ich biete meinen Gästen immer Kaffee an.",
+    "verb": "ofrecer",
+    "tense": "pres",
+    "person": 0,
+    "form": "ofrezco"
+   },
+   {
+    "es": "Este hotel ofrece desayuno gratis todos los días.",
+    "de": "Dieses Hotel bietet jeden Tag kostenloses Frühstück an.",
+    "verb": "ofrecer",
+    "tense": "pres",
+    "person": 2,
+    "form": "ofrece"
+   },
+   {
+    "es": "La tienda está ofreciendo descuentos esta semana.",
+    "de": "Der Laden bietet diese Woche Rabatte an.",
+    "verb": "ofrecer",
+    "tense": "prog",
+    "person": 2,
+    "form": "está ofreciendo"
+   },
+   {
+    "es": "Ahora mismo están ofreciendo vuelos baratos a Colombia.",
+    "de": "Im Moment bieten sie günstige Flüge nach Kolumbien an.",
+    "verb": "ofrecer",
+    "tense": "prog",
+    "person": 5,
+    "form": "están ofreciendo"
+   },
+   {
+    "es": "Ayer la empresa ofreció un puesto a mi hermana.",
+    "de": "Gestern hat die Firma meiner Schwester eine Stelle angeboten.",
+    "verb": "ofrecer",
+    "tense": "indef",
+    "person": 2,
+    "form": "ofreció"
+   },
+   {
+    "es": "Anoche ofrecí mi sofá a un amigo sin hotel.",
+    "de": "Gestern Abend habe ich einem Freund ohne Hotel mein Sofa angeboten.",
+    "verb": "ofrecer",
+    "tense": "indef",
+    "person": 0,
+    "form": "ofrecí"
+   },
+   {
+    "es": "Antes ese restaurante ofrecía un menú del día barato.",
+    "de": "Früher bot dieses Restaurant ein günstiges Tagesmenü an.",
+    "verb": "ofrecer",
+    "tense": "imperf",
+    "person": 2,
+    "form": "ofrecía"
+   },
+   {
+    "es": "Mis abuelos siempre ofrecían comida a todos los vecinos.",
+    "de": "Meine Großeltern boten immer allen Nachbarn Essen an.",
+    "verb": "ofrecer",
+    "tense": "imperf",
+    "person": 5,
+    "form": "ofrecían"
+   },
+   {
+    "es": "Ya han ofrecido un contrato fijo a mi esposa.",
+    "de": "Sie haben meiner Frau schon einen festen Vertrag angeboten.",
+    "verb": "ofrecer",
+    "tense": "perf",
+    "person": 5,
+    "form": "han ofrecido"
+   },
+   {
+    "es": "Ya he ofrecido mi ayuda a los nuevos vecinos.",
+    "de": "Ich habe den neuen Nachbarn schon meine Hilfe angeboten.",
+    "verb": "ofrecer",
+    "tense": "perf",
+    "person": 0,
+    "form": "he ofrecido"
+   },
+   {
+    "es": "Cuando acepté, otra empresa ya había ofrecido más dinero.",
+    "de": "Als ich zusagte, hatte eine andere Firma schon mehr Geld geboten.",
+    "verb": "ofrecer",
+    "tense": "plus",
+    "person": 2,
+    "form": "había ofrecido"
+   },
+   {
+    "es": "Ya habíamos ofrecido nuestra casa cuando encontraron hotel.",
+    "de": "Wir hatten schon unser Haus angeboten, als sie ein Hotel fanden.",
+    "verb": "ofrecer",
+    "tense": "plus",
+    "person": 3,
+    "form": "habíamos ofrecido"
+   },
+   {
+    "es": "El próximo año la universidad ofrecerá cursos en línea.",
+    "de": "Nächstes Jahr wird die Universität Onlinekurse anbieten.",
+    "verb": "ofrecer",
+    "tense": "fut",
+    "person": 2,
+    "form": "ofrecerá"
+   },
+   {
+    "es": "Mañana ofreceré mi ayuda en la mudanza.",
+    "de": "Morgen werde ich meine Hilfe beim Umzug anbieten.",
+    "verb": "ofrecer",
+    "tense": "fut",
+    "person": 0,
+    "form": "ofreceré"
+   },
+   {
+    "es": "Yo en tu lugar ofrecería una disculpa.",
+    "de": "Ich an deiner Stelle würde eine Entschuldigung anbieten.",
+    "verb": "ofrecer",
+    "tense": "cond",
+    "person": 0,
+    "form": "ofrecería"
+   },
+   {
+    "es": "¿Ofrecerías tu asiento a una persona mayor?",
+    "de": "Würdest du einer älteren Person deinen Platz anbieten?",
+    "verb": "ofrecer",
+    "tense": "cond",
+    "person": 1,
+    "form": "ofrecerías"
+   },
+   {
+    "es": "Ofrece tu asiento a la señora mayor.",
+    "de": "Biete der älteren Dame deinen Platz an.",
+    "verb": "ofrecer",
+    "tense": "imp",
+    "person": 1,
+    "form": "ofrece"
+   },
+   {
+    "es": "Ofrezcan café a los invitados, por favor.",
+    "de": "Bietet den Gästen bitte Kaffee an.",
+    "verb": "ofrecer",
+    "tense": "imp",
+    "person": 5,
+    "form": "ofrezcan"
+   },
+   {
+    "es": "Espero que ofrezcan comida vegetariana en la boda.",
+    "de": "Ich hoffe, dass sie auf der Hochzeit vegetarisches Essen anbieten.",
+    "verb": "ofrecer",
+    "tense": "subj",
+    "person": 5,
+    "form": "ofrezcan"
+   },
+   {
+    "es": "Es importante que ofrezcas ayuda a tus compañeros.",
+    "de": "Es ist wichtig, dass du deinen Kollegen Hilfe anbietest.",
+    "verb": "ofrecer",
+    "tense": "subj",
+    "person": 1,
+    "form": "ofrezcas"
+   },
+   {
+    "es": "Para el lunes ya habrán ofrecido el puesto a alguien.",
+    "de": "Bis Montag werden sie die Stelle schon jemandem angeboten haben.",
+    "verb": "ofrecer",
+    "tense": "futp",
+    "person": 5,
+    "form": "habrán ofrecido"
+   },
+   {
+    "es": "Para entonces el banco ya habrá ofrecido una solución.",
+    "de": "Bis dahin wird die Bank schon eine Lösung angeboten haben.",
+    "verb": "ofrecer",
+    "tense": "futp",
+    "person": 2,
+    "form": "habrá ofrecido"
+   },
+   {
+    "es": "Hoy pareces muy cansado, ¿dormiste mal?",
+    "de": "Du wirkst heute sehr müde, hast du schlecht geschlafen?",
+    "verb": "parecer",
+    "tense": "pres",
+    "person": 1,
+    "form": "pareces"
+   },
+   {
+    "es": "Ese restaurante nuevo parece bastante caro.",
+    "de": "Dieses neue Restaurant wirkt ziemlich teuer.",
+    "verb": "parecer",
+    "tense": "pres",
+    "person": 2,
+    "form": "parece"
+   },
+   {
+    "es": "Ayer la película me pareció muy aburrida.",
+    "de": "Gestern fand ich den Film sehr langweilig.",
+    "verb": "parecer",
+    "tense": "indef",
+    "person": 2,
+    "form": "pareció"
+   },
+   {
+    "es": "Ayer los precios del mercado me parecieron demasiado altos.",
+    "de": "Gestern kamen mir die Preise auf dem Markt zu hoch vor.",
+    "verb": "parecer",
+    "tense": "indef",
+    "person": 5,
+    "form": "parecieron"
+   },
+   {
+    "es": "De niño, la casa de mis abuelos me parecía enorme.",
+    "de": "Als Kind kam mir das Haus meiner Großeltern riesig vor.",
+    "verb": "parecer",
+    "tense": "imperf",
+    "person": 2,
+    "form": "parecía"
+   },
+   {
+    "es": "Antes parecías más tranquilo en el trabajo.",
+    "de": "Früher wirktest du bei der Arbeit ruhiger.",
+    "verb": "parecer",
+    "tense": "imperf",
+    "person": 1,
+    "form": "parecías"
+   },
+   {
+    "es": "Tu hermana siempre me ha parecido muy amable.",
+    "de": "Deine Schwester ist mir immer sehr freundlich vorgekommen.",
+    "verb": "parecer",
+    "tense": "perf",
+    "person": 2,
+    "form": "ha parecido"
+   },
+   {
+    "es": "Estas semanas me han parecido muy largas.",
+    "de": "Diese Wochen sind mir sehr lang vorgekommen.",
+    "verb": "parecer",
+    "tense": "perf",
+    "person": 5,
+    "form": "han parecido"
+   },
+   {
+    "es": "Hasta ese día, la idea me había parecido buena.",
+    "de": "Bis zu jenem Tag war mir die Idee gut vorgekommen.",
+    "verb": "parecer",
+    "tense": "plus",
+    "person": 2,
+    "form": "había parecido"
+   },
+   {
+    "es": "Hasta ayer, los vecinos siempre me habían parecido simpáticos.",
+    "de": "Bis gestern waren mir die Nachbarn immer sympathisch vorgekommen.",
+    "verb": "parecer",
+    "tense": "plus",
+    "person": 5,
+    "form": "habían parecido"
+   },
+   {
+    "es": "Mañana todo te parecerá más fácil.",
+    "de": "Morgen wird dir alles leichter vorkommen.",
+    "verb": "parecer",
+    "tense": "fut",
+    "person": 2,
+    "form": "parecerá"
+   },
+   {
+    "es": "Con esa barba parecerás mayor en las fotos.",
+    "de": "Mit diesem Bart wirst du auf den Fotos älter wirken.",
+    "verb": "parecer",
+    "tense": "fut",
+    "person": 1,
+    "form": "parecerás"
+   },
+   {
+    "es": "Sin lentes parecerías mucho más joven.",
+    "de": "Ohne Brille würdest du viel jünger wirken.",
+    "verb": "parecer",
+    "tense": "cond",
+    "person": 1,
+    "form": "parecerías"
+   },
+   {
+    "es": "¿Te parecería bien cenar a las ocho?",
+    "de": "Wäre es dir recht, um acht zu Abend zu essen?",
+    "verb": "parecer",
+    "tense": "cond",
+    "person": 2,
+    "form": "parecería"
+   },
+   {
+    "es": "No creo que parezcas mayor con ese sombrero.",
+    "de": "Ich glaube nicht, dass du mit diesem Hut älter wirkst.",
+    "verb": "parecer",
+    "tense": "subj",
+    "person": 1,
+    "form": "parezcas"
+   },
+   {
+    "es": "Espero que mi propuesta te parezca bien.",
+    "de": "Ich hoffe, dass dir mein Vorschlag zusagt.",
+    "verb": "parecer",
+    "tense": "subj",
+    "person": 2,
+    "form": "parezca"
+   },
+   {
+    "es": "Seguro que mi respuesta le habrá parecido rara.",
+    "de": "Meine Antwort wird ihm sicher seltsam vorgekommen sein.",
+    "verb": "parecer",
+    "tense": "futp",
+    "person": 2,
+    "form": "habrá parecido"
+   },
+   {
+    "es": "Los precios de aquí te habrán parecido altos, ¿verdad?",
+    "de": "Die Preise hier werden dir wohl hoch vorgekommen sein, oder?",
+    "verb": "parecer",
+    "tense": "futp",
+    "person": 5,
+    "form": "habrán parecido"
+   },
+   {
+    "es": "Cada día nacen miles de niños en el mundo.",
+    "de": "Jeden Tag werden auf der Welt Tausende Kinder geboren.",
+    "verb": "nacer",
+    "tense": "pres",
+    "person": 5,
+    "form": "nacen"
+   },
+   {
+    "es": "Aquí en las montañas nace el río más largo del país.",
+    "de": "Hier in den Bergen entspringt der längste Fluss des Landes.",
+    "verb": "nacer",
+    "tense": "pres",
+    "person": 2,
+    "form": "nace"
+   },
+   {
+    "es": "Ahora mismo está naciendo mi sobrino en el hospital.",
+    "de": "Gerade jetzt kommt mein Neffe im Krankenhaus zur Welt.",
+    "verb": "nacer",
+    "tense": "prog",
+    "person": 2,
+    "form": "está naciendo"
+   },
+   {
+    "es": "Hoy en día están naciendo menos niños en las ciudades.",
+    "de": "Heutzutage werden in den Städten weniger Kinder geboren.",
+    "verb": "nacer",
+    "tense": "prog",
+    "person": 5,
+    "form": "están naciendo"
+   },
+   {
+    "es": "Nací en Alemania hace treinta años.",
+    "de": "Ich wurde vor dreißig Jahren in Deutschland geboren.",
+    "verb": "nacer",
+    "tense": "indef",
+    "person": 0,
+    "form": "nací"
+   },
+   {
+    "es": "Mi hija nació en mayo del año pasado.",
+    "de": "Meine Tochter wurde im Mai letzten Jahres geboren.",
+    "verb": "nacer",
+    "tense": "indef",
+    "person": 2,
+    "form": "nació"
+   },
+   {
+    "es": "Antes nacían más niños en el campo.",
+    "de": "Früher wurden auf dem Land mehr Kinder geboren.",
+    "verb": "nacer",
+    "tense": "imperf",
+    "person": 5,
+    "form": "nacían"
+   },
+   {
+    "es": "En esa época casi todos nacíamos en casa.",
+    "de": "Damals kamen wir fast alle zu Hause zur Welt.",
+    "verb": "nacer",
+    "tense": "imperf",
+    "person": 3,
+    "form": "nacíamos"
+   },
+   {
+    "es": "¡Ya ha nacido el bebé de mi prima!",
+    "de": "Das Baby meiner Cousine ist schon geboren!",
+    "verb": "nacer",
+    "tense": "perf",
+    "person": 2,
+    "form": "ha nacido"
+   },
+   {
+    "es": "Este año han nacido muchos niños en el pueblo.",
+    "de": "Dieses Jahr sind im Dorf viele Kinder geboren worden.",
+    "verb": "nacer",
+    "tense": "perf",
+    "person": 5,
+    "form": "han nacido"
+   },
+   {
+    "es": "Cuando nos mudamos, mi hermana ya había nacido.",
+    "de": "Als wir umzogen, war meine Schwester schon geboren.",
+    "verb": "nacer",
+    "tense": "plus",
+    "person": 2,
+    "form": "había nacido"
+   },
+   {
+    "es": "Cuando empezó la guerra, mis abuelos ya habían nacido.",
+    "de": "Als der Krieg begann, waren meine Großeltern schon geboren.",
+    "verb": "nacer",
+    "tense": "plus",
+    "person": 5,
+    "form": "habían nacido"
+   },
+   {
+    "es": "Nuestro bebé nacerá en diciembre.",
+    "de": "Unser Baby wird im Dezember geboren werden.",
+    "verb": "nacer",
+    "tense": "fut",
+    "person": 2,
+    "form": "nacerá"
+   },
+   {
+    "es": "Los gemelos de mi hermana nacerán el próximo mes.",
+    "de": "Die Zwillinge meiner Schwester werden nächsten Monat zur Welt kommen.",
+    "verb": "nacer",
+    "tense": "fut",
+    "person": 5,
+    "form": "nacerán"
+   },
+   {
+    "es": "Si yo pudiera elegir, nacería otra vez en México.",
+    "de": "Wenn ich wählen könnte, würde ich wieder in Mexiko geboren werden.",
+    "verb": "nacer",
+    "tense": "cond",
+    "person": 0,
+    "form": "nacería"
+   },
+   {
+    "es": "Con un buen médico, el bebé nacería sin problemas.",
+    "de": "Mit einem guten Arzt würde das Baby ohne Probleme zur Welt kommen.",
+    "verb": "nacer",
+    "tense": "cond",
+    "person": 2,
+    "form": "nacería"
+   },
+   {
+    "es": "Espero que el bebé nazca sano.",
+    "de": "Ich hoffe, dass das Baby gesund zur Welt kommt.",
+    "verb": "nacer",
+    "tense": "subj",
+    "person": 2,
+    "form": "nazca"
+   },
+   {
+    "es": "Ojalá nazcan pronto los gatitos de mi gata.",
+    "de": "Hoffentlich kommen die Kätzchen meiner Katze bald zur Welt.",
+    "verb": "nacer",
+    "tense": "subj",
+    "person": 5,
+    "form": "nazcan"
+   },
+   {
+    "es": "Para marzo ya habrá nacido mi sobrina.",
+    "de": "Bis März wird meine Nichte schon geboren sein.",
+    "verb": "nacer",
+    "tense": "futp",
+    "person": 2,
+    "form": "habrá nacido"
+   },
+   {
+    "es": "Para entonces ya habrán nacido los cachorros.",
+    "de": "Bis dahin werden die Welpen schon geboren sein.",
+    "verb": "nacer",
+    "tense": "futp",
+    "person": 5,
+    "form": "habrán nacido"
+   },
+   {
+    "es": "Mi hijo crece muy rápido; ya necesita zapatos nuevos.",
+    "de": "Mein Sohn wächst sehr schnell; er braucht schon neue Schuhe.",
+    "verb": "crecer",
+    "tense": "pres",
+    "person": 2,
+    "form": "crece"
+   },
+   {
+    "es": "En mi jardín crecen tomates todo el año.",
+    "de": "In meinem Garten wachsen das ganze Jahr über Tomaten.",
+    "verb": "crecer",
+    "tense": "pres",
+    "person": 5,
+    "form": "crecen"
+   },
+   {
+    "es": "Mi sobrina está creciendo muchísimo este año.",
+    "de": "Meine Nichte wächst dieses Jahr unglaublich schnell.",
+    "verb": "crecer",
+    "tense": "prog",
+    "person": 2,
+    "form": "está creciendo"
+   },
+   {
+    "es": "Las plantas del balcón están creciendo muy bien ahora.",
+    "de": "Die Pflanzen auf dem Balkon wachsen gerade sehr gut.",
+    "verb": "crecer",
+    "tense": "prog",
+    "person": 5,
+    "form": "están creciendo"
+   },
+   {
+    "es": "Crecí en un pueblo pequeño cerca del mar.",
+    "de": "Ich bin in einem kleinen Dorf am Meer aufgewachsen.",
+    "verb": "crecer",
+    "tense": "indef",
+    "person": 0,
+    "form": "crecí"
+   },
+   {
+    "es": "El año pasado la empresa creció un veinte por ciento.",
+    "de": "Letztes Jahr ist die Firma um zwanzig Prozent gewachsen.",
+    "verb": "crecer",
+    "tense": "indef",
+    "person": 2,
+    "form": "creció"
+   },
+   {
+    "es": "Mientras crecíamos, mis padres trabajaban muchísimo.",
+    "de": "Während wir aufwuchsen, arbeiteten meine Eltern sehr viel.",
+    "verb": "crecer",
+    "tense": "imperf",
+    "person": 3,
+    "form": "crecíamos"
+   },
+   {
+    "es": "Antes crecía mucho maíz en esta zona.",
+    "de": "Früher wuchs in dieser Gegend viel Mais.",
+    "verb": "crecer",
+    "tense": "imperf",
+    "person": 2,
+    "form": "crecía"
+   },
+   {
+    "es": "¡Cuánto has crecido desde la última vez!",
+    "de": "Wie sehr du seit dem letzten Mal gewachsen bist!",
+    "verb": "crecer",
+    "tense": "perf",
+    "person": 1,
+    "form": "has crecido"
+   },
+   {
+    "es": "La ciudad ha crecido mucho en los últimos años.",
+    "de": "Die Stadt ist in den letzten Jahren stark gewachsen.",
+    "verb": "crecer",
+    "tense": "perf",
+    "person": 2,
+    "form": "ha crecido"
+   },
+   {
+    "es": "Yo había crecido en el campo antes de mudarme aquí.",
+    "de": "Ich war auf dem Land aufgewachsen, bevor ich hierherzog.",
+    "verb": "crecer",
+    "tense": "plus",
+    "person": 0,
+    "form": "había crecido"
+   },
+   {
+    "es": "Cuando volví, mis sobrinos ya habían crecido muchísimo.",
+    "de": "Als ich zurückkam, waren meine Neffen schon enorm gewachsen.",
+    "verb": "crecer",
+    "tense": "plus",
+    "person": 5,
+    "form": "habían crecido"
+   },
+   {
+    "es": "El próximo año la economía crecerá un poco más.",
+    "de": "Nächstes Jahr wird die Wirtschaft etwas stärker wachsen.",
+    "verb": "crecer",
+    "tense": "fut",
+    "person": 2,
+    "form": "crecerá"
+   },
+   {
+    "es": "Con sol y agua, las plantas crecerán rápido.",
+    "de": "Mit Sonne und Wasser werden die Pflanzen schnell wachsen.",
+    "verb": "crecer",
+    "tense": "fut",
+    "person": 5,
+    "form": "crecerán"
+   },
+   {
+    "es": "Con más clientes, el negocio crecería más rápido.",
+    "de": "Mit mehr Kunden würde das Geschäft schneller wachsen.",
+    "verb": "crecer",
+    "tense": "cond",
+    "person": 2,
+    "form": "crecería"
+   },
+   {
+    "es": "Con más luz, estas flores crecerían mejor.",
+    "de": "Mit mehr Licht würden diese Blumen besser wachsen.",
+    "verb": "crecer",
+    "tense": "cond",
+    "person": 5,
+    "form": "crecerían"
+   },
+   {
+    "es": "Quiero que mis hijos crezcan cerca de sus abuelos.",
+    "de": "Ich möchte, dass meine Kinder in der Nähe ihrer Großeltern aufwachsen.",
+    "verb": "crecer",
+    "tense": "subj",
+    "person": 5,
+    "form": "crezcan"
+   },
+   {
+    "es": "Cuando crezcas, entenderás mejor a tus padres.",
+    "de": "Wenn du groß bist, wirst du deine Eltern besser verstehen.",
+    "verb": "crecer",
+    "tense": "subj",
+    "person": 1,
+    "form": "crezcas"
+   },
+   {
+    "es": "Para el próximo verano el árbol ya habrá crecido bastante.",
+    "de": "Bis zum nächsten Sommer wird der Baum schon ziemlich gewachsen sein.",
+    "verb": "crecer",
+    "tense": "futp",
+    "person": 2,
+    "form": "habrá crecido"
+   },
+   {
+    "es": "Para entonces los niños ya habrán crecido mucho.",
+    "de": "Bis dahin werden die Kinder schon stark gewachsen sein.",
+    "verb": "crecer",
+    "tense": "futp",
+    "person": 5,
+    "form": "habrán crecido"
+   },
+   {
+    "es": "Hoy debo terminar este informe sin falta.",
+    "de": "Heute muss ich diesen Bericht unbedingt fertig machen.",
+    "verb": "deber",
+    "tense": "pres",
+    "person": 0,
+    "form": "debo"
+   },
+   {
+    "es": "Debes tomar más agua cuando hace calor.",
+    "de": "Du musst mehr Wasser trinken, wenn es heiß ist.",
+    "verb": "deber",
+    "tense": "pres",
+    "person": 1,
+    "form": "debes"
+   },
+   {
+    "es": "Ayer debí quedarme en casa con esa fiebre.",
+    "de": "Gestern hätte ich mit dem Fieber zu Hause bleiben sollen.",
+    "verb": "deber",
+    "tense": "indef",
+    "person": 0,
+    "form": "debí"
+   },
+   {
+    "es": "Anoche debiste llamar al médico.",
+    "de": "Gestern Abend hättest du den Arzt anrufen sollen.",
+    "verb": "deber",
+    "tense": "indef",
+    "person": 1,
+    "form": "debiste"
+   },
+   {
+    "es": "Antes yo le debía mucho dinero a mi hermano.",
+    "de": "Früher schuldete ich meinem Bruder viel Geld.",
+    "verb": "deber",
+    "tense": "imperf",
+    "person": 0,
+    "form": "debía"
+   },
+   {
+    "es": "De niños debíamos acostarnos a las ocho.",
+    "de": "Als Kinder mussten wir um acht ins Bett gehen.",
+    "verb": "deber",
+    "tense": "imperf",
+    "person": 3,
+    "form": "debíamos"
+   },
+   {
+    "es": "Nunca he debido dinero a nadie.",
+    "de": "Ich habe noch nie jemandem Geld geschuldet.",
+    "verb": "deber",
+    "tense": "perf",
+    "person": 0,
+    "form": "he debido"
+   },
+   {
+    "es": "Mis tíos siempre han debido mucho dinero al banco.",
+    "de": "Mein Onkel und meine Tante haben der Bank immer viel Geld geschuldet.",
+    "verb": "deber",
+    "tense": "perf",
+    "person": 5,
+    "form": "han debido"
+   },
+   {
+    "es": "Antes de ese préstamo, yo nunca había debido dinero.",
+    "de": "Vor diesem Kredit hatte ich noch nie Geld geschuldet.",
+    "verb": "deber",
+    "tense": "plus",
+    "person": 0,
+    "form": "había debido"
+   },
+   {
+    "es": "Mi jefe dijo que él nunca había debido tanto dinero.",
+    "de": "Mein Chef sagte, dass er noch nie so viel Geld geschuldet hatte.",
+    "verb": "deber",
+    "tense": "plus",
+    "person": 2,
+    "form": "había debido"
+   },
+   {
+    "es": "Mañana deberás levantarte muy temprano para el vuelo.",
+    "de": "Morgen wirst du für den Flug sehr früh aufstehen müssen.",
+    "verb": "deber",
+    "tense": "fut",
+    "person": 1,
+    "form": "deberás"
+   },
+   {
+    "es": "Mañana los pasajeros deberán mostrar su pasaporte.",
+    "de": "Morgen werden die Passagiere ihren Reisepass zeigen müssen.",
+    "verb": "deber",
+    "tense": "fut",
+    "person": 5,
+    "form": "deberán"
+   },
+   {
+    "es": "Deberías descansar un poco más esta semana.",
+    "de": "Du solltest dich diese Woche etwas mehr ausruhen.",
+    "verb": "deber",
+    "tense": "cond",
+    "person": 1,
+    "form": "deberías"
+   },
+   {
+    "es": "Deberíamos salir ya para no llegar tarde.",
+    "de": "Wir sollten jetzt losgehen, um nicht zu spät zu kommen.",
+    "verb": "deber",
+    "tense": "cond",
+    "person": 3,
+    "form": "deberíamos"
+   },
+   {
+    "es": "No creo que debas preocuparte tanto por el examen.",
+    "de": "Ich glaube nicht, dass du dir wegen der Prüfung so viele Sorgen machen musst.",
+    "verb": "deber",
+    "tense": "subj",
+    "person": 1,
+    "form": "debas"
+   },
+   {
+    "es": "Es una lástima que debamos irnos tan pronto.",
+    "de": "Es ist schade, dass wir so früh gehen müssen.",
+    "verb": "deber",
+    "tense": "subj",
+    "person": 3,
+    "form": "debamos"
+   }
+  ]
+ }
+]

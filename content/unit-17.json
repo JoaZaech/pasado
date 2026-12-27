@@ -1,0 +1,172 @@
+{
+ "n": 17,
+ "title": "Feste, Traditionen und gute Wünsche",
+ "es": "¡Que lo pases bien!",
+ "level": "B1",
+ "goals": [
+  "Ich kann sagen, was ich mir wünsche und was ich von anderen möchte.",
+  "Ich kann gratulieren, gute Wünsche aussprechen und Beileid ausdrücken.",
+  "Ich kann einladen, eine Einladung annehmen oder höflich ablehnen.",
+  "Ich kann Feste und Traditionen beschreiben und mit denen meines Landes vergleichen."
+ ],
+ "tenses": ["subj"],
+ "uses": [],
+ "grammar": [
+  {
+   "title": "Presente de subjuntivo: Stammwechsel und Schreibung",
+   "html": "<p>In Einheit 16 hast du die Grundformen gelernt: yo-Form des Präsens, Endung tauschen (-ar: <b>-e</b>, -er/-ir: <b>-a</b>). Jetzt kommen die Verben mit Stammvokalwechsel dazu.</p><p><b>Verben auf -ar und -er</b> wechseln wie im Indikativ: überall, nur nicht bei nosotros.</p><table><tr><th></th><th>querer (e&gt;ie)</th><th>poder (o&gt;ue)</th></tr><tr><td>yo</td><td><b>quiera</b></td><td><b>pueda</b></td></tr><tr><td>tú</td><td>quieras</td><td>puedas</td></tr><tr><td>él, ella, usted</td><td>quiera</td><td>pueda</td></tr><tr><td>nosotros</td><td><b>queramos</b></td><td><b>podamos</b></td></tr><tr><td>ellos, ustedes</td><td>quieran</td><td>puedan</td></tr></table><p><b>Verben auf -ir</b> verändern den Vokal auch bei nosotros: e wird i, o wird u.</p><ul><li>pedir (e&gt;i): pida, pidas, pida, <b>pidamos</b>, pidan</li><li>sentir (e&gt;ie): sienta, sientas, sienta, <b>sintamos</b>, sientan</li><li>dormir (o&gt;ue): duerma, duermas, duerma, <b>durmamos</b>, duerman</li></ul><p><b>Schreibung:</b> Damit der Laut gleich bleibt, ändert sich vor <b>e</b> bzw. <b>a</b> der Buchstabe: buscar – <b>busque</b>, llegar – <b>llegue</b>, empezar – <b>empiece</b>, recoger – <b>recoja</b>.</p><p><i>Espero que <b>puedas</b> venir.</i> – Ich hoffe, du kannst kommen.<br><i>Ojalá <b>durmamos</b> bien esta noche.</i> – Hoffentlich schlafen wir heute Nacht gut.<br><i>Quiero que la fiesta <b>empiece</b> a las ocho.</i> – Ich möchte, dass das Fest um acht anfängt.<br><i>Necesito que <b>recojas</b> el pastel.</i> – Du musst bitte die Torte abholen.</p><p><b>Typische Fehler:</b> <i>pedamos</i>, <i>dormamos</i> statt <b>pidamos</b>, <b>durmamos</b>; <i>llege</i>, <i>busce</i> statt <b>llegue</b>, <b>busque</b>. Und: <b>queramos</b>, <b>podamos</b> bleiben ohne Diphthong.</p>"
+  },
+  {
+   "title": "Wunsch und Wille: Infinitiv oder que + subjuntivo?",
+   "html": "<p>Nach Verben des Wünschens und Wollens steht im Nebensatz der Subjuntivo: <b>querer que, esperar que, desear que, preferir que, pedir que, necesitar que</b>. Der Wunsch ist ja noch keine Tatsache.</p><h3>Die entscheidende Frage: Wer tut es?</h3><table><tr><th>gleiches Subjekt</th><th>verschiedene Subjekte</th></tr><tr><td>Verb + <b>Infinitiv</b></td><td>Verb + <b>que + subjuntivo</b></td></tr><tr><td><i>Quiero <b>ir</b> a la boda.</i><br>Ich will zur Hochzeit gehen.</td><td><i>Quiero <b>que vayas</b> a la boda.</i><br>Ich will, dass du zur Hochzeit gehst.</td></tr><tr><td><i>Esperamos <b>llegar</b> a tiempo.</i><br>Wir hoffen, pünktlich anzukommen.</td><td><i>Esperamos <b>que lleguen</b> a tiempo.</i><br>Wir hoffen, dass sie pünktlich ankommen.</td></tr></table><p>Weitere Beispiele:</p><p><i>Mi mamá prefiere que <b>celebremos</b> en casa.</i> – Meine Mutter möchte lieber, dass wir zu Hause feiern.<br><i>Te pido que no <b>llegues</b> tarde.</i> – Ich bitte dich, nicht zu spät zu kommen.<br><i>Necesito que me <b>ayudes</b> con los adornos.</i> – Du musst mir bitte bei der Dekoration helfen.</p><p>Bei <b>pedir</b> steht die Person, die man bittet, als indirektes Objekt: <i><b>Le</b> pido a Diego que traiga las bebidas.</i> – Ich bitte Diego, die Getränke mitzubringen.</p><p><b>Typische Fehler:</b></p><ul><li>Das deutsche „Ich will, dass du kommst“ verleitet zum Indikativ: <i>Quiero que vienes</i> ist falsch, richtig ist <i>Quiero que <b>vengas</b></i>.</li><li>Die englische Konstruktion geht nicht: <i>Te quiero venir</i> heißt nicht „Ich will, dass du kommst“.</li><li>Bei gleichem Subjekt kein que-Satz: nicht <i>Quiero que yo vaya</i>, sondern <i>Quiero <b>ir</b></i>.</li><li><b>esperar</b> bedeutet „hoffen“ und „warten“; mit que + subjuntivo ist es fast immer „hoffen“.</li></ul>"
+  },
+  {
+   "title": "Ojalá und Wunschformeln mit que",
+   "html": "<p><b>Ojalá</b> (aus dem Arabischen: „so Gott will“) heißt „hoffentlich“. Es ist kein Verb, wird also nicht konjugiert, und danach steht immer der Subjuntivo. Das <b>que</b> ist freiwillig.</p><p><i>Ojalá no <b>llueva</b> mañana.</i> – Hoffentlich regnet es morgen nicht.<br><i>Ojalá (que) <b>puedan</b> venir todos.</i> – Hoffentlich können alle kommen.<br><i>—¿Vienes a la fiesta? —¡Ojalá!</i> – Kommst du zum Fest? – Schön wär's! / Hoffentlich!</p><h3>Gute Wünsche: que + subjuntivo</h3><p>Viele Wünsche des Alltags sind verkürzte Sätze. Man denkt sich <i>espero</i> oder <i>deseo</i> davor und beginnt direkt mit <b>que</b> (ohne Akzent!):</p><table><tr><th>Situation</th><th>Formel</th></tr><tr><td>jemand ist krank</td><td><i>¡Que te <b>mejores</b>!</i> – Gute Besserung!</td></tr><tr><td>jemand geht aus</td><td><i>¡Que lo <b>pases</b> bien!</i> / <i>¡Que te <b>diviertas</b>!</i> – Viel Spaß!</td></tr><tr><td>jemand geht schlafen</td><td><i>¡Que <b>descanses</b>!</i> – Schlaf gut!</td></tr><tr><td>jemand verreist</td><td><i>¡Que <b>tengas</b> buen viaje!</i> – Gute Reise!</td></tr><tr><td>Abschied</td><td><i>¡Que te <b>vaya</b> bien!</i> – Mach's gut!</td></tr><tr><td>Geburtstag</td><td><i>¡Que <b>cumplas</b> muchos más!</i> – Auf viele weitere Jahre!</td></tr></table><p>Die Formel passt sich der Person an: <i>¡Que se <b>mejore</b>!</i> (usted), <i>¡Que <b>descansen</b>!</i> (ustedes). In Lateinamerika hört man oft <i>¡Que <b>la</b> pases bien!</i></p><p><b>Typische Fehler:</b> Indikativ nach ojalá (<i>ojalá viene</i> statt <i>ojalá <b>venga</b></i>); <i>qué</i> mit Akzent schreiben (das wäre ein Ausruf wie <i>¡Qué bien!</i>); die Formeln wörtlich aus dem Deutschen bilden (<i>buena mejora</i>) statt <i>¡Que te mejores!</i></p><h3>Wiederholung: Feste in der Vergangenheit</h3><p>Wie man früher feierte (Gewohnheit, Beschreibung), steht im <b>Imperfecto</b>; wie ein bestimmtes Fest war (einmalig, abgeschlossen), im <b>Indefinido</b>.</p><p><i>De niños <b>celebrábamos</b> la Navidad en casa de los abuelos.</i> – Als Kinder feierten wir Weihnachten bei den Großeltern.<br><i>El año pasado la <b>celebramos</b> en la playa.</i> – Letztes Jahr haben wir es am Strand gefeiert.</p>"
+  }
+ ],
+ "vocab": [
+  {
+   "topic": "u17-fiestas",
+   "title": "Feste, Bräuche und Religion",
+   "kind": "noun",
+   "items": [
+    {"es": "la Navidad", "de": "das Weihnachten", "ex": "Espero que pases una feliz Navidad.", "exDe": "Ich hoffe, du verbringst frohe Weihnachten.", "w": "Navidad"},
+    {"es": "la Nochebuena", "de": "der Heiligabend", "ex": "En Nochebuena cenábamos siempre con los abuelos.", "exDe": "An Heiligabend aßen wir immer mit den Großeltern zu Abend.", "w": "Nochebuena"},
+    {"es": "el Año Nuevo", "de": "das Neujahr", "ex": "Recibimos el Año Nuevo en la playa.", "exDe": "Wir haben das neue Jahr am Strand begrüßt.", "w": "Año Nuevo"},
+    {"es": "la Nochevieja", "de": "der Silvesterabend", "ex": "En Nochevieja comimos doce uvas a medianoche.", "exDe": "An Silvester haben wir um Mitternacht zwölf Trauben gegessen.", "w": "Nochevieja", "alt": "vor allem in Spanien; in Lateinamerika meist: la noche de Año Nuevo, el 31"},
+    {"es": "la Semana Santa", "de": "die Karwoche", "ex": "En Semana Santa fuimos a Sevilla.", "exDe": "In der Karwoche sind wir nach Sevilla gefahren.", "w": "Semana Santa"},
+    {"es": "el Día de Muertos", "de": "der Tag der Toten", "ex": "En México celebran el Día de Muertos en noviembre.", "exDe": "In Mexiko feiert man den Tag der Toten im November.", "w": "Día de Muertos"},
+    {"es": "el carnaval", "de": "der Karneval", "ex": "Ojalá podamos ir al carnaval de Barranquilla.", "exDe": "Hoffentlich können wir zum Karneval von Barranquilla fahren.", "w": "carnaval"},
+    {"es": "la boda", "de": "die Hochzeit", "ex": "Quiero que vengas a mi boda.", "exDe": "Ich möchte, dass du zu meiner Hochzeit kommst.", "w": "boda"},
+    {"es": "el bautizo", "de": "die Taufe", "ex": "El bautizo de mi sobrina fue el domingo.", "exDe": "Die Taufe meiner Nichte war am Sonntag.", "w": "bautizo"},
+    {"es": "el aniversario", "de": "der Jahrestag", "ex": "Ayer celebraron su aniversario de bodas.", "exDe": "Gestern haben sie ihren Hochzeitstag gefeiert.", "w": "aniversario"},
+    {"es": "el funeral", "de": "die Beerdigung", "ex": "Todo el pueblo fue al funeral.", "exDe": "Das ganze Dorf ging zur Beerdigung.", "w": "funeral"},
+    {"es": "el brindis", "de": "der Trinkspruch", "ex": "Mi papá hizo un brindis por los novios.", "exDe": "Mein Vater hat einen Trinkspruch auf das Brautpaar ausgebracht.", "w": "brindis"},
+    {"es": "la vela", "de": "die Kerze", "ex": "Pusimos setenta velas en el pastel.", "exDe": "Wir haben siebzig Kerzen auf die Torte gesteckt.", "w": "velas"},
+    {"es": "los fuegos artificiales", "de": "das Feuerwerk", "ex": "A medianoche vimos los fuegos artificiales.", "exDe": "Um Mitternacht haben wir das Feuerwerk gesehen.", "w": "fuegos artificiales"},
+    {"es": "el desfile", "de": "der Umzug", "ex": "El desfile pasaba por nuestra calle.", "exDe": "Der Umzug kam durch unsere Straße.", "w": "desfile"},
+    {"es": "el disfraz", "de": "das Kostüm", "ex": "Necesito que me prestes tu disfraz de pirata.", "exDe": "Du musst mir bitte dein Piratenkostüm leihen.", "w": "disfraz"},
+    {"es": "la tradición", "de": "die Tradition", "ex": "Es una tradición muy antigua de mi pueblo.", "exDe": "Das ist eine sehr alte Tradition aus meinem Dorf.", "w": "tradición"},
+    {"es": "el día festivo", "de": "der Feiertag", "ex": "Mañana es día festivo y no trabajo.", "exDe": "Morgen ist Feiertag und ich arbeite nicht.", "w": "día festivo", "alt": "in vielen Ländern Lateinamerikas auch: el feriado"},
+    {"es": "la invitación", "de": "die Einladung", "ex": "Ayer recibí la invitación a tu fiesta.", "exDe": "Gestern habe ich die Einladung zu deinem Fest bekommen.", "w": "invitación"},
+    {"es": "el anfitrión", "de": "der Gastgeber", "ex": "El anfitrión nos recibió en la puerta.", "exDe": "Der Gastgeber hat uns an der Tür empfangen.", "w": "anfitrión"},
+    {"es": "la piñata", "de": "die Piñata", "ex": "Los niños rompieron la piñata en el jardín.", "exDe": "Die Kinder haben die Piñata im Garten zerschlagen.", "w": "piñata"},
+    {"es": "el adorno", "de": "der Schmuck, die Dekoration", "ex": "Quiero que cuelgues estos adornos en el árbol.", "exDe": "Ich möchte, dass du diesen Schmuck an den Baum hängst.", "w": "adornos"},
+    {"es": "la celebración", "de": "die Feier", "ex": "La celebración duró hasta la madrugada.", "exDe": "Die Feier dauerte bis in die frühen Morgenstunden.", "w": "celebración"},
+    {"es": "la misa", "de": "die Messe", "ex": "Mi abuela iba a misa todos los domingos.", "exDe": "Meine Großmutter ging jeden Sonntag in die Messe.", "w": "misa"}
+   ]
+  },
+  {
+   "topic": "u17-deseos",
+   "title": "Glückwünsche, Wünsche und Einladungsformeln",
+   "kind": "other",
+   "items": [
+    {"es": "¡felicidades!", "de": "herzlichen Glückwunsch!", "ex": "¡Felicidades por tu nuevo trabajo!", "exDe": "Herzlichen Glückwunsch zu deiner neuen Arbeit!", "w": "Felicidades"},
+    {"es": "¡feliz cumpleaños!", "de": "alles Gute zum Geburtstag!", "ex": "¡Feliz cumpleaños, mamá! Te quiero mucho.", "exDe": "Alles Gute zum Geburtstag, Mama! Ich hab dich sehr lieb.", "w": "Feliz cumpleaños"},
+    {"es": "¡feliz Navidad!", "de": "frohe Weihnachten!", "ex": "Les deseamos una feliz Navidad a todos.", "exDe": "Wir wünschen euch allen frohe Weihnachten.", "w": "feliz Navidad"},
+    {"es": "¡feliz Año Nuevo!", "de": "frohes neues Jahr!", "ex": "A medianoche todos gritaron: «¡Feliz Año Nuevo!»", "exDe": "Um Mitternacht riefen alle: „Frohes neues Jahr!“", "w": "Feliz Año Nuevo"},
+    {"es": "¡enhorabuena!", "de": "Glückwunsch! (zu einem Erfolg)", "ex": "¡Enhorabuena! Me dijeron que aprobaste el examen.", "exDe": "Glückwunsch! Man hat mir gesagt, dass du die Prüfung bestanden hast.", "w": "Enhorabuena", "alt": "vor allem in Spanien; in Lateinamerika sagt man eher ¡felicidades!"},
+    {"es": "¡salud!", "de": "Prost! / Gesundheit!", "ex": "Levantamos las copas y dijimos: «¡Salud!»", "exDe": "Wir hoben die Gläser und sagten: „Prost!“", "w": "Salud"},
+    {"es": "¡buena suerte!", "de": "viel Glück!", "ex": "¡Buena suerte en tu entrevista de mañana!", "exDe": "Viel Glück bei deinem Vorstellungsgespräch morgen!", "w": "Buena suerte"},
+    {"es": "¡buen viaje!", "de": "gute Reise!", "ex": "¡Buen viaje! Llámame desde el aeropuerto.", "exDe": "Gute Reise! Ruf mich vom Flughafen aus an.", "w": "Buen viaje"},
+    {"es": "¡bienvenido!", "de": "willkommen!", "ex": "¡Bienvenido a nuestra casa, Pablo!", "exDe": "Willkommen in unserem Haus, Pablo!", "w": "Bienvenido"},
+    {"es": "ojalá", "de": "hoffentlich", "ex": "Ojalá puedas venir a la fiesta.", "exDe": "Hoffentlich kannst du zum Fest kommen.", "w": "Ojalá"},
+    {"es": "¡que te vaya bien!", "de": "mach's gut! / alles Gute!", "ex": "Adiós, Marta. ¡Que te vaya bien!", "exDe": "Tschüs, Marta. Mach's gut!", "w": "Que te vaya bien"},
+    {"es": "¡que te mejores!", "de": "gute Besserung!", "ex": "Supe que estabas enfermo. ¡Que te mejores!", "exDe": "Ich habe gehört, dass du krank bist. Gute Besserung!", "w": "Que te mejores"},
+    {"es": "¡que lo pases bien!", "de": "viel Spaß!", "ex": "¿Vas al concierto? ¡Que lo pases bien!", "exDe": "Gehst du zum Konzert? Viel Spaß!", "w": "Que lo pases bien", "alt": "in Lateinamerika oft: ¡que la pases bien!"},
+    {"es": "¡que descanses!", "de": "schlaf gut! / erhol dich gut!", "ex": "Buenas noches, ¡que descanses!", "exDe": "Gute Nacht, schlaf gut!", "w": "que descanses"},
+    {"es": "¡que tengas un buen día!", "de": "einen schönen Tag noch!", "ex": "Gracias, ¡que tengas un buen día!", "exDe": "Danke, einen schönen Tag noch!", "w": "que tengas un buen día"},
+    {"es": "¡que cumplas muchos más!", "de": "auf viele weitere Jahre!", "ex": "¡Feliz cumpleaños y que cumplas muchos más!", "exDe": "Alles Gute zum Geburtstag und auf viele weitere Jahre!", "w": "que cumplas muchos más"},
+    {"es": "igualmente", "de": "gleichfalls", "ex": "—¡Feliz Navidad! —Gracias, igualmente.", "exDe": "– Frohe Weihnachten! – Danke, gleichfalls.", "w": "igualmente"},
+    {"es": "gracias por venir", "de": "danke fürs Kommen", "ex": "Gracias por venir, nos divertimos mucho.", "exDe": "Danke fürs Kommen, wir hatten viel Spaß.", "w": "Gracias por venir"},
+    {"es": "con mucho cariño", "de": "in Liebe, mit herzlichen Grüßen", "ex": "Te mando un abrazo con mucho cariño.", "exDe": "Ich schicke dir eine herzliche Umarmung.", "w": "con mucho cariño"},
+    {"es": "lo siento mucho", "de": "es tut mir sehr leid", "ex": "Lo siento mucho, no sabía nada.", "exDe": "Es tut mir sehr leid, ich wusste nichts davon.", "w": "Lo siento mucho"},
+    {"es": "mi más sentido pésame", "de": "mein herzliches Beileid", "ex": "Mi más sentido pésame por tu abuelo.", "exDe": "Mein herzliches Beileid zum Tod deines Großvaters.", "w": "Mi más sentido pésame"},
+    {"es": "¿te apuntas?", "de": "bist du dabei?", "ex": "Vamos al carnaval el sábado. ¿Te apuntas?", "exDe": "Wir gehen am Samstag zum Karneval. Bist du dabei?", "w": "Te apuntas"},
+    {"es": "me encantaría", "de": "ich würde sehr gern", "ex": "Me encantaría ir, pero ese día trabajo.", "exDe": "Ich würde sehr gern kommen, aber an dem Tag arbeite ich.", "w": "Me encantaría"},
+    {"es": "cuenta conmigo", "de": "du kannst auf mich zählen / ich bin dabei", "ex": "Claro que voy a ayudarte, cuenta conmigo.", "exDe": "Natürlich helfe ich dir, du kannst auf mich zählen.", "w": "cuenta conmigo"}
+   ]
+  },
+  {
+   "topic": "u17-celebrar",
+   "title": "Verben: Feiern, Wünschen, Zusammenkommen",
+   "kind": "verb",
+   "items": [
+    {"es": "celebrar", "de": "feiern", "ex": "Celebramos su cumpleaños en un restaurante.", "exDe": "Wir haben seinen Geburtstag in einem Restaurant gefeiert.", "w": "Celebramos"},
+    {"es": "festejar", "de": "feiern (ausgelassen)", "ex": "Ayer festejaron el triunfo hasta la madrugada.", "exDe": "Gestern haben sie den Sieg bis in den frühen Morgen gefeiert.", "w": "festejaron", "alt": "vor allem in Lateinamerika"},
+    {"es": "brindar", "de": "anstoßen", "ex": "Brindamos por los novios con champán.", "exDe": "Wir haben mit Champagner auf das Brautpaar angestoßen.", "w": "Brindamos"},
+    {"es": "felicitar", "de": "gratulieren", "ex": "Te felicito por tu nuevo trabajo.", "exDe": "Ich gratuliere dir zu deiner neuen Arbeit.", "w": "felicito"},
+    {"es": "desear", "de": "wünschen", "ex": "Te deseo que seas muy feliz.", "exDe": "Ich wünsche dir, dass du sehr glücklich wirst.", "w": "deseo"},
+    {"es": "esperar", "de": "hoffen; warten", "ex": "Espero que puedas venir el sábado.", "exDe": "Ich hoffe, du kannst am Samstag kommen.", "w": "Espero"},
+    {"es": "reunirse", "de": "sich treffen, zusammenkommen", "ex": "Toda la familia se reunía en Navidad.", "exDe": "Die ganze Familie kam an Weihnachten zusammen.", "w": "se reunía"},
+    {"es": "juntarse", "de": "sich treffen, sich zusammentun", "ex": "Ojalá nos juntemos pronto otra vez.", "exDe": "Hoffentlich treffen wir uns bald wieder.", "w": "nos juntemos"},
+    {"es": "decorar", "de": "dekorieren, schmücken", "ex": "Quiero que decoremos la sala con flores.", "exDe": "Ich möchte, dass wir das Wohnzimmer mit Blumen schmücken.", "w": "decoremos"},
+    {"es": "disfrazarse", "de": "sich verkleiden", "ex": "De niño me disfrazaba de pirata.", "exDe": "Als Kind habe ich mich als Pirat verkleidet.", "w": "me disfrazaba"},
+    {"es": "soplar las velas", "de": "die Kerzen ausblasen", "ex": "La abuela sopló las velas y todos aplaudimos.", "exDe": "Die Oma blies die Kerzen aus und wir alle klatschten.", "w": "sopló las velas"},
+    {"es": "recibir", "de": "empfangen; bekommen", "ex": "Los anfitriones nos recibieron con un abrazo.", "exDe": "Die Gastgeber haben uns mit einer Umarmung empfangen.", "w": "recibieron"},
+    {"es": "despedirse", "de": "sich verabschieden", "ex": "Se despidió de todos antes de irse.", "exDe": "Er verabschiedete sich von allen, bevor er ging.", "w": "Se despidió"},
+    {"es": "abrazar", "de": "umarmen", "ex": "Mi mamá me abrazó muy fuerte.", "exDe": "Meine Mama hat mich ganz fest umarmt.", "w": "abrazó"},
+    {"es": "besar", "de": "küssen", "ex": "El novio besó a la novia.", "exDe": "Der Bräutigam küsste die Braut.", "w": "besó"},
+    {"es": "emocionarse", "de": "gerührt sein, sich sehr freuen", "ex": "Mi papá se emocionó con el brindis.", "exDe": "Mein Vater war von dem Trinkspruch gerührt.", "w": "se emocionó"},
+    {"es": "divertirse", "de": "sich amüsieren, Spaß haben", "ex": "Espero que se diviertan en la boda.", "exDe": "Ich hoffe, ihr habt Spaß auf der Hochzeit.", "w": "se diviertan"},
+    {"es": "pasarla bien", "de": "Spaß haben, eine gute Zeit haben", "ex": "Anoche la pasamos bien en tu fiesta.", "exDe": "Gestern Abend hatten wir auf deinem Fest viel Spaß.", "w": "la pasamos bien", "alt": "in Spanien: pasarlo bien"},
+    {"es": "quedar con", "de": "sich verabreden mit", "ex": "Quedé con Ana a las ocho.", "exDe": "Ich habe mich mit Ana um acht verabredet.", "w": "Quedé con", "alt": "vor allem in Spanien; in Mexiko oft: quedar de verse con"},
+    {"es": "rezar", "de": "beten", "ex": "Mi abuela rezaba todas las noches.", "exDe": "Meine Großmutter betete jeden Abend.", "w": "rezaba"},
+    {"es": "dar las gracias", "de": "sich bedanken", "ex": "El novio dio las gracias a los invitados.", "exDe": "Der Bräutigam bedankte sich bei den Gästen.", "w": "dio las gracias"},
+    {"es": "hacer una fiesta", "de": "ein Fest veranstalten, eine Party machen", "ex": "Quieren que hagamos una fiesta en el jardín.", "exDe": "Sie wollen, dass wir ein Fest im Garten machen.", "w": "hagamos una fiesta"},
+    {"es": "estrenar", "de": "zum ersten Mal tragen oder benutzen", "ex": "Hoy estreno el vestido que me regalaste.", "exDe": "Heute trage ich zum ersten Mal das Kleid, das du mir geschenkt hast.", "w": "estreno"},
+    {"es": "asistir", "de": "teilnehmen (an), besuchen", "ex": "Más de cien personas asistieron a la ceremonia.", "exDe": "Mehr als hundert Personen nahmen an der Zeremonie teil.", "w": "asistieron"}
+   ]
+  }
+ ],
+ "sentences": [
+  {"es": "Quiero que vengas a mi fiesta el sábado.", "de": "Ich möchte, dass du am Samstag zu meinem Fest kommst.", "form": "vengas", "verb": "venir", "tense": "subj", "person": 1},
+  {"es": "Espero que puedan venir a la boda.", "de": "Ich hoffe, ihr könnt zur Hochzeit kommen.", "form": "puedan", "verb": "poder", "tense": "subj", "person": 5},
+  {"es": "Mi abuela quiere que durmamos en su casa en Nochebuena.", "de": "Meine Oma möchte, dass wir an Heiligabend bei ihr übernachten.", "form": "durmamos", "verb": "dormir", "tense": "subj", "person": 3},
+  {"es": "Ojalá no llueva durante el desfile.", "de": "Hoffentlich regnet es während des Umzugs nicht.", "form": "llueva", "hint": "llover (nach ojalá)"},
+  {"es": "Te pido que no llegues tarde a la ceremonia.", "de": "Ich bitte dich, nicht zu spät zur Zeremonie zu kommen.", "form": "llegues", "verb": "llegar", "tense": "subj", "person": 1},
+  {"es": "Necesito que busques las velas para el pastel.", "de": "Du musst bitte die Kerzen für die Torte suchen.", "form": "busques", "verb": "buscar", "tense": "subj", "person": 1},
+  {"es": "Ojalá la celebración empiece a tiempo.", "de": "Hoffentlich fängt die Feier pünktlich an.", "form": "empiece", "verb": "empezar", "tense": "subj", "person": 2},
+  {"es": "Prefiero que pidamos la comida a un restaurante.", "de": "Mir ist es lieber, wenn wir das Essen bei einem Restaurant bestellen.", "form": "pidamos", "verb": "pedir", "tense": "subj", "person": 3},
+  {"es": "¡Que se diviertan mucho en el carnaval!", "de": "Viel Spaß beim Karneval!", "form": "se diviertan", "verb": "divertirse", "tense": "subj", "person": 5},
+  {"es": "Espero que te sientas mejor para Año Nuevo.", "de": "Ich hoffe, dass es dir bis Neujahr besser geht.", "form": "te sientas", "verb": "sentirse", "tense": "subj", "person": 1},
+  {"es": "Mis papás quieren que volvamos a casa para Navidad.", "de": "Meine Eltern möchten, dass wir zu Weihnachten nach Hause kommen.", "form": "volvamos", "verb": "volver", "tense": "subj", "person": 3},
+  {"es": "¡Que tengas un feliz aniversario!", "de": "Ich wünsche dir einen schönen Jahrestag!", "form": "tengas", "verb": "tener", "tense": "subj", "person": 1},
+  {"es": "Les deseo que sean muy felices en su matrimonio.", "de": "Ich wünsche euch, dass ihr in eurer Ehe sehr glücklich werdet.", "form": "sean", "verb": "ser", "tense": "subj", "person": 5},
+  {"es": "Ojalá mi hermano consiga boletos para Semana Santa.", "de": "Hoffentlich bekommt mein Bruder Tickets für die Karwoche.", "form": "consiga", "verb": "conseguir", "tense": "subj", "person": 2},
+  {"es": "Queremos que los invitados se sientan como en casa.", "de": "Wir möchten, dass sich die Gäste wie zu Hause fühlen.", "form": "se sientan", "verb": "sentirse", "tense": "subj", "person": 5},
+  {"es": "La anfitriona pide que nos sentemos a la mesa.", "de": "Die Gastgeberin bittet uns, uns an den Tisch zu setzen.", "form": "nos sentemos", "verb": "sentarse", "tense": "subj", "person": 3},
+  {"es": "Este año quiero celebrar mi cumpleaños en la playa.", "de": "Dieses Jahr möchte ich meinen Geburtstag am Strand feiern.", "form": "celebrar", "hint": "celebrar: Infinitiv oder Subjuntivo?"},
+  {"es": "Esperamos pasar el Día de Muertos con ustedes.", "de": "Wir hoffen, den Tag der Toten mit euch zu verbringen.", "form": "pasar", "hint": "pasar: Infinitiv oder Subjuntivo?"},
+  {"es": "Mi mamá prefiere quedarse en casa en Nochevieja.", "de": "Meine Mutter bleibt an Silvester lieber zu Hause.", "form": "quedarse", "hint": "quedarse: Infinitiv oder Subjuntivo?"},
+  {"es": "Necesito comprar adornos antes de la fiesta.", "de": "Ich muss vor dem Fest Dekoration kaufen.", "form": "comprar", "hint": "comprar: Infinitiv oder Subjuntivo?"},
+  {"es": "¿Quieres brindar con nosotros por los novios?", "de": "Möchtest du mit uns auf das Brautpaar anstoßen?", "form": "brindar", "hint": "brindar: Infinitiv oder Subjuntivo?"},
+  {"es": "Abuela, queremos que usted sople las velas.", "de": "Oma, wir möchten, dass Sie die Kerzen ausblasen.", "form": "sople", "hint": "soplar: Infinitiv oder Subjuntivo? (usted)"},
+  {"es": "No quiero ir solo; prefiero que me acompañes.", "de": "Ich will nicht allein gehen; mir ist lieber, du begleitest mich.", "form": "acompañes", "hint": "acompañar: Infinitiv oder Subjuntivo? (tú)"},
+  {"es": "¡Que te mejores pronto, abuelo!", "de": "Gute Besserung, Opa!", "form": "te mejores", "hint": "mejorarse, Wunschformel (tú)"}
+ ],
+ "dialog": {
+  "title": "Eine Überraschung für Mamá",
+  "lines": [
+   {"who": "Lucía", "es": "Diego, mamá cumple setenta años el sábado. Quiero que le hagamos una fiesta sorpresa.", "de": "Diego, Mama wird am Samstag siebzig. Ich möchte, dass wir ihr eine Überraschungsparty machen."},
+   {"who": "Diego", "es": "¡Qué buena idea! Pero necesito que me digas qué tengo que traer.", "de": "Was für eine gute Idee! Aber du musst mir sagen, was ich mitbringen soll."},
+   {"who": "Lucía", "es": "Quiero que traigas las bebidas y que recojas el pastel a las cinco.", "de": "Ich möchte, dass du die Getränke mitbringst und um fünf die Torte abholst."},
+   {"who": "Diego", "es": "Cuenta conmigo. ¿Y quién va a decorar el jardín?", "de": "Du kannst auf mich zählen. Und wer schmückt den Garten?"},
+   {"who": "Lucía", "es": "Yo. Y voy a pedirle a la tía Rosa que traiga la piñata.", "de": "Ich. Und ich werde Tante Rosa bitten, die Piñata mitzubringen."},
+   {"who": "Diego", "es": "¿Una piñata para mamá? Ojalá le guste.", "de": "Eine Piñata für Mama? Hoffentlich gefällt sie ihr."},
+   {"who": "Lucía", "es": "Le va a encantar. Espero que vengan todos sus hermanos de Monterrey.", "de": "Sie wird begeistert sein. Ich hoffe, dass alle ihre Geschwister aus Monterrey kommen."},
+   {"who": "Diego", "es": "Y ojalá no llueva. ¿Quieres que contrate un mariachi?", "de": "Und hoffentlich regnet es nicht. Willst du, dass ich eine Mariachi-Band engagiere?"},
+   {"who": "Lucía", "es": "¡Claro! Pero no quiero que nadie le cuente nada a mamá.", "de": "Klar! Aber ich will nicht, dass irgendjemand Mama etwas verrät."},
+   {"who": "Diego", "es": "Tranquila. Solo espero que el tío Beto no dé un discurso larguísimo.", "de": "Keine Sorge. Ich hoffe nur, dass Onkel Beto keine ewig lange Rede hält."},
+   {"who": "Lucía", "es": "¡Ni lo digas! Yo solo quiero brindar por ella y verla feliz.", "de": "Hör bloß auf! Ich will nur auf sie anstoßen und sie glücklich sehen."},
+   {"who": "Diego", "es": "Entonces, el sábado a las cinco. ¡Que todo salga bien!", "de": "Also dann, Samstag um fünf. Auf dass alles gut geht!"}
+  ],
+  "questions": [
+   {"q": "Was soll Diego zur Feier beitragen?", "options": ["Er soll die Getränke mitbringen und die Torte abholen.", "Er soll den Garten schmücken.", "Er soll die Piñata besorgen."], "answer": "Er soll die Getränke mitbringen und die Torte abholen."},
+   {"q": "Wen will Lucía um die Piñata bitten?", "options": ["Onkel Beto", "Tante Rosa", "Die Geschwister aus Monterrey"], "answer": "Tante Rosa"},
+   {"q": "Was soll auf keinen Fall passieren?", "options": ["Dass eine Mariachi-Band spielt.", "Dass die Verwandten aus Monterrey kommen.", "Dass jemand der Mutter von der Feier erzählt."], "answer": "Dass jemand der Mutter von der Feier erzählt."},
+   {"q": "Was erhofft sich Diego von Onkel Beto?", "options": ["Dass er keine lange Rede hält.", "Dass er die Musik bezahlt.", "Dass er pünktlich um fünf kommt."], "answer": "Dass er keine lange Rede hält."}
+  ]
+ }
+}

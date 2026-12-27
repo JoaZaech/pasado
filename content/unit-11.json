@@ -1,0 +1,174 @@
+{
+ "n": 11,
+ "title": "Reisepannen: Was vorher schon passiert war",
+ "es": "El viaje desastroso",
+ "level": "B1",
+ "goals": [
+  "Ich kann ausdrücken, was schon passiert war, bevor etwas anderes geschah.",
+  "Ich kann eine Reise mit ihren Pannen zusammenhängend erzählen und bewerten.",
+  "Ich kann Ursachen und Folgen verknüpfen.",
+  "Ich kann mich am Schalter oder schriftlich beschweren und eine Lösung verlangen."
+ ],
+ "tenses": ["plus"],
+ "uses": [],
+ "grammar": [
+  {
+   "title": "Pretérito pluscuamperfecto: había + participio",
+   "html": "<p>Das Pluscuamperfecto ist die „Vorvergangenheit“: Es sagt, was <b>schon passiert war</b>, bevor etwas anderes in der Vergangenheit geschah. Es entspricht dem deutschen Plusquamperfekt (<em>war abgeflogen, hatte vergessen</em>).</p><h3>Bildung</h3><p>Imperfecto von <b>haber</b> + Partizip. Das Partizip bleibt unverändert, und zwischen <i>había</i> und Partizip steht nichts.</p><table><tr><th>Person</th><th>haber</th><th>Partizip</th></tr><tr><td>yo</td><td><b>había</b></td><td>reservado</td></tr><tr><td>tú</td><td><b>habías</b></td><td>perdido</td></tr><tr><td>él / ella / usted</td><td><b>había</b></td><td>salido</td></tr><tr><td>nosotros</td><td><b>habíamos</b></td><td>hecho</td></tr><tr><td>ellos / ustedes</td><td><b>habían</b></td><td>visto</td></tr></table><p>Unregelmäßige Partizipien wie beim Perfecto: <b>hecho, dicho, visto, escrito, puesto, vuelto, abierto, roto, muerto, resuelto</b>, dazu <b>descompuesto</b>.</p><h3>Signalwörter</h3><p><b>ya</b> (schon), <b>todavía no</b> (noch nicht), <b>nunca</b> (noch nie) stehen vor <i>había</i> oder hinter dem Partizip, nie dazwischen.</p><ul><li><i>Cuando llegamos, el tren <b>ya había salido</b>.</i> – Als wir ankamen, war der Zug schon abgefahren.</li><li><i>No pude abordar porque <b>había olvidado</b> el pasaporte.</i> – Ich konnte nicht einsteigen, weil ich den Pass vergessen hatte.</li><li><i><b>Todavía no habíamos pagado</b> cuando cancelaron el vuelo.</i> – Wir hatten noch nicht bezahlt, als sie den Flug strichen.</li><li><i><b>Nunca había visto</b> un aeropuerto tan caótico.</i> – Ich hatte noch nie einen so chaotischen Flughafen gesehen.</li><li><i>El carro <b>se había descompuesto</b> dos veces.</i> – Das Auto war zweimal liegen geblieben.</li></ul><h3>Typische Fehler</h3><ul><li>Immer <b>haber</b>, nie <i>ser</i> oder <i>estar</i>: „war abgeflogen“ = <i>había salido</i>, nicht <i>era salido</i>.</li><li>Nichts dazwischenschieben: <i>ya había llegado</i>, nicht <i>había ya llegado</i>.</li><li>Pronomen stehen vor <i>había</i>: <i>se había ido</i>, <i>me habían roto la maleta</i>.</li></ul>"
+  },
+  {
+   "title": "Vier Vergangenheitszeiten im Zusammenspiel",
+   "html": "<p>In einer längeren Erzählung arbeiten vier Zeiten zusammen. Jede hat ihre feste Aufgabe:</p><table><tr><th>Zeit</th><th>Aufgabe</th><th>Beispiel</th></tr><tr><td><b>Indefinido</b></td><td>Was ist passiert? Die Ereignisse der Geschichte, eines nach dem anderen.</td><td><i>Llegué, corrí y pregunté.</i></td></tr><tr><td><b>Imperfecto</b></td><td>Wie war es? Hintergrund, Beschreibung, Gewohnheit.</td><td><i>Llovía y había mucha gente.</i></td></tr><tr><td><b>Pluscuamperfecto</b></td><td>Was war davor schon passiert? Der Blick zurück.</td><td><i>El avión ya había despegado.</i></td></tr><tr><td><b>Perfecto</b></td><td>Was reicht bis jetzt? Ergebnis und Erfahrung mit Bezug zur Gegenwart.</td><td><i>Mi maleta todavía no ha llegado.</i></td></tr></table><p>Eine kleine Geschichte:</p><ul><li><i><b>Era</b> de noche y <b>estábamos</b> muy cansados.</i> – Es war Nacht und wir waren sehr müde.</li><li><i>Cuando <b>llegamos</b> al hotel, <b>habían cancelado</b> nuestra reserva.</i> – Als wir im Hotel ankamen, hatten sie unsere Reservierung storniert.</li><li><i><b>Buscamos</b> otro hotel porque no <b>habíamos comido</b> nada.</i> – Wir suchten ein anderes Hotel, weil wir nichts gegessen hatten.</li><li><i>Hasta hoy no nos <b>han devuelto</b> el dinero.</i> – Bis heute haben sie uns das Geld nicht zurückgegeben.</li></ul><h3>Typische Fehler</h3><ul><li>Die Reihenfolge entscheidet: <i>Cuando llegué, el tren <b>salió</b></i> heißt „Als ich ankam, fuhr der Zug (dann) ab“. <i>Cuando llegué, el tren <b>había salido</b></i> heißt „… war er schon weg“.</li><li>Im Deutschen sagt man mündlich oft „Ich hab den Pass vergessen gehabt“ oder einfach „hab vergessen“. Im Spanischen musst du die Vorzeitigkeit mit <b>había + participio</b> markieren, wenn die Reihenfolge wichtig ist.</li><li>Für eine einfache Kette von Ereignissen in der richtigen Reihenfolge reicht das Indefinido: <i>Perdí el vuelo y compré otro boleto.</i></li></ul>"
+  },
+  {
+   "title": "Grund und Folge verknüpfen; höflich reklamieren",
+   "html": "<h3>Der Grund</h3><ul><li><b>porque</b> (weil) steht in der Satzmitte: <i>Perdimos el vuelo <b>porque</b> había mucho tráfico.</i> – Wir haben den Flug verpasst, weil viel Verkehr war.</li><li><b>como</b> (da) steht immer am Satzanfang: <i><b>Como</b> el vuelo se había retrasado, perdí la conexión.</i> – Da der Flug Verspätung gehabt hatte, verpasste ich den Anschluss.</li><li><b>ya que</b> (da ja) nennt einen bekannten Grund: <i><b>Ya que</b> cancelaron el vuelo, quiero un reembolso.</i> – Da der Flug ja gestrichen wurde, will ich eine Erstattung.</li></ul><h3>Die Folge</h3><ul><li><b>por eso</b> (deshalb), <b>así que</b> (also), <b>de modo que</b> (sodass), <b>por lo tanto</b> (folglich, eher schriftlich): <i>El carro se descompuso, <b>así que</b> llamamos una grúa.</i> – Das Auto blieb liegen, also riefen wir einen Abschleppwagen.</li></ul><p>Das Verb bleibt an seinem normalen Platz. Es wandert nicht ans Satzende wie im Deutschen: <i>porque <b>había</b> mucho tráfico</i>. Ein Satz beginnt nie mit <i>porque</i>, wenn der Hauptsatz folgt; dafür nimmt man <b>como</b>. „Warum?“ schreibt man getrennt und mit Akzent: <i>¿por qué?</i></p><h3>Höflich reklamieren</h3><p>Lerne diese Formeln als feste Wendungen. <b>Quería</b> (Imperfecto) und <b>quisiera</b> (eine feste Höflichkeitsform von <i>querer</i>, „ich möchte“) klingen viel höflicher als <i>quiero</i>:</p><ul><li><i><b>Quería</b> hacer una reclamación.</i> – Ich wollte eine Reklamation aufgeben.</li><li><i><b>Quisiera</b> hablar con el encargado.</i> – Ich würde gern mit dem Verantwortlichen sprechen.</li><li><i>¿<b>Podría</b> darme una solución?</i> – Könnten Sie mir eine Lösung anbieten?</li><li><i>Disculpe, pero esto no es aceptable.</i> – Entschuldigen Sie, aber das ist nicht akzeptabel.</li></ul><p><i>Quería</i> ist hier keine echte Vergangenheit: Du willst es jetzt. Wie <i>podría</i> gebildet wird, lernst du in Einheit 14.</p>"
+  }
+ ],
+ "vocab": [
+  {
+   "topic": "u11-contratiempos",
+   "title": "Reisepannen, Auto und Straße",
+   "kind": "noun",
+   "items": [
+    {"es": "la cancelación", "de": "die Stornierung, der Ausfall", "ex": "Nadie nos había avisado de la cancelación.", "exDe": "Niemand hatte uns über den Ausfall informiert.", "w": "cancelación"},
+    {"es": "la demora", "de": "die Verspätung", "ex": "El vuelo salió con tres horas de demora.", "exDe": "Der Flug ging mit drei Stunden Verspätung.", "w": "demora", "alt": "in Spanien eher: el retraso"},
+    {"es": "la escala", "de": "die Zwischenlandung", "ex": "El vuelo tiene una escala en Panamá.", "exDe": "Der Flug hat eine Zwischenlandung in Panama.", "w": "escala"},
+    {"es": "la conexión", "de": "der Anschluss, der Anschlussflug", "ex": "Perdimos la conexión porque el avión había llegado tarde.", "exDe": "Wir haben den Anschluss verpasst, weil das Flugzeug zu spät angekommen war.", "w": "conexión"},
+    {"es": "la reclamación", "de": "die Reklamation, die Beschwerde", "ex": "Hice una reclamación por la maleta rota.", "exDe": "Ich habe wegen des kaputten Koffers eine Reklamation eingereicht.", "w": "reclamación"},
+    {"es": "el reembolso", "de": "die Rückerstattung", "ex": "Todavía no he recibido el reembolso.", "exDe": "Ich habe die Rückerstattung noch nicht bekommen.", "w": "reembolso"},
+    {"es": "el mostrador", "de": "der Schalter", "ex": "Había mucha gente en el mostrador de la aerolínea.", "exDe": "Am Schalter der Fluggesellschaft waren viele Leute.", "w": "mostrador"},
+    {"es": "el pasajero", "de": "der Passagier, der Fahrgast", "ex": "Los pasajeros ya habían subido al avión.", "exDe": "Die Passagiere waren schon ins Flugzeug gestiegen.", "w": "pasajeros"},
+    {"es": "el equipaje de mano", "de": "das Handgepäck", "ex": "Esta vez solo llevo equipaje de mano.", "exDe": "Diesmal habe ich nur Handgepäck dabei.", "w": "equipaje de mano"},
+    {"es": "el seguro de viaje", "de": "die Reiseversicherung", "ex": "Por suerte habíamos comprado un seguro de viaje.", "exDe": "Zum Glück hatten wir eine Reiseversicherung abgeschlossen.", "w": "seguro de viaje"},
+    {"es": "la molestia", "de": "die Unannehmlichkeit", "ex": "Disculpe las molestias, señora.", "exDe": "Entschuldigen Sie die Unannehmlichkeiten.", "w": "molestias"},
+    {"es": "la solución", "de": "die Lösung", "ex": "La empleada encontró una solución rápida.", "exDe": "Die Angestellte fand eine schnelle Lösung.", "w": "solución"},
+    {"es": "la avería", "de": "die Panne, der Defekt", "ex": "Tuvimos una avería a diez kilómetros del pueblo.", "exDe": "Wir hatten zehn Kilometer vor dem Dorf eine Panne.", "w": "avería", "alt": "in Lateinamerika auch: la falla; in Mexiko: la descompostura"},
+    {"es": "la grúa", "de": "der Abschleppwagen", "ex": "La grúa tardó dos horas en llegar.", "exDe": "Der Abschleppwagen brauchte zwei Stunden, bis er kam.", "w": "grúa"},
+    {"es": "el taller mecánico", "de": "die Autowerkstatt", "ex": "Llevamos el carro al taller mecánico.", "exDe": "Wir haben das Auto in die Werkstatt gebracht.", "w": "taller mecánico"},
+    {"es": "la gasolina", "de": "das Benzin", "ex": "Nos habíamos quedado sin gasolina.", "exDe": "Uns war das Benzin ausgegangen.", "w": "gasolina"},
+    {"es": "el motor", "de": "der Motor", "ex": "El motor hacía un ruido muy raro.", "exDe": "Der Motor machte ein sehr seltsames Geräusch.", "w": "motor"},
+    {"es": "el freno", "de": "die Bremse", "ex": "Los frenos no funcionaban bien.", "exDe": "Die Bremsen funktionierten nicht richtig.", "w": "frenos"},
+    {"es": "la llanta", "de": "der Reifen", "ex": "Cambiamos la llanta en diez minutos.", "exDe": "Wir haben den Reifen in zehn Minuten gewechselt.", "w": "llanta", "alt": "in Spanien: la rueda, el neumático"},
+    {"es": "el cinturón de seguridad", "de": "der Sicherheitsgurt", "ex": "Siempre me pongo el cinturón de seguridad.", "exDe": "Ich lege immer den Sicherheitsgurt an.", "w": "cinturón de seguridad"},
+    {"es": "la licencia de manejar", "de": "der Führerschein", "ex": "Había olvidado la licencia de manejar en casa.", "exDe": "Ich hatte den Führerschein zu Hause vergessen.", "w": "licencia de manejar", "alt": "in Spanien: el carné de conducir"},
+    {"es": "la carretera", "de": "die Landstraße, die Straße", "ex": "La carretera estaba cerrada por la lluvia.", "exDe": "Die Straße war wegen des Regens gesperrt.", "w": "carretera"},
+    {"es": "la autopista", "de": "die Autobahn", "ex": "Por la autopista llegas más rápido.", "exDe": "Über die Autobahn bist du schneller da.", "w": "autopista"},
+    {"es": "el peaje", "de": "die Maut", "ex": "En esta ruta hay que pagar peaje.", "exDe": "Auf dieser Strecke muss man Maut zahlen.", "w": "peaje"}
+   ]
+  },
+  {
+   "topic": "u11-viajar",
+   "title": "Verben: Reisen organisieren und Pannen lösen",
+   "kind": "verb",
+   "items": [
+    {"es": "reservar", "de": "reservieren, buchen", "ex": "Ya habíamos reservado el hotel por internet.", "exDe": "Wir hatten das Hotel schon im Internet gebucht.", "w": "habíamos reservado"},
+    {"es": "cancelar", "de": "stornieren, absagen", "ex": "La aerolínea canceló el vuelo sin avisar.", "exDe": "Die Fluggesellschaft strich den Flug ohne Vorwarnung.", "w": "canceló"},
+    {"es": "confirmar", "de": "bestätigen", "ex": "¿Ya confirmaste la reserva del hotel?", "exDe": "Hast du die Hotelreservierung schon bestätigt?", "w": "confirmaste"},
+    {"es": "despegar", "de": "abheben, starten", "ex": "Cuando llegué, el avión ya había despegado.", "exDe": "Als ich ankam, war das Flugzeug schon gestartet.", "w": "había despegado"},
+    {"es": "aterrizar", "de": "landen", "ex": "Por fin aterrizamos en Lima a medianoche.", "exDe": "Endlich landeten wir um Mitternacht in Lima.", "w": "aterrizamos"},
+    {"es": "abordar", "de": "einsteigen, an Bord gehen", "ex": "Los pasajeros abordan por la puerta doce.", "exDe": "Die Passagiere steigen an Gate zwölf ein.", "w": "abordan", "alt": "in Spanien: embarcar"},
+    {"es": "hacer escala", "de": "zwischenlanden", "ex": "Ayer hicimos escala en Bogotá.", "exDe": "Gestern sind wir in Bogotá zwischengelandet.", "w": "hicimos escala"},
+    {"es": "hospedarse", "de": "unterkommen, übernachten", "ex": "En Oaxaca nos hospedamos en un hostal céntrico.", "exDe": "In Oaxaca haben wir in einem zentral gelegenen Hostel übernachtet.", "w": "nos hospedamos", "alt": "gleichbedeutend: alojarse"},
+    {"es": "manejar", "de": "(Auto) fahren", "ex": "Mi papá manejó toda la noche.", "exDe": "Mein Vater ist die ganze Nacht gefahren.", "w": "manejó", "alt": "in Spanien: conducir"},
+    {"es": "estacionar", "de": "parken", "ex": "Aquí no puedes estacionar el carro.", "exDe": "Hier kannst du das Auto nicht parken.", "w": "estacionar", "alt": "in Spanien: aparcar"},
+    {"es": "frenar", "de": "bremsen", "ex": "El autobús frenó de repente.", "exDe": "Der Bus bremste plötzlich.", "w": "frenó"},
+    {"es": "acelerar", "de": "beschleunigen, Gas geben", "ex": "No hay que acelerar en las curvas.", "exDe": "In den Kurven darf man kein Gas geben.", "w": "acelerar"},
+    {"es": "retrasarse", "de": "sich verspäten", "ex": "El tren se retrasó por la nieve.", "exDe": "Der Zug hatte wegen des Schnees Verspätung.", "w": "se retrasó", "alt": "in Lateinamerika auch: atrasarse"},
+    {"es": "reclamar", "de": "reklamieren, sich beschweren", "ex": "Fuimos al mostrador a reclamar.", "exDe": "Wir gingen zum Schalter, um uns zu beschweren.", "w": "reclamar"},
+    {"es": "reembolsar", "de": "erstatten", "ex": "La agencia nos reembolsó todo el dinero.", "exDe": "Das Reisebüro hat uns das ganze Geld erstattet.", "w": "reembolsó"},
+    {"es": "perderse", "de": "sich verirren, sich verfahren", "ex": "Como no teníamos mapa, nos perdimos.", "exDe": "Da wir keine Karte hatten, haben wir uns verirrt.", "w": "nos perdimos"},
+    {"es": "extraviar", "de": "verlieren, verlegen", "ex": "La aerolínea había extraviado mi maleta.", "exDe": "Die Fluggesellschaft hatte meinen Koffer verloren.", "w": "había extraviado"},
+    {"es": "empacar", "de": "packen", "ex": "Todavía no he empacado la maleta.", "exDe": "Ich habe den Koffer noch nicht gepackt.", "w": "he empacado", "alt": "in Spanien: hacer la maleta"},
+    {"es": "recoger", "de": "abholen", "ex": "Mi tío nos recogió en el aeropuerto.", "exDe": "Mein Onkel hat uns am Flughafen abgeholt.", "w": "recogió"},
+    {"es": "acompañar", "de": "begleiten", "ex": "¿Me acompañas a la estación?", "exDe": "Begleitest du mich zum Bahnhof?", "w": "acompañas"},
+    {"es": "descomponerse", "de": "kaputtgehen, liegen bleiben", "ex": "El carro se descompuso en la autopista.", "exDe": "Das Auto ist auf der Autobahn liegen geblieben.", "w": "se descompuso", "alt": "in Spanien: averiarse"},
+    {"es": "poncharse", "de": "platzen (Reifen), einen Platten bekommen", "ex": "Una llanta se había ponchado en el camino.", "exDe": "Unterwegs war ein Reifen geplatzt.", "w": "se había ponchado", "alt": "v. a. Mexiko und Karibik; in Spanien: pincharse"},
+    {"es": "llenar el tanque", "de": "volltanken", "ex": "Antes de salir llenamos el tanque.", "exDe": "Vor der Abfahrt haben wir vollgetankt.", "w": "llenamos el tanque", "alt": "in Spanien: llenar el depósito"},
+    {"es": "solucionar", "de": "lösen", "ex": "El empleado solucionó el problema en cinco minutos.", "exDe": "Der Angestellte löste das Problem in fünf Minuten.", "w": "solucionó"}
+   ]
+  },
+  {
+   "topic": "u11-valorar",
+   "title": "Adjektive: Erlebnisse bewerten",
+   "kind": "adj",
+   "items": [
+    {"es": "increíble", "de": "unglaublich", "ex": "La vista desde el hotel era increíble.", "exDe": "Die Aussicht vom Hotel war unglaublich.", "w": "increíble"},
+    {"es": "horrible", "de": "schrecklich", "ex": "El servicio del restaurante fue horrible.", "exDe": "Der Service im Restaurant war schrecklich.", "w": "horrible"},
+    {"es": "inolvidable", "de": "unvergesslich", "ex": "Fue un viaje inolvidable.", "exDe": "Es war eine unvergessliche Reise.", "w": "inolvidable"},
+    {"es": "agotador", "de": "anstrengend, erschöpfend", "ex": "El viaje en autobús fue agotador.", "exDe": "Die Busfahrt war anstrengend.", "w": "agotador"},
+    {"es": "emocionante", "de": "aufregend, spannend", "ex": "Volar en globo es muy emocionante.", "exDe": "Ballonfahren ist sehr aufregend.", "w": "emocionante"},
+    {"es": "decepcionante", "de": "enttäuschend", "ex": "El museo me pareció decepcionante.", "exDe": "Das Museum fand ich enttäuschend.", "w": "decepcionante"},
+    {"es": "impresionante", "de": "beeindruckend", "ex": "Las ruinas eran impresionantes.", "exDe": "Die Ruinen waren beeindruckend.", "w": "impresionantes"},
+    {"es": "terrible", "de": "furchtbar", "ex": "Hemos tenido una semana terrible.", "exDe": "Wir haben eine furchtbare Woche gehabt.", "w": "terrible"},
+    {"es": "maravilloso", "de": "wunderbar", "ex": "Pasamos unos días maravillosos en Cartagena.", "exDe": "Wir haben wunderbare Tage in Cartagena verbracht.", "w": "maravillosos"},
+    {"es": "espantoso", "de": "entsetzlich, grauenhaft", "ex": "Ese día hacía un calor espantoso.", "exDe": "An dem Tag war es entsetzlich heiß.", "w": "espantoso"},
+    {"es": "estupendo", "de": "großartig, toll", "ex": "Nuestro guía era estupendo.", "exDe": "Unser Reiseführer war großartig.", "w": "estupendo"},
+    {"es": "fatal", "de": "furchtbar, mies", "ex": "El primer día del viaje fue fatal.", "exDe": "Der erste Reisetag war furchtbar.", "w": "fatal", "alt": "umgangssprachlich, v. a. in Spanien"},
+    {"es": "genial", "de": "genial, super", "ex": "El hostal está genial y cuesta poco.", "exDe": "Das Hostel ist super und kostet wenig.", "w": "genial"},
+    {"es": "desastroso", "de": "katastrophal", "ex": "Nunca había tenido un viaje tan desastroso.", "exDe": "Ich hatte noch nie eine so katastrophale Reise gehabt.", "w": "desastroso"},
+    {"es": "inesperado", "de": "unerwartet", "ex": "Tuvimos un problema inesperado con el carro.", "exDe": "Wir hatten ein unerwartetes Problem mit dem Auto.", "w": "inesperado"},
+    {"es": "molesto", "de": "lästig, störend", "ex": "El ruido del motor era muy molesto.", "exDe": "Das Motorgeräusch war sehr lästig.", "w": "molesto"},
+    {"es": "incómodo", "de": "unbequem", "ex": "Los asientos de este avión son incómodos.", "exDe": "Die Sitze in diesem Flugzeug sind unbequem.", "w": "incómodos"},
+    {"es": "cancelado", "de": "gestrichen, storniert", "ex": "Todos los vuelos estaban cancelados por la tormenta.", "exDe": "Alle Flüge waren wegen des Gewitters gestrichen.", "w": "cancelados"},
+    {"es": "retrasado", "de": "verspätet", "ex": "El tren viene retrasado otra vez.", "exDe": "Der Zug hat schon wieder Verspätung.", "w": "retrasado"},
+    {"es": "directo", "de": "direkt", "ex": "No había vuelo directo a Quito.", "exDe": "Es gab keinen Direktflug nach Quito.", "w": "directo"},
+    {"es": "turístico", "de": "touristisch", "ex": "Es una zona demasiado turística.", "exDe": "Das ist eine zu touristische Gegend.", "w": "turística"},
+    {"es": "típico", "de": "typisch", "ex": "Probamos un plato típico de la región.", "exDe": "Wir haben ein typisches Gericht der Region probiert.", "w": "típico"},
+    {"es": "pésimo", "de": "miserabel, sehr schlecht", "ex": "La comida del avión estaba pésima.", "exDe": "Das Essen im Flugzeug war miserabel.", "w": "pésima"},
+    {"es": "excelente", "de": "ausgezeichnet", "ex": "La atención en el hotel fue excelente.", "exDe": "Die Betreuung im Hotel war ausgezeichnet.", "w": "excelente"}
+   ]
+  }
+ ],
+ "sentences": [
+  {"es": "Cuando llegamos al aeropuerto, el avión ya había salido.", "de": "Als wir am Flughafen ankamen, war das Flugzeug schon abgeflogen.", "form": "había salido", "verb": "salir", "tense": "plus", "person": 2},
+  {"es": "No pude abordar porque había olvidado el pasaporte en casa.", "de": "Ich konnte nicht einsteigen, weil ich den Pass zu Hause vergessen hatte.", "form": "había olvidado", "verb": "olvidar", "tense": "plus", "person": 0},
+  {"es": "Como había perdido la conexión, pasé la noche en el aeropuerto.", "de": "Da ich den Anschluss verpasst hatte, verbrachte ich die Nacht am Flughafen.", "form": "había perdido", "verb": "perder", "tense": "plus", "person": 0},
+  {"es": "El hotel estaba lleno, así que buscamos otro alojamiento.", "de": "Das Hotel war voll, also suchten wir eine andere Unterkunft.", "form": "así que", "hint": "also, sodass (zwei Wörter: ... que)"},
+  {"es": "Cuando llamé al taller mecánico, ya habían cerrado.", "de": "Als ich in der Werkstatt anrief, hatten sie schon geschlossen.", "form": "habían cerrado", "verb": "cerrar", "tense": "plus", "person": 5},
+  {"es": "Nunca habíamos visto un mostrador con tanta gente.", "de": "Wir hatten noch nie einen Schalter mit so vielen Leuten gesehen.", "form": "habíamos visto", "verb": "ver", "tense": "plus", "person": 3},
+  {"es": "Tú todavía no habías llegado cuando despegó el avión.", "de": "Du warst noch nicht angekommen, als das Flugzeug abhob.", "form": "habías llegado", "verb": "llegar", "tense": "plus", "person": 1},
+  {"es": "Como el vuelo se había retrasado, perdimos la conexión.", "de": "Da der Flug Verspätung gehabt hatte, verpassten wir den Anschluss.", "form": "Como", "hint": "da (Grund am Satzanfang, ein Wort)"},
+  {"es": "Reclamé en el mostrador porque me habían roto la maleta.", "de": "Ich beschwerte mich am Schalter, weil sie mir den Koffer kaputt gemacht hatten.", "form": "habían roto", "verb": "romper", "tense": "plus", "person": 5},
+  {"es": "Ya habíamos pagado el peaje cuando el carro se descompuso.", "de": "Wir hatten die Maut schon bezahlt, als das Auto liegen blieb.", "form": "habíamos pagado", "verb": "pagar", "tense": "plus", "person": 3},
+  {"es": "El recepcionista no encontró la reserva que yo había hecho.", "de": "Der Rezeptionist fand die Reservierung nicht, die ich gemacht hatte.", "form": "había hecho", "verb": "hacer", "tense": "plus", "person": 0},
+  {"es": "Estábamos agotados porque no habíamos dormido en el avión.", "de": "Wir waren erschöpft, weil wir im Flugzeug nicht geschlafen hatten.", "form": "habíamos dormido", "verb": "dormir", "tense": "plus", "person": 3},
+  {"es": "La grúa llegó muy tarde, por eso perdimos el vuelo.", "de": "Der Abschleppwagen kam sehr spät, deshalb verpassten wir den Flug.", "form": "por eso", "hint": "deshalb (zwei Wörter: por ...)"},
+  {"es": "Quería hacer una reclamación: mi equipaje no ha llegado.", "de": "Ich wollte eine Reklamation aufgeben: Mein Gepäck ist nicht angekommen.", "form": "Quería", "verb": "querer", "tense": "imperf", "person": 0},
+  {"es": "Quisiera pedir el reembolso de mi boleto, por favor.", "de": "Ich würde gern die Erstattung meines Tickets beantragen, bitte.", "form": "Quisiera", "hint": "ich würde gern (Höflichkeitsformel von querer auf -iera)"},
+  {"es": "Cancelaron el vuelo, de modo que tuvimos que rentar un carro.", "de": "Sie strichen den Flug, sodass wir ein Auto mieten mussten.", "form": "de modo que", "hint": "sodass (drei Wörter: de mo... que)"},
+  {"es": "Ya que habían cancelado el vuelo, pedimos un reembolso.", "de": "Da sie den Flug ja gestrichen hatten, verlangten wir eine Erstattung.", "form": "Ya que", "hint": "da ja (zwei Wörter: ... que)"},
+  {"es": "No tenía licencia; por lo tanto, no pudo rentar el carro.", "de": "Er hatte keinen Führerschein; folglich konnte er das Auto nicht mieten.", "form": "por lo tanto", "hint": "folglich, daher (drei Wörter: por ...)"},
+  {"es": "¿Ya habías manejado en una autopista mexicana antes de este viaje?", "de": "Warst du vor dieser Reise schon einmal auf einer mexikanischen Autobahn gefahren?", "form": "habías manejado", "verb": "manejar", "tense": "plus", "person": 1},
+  {"es": "Cuando por fin aterrizamos, mis amigos ya se habían ido.", "de": "Als wir endlich landeten, waren meine Freunde schon gegangen.", "form": "se habían ido", "verb": "irse", "tense": "plus", "person": 5},
+  {"es": "La llanta se ponchó porque alguien había dejado vidrios en la calle.", "de": "Der Reifen platzte, weil jemand Glasscherben auf der Straße liegen gelassen hatte.", "form": "había dejado", "verb": "dejar", "tense": "plus", "person": 2},
+  {"es": "Esta semana hemos tenido tres demoras; ¡es increíble!", "de": "Diese Woche haben wir drei Verspätungen gehabt; das ist unglaublich!", "form": "hemos tenido", "verb": "tener", "tense": "perf", "person": 3},
+  {"es": "Ayer perdimos la conexión en Bogotá por una demora.", "de": "Gestern haben wir in Bogotá wegen einer Verspätung den Anschluss verpasst.", "form": "perdimos", "verb": "perder", "tense": "indef", "person": 3},
+  {"es": "Nos quedamos sin gasolina porque no habíamos llenado el tanque.", "de": "Uns ging das Benzin aus, weil wir nicht vollgetankt hatten.", "form": "porque", "hint": "weil (ein Wort)"}
+ ],
+ "dialog": {
+  "title": "Am Schalter der Fluggesellschaft",
+  "lines": [
+   {"who": "Daniela", "es": "Buenas tardes, ¿en qué le puedo ayudar?", "de": "Guten Tag, wie kann ich Ihnen helfen?"},
+   {"who": "Jonas", "es": "Buenas tardes. Quería hacer una reclamación: perdí mi conexión a Cancún.", "de": "Guten Tag. Ich wollte eine Reklamation aufgeben: Ich habe meinen Anschluss nach Cancún verpasst."},
+   {"who": "Daniela", "es": "Lo siento mucho. ¿Qué pasó exactamente?", "de": "Das tut mir sehr leid. Was ist genau passiert?"},
+   {"who": "Jonas", "es": "Mi vuelo de Fráncfort se retrasó dos horas por una tormenta.", "de": "Mein Flug aus Frankfurt hatte wegen eines Gewitters zwei Stunden Verspätung."},
+   {"who": "Jonas", "es": "Cuando llegué a la puerta de embarque, el avión ya había despegado.", "de": "Als ich am Gate ankam, war das Flugzeug schon gestartet."},
+   {"who": "Daniela", "es": "Entiendo. Como la demora fue culpa nuestra, le cambio el boleto sin costo.", "de": "Ich verstehe. Da die Verspätung unsere Schuld war, buche ich Ihnen das Ticket kostenlos um."},
+   {"who": "Jonas", "es": "Gracias. Además, mi maleta no ha llegado; la había documentado en Fráncfort.", "de": "Danke. Außerdem ist mein Koffer nicht angekommen; ich hatte ihn in Frankfurt aufgegeben."},
+   {"who": "Daniela", "es": "A ver... Su maleta todavía no había salido de Fráncfort cuando su avión despegó.", "de": "Mal sehen ... Ihr Koffer hatte Frankfurt noch nicht verlassen, als Ihr Flugzeug abhob."},
+   {"who": "Jonas", "es": "¡Qué desastre! Nunca había tenido tantos problemas en un solo viaje.", "de": "Was für eine Katastrophe! Ich hatte noch nie so viele Probleme auf einer einzigen Reise gehabt."},
+   {"who": "Daniela", "es": "Llega mañana temprano, así que la mandamos directamente a su hotel.", "de": "Er kommt morgen früh an, also schicken wir ihn direkt in Ihr Hotel."},
+   {"who": "Jonas", "es": "Está bien. ¿Y a qué hora sale el próximo vuelo a Cancún?", "de": "In Ordnung. Und um wie viel Uhr geht der nächste Flug nach Cancún?"},
+   {"who": "Daniela", "es": "A las siete. Ya le reservé un asiento junto a la ventana.", "de": "Um sieben. Ich habe Ihnen schon einen Fensterplatz reserviert."},
+   {"who": "Jonas", "es": "Perfecto. Quisiera también un recibo de la reclamación, por favor.", "de": "Perfekt. Ich hätte außerdem gern einen Beleg über die Reklamation, bitte."},
+   {"who": "Daniela", "es": "Claro, aquí lo tiene. Disculpe las molestias y buen viaje.", "de": "Natürlich, hier ist er. Entschuldigen Sie die Unannehmlichkeiten und gute Reise."}
+  ],
+  "questions": [
+   {"q": "Warum hat Jonas seinen Anschlussflug verpasst?", "options": ["Sein Flug aus Frankfurt hatte wegen eines Gewitters Verspätung.", "Er hatte seinen Pass im Hotel vergessen.", "Er hat das Gate nicht gefunden."], "answer": "Sein Flug aus Frankfurt hatte wegen eines Gewitters Verspätung."},
+   {"q": "Was war mit dem Flugzeug nach Cancún, als Jonas am Gate ankam?", "options": ["Es war gestrichen worden.", "Es war schon gestartet.", "Die Passagiere stiegen gerade ein."], "answer": "Es war schon gestartet."},
+   {"q": "Was ist mit Jonas' Koffer passiert?", "options": ["Er ist kaputtgegangen.", "Er ist schon nach Cancún geflogen.", "Er ist in Frankfurt geblieben und kommt morgen früh an."], "answer": "Er ist in Frankfurt geblieben und kommt morgen früh an."},
+   {"q": "Welche Lösung bietet Daniela an?", "options": ["Eine Erstattung des gesamten Ticketpreises.", "Ein kostenlos umgebuchtes Ticket und die Lieferung des Koffers ins Hotel.", "Eine Hotelübernachtung in Mexiko-Stadt."], "answer": "Ein kostenlos umgebuchtes Ticket und die Lieferung des Koffers ins Hotel."}
+  ]
+ }
+}

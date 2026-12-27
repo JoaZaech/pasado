@@ -1,0 +1,174 @@
+{
+ "n": 2,
+ "title": "Menschen beschreiben: Familie, Aussehen, Charakter",
+ "es": "Así somos",
+ "level": "A2",
+ "goals": [
+  "Ich kann Menschen nach Aussehen und Charakter beschreiben.",
+  "Ich kann sagen, wie es jemandem gerade geht und wie jemand grundsätzlich ist.",
+  "Ich kann Verwandtschaftsverhältnisse erklären und sagen, wem jemand ähnlich sieht.",
+  "Ich kann Personen miteinander vergleichen."
+ ],
+ "tenses": ["pres"],
+ "uses": ["personas", "caracter", "estados"],
+ "grammar": [
+  {
+   "title": "ser oder estar?",
+   "html": "<p>Das Deutsche hat nur „sein“, das Spanische unterscheidet: <b>ser</b> sagt, <em>was</em> oder <em>wie jemand grundsätzlich ist</em>, <b>estar</b> sagt, <em>wo</em> jemand ist und <em>wie es ihm gerade geht</em>.</p><table><tr><th>ser</th><th>estar</th></tr><tr><td>Identität, Beruf, Herkunft: <i>Es mi cuñado. Es médico. Es de Perú.</i></td><td>Ort: <i>Está en Lima.</i></td></tr><tr><td>Charakter, Aussehen: <i>Es alegre y alto.</i></td><td>Befinden, Zustand: <i>Está cansado. Está enfermo.</i></td></tr></table><p>Formen: <b>soy, eres, es, somos, son</b> und <b>estoy, estás, está, estamos, están</b>.</p><h3>Gleiches Adjektiv, andere Bedeutung</h3><table><tr><th>mit ser</th><th>mit estar</th></tr><tr><td><i>ser listo</i> – klug sein</td><td><i>estar listo</i> – fertig, bereit sein</td></tr><tr><td><i>ser aburrido</i> – langweilig sein</td><td><i>estar aburrido</i> – sich langweilen</td></tr><tr><td><i>ser malo</i> – schlecht, böse sein</td><td><i>estar malo</i> – krank sein; (Essen) verdorben sein</td></tr></table><ul><li><i>Mi sobrina <b>es</b> muy lista.</i> – Meine Nichte ist sehr klug.</li><li><i>¿Ya <b>estás</b> lista?</i> – Bist du schon fertig?</li><li><i>Mi tío <b>es</b> callado.</i> – Mein Onkel ist ein stiller Mensch.</li><li><i>Hoy mi tío <b>está</b> callado.</i> – Heute ist mein Onkel (ungewöhnlich) still.</li></ul><p><strong>Typische Fehler:</strong> Der Ort einer Person steht immer mit estar, auch wenn er dauerhaft ist: <i>Mi familia <b>está</b> en Alemania</i>, nicht <i>es</i>. Berufe stehen mit ser und ohne Artikel: <i>Es profesora</i>. Und: <i>estar aburrido</i> heißt nicht „langweilig sein“ – wer <i>Estoy aburrido</i> sagt, langweilt sich.</p>"
+  },
+  {
+   "title": "Adjektive angleichen und Personen beschreiben",
+   "html": "<p>Das Adjektiv richtet sich in Geschlecht und Zahl nach dem Nomen – auch wenn es hinter <i>ser</i> oder <i>estar</i> steht. Im Deutschen bleibt es dort unverändert („sie sind nett“), im Spanischen nicht.</p><table><tr><th>Endung</th><th>Singular</th><th>Plural</th></tr><tr><td>-o / -a</td><td>sincero, sincera</td><td>sinceros, sinceras</td></tr><tr><td>-e, -ista, Konsonant</td><td>alegre, optimista, sociable</td><td>alegres, optimistas, sociables</td></tr><tr><td>-or</td><td>hablador, habladora</td><td>habladores, habladoras</td></tr></table><h3>tener, llevar, parecerse a</h3><ul><li><b>tener</b> + körperliches Merkmal: <i>Tiene el pelo rizado y los ojos claros.</i> – Er hat lockiges Haar und helle Augen.</li><li><b>llevar</b> + das, was man „trägt“: <i>Lleva lentes y barba.</i> – Er trägt Brille und Bart.</li><li><b>parecerse a</b> – jemandem ähnlich sehen: <i>Me parezco a mi madre.</i> – Ich sehe meiner Mutter ähnlich.</li></ul><h3>Gradadverbien</h3><p><b>muy</b> (sehr), <b>bastante</b> (ziemlich), <b>un poco</b> (ein bisschen), <b>demasiado</b> (zu) stehen unverändert vor dem Adjektiv; <b>no ... nada</b> heißt „überhaupt nicht“.</p><ul><li><i>Mis primas son <b>bastante</b> tímidas.</i> – Meine Cousinen sind ziemlich schüchtern.</li><li><i>Su novio <b>no</b> es <b>nada</b> antipático.</i> – Ihr Freund ist überhaupt nicht unsympathisch.</li></ul><h3>Vergleichen</h3><ul><li><b>más / menos</b> + Adjektiv + <b>que</b>: <i>Mi hermana es <b>más</b> alta <b>que</b> yo.</i> – Meine Schwester ist größer als ich.</li><li><b>tan</b> + Adjektiv + <b>como</b>: <i>Soy <b>tan</b> alto <b>como</b> mi padre.</i> – Ich bin so groß wie mein Vater.</li></ul><p>Auch hier wird das Adjektiv angeglichen; „als“ heißt im Vergleich <i>que</i>, nicht <i>como</i>.</p><p><strong>Typische Fehler:</strong> Die Angleichung nach dem Verb vergessen (<i>Ellas son simpáticas</i>, nicht <i>simpático</i>). Bei Körpermerkmalen steht der bestimmte Artikel: <i>Tiene <b>los</b> ojos claros</i>. Und <i>muy</i> steht nie allein vor einem Verb: „Er arbeitet sehr viel“ heißt <i>Trabaja mucho</i>.</p>"
+  },
+  {
+   "title": "Possessiva und Demonstrativa",
+   "html": "<p><b>Possessivbegleiter</b> stehen vor dem Nomen und richten sich nach dem, was man besitzt, nicht nach dem Besitzer: <b>mi/mis, tu/tus, su/sus, nuestro/-a/-os/-as</b>. <i>Su</i> bedeutet je nach Zusammenhang sein, ihr oder Ihr.</p><ul><li><i>Mi hermano vive con <b>sus</b> hijos.</i> – Mein Bruder wohnt mit seinen Kindern zusammen.</li><li><i><b>Nuestra</b> abuela tiene noventa años.</i> – Unsere Großmutter ist neunzig.</li></ul><p><b>Possessivpronomen</b> stehen ohne Nomen, nach <i>ser</i> oder mit Artikel: <b>mío, tuyo, suyo, nuestro</b> (jeweils mit -a, -os, -as).</p><ul><li><i>Este carro es <b>mío</b>.</i> – Dieses Auto gehört mir.</li><li><i>Mi madre es alta, <b>la tuya</b> también.</i> – Meine Mutter ist groß, deine auch.</li></ul><h3>este, ese, aquel</h3><table><tr><th>Entfernung</th><th>maskulin</th><th>feminin</th></tr><tr><td>hier bei mir</td><td>este, estos</td><td>esta, estas</td></tr><tr><td>dort bei dir</td><td>ese, esos</td><td>esa, esas</td></tr><tr><td>weit weg von beiden</td><td>aquel, aquellos</td><td>aquella, aquellas</td></tr></table><ul><li><i><b>Esta</b> chica de la foto es mi cuñada.</i> – Dieses Mädchen auf dem Foto ist meine Schwägerin.</li><li><i>¿Quién es <b>aquel</b> señor de allá?</i> – Wer ist der Herr dort drüben?</li></ul><p><strong>Typische Fehler:</strong> <i>su</i> nach dem Besitzer angleichen wollen: „ihre Kinder“ (von einer Person) heißt <i>sus hijos</i>, „ihr Kind“ (von mehreren Personen) heißt <i>su hijo</i>. Im Maskulin Singular heißt es <b>este</b> und <b>ese</b>, nicht <i>esto</i> oder <i>eso</i>; diese beiden stehen nur für Unbestimmtes: <i>¿Qué es eso?</i></p>"
+  }
+ ],
+ "vocab": [
+  {
+   "topic": "u02-parientes",
+   "title": "Erweiterte Familie und Lebensalter",
+   "kind": "noun",
+   "items": [
+    {"es": "el suegro", "de": "der Schwiegervater", "ex": "Mi suegro fue muy amable conmigo ayer.", "exDe": "Mein Schwiegervater war gestern sehr freundlich zu mir.", "w": "suegro"},
+    {"es": "la suegra", "de": "die Schwiegermutter", "ex": "Antes mi suegra vivía cerca de nuestra casa.", "exDe": "Früher wohnte meine Schwiegermutter in der Nähe unseres Hauses.", "w": "suegra"},
+    {"es": "el cuñado", "de": "der Schwager", "ex": "Mi cuñado es el esposo de mi hermana.", "exDe": "Mein Schwager ist der Ehemann meiner Schwester.", "w": "cuñado"},
+    {"es": "la cuñada", "de": "die Schwägerin", "ex": "Mi cuñada siempre está de buen humor.", "exDe": "Meine Schwägerin ist immer gut gelaunt.", "w": "cuñada"},
+    {"es": "el sobrino", "de": "der Neffe", "ex": "Mi sobrino tiene los ojos de su padre.", "exDe": "Mein Neffe hat die Augen seines Vaters.", "w": "sobrino"},
+    {"es": "la sobrina", "de": "die Nichte", "ex": "Mi sobrina se parece mucho a mi hermana.", "exDe": "Meine Nichte sieht meiner Schwester sehr ähnlich.", "w": "sobrina"},
+    {"es": "el yerno", "de": "der Schwiegersohn", "ex": "Su yerno nació en Colombia, pero trabaja aquí.", "exDe": "Ihr Schwiegersohn wurde in Kolumbien geboren, arbeitet aber hier.", "w": "yerno"},
+    {"es": "la nuera", "de": "die Schwiegertochter", "ex": "Mi abuela siempre quiso mucho a su nuera.", "exDe": "Meine Großmutter hatte ihre Schwiegertochter immer sehr gern.", "w": "nuera"},
+    {"es": "el padrastro", "de": "der Stiefvater", "ex": "El padrastro de Luis era un hombre tranquilo.", "exDe": "Luis' Stiefvater war ein ruhiger Mann.", "w": "padrastro"},
+    {"es": "la madrastra", "de": "die Stiefmutter", "ex": "Mi madrastra y yo somos buenas amigas.", "exDe": "Meine Stiefmutter und ich sind gute Freundinnen.", "w": "madrastra"},
+    {"es": "el bisabuelo", "de": "der Urgroßvater", "ex": "Mi bisabuelo vivió noventa y cinco años.", "exDe": "Mein Urgroßvater wurde fünfundneunzig Jahre alt.", "w": "bisabuelo"},
+    {"es": "el pariente", "de": "der Verwandte", "ex": "Tengo muchos parientes en Chile.", "exDe": "Ich habe viele Verwandte in Chile.", "w": "parientes"},
+    {"es": "el gemelo", "de": "der Zwilling", "ex": "De niños, mi gemelo y yo éramos muy diferentes.", "exDe": "Als Kinder waren mein Zwillingsbruder und ich sehr verschieden.", "w": "gemelo"},
+    {"es": "el hijo único", "de": "das Einzelkind", "ex": "Pablo es hijo único y no tiene primos.", "exDe": "Pablo ist Einzelkind und hat keine Cousins.", "w": "hijo único"},
+    {"es": "el soltero", "de": "der Ledige, der Junggeselle", "ex": "Mi tío es un soltero muy feliz.", "exDe": "Mein Onkel ist ein sehr glücklicher Junggeselle.", "w": "soltero"},
+    {"es": "el viudo", "de": "der Witwer", "ex": "Mi abuelo quedó viudo hace diez años.", "exDe": "Mein Großvater ist vor zehn Jahren Witwer geworden.", "w": "viudo"},
+    {"es": "el marido", "de": "der Ehemann", "ex": "El marido de Carmen es alto y rubio.", "exDe": "Carmens Mann ist groß und blond.", "w": "marido", "alt": "In Lateinamerika sagt man häufiger el esposo."},
+    {"es": "el adulto", "de": "der Erwachsene", "ex": "Los adultos se quedaron en la sala.", "exDe": "Die Erwachsenen sind im Wohnzimmer geblieben.", "w": "adultos"},
+    {"es": "el adolescente", "de": "der Jugendliche", "ex": "Mi hijo ya es un adolescente.", "exDe": "Mein Sohn ist schon ein Jugendlicher.", "w": "adolescente"},
+    {"es": "el anciano", "de": "der alte Mann, der Greis", "ex": "Ese anciano es el padre de mi vecina.", "exDe": "Der alte Mann da ist der Vater meiner Nachbarin.", "w": "anciano"},
+    {"es": "el padrino", "de": "der Pate", "ex": "Mi padrino me llamó el día de mi cumpleaños.", "exDe": "Mein Pate hat mich an meinem Geburtstag angerufen.", "w": "padrino"},
+    {"es": "la madrina", "de": "die Patin", "ex": "Mi tía Rosa es mi madrina.", "exDe": "Meine Tante Rosa ist meine Patin.", "w": "madrina"},
+    {"es": "el conocido", "de": "der Bekannte", "ex": "Era un conocido de mi padre, no un amigo.", "exDe": "Er war ein Bekannter meines Vaters, kein Freund.", "w": "conocido"},
+    {"es": "el desconocido", "de": "der Unbekannte, der Fremde", "ex": "¿Quién es ese desconocido de la foto?", "exDe": "Wer ist dieser Unbekannte auf dem Foto?", "w": "desconocido"}
+   ]
+  },
+  {
+   "topic": "u02-personalidad",
+   "title": "Adjektive: Persönlichkeit (Aufbau)",
+   "kind": "adj",
+   "items": [
+    {"es": "sincero", "de": "aufrichtig, ehrlich", "ex": "Mi cuñada siempre fue muy sincera conmigo.", "exDe": "Meine Schwägerin war immer sehr aufrichtig zu mir.", "w": "sincera"},
+    {"es": "optimista", "de": "optimistisch", "ex": "Mi madre es optimista y siempre sonríe.", "exDe": "Meine Mutter ist optimistisch und lächelt immer.", "w": "optimista"},
+    {"es": "pesimista", "de": "pessimistisch", "ex": "Mi suegro es bastante pesimista.", "exDe": "Mein Schwiegervater ist ziemlich pessimistisch.", "w": "pesimista"},
+    {"es": "hablador", "de": "gesprächig", "ex": "De niña, mi sobrina era muy habladora.", "exDe": "Als Kind war meine Nichte sehr gesprächig.", "w": "habladora"},
+    {"es": "callado", "de": "still, schweigsam", "ex": "Ayer mi tío estuvo muy callado.", "exDe": "Gestern war mein Onkel sehr still.", "w": "callado"},
+    {"es": "sociable", "de": "gesellig, kontaktfreudig", "ex": "Mis primos son sociables y tienen muchos amigos.", "exDe": "Meine Cousins sind gesellig und haben viele Freunde.", "w": "sociables"},
+    {"es": "responsable", "de": "verantwortungsbewusst", "ex": "Ana es una chica muy responsable.", "exDe": "Ana ist ein sehr verantwortungsbewusstes Mädchen.", "w": "responsable"},
+    {"es": "irresponsable", "de": "verantwortungslos", "ex": "De joven, su hermano era un poco irresponsable.", "exDe": "In jungen Jahren war sein Bruder ein bisschen verantwortungslos.", "w": "irresponsable"},
+    {"es": "ordenado", "de": "ordentlich", "ex": "Mi marido es más ordenado que yo.", "exDe": "Mein Mann ist ordentlicher als ich.", "w": "ordenado"},
+    {"es": "desordenado", "de": "unordentlich", "ex": "De pequeños, mis hijos eran bastante desordenados.", "exDe": "Als sie klein waren, waren meine Kinder ziemlich unordentlich.", "w": "desordenados"},
+    {"es": "curioso", "de": "neugierig", "ex": "Los niños pequeños son muy curiosos.", "exDe": "Kleine Kinder sind sehr neugierig.", "w": "curiosos"},
+    {"es": "sensible", "de": "sensibel, empfindsam", "ex": "Mi hermano es sensible y llora en el cine.", "exDe": "Mein Bruder ist sensibel und weint im Kino.", "w": "sensible", "alt": "Nicht verwechseln mit englisch sensible: „vernünftig“ heißt sensato."},
+    {"es": "travieso", "de": "frech, unartig", "ex": "Mi sobrino es travieso, pero muy cariñoso.", "exDe": "Mein Neffe ist frech, aber sehr liebevoll.", "w": "travieso"},
+    {"es": "arrogante", "de": "arrogant", "ex": "El jefe anterior era demasiado arrogante.", "exDe": "Der frühere Chef war zu arrogant.", "w": "arrogante"},
+    {"es": "humilde", "de": "bescheiden", "ex": "Es una mujer humilde y muy trabajadora.", "exDe": "Sie ist eine bescheidene und sehr fleißige Frau.", "w": "humilde"},
+    {"es": "alegre", "de": "fröhlich", "ex": "Mi abuela era una persona muy alegre.", "exDe": "Meine Großmutter war ein sehr fröhlicher Mensch.", "w": "alegre"},
+    {"es": "antipático", "de": "unsympathisch", "ex": "Su novio no es nada antipático.", "exDe": "Ihr Freund ist überhaupt nicht unsympathisch.", "w": "antipático"},
+    {"es": "impaciente", "de": "ungeduldig", "ex": "Mi padre estaba impaciente porque llegamos tarde.", "exDe": "Mein Vater war ungeduldig, weil wir zu spät gekommen sind.", "w": "impaciente"},
+    {"es": "inseguro", "de": "unsicher", "ex": "Lucas es inseguro y habla muy poco.", "exDe": "Lucas ist unsicher und spricht sehr wenig.", "w": "inseguro"},
+    {"es": "chistoso", "de": "witzig, lustig", "ex": "Mi tío estuvo muy chistoso en la fiesta.", "exDe": "Mein Onkel war auf der Feier sehr witzig.", "w": "chistoso", "alt": "Vor allem Lateinamerika; in Spanien eher gracioso."},
+    {"es": "encantador", "de": "charmant, reizend", "ex": "Tus padres son encantadores.", "exDe": "Deine Eltern sind reizend.", "w": "encantadores"},
+    {"es": "mentiroso", "de": "verlogen, lügnerisch", "ex": "No era mentiroso, siempre decía la verdad.", "exDe": "Er war nicht verlogen, er sagte immer die Wahrheit.", "w": "mentiroso"},
+    {"es": "maleducado", "de": "unhöflich, schlecht erzogen", "ex": "Ese chico fue maleducado y no saludó.", "exDe": "Der Junge war unhöflich und hat nicht gegrüßt.", "w": "maleducado"},
+    {"es": "flojo", "de": "faul", "ex": "Mi primo es flojo y no quiere estudiar.", "exDe": "Mein Cousin ist faul und will nicht lernen.", "w": "flojo", "alt": "Lateinamerika; in Spanien eher vago."}
+   ]
+  },
+  {
+   "topic": "u02-aspecto",
+   "title": "Aussehen und äußere Merkmale",
+   "kind": "noun",
+   "items": [
+    {"es": "la barba", "de": "der Bart", "ex": "Mi padre llevó barba durante muchos años.", "exDe": "Mein Vater hat viele Jahre lang einen Bart getragen.", "w": "barba"},
+    {"es": "el bigote", "de": "der Schnurrbart", "ex": "Mi abuelo tenía un bigote blanco.", "exDe": "Mein Großvater hatte einen weißen Schnurrbart.", "w": "bigote"},
+    {"es": "las pecas", "de": "die Sommersprossen", "ex": "De niña yo tenía pecas en la nariz.", "exDe": "Als Kind hatte ich Sommersprossen auf der Nase.", "w": "pecas"},
+    {"es": "las arrugas", "de": "die Falten", "ex": "Mi abuela tiene muchas arrugas en la cara.", "exDe": "Meine Großmutter hat viele Falten im Gesicht.", "w": "arrugas"},
+    {"es": "las canas", "de": "die grauen Haare", "ex": "Mi madre ya tiene algunas canas.", "exDe": "Meine Mutter hat schon einige graue Haare.", "w": "canas"},
+    {"es": "la estatura", "de": "die Körpergröße", "ex": "Mi hermano y yo somos de la misma estatura.", "exDe": "Mein Bruder und ich sind gleich groß.", "w": "estatura"},
+    {"es": "el peso", "de": "das Gewicht", "ex": "El año pasado bajé mucho de peso.", "exDe": "Letztes Jahr habe ich stark abgenommen.", "w": "peso"},
+    {"es": "la mirada", "de": "der Blick", "ex": "Ese hombre tenía una mirada muy triste.", "exDe": "Der Mann hatte einen sehr traurigen Blick.", "w": "mirada"},
+    {"es": "la sonrisa", "de": "das Lächeln", "ex": "Tu hija tiene una sonrisa muy bonita.", "exDe": "Deine Tochter hat ein sehr schönes Lächeln.", "w": "sonrisa"},
+    {"es": "la voz", "de": "die Stimme", "ex": "Mi tío tenía la voz muy fuerte.", "exDe": "Mein Onkel hatte eine sehr kräftige Stimme.", "w": "voz"},
+    {"es": "el tatuaje", "de": "die Tätowierung", "ex": "Mi cuñado se hizo un tatuaje en el brazo.", "exDe": "Mein Schwager hat sich eine Tätowierung am Arm machen lassen.", "w": "tatuaje"},
+    {"es": "el lunar", "de": "das Muttermal", "ex": "Tengo un lunar pequeño en el cuello.", "exDe": "Ich habe ein kleines Muttermal am Hals.", "w": "lunar"},
+    {"es": "la cicatriz", "de": "die Narbe", "ex": "Le quedó una cicatriz en la mano derecha.", "exDe": "Ihm ist eine Narbe an der rechten Hand geblieben.", "w": "cicatriz"},
+    {"es": "el pelo rizado", "de": "das lockige Haar", "ex": "Mi sobrino tiene el pelo rizado como yo.", "exDe": "Mein Neffe hat lockiges Haar wie ich.", "w": "pelo rizado", "alt": "In Lateinamerika auch el pelo crespo, in Mexiko el pelo chino."},
+    {"es": "el pelo lacio", "de": "das glatte Haar", "ex": "Todas mis hermanas tienen el pelo lacio.", "exDe": "Alle meine Schwestern haben glattes Haar.", "w": "pelo lacio", "alt": "In Spanien: el pelo liso."},
+    {"es": "los ojos claros", "de": "die hellen Augen", "ex": "Los gemelos tienen los ojos claros.", "exDe": "Die Zwillinge haben helle Augen.", "w": "ojos claros"},
+    {"es": "la cola de caballo", "de": "der Pferdeschwanz", "ex": "Ayer Marta llevaba una cola de caballo.", "exDe": "Gestern trug Marta einen Pferdeschwanz.", "w": "cola de caballo", "alt": "In Spanien: la coleta."},
+    {"es": "la trenza", "de": "der Zopf", "ex": "La niña llevaba una trenza muy larga.", "exDe": "Das Mädchen trug einen sehr langen Zopf.", "w": "trenza"},
+    {"es": "el aspecto", "de": "das Aussehen", "ex": "Tu novio tiene un aspecto muy serio.", "exDe": "Dein Freund sieht sehr ernst aus.", "w": "aspecto"},
+    {"es": "el parecido", "de": "die Ähnlichkeit", "ex": "El parecido entre ustedes es increíble.", "exDe": "Die Ähnlichkeit zwischen euch ist unglaublich.", "w": "parecido"},
+    {"es": "la edad", "de": "das Alter", "ex": "Mi prima y yo tenemos la misma edad.", "exDe": "Meine Cousine und ich sind gleich alt.", "w": "edad"},
+    {"es": "la personalidad", "de": "die Persönlichkeit", "ex": "Mi hermana tiene una personalidad muy fuerte.", "exDe": "Meine Schwester hat eine sehr starke Persönlichkeit.", "w": "personalidad"},
+    {"es": "el carácter", "de": "der Charakter", "ex": "Tenía buen carácter y nunca se enojaba.", "exDe": "Er hatte einen guten Charakter und wurde nie wütend.", "w": "carácter"},
+    {"es": "el defecto", "de": "der Fehler, die Schwäche", "ex": "Mi único defecto es que soy impaciente.", "exDe": "Meine einzige Schwäche ist, dass ich ungeduldig bin.", "w": "defecto"}
+   ]
+  }
+ ],
+ "sentences": [
+  {"es": "Mi cuñado es de Chile, pero vive en Madrid.", "de": "Mein Schwager kommt aus Chile, aber er wohnt in Madrid.", "form": "es", "verb": "ser", "tense": "pres", "person": 2},
+  {"es": "Hoy mi suegra está muy cansada.", "de": "Heute ist meine Schwiegermutter sehr müde.", "form": "está", "verb": "estar", "tense": "pres", "person": 2},
+  {"es": "Mi sobrino es muy listo y aprende rápido.", "de": "Mein Neffe ist sehr klug und lernt schnell.", "form": "es", "hint": "ser oder estar? (klug sein)"},
+  {"es": "¿Ya estás lista? Los invitados llegan pronto.", "de": "Bist du schon fertig? Die Gäste kommen bald.", "form": "estás", "hint": "ser oder estar? (fertig sein, du)"},
+  {"es": "Esa película es aburrida, no pasa nada.", "de": "Dieser Film ist langweilig, es passiert nichts.", "form": "es", "hint": "ser oder estar? (langweilig sein)"},
+  {"es": "Los niños están aburridos porque hoy no tienen clase.", "de": "Die Kinder langweilen sich, weil sie heute keinen Unterricht haben.", "form": "están", "hint": "ser oder estar? (sich langweilen)"},
+  {"es": "Mi abuelo tiene el pelo blanco y los ojos claros.", "de": "Mein Großvater hat weißes Haar und helle Augen.", "form": "tiene", "verb": "tener", "tense": "pres", "person": 2},
+  {"es": "Mi padrino lleva lentes y bigote.", "de": "Mein Pate trägt Brille und Schnurrbart.", "form": "lleva", "verb": "llevar", "tense": "pres", "person": 2},
+  {"es": "Me parezco mucho a mi madre.", "de": "Ich sehe meiner Mutter sehr ähnlich.", "form": "Me parezco", "hint": "parecerse, Presente (yo)"},
+  {"es": "Mi sobrina se parece mucho a su padre.", "de": "Meine Nichte sieht ihrem Vater sehr ähnlich.", "form": "a", "hint": "Präposition nach parecerse"},
+  {"es": "Mis primas son muy habladoras.", "de": "Meine Cousinen sind sehr gesprächig.", "form": "habladoras", "hint": "hablador, angeglichen"},
+  {"es": "Mi hijo ya es tan alto como su padre.", "de": "Mein Sohn ist schon so groß wie sein Vater.", "form": "tan", "hint": "so (... wie, Vergleich)"},
+  {"es": "Este es mi carro y ese es el tuyo.", "de": "Das hier ist mein Auto und das da ist deins.", "form": "tuyo", "hint": "deins (Possessivpronomen, zu el carro)"},
+  {"es": "Mi hermano vive en Quito con sus hijos.", "de": "Mein Bruder wohnt mit seinen Kindern in Quito.", "form": "sus", "hint": "seine (Possessivbegleiter, mehrere Kinder)"},
+  {"es": "Esta chica de la foto es mi cuñada.", "de": "Dieses Mädchen auf dem Foto ist meine Schwägerin.", "form": "Esta", "hint": "diese (nah beim Sprecher)"},
+  {"es": "¿Ves a aquel señor de allá? Es mi suegro.", "de": "Siehst du den Herrn dort drüben? Das ist mein Schwiegervater.", "form": "aquel", "hint": "jener (weit weg von beiden)"},
+  {"es": "Mi hermana es más alta que mi cuñado.", "de": "Meine Schwester ist größer als mein Schwager.", "form": "que", "hint": "als (Vergleich)"},
+  {"es": "Mi tío es chistoso, pero hoy está muy callado.", "de": "Mein Onkel ist witzig, aber heute ist er sehr still.", "form": "está", "hint": "ser oder estar? (heute ausnahmsweise)"},
+  {"es": "Somos gemelos, pero tenemos personalidades muy diferentes.", "de": "Wir sind Zwillinge, aber wir haben sehr verschiedene Persönlichkeiten.", "form": "Somos", "verb": "ser", "tense": "pres", "person": 3},
+  {"es": "Mis suegros están en Lima esta semana.", "de": "Meine Schwiegereltern sind diese Woche in Lima.", "form": "están", "verb": "estar", "tense": "pres", "person": 5},
+  {"es": "Ese chico no es malo, solo un poco travieso.", "de": "Dieser Junge ist nicht böse, nur ein bisschen frech.", "form": "es", "hint": "ser oder estar? (ein schlechter Mensch sein)"},
+  {"es": "Ese celular es mío, no de mi hermano.", "de": "Dieses Handy gehört mir, nicht meinem Bruder.", "form": "mío", "hint": "meins (Possessivpronomen)"},
+  {"es": "Mi yerno es demasiado serio para una fiesta.", "de": "Mein Schwiegersohn ist zu ernst für eine Party.", "form": "demasiado", "hint": "zu (Gradadverb vor Adjektiv)"},
+  {"es": "La nueva vecina no es nada arrogante.", "de": "Die neue Nachbarin ist überhaupt nicht arrogant.", "form": "nada", "hint": "überhaupt nicht: no es ... arrogante"}
+ ],
+ "dialog": {
+  "title": "Fotos von der Familienfeier",
+  "lines": [
+   {"who": "Carmen", "es": "Mira, estas son las fotos de la fiesta de mi abuela.", "de": "Schau mal, das sind die Fotos von der Feier meiner Großmutter."},
+   {"who": "Lucía", "es": "¡Qué bonitas! ¿Quién es esta señora de pelo rizado?", "de": "Wie schön! Wer ist diese Frau mit den Locken?"},
+   {"who": "Carmen", "es": "Es mi tía Rosa, mi madrina. Es muy alegre y habladora.", "de": "Das ist meine Tante Rosa, meine Patin. Sie ist sehr fröhlich und gesprächig."},
+   {"who": "Lucía", "es": "Te pareces mucho a ella. Tienen la misma sonrisa.", "de": "Du siehst ihr sehr ähnlich. Ihr habt das gleiche Lächeln."},
+   {"who": "Carmen", "es": "Sí, todos dicen eso. Y ese chico alto es mi sobrino.", "de": "Ja, das sagen alle. Und der große Junge da ist mein Neffe."},
+   {"who": "Lucía", "es": "¿Y este hombre con barba? ¿Es el nuevo novio de tu hermana?", "de": "Und dieser Mann mit Bart? Ist das der neue Freund deiner Schwester?"},
+   {"who": "Carmen", "es": "Sí, es Andrés. Es de Perú y es bastante tímido.", "de": "Ja, das ist Andrés. Er kommt aus Peru und ist ziemlich schüchtern."},
+   {"who": "Lucía", "es": "Parece simpático. ¿Cómo es con tu familia?", "de": "Er wirkt sympathisch. Wie ist er zu deiner Familie?"},
+   {"who": "Carmen", "es": "Es encantador y muy sincero. Mi madre está muy contenta.", "de": "Er ist charmant und sehr aufrichtig. Meine Mutter ist sehr zufrieden."},
+   {"who": "Lucía", "es": "¿Y aquel señor del fondo? Tiene una mirada muy triste.", "de": "Und der Herr dort im Hintergrund? Er hat einen sehr traurigen Blick."},
+   {"who": "Carmen", "es": "Es mi tío Julio. Normalmente es chistoso, pero últimamente está muy callado.", "de": "Das ist mein Onkel Julio. Normalerweise ist er witzig, aber in letzter Zeit ist er sehr still."},
+   {"who": "Lucía", "es": "¿Por qué? ¿Está enfermo?", "de": "Warum? Ist er krank?"},
+   {"who": "Carmen", "es": "No, está preocupado porque su hija vive ahora muy lejos.", "de": "Nein, er macht sich Sorgen, weil seine Tochter jetzt sehr weit weg wohnt."},
+   {"who": "Lucía", "es": "Pobrecito. Pero tu familia es muy unida, ¡qué suerte!", "de": "Der Arme. Aber deine Familie hält sehr zusammen, was für ein Glück!"}
+  ],
+  "questions": [
+   {"q": "Wer ist die Frau mit den Locken?", "options": ["Carmens Tante und Patin", "Carmens Schwester", "Carmens Schwiegermutter"], "answer": "Carmens Tante und Patin"},
+   {"q": "Wem sieht Carmen ähnlich?", "options": ["Ihrer Großmutter", "Ihrer Tante Rosa", "Ihrem Neffen"], "answer": "Ihrer Tante Rosa"},
+   {"q": "Wie ist Andrés, der neue Freund der Schwester?", "options": ["Arrogant und sehr gesprächig", "Witzig, aber unhöflich", "Ziemlich schüchtern, aber charmant und aufrichtig"], "answer": "Ziemlich schüchtern, aber charmant und aufrichtig"},
+   {"q": "Warum ist Onkel Julio in letzter Zeit so still?", "options": ["Er ist krank.", "Er macht sich Sorgen, weil seine Tochter weit weg wohnt.", "Er langweilt sich auf der Feier."], "answer": "Er macht sich Sorgen, weil seine Tochter weit weg wohnt."}
+  ]
+ }
+}

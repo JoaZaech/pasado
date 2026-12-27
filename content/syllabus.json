@@ -1,0 +1,1109 @@
+{
+ "sources": [
+  "Plan Curricular del Instituto Cervantes, Nociones específicas, Inventario B1-B2 (cvc.cervantes.es): 20 Themenbereiche von 'Individuo: dimensión física' bis 'Geografía y naturaleza' als Raster für die Wortfelder",
+  "Universidad Complutense, Programa de gramática nivel B1.1 (auf Basis des PCIC-Grammatikinventars B1): Reihenfolge und Umfang der Grammatik (Indefinido-Unregelmäßigkeiten, Futuro, Condicional, Pluscuamperfecto, Presente de subjuntivo, Imperativo negativo, Pronomenkombination, Perífrasis)",
+  "Aula internacional Plus 2 (A2), Programación 90 h, Difusión: Einheitenfolge El español y tú - Una vida de película (Indefinido) - Yo soy así - Hogar, dulce hogar - ¿Cómo va todo? - Guía del ocio - ¿Comes de todo? - Estamos muy bien - Antes y ahora (Imperfecto) - Momentos especiales (Kontrast)",
+  "Aula internacional Plus 3 (B1), Unidad modelo 'Mañana' (Klett/Difusión): Futuro simple, si + presente, Zukunftsmarker, Wortfeld Technik/Wissenschaft/Zukunftsfragen",
+  "Gente hoy 2 (B1), Índice (Klett-Download): Condicional - Freizeit/gustar-Verben - Indefinido/Imperfecto/Pluscuamperfecto ('gente de novela') - Gesundheit + Imperativo afirmativo/negativo - Objekte, Subjuntivo im Relativsatz, OD+OI, se impersonal - Futuro, querer que + subj, se me - para que, cuando + subj, no creo que - Charakter, es + adj + que + subj",
+  "Sprachenzentrum der LMU München, Kursinhalte Spanisch B1.1: Perífrasis und Futuro - Reisen mit Pluscuamperfecto und Erzählkonnektoren - Gesellschaftsthemen mit Presente de subjuntivo (querer que, ojalá), cuando + subj",
+  "DELE B1 (Instituto Cervantes): Prüfungsbereiche personal, público, educativo, profesional; Guía und Especificaciones waren online nicht abrufbar, Themen daher über das PCIC-Inventar abgedeckt, auf dem die Prüfung beruht",
+  "Con gusto nuevo A2/B1 (Klett), Nuevo Prisma B1 (Edinumen), Impresiones A2/B1 (Hueber): Inhaltsverzeichnisse waren nicht abrufbar (nur Produktseiten bzw. nicht lesbare PDFs); nicht als Beleg verwendet"
+ ],
+ "units": [
+  {
+   "n": 1,
+   "title": "Alltag, Gewohnheiten und Spanischlernen",
+   "es": "Mi día a día y el español",
+   "level": "A2",
+   "theme": "Du beschreibst deinen Tagesablauf, deine Gewohnheiten und Pläne und sprichst darüber, wie und seit wann du Spanisch lernst.",
+   "goals": [
+    "Ich kann meinen Tagesablauf und meine Gewohnheiten beschreiben.",
+    "Ich kann sagen, wie oft und seit wann ich etwas mache.",
+    "Ich kann über Pläne und Verpflichtungen sprechen.",
+    "Ich kann erklären, was mir beim Spanischlernen leicht- oder schwerfällt."
+   ],
+   "grammar": [
+    "Präsens (presente de indicativo): regelmäßige Verben und Stammvokalwechsel e>ie, o>ue, e>i",
+    "Unregelmäßige yo-Formen (hago, salgo, pongo, traigo, conozco, sé, doy) sowie ser, estar, ir, tener",
+    "Reflexive Verben (verbos reflexivos): me levanto, se acuesta",
+    "Nahe Zukunft und Pflicht: ir a + infinitivo, tener que + infinitivo, hay que + infinitivo",
+    "Dauer: desde, desde hace, hace ... que",
+    "Fragewörter (qué, cuál, cómo, cuándo, cuánto, por qué) und Uhrzeit"
+   ],
+   "uses": [
+    "tiempo",
+    "acciones"
+   ],
+   "vocabFields": [
+    {
+     "topic": "u01-rutina",
+     "title": "Verben: Tagesablauf",
+     "kind": "verb",
+     "scope": "Reflexive und nicht-reflexive Verben der täglichen Routine von morgens bis abends. Beispiele: despertarse, levantarse, ducharse, bañarse, vestirse, peinarse, cepillarse los dientes, afeitarse, desayunar, almorzar, cenar, acostarse, dormirse, quedarse, apurarse, relajarse. Nicht aufnehmen: Hausarbeit (barrer, planchar: u03), Sport und Bewegung (saltar, entrenar: u08), Kochverben (u15), Lebensereignisse (nacer, casarse: u05) sowie die schon vorhandenen Alltagsverben llevar, dejar, usar, terminar, limpiar, lavar, descansar, regresar, preparar, arreglar."
+    },
+    {
+     "topic": "u01-aprender",
+     "title": "Sprache lernen und Schule",
+     "kind": "noun",
+     "scope": "Nomen rund um Sprachenlernen, Kurs und Schulsystem. Beispiele: la palabra, la frase, el significado, la gramática, el vocabulario, la pronunciación, el acento, la traducción, el diccionario, el nivel, el curso, la lección, el ejercicio, la nota, el apunte, la materia, el colegio, la primaria, la secundaria, la beca, el título, el maestro, el alumno, el salón de clases, el pizarrón, la lengua materna, el conocimiento. Nicht aufnehmen: bereits vorhanden sind la escuela, la universidad, la clase, el profesor, el estudiante, el examen, la tarea, el libro, el cuaderno, el lápiz, la pregunta, la respuesta, el idioma, la carrera, el error; Berufe und Arbeitsleben (u09); Lernverben wie aprobar, repasar, traducir (u09)."
+    },
+    {
+     "topic": "u01-frecuencia",
+     "title": "Häufigkeit und Tageszeiten",
+     "kind": "other",
+     "scope": "Adverbien und feste Ausdrücke für Häufigkeit, Tageszeit und Uhrzeit im Präsens. Beispiele: normalmente, generalmente, casi siempre, todos los días, cada semana, una vez al mes, dos veces por semana, rara vez, temprano, tarde, a tiempo, entre semana, por la mañana, por la tarde, por la noche, de lunes a viernes, a eso de las ocho, en punto, y media. Nicht aufnehmen: bereits vorhanden sind a veces, siempre, nunca, casi nunca, a menudo, de vez en cuando, luego, después, antes, todavía, ya, pronto; Vergangenheitsmarker (u05, u06, u08), Zukunftsmarker (u13), con frecuencia und a diario (u06)."
+    }
+   ],
+   "sentenceFocus": "Präsensformen im Satzkontext, besonders Stammvokalwechsel, unregelmäßige yo-Formen und reflexive Verben; dazu ir a / tener que + infinitivo und desde hace. Jeder Satz beschreibt eine konkrete Alltagssituation mit Zeit- oder Häufigkeitsangabe.",
+   "dialogIdea": "Zwei neue Mitbewohner in einer WG in Bogotá vergleichen ihren Tagesablauf und ihre Arbeitszeiten und erzählen, seit wann und warum sie Spanisch bzw. Deutsch lernen."
+  },
+  {
+   "n": 2,
+   "title": "Menschen beschreiben: Familie, Aussehen, Charakter",
+   "es": "Así somos",
+   "level": "A2",
+   "theme": "Du beschreibst Familie und Freunde nach Aussehen, Charakter und momentaner Verfassung und unterscheidest dabei sicher zwischen ser und estar.",
+   "goals": [
+    "Ich kann Menschen nach Aussehen und Charakter beschreiben.",
+    "Ich kann sagen, wie es jemandem gerade geht und wie jemand grundsätzlich ist.",
+    "Ich kann Verwandtschaftsverhältnisse erklären und sagen, wem jemand ähnlich sieht.",
+    "Ich kann Personen miteinander vergleichen."
+   ],
+   "grammar": [
+    "ser und estar: Grundregeln (Identität, Herkunft, Beruf, Charakter gegenüber Zustand, Ort, Befinden)",
+    "ser/estar + Adjektiv mit Bedeutungswechsel: ser listo / estar listo, ser aburrido / estar aburrido, ser malo / estar malo",
+    "Angleichung der Adjektive in Genus und Numerus (concordancia)",
+    "Possessivbegleiter und -pronomen (mi, tu, su / mío, tuyo, suyo)",
+    "Demonstrativa: este, ese, aquel",
+    "tener + Merkmal, llevar + Kleidung/Brille/Bart, parecerse a",
+    "Gradadverbien: muy, bastante, un poco, demasiado, nada"
+   ],
+   "uses": [
+    "personas",
+    "caracter",
+    "estados"
+   ],
+   "vocabFields": [
+    {
+     "topic": "u02-parientes",
+     "title": "Erweiterte Familie und Lebensalter",
+     "kind": "noun",
+     "scope": "Personenbezeichnungen für die erweiterte Verwandtschaft, Familienstand und Altersgruppen. Beispiele: el suegro, la suegra, el cuñado, la cuñada, el sobrino, la sobrina, el yerno, la nuera, el padrastro, la madrastra, el bisabuelo, el pariente, el gemelo, el hijo único, el soltero, el viudo, el marido, el adulto, el adolescente, el anciano, el padrino, la madrina, el conocido, el desconocido. Nicht aufnehmen: Grundwörter wie la madre, el hermano, el abuelo, el tío, el primo, el esposo, el novio, el vecino, el nieto, la pareja (vorhanden); abstrakte Lebensphasen wie la infancia, la juventud (u06); Beziehungs- und Gefühlsnomen wie la amistad, la confianza (u18); el compañero de cuarto (u14)."
+    },
+    {
+     "topic": "u02-personalidad",
+     "title": "Adjektive: Persönlichkeit (Aufbau)",
+     "kind": "adj",
+     "scope": "Charakteradjektive der nächsten Stufe, möglichst in Gegensatzpaaren. Beispiele: sincero, optimista, pesimista, hablador, callado, sociable, responsable, irresponsable, ordenado, desordenado, curioso, sensible, travieso, arrogante, humilde, alegre, amistoso, antipático, impaciente, inseguro, chistoso, encantador, mentiroso, envidioso, agradable, desagradable, maleducado, flojo. Nicht aufnehmen: vorhanden sind simpático, amable, inteligente, tonto, divertido, serio, tímido, trabajador, perezoso, generoso, egoísta, honesto, educado, grosero, paciente, cariñoso, terco, valiente sowie alle Zustandsadjektive (contento, nervioso, celoso ...); berufsbezogene Eigenschaften wie exigente, creativo, puntual (u09); gesellschaftliche Adjektive wie tolerante, solidario (u19)."
+    },
+    {
+     "topic": "u02-aspecto",
+     "title": "Aussehen und äußere Merkmale",
+     "kind": "noun",
+     "scope": "Nomen und feste Nominalgruppen für das Äußere einer Person. Beispiele: la barba, el bigote, las pecas, las arrugas, las canas, la estatura, el peso, la mirada, la sonrisa, la voz, el tatuaje, el lunar, la cicatriz, el fleco, la trenza, la cola de caballo, el pelo rizado, el pelo lacio, el pelo teñido, los ojos claros, el rasgo, el aspecto, la apariencia, el parecido, la edad, la belleza, la personalidad, el carácter, la cualidad, el defecto, la virtud. Nicht aufnehmen: Körperteile (vorhanden bzw. u08), Kleidung und Schmuck (vorhanden bzw. u12), Adjektive wie alto, rubio, moreno (vorhanden)."
+    }
+   ],
+   "sentenceFocus": "Entscheidung ser oder estar im Satz, Adjektivangleichung, Possessiva und Vergleiche zwischen Personen. Sätze beschreiben konkrete Personen (Aussehen, Charakter, momentaner Zustand) und stellen ser- und estar-Lesarten gegenüber.",
+   "dialogIdea": "Zwei Freundinnen schauen Fotos von einer Familienfeier an: Wer ist wer, wem sieht wer ähnlich, wie ist der neue Freund der Schwester und warum ist der Onkel heute so still?"
+  },
+  {
+   "n": 3,
+   "title": "Wohnen, Haushalt und Orientierung",
+   "es": "Mi casa y mi barrio",
+   "level": "A2",
+   "theme": "Du beschreibst Wohnung und Viertel, sagst, wo etwas ist und was gerade passiert, vergleichst Orte und erklärst den Weg.",
+   "goals": [
+    "Ich kann meine Wohnung und mein Viertel beschreiben und sagen, wo sich etwas befindet.",
+    "Ich kann sagen, was jemand gerade tut.",
+    "Ich kann Wohnungen, Orte und Dinge vergleichen.",
+    "Ich kann Aufgaben im Haushalt verteilen und einen Weg beschreiben."
+   ],
+   "grammar": [
+    "hay gegenüber estar (Existenz und Ort)",
+    "Ortspräpositionen (preposiciones de lugar): al lado de, enfrente de, entre ...",
+    "Verlaufsform estar + gerundio, inklusive unregelmäßiger Gerundien (leyendo, durmiendo, pidiendo, yendo)",
+    "Vergleich (comparativo): más/menos ... que, tan ... como, tanto/a/os/as ... como",
+    "Superlativ (superlativo): el/la más ..., -ísimo; mejor, peor, mayor, menor",
+    "Ordnungszahlen primero bis décimo (primer piso, tercera calle)",
+    "Wegbeschreibung mit Präsens und tener que"
+   ],
+   "uses": [
+    "casa",
+    "ciudad",
+    "cualidades"
+   ],
+   "vocabFields": [
+    {
+     "topic": "u03-hogar",
+     "title": "Einrichtung, Geräte und Räume (Aufbau)",
+     "kind": "noun",
+     "scope": "Zweite Schicht an Wohnungswörtern: Haushaltsgeräte, Einrichtung, Hausteile, Putzmittel. Beispiele: el lavaplatos, la estufa, el microondas, el congelador, la cafetera, la plancha, la aspiradora, la secadora, el ventilador, la almohada, la sábana, el colchón, la cortina, la alfombra, el estante, el cajón, el escritorio, el sillón, el enchufe, el foco, el balcón, la terraza, el garaje, el pasillo, el sótano, el piso, la planta baja, el patio, el timbre, el lavabo, el inodoro, la escoba, el trapeador, el detergente, el jabón. Nicht aufnehmen: vorhanden sind la cocina, el baño, la sala, la mesa, la silla, la cama, el sofá, el armario, la lámpara, el refrigerador, el horno, la lavadora, los muebles, la cobija usw.; Miete, Vermieter, Nebenkosten (u14); Kochgeschirr, Besteck, la licuadora (u15); Werkzeug (u21)."
+    },
+    {
+     "topic": "u03-tareas",
+     "title": "Verben: Haushalt und Wege",
+     "kind": "verb",
+     "scope": "Verben für Hausarbeit und für Wegbeschreibungen. Beispiele: barrer, trapear, aspirar, planchar, tender la cama, sacar la basura, lavar los platos, poner la mesa, ordenar, desordenar, sacudir, regar, colgar, doblar, secar, tender la ropa, ensuciar, abrir, cerrar, pintar, reparar, cruzar, seguir derecho, dar vuelta, pasar por. Nicht aufnehmen: vorhanden sind limpiar, lavar, cortar, arreglar, preparar, guardar, alquilar, subir, bajar, entrar; mudarse (u05), decorar (u17), cuidar und tirar (u13), encender, apagar, instalar (u23), Kochverben (u15), manejar und estacionar (u11)."
+    },
+    {
+     "topic": "u03-ubicacion",
+     "title": "Ortsangaben und Richtungen",
+     "kind": "other",
+     "scope": "Präpositionale Ausdrücke und Adverbien des Ortes und der Richtung. Beispiele: al lado de, enfrente de, frente a, detrás de, delante de, encima de, sobre, debajo de, entre, cerca de, lejos de, junto a, en medio de, alrededor de, dentro de (räumlich), fuera de, arriba, abajo, adentro, afuera, al fondo, a la derecha, a la izquierda, derecho, aquí, ahí, allá, hacia, a dos cuadras, en la esquina de, al final de la calle, al norte de. Nicht aufnehmen: Zeitangaben jeder Art; hasta (vorhanden); Nomen für Orte in der Stadt (vorhanden bzw. u11, u22)."
+    }
+   ],
+   "sentenceFocus": "Ortsangaben mit hay/estar, estar + gerundio für gerade ablaufende Handlungen und Vergleichs- sowie Superlativsätze über Wohnungen, Viertel und Städte.",
+   "dialogIdea": "Telefonat: Jemand beschreibt einer Freundin die neue Wohnung und das Viertel, während im Hintergrund alle gerade putzen und einräumen; am Ende erklärt er ihr den Weg von der Metrostation."
+  },
+  {
+   "n": 4,
+   "title": "Essen, Trinken und Geschmack",
+   "es": "¡A comer!",
+   "level": "A2",
+   "theme": "Du sprichst über Essgewohnheiten und Vorlieben, kaufst Lebensmittel in Mengen ein und sagst, was dir schmeckt und was nicht.",
+   "goals": [
+    "Ich kann über Vorlieben und Abneigungen beim Essen sprechen und zustimmen oder widersprechen.",
+    "Ich kann Lebensmittel mit Mengenangaben einkaufen.",
+    "Ich kann Geschmack und Zubereitungsart beschreiben.",
+    "Ich kann schon genannte Dinge durch lo, la, los, las ersetzen."
+   ],
+   "grammar": [
+    "Verben vom Typ gustar: gustar, encantar, interesar, parecer, quedar, faltar mit me/te/le/nos/les und a mí, a ti ...",
+    "Zustimmung und Widerspruch: a mí también / a mí tampoco / a mí sí / a mí no",
+    "Direkte Objektpronomen (pronombres de objeto directo): lo, la, los, las und ihre Stellung",
+    "Mengenwörter (cuantificadores): mucho, poco, bastante, demasiado, suficiente; un poco de",
+    "algo de / nada de, algún / ningún + Nomen",
+    "querer, preferir, poder beim Bestellen und Einkaufen; Grundzahlen und Preise"
+   ],
+   "uses": [
+    "comida"
+   ],
+   "vocabFields": [
+    {
+     "topic": "u04-alimentos",
+     "title": "Lebensmittel (Aufbau)",
+     "kind": "noun",
+     "scope": "Zweite Schicht an Lebensmitteln: Obst, Gemüse, Fleisch und Fisch, Grundzutaten, Süßes, Getränke. Beispiele: la fresa, la naranja, el plátano, la piña, la sandía, el durazno, la uva, el limón, el aguacate, el tomate, la cebolla, el ajo, la zanahoria, la lechuga, el pepino, el chile, el maíz, el frijol, la carne de res, el cerdo, el jamón, el camarón, el atún, los mariscos, la harina, el aceite, la mantequilla, la mermelada, la miel, la pimienta, la pasta, la galleta, el pastel, el helado, el té, el refresco. Nicht aufnehmen: vorhanden sind la manzana, el pan, el agua, la leche, el café, el queso, el huevo, la carne, el pollo, el pescado, el arroz, la papa, la verdura, la fruta, el jugo, la cerveza, el vino, la sal, el azúcar, la sopa, la ensalada; Gerichte, Restaurant, Besteck, Kochgeschirr, Nährstoffe (u15); Geschmacksadjektive."
+    },
+    {
+     "topic": "u04-sabores",
+     "title": "Adjektive: Geschmack und Zubereitung",
+     "kind": "adj",
+     "scope": "Adjektive und adjektivische Ausdrücke für Geschmack, Zustand und Zubereitung von Speisen. Beispiele: dulce, salado, amargo, ácido, picante, crudo, cocido, frito, asado, hervido, maduro, rico, sabroso, delicioso, asqueroso, soso, vegetariano, vegano, congelado, casero, grasoso, jugoso, tierno, quemado, tibio, integral, tostado, relleno, podrido, crujiente, cremoso, espeso, fresco, a la plancha, al horno. Nicht aufnehmen: vorhanden sind caliente, frío, lleno, vacío, ligero, sano; saludable, nutritivo (u16); duro, blando, suave (u21); seco, húmedo (u07)."
+    },
+    {
+     "topic": "u04-cantidades",
+     "title": "Mengen, Maße und Verpackungen",
+     "kind": "other",
+     "scope": "Mengenausdrücke mit de, Maßeinheiten und ungefähre Mengenangaben, als feste Wendungen. Beispiele: un kilo de, medio kilo de, cien gramos de, un litro de, una docena de, un trozo de, un pedazo de, una rebanada de, una lata de, un paquete de, una bolsa de, una botella de, una taza de, una cucharada de, una pizca de, un poco de, bastante, demasiado, suficiente, la mitad de, un cuarto de, el doble, casi, aproximadamente, más o menos, por lo menos, como máximo, un par de, varios, unos cuantos, ¿a cuánto está? Nicht aufnehmen: Geld- und Bankwörter (u20), Prozent- und Zahlenbegriffe als Nomen wie el porcentaje, la cifra (u24), Kochanweisungen wie a fuego lento (u15)."
+    }
+   ],
+   "sentenceFocus": "gustar-Verben mit korrekter Angleichung und Pronomen, Ersatz durch lo/la/los/las und Mengenangaben in Einkaufs- und Tischsituationen.",
+   "dialogIdea": "Auf dem Markt in Oaxaca: Eine Kundin kauft für ein Abendessen ein, fragt nach Preisen und Mengen, probiert und diskutiert mit dem Verkäufer, was ihren Gästen schmeckt und was nicht."
+  },
+  {
+   "n": 5,
+   "title": "Erzählen, was passiert ist: Reisen und Lebenslauf",
+   "es": "¿Qué pasó?",
+   "level": "A2",
+   "theme": "Du erzählst abgeschlossene Ereignisse im Indefinido: was du gestern, auf einer Reise oder in deinem Leben gemacht hast.",
+   "goals": [
+    "Ich kann erzählen, was ich gestern, letzte Woche oder im Urlaub gemacht habe.",
+    "Ich kann die wichtigsten Stationen eines Lebenslaufs nennen und datieren.",
+    "Ich kann Ereignisse in eine zeitliche Reihenfolge bringen.",
+    "Ich kann nach vergangenen Ereignissen fragen."
+   ],
+   "grammar": [
+    "Pretérito indefinido: regelmäßige Formen auf -ar, -er, -ir",
+    "Wichtigste unregelmäßige Formen: ser/ir (fui), estar (estuve), tener (tuve), hacer (hice), poder (pude), poner (puse), venir (vine), decir (dije), dar (di), ver (vi), querer (quise), saber (supe)",
+    "Orthografische Änderungen in der yo-Form: busqué, llegué, empecé",
+    "Zeitmarker des Indefinido: ayer, anoche, el año pasado, hace + Zeitraum, en + Jahr",
+    "Präpositionen bei Datum und Dauer: en, a los ... años, de ... a, desde ... hasta, durante",
+    "Fragen in der Vergangenheit: ¿cuándo?, ¿cuánto tiempo?, ¿qué hiciste?"
+   ],
+   "uses": [
+    "viajes",
+    "conectores"
+   ],
+   "vocabFields": [
+    {
+     "topic": "u05-vida",
+     "title": "Verben: Lebensereignisse und Reisen",
+     "kind": "verb",
+     "scope": "Verben für biografische Ereignisse und für das, was man auf Reisen tut; typische Indefinido-Verben. Beispiele: nacer, crecer, mudarse, casarse, divorciarse, separarse, enamorarse, graduarse, jubilarse, morir, fallecer, conocer, empezar, comenzar, viajar, visitar, pasar, cumplir años, criar, convertirse en, decidir, lograr, fundar, emigrar, volver, irse, llegar, recorrer, durar, sacar fotos. Nicht aufnehmen: vorhanden sind terminar, regresar, cambiar, conseguir, ganar; Reisepannen-Verben wie reservar, cancelar, aterrizar, hospedarse, empacar (u11); Unfall- und Zwischenfallverben wie caerse, ocurrir, suceder (u10); Tagesroutine (u01)."
+    },
+    {
+     "topic": "u05-alojamiento",
+     "title": "Unterkunft, Flughafen und Sehenswürdigkeiten",
+     "kind": "noun",
+     "scope": "Zweite Schicht Reisewortschatz: Unterkunft, normale Abläufe an Flughafen und Bahnhof, Besichtigungen. Beispiele: el hostal, el alojamiento, la recepción, el huésped, la habitación doble, el pase de abordar, la puerta de embarque, el asiento, el andén, la terminal, el crucero, el barco, el puerto, la excursión, el guía, el itinerario, el destino, la temporada, la aduana, el extranjero, el monumento, el castillo, la catedral, las ruinas, el museo, el recorrido, la estancia, el folleto, el viajero, el boleto de ida y vuelta, la tienda de campaña, el traje de baño. Nicht aufnehmen: vorhanden sind el viaje, el avión, el aeropuerto, el vuelo, el boleto, el pasaporte, la maleta, el equipaje, el hotel, la reserva, la playa, la frontera, el mapa, el turista, las vacaciones, la salida, la llegada, el retraso; Pannen, Beschwerden, Auto und Straße (u11); Landschaft (u07); la visa (u22)."
+    },
+    {
+     "topic": "u05-fechas",
+     "title": "Zeitangaben für abgeschlossene Ereignisse",
+     "kind": "other",
+     "scope": "Zeitausdrücke, die ein Ereignis datieren oder Ereignisse ordnen und typischerweise das Indefinido auslösen. Beispiele: el lunes pasado, el otro día, el fin de semana pasado, en 2019, en enero, hace un rato, hace mucho, a los veinte años, durante, al día siguiente, dos años después, desde ... hasta, de ... a, en aquel momento, esa noche, aquel día, por última vez, a principios de, a mediados de, a finales de, finalmente, al poco tiempo, en seguida, al mismo tiempo, el siglo pasado. Nicht aufnehmen: vorhanden sind ayer, anoche, anteayer, hace dos días, la semana pasada, el año pasado, de repente, entonces, luego, después, antes, al principio, al final, por fin, en ese momento, una vez; Imperfecto-Marker wie de niño, en aquella época (u06); Perfecto-Marker wie alguna vez, últimamente (u08); Erzählfloskeln wie resulta que (u10); más tarde (u13)."
+    }
+   ],
+   "sentenceFocus": "Indefinido-Formen im Satz, mit Schwerpunkt auf den starken Stämmen (tuv-, estuv-, hic-, pud-, pus-, vin-, dij-) und ser/ir; jeder Satz enthält einen klaren Zeitmarker für ein abgeschlossenes Ereignis.",
+   "dialogIdea": "Zwei Kollegen am Montagmorgen: Einer erzählt von seinem Kurztrip nach Cartagena, der andere fragt nach (wann, mit wem, wie lange) und erzählt dann, wie seine Großeltern damals nach Argentinien ausgewandert sind."
+  },
+  {
+   "n": 6,
+   "title": "Früher: Kindheit, Gewohnheiten und Sport",
+   "es": "Cuando era niño",
+   "level": "A2",
+   "theme": "Du beschreibst im Imperfecto, wie etwas früher war und was du regelmäßig gemacht hast, und vergleichst früher mit heute.",
+   "goals": [
+    "Ich kann beschreiben, wie Menschen, Orte und Dinge früher waren.",
+    "Ich kann von Gewohnheiten in meiner Kindheit und Jugend erzählen.",
+    "Ich kann früher und heute miteinander vergleichen.",
+    "Ich kann über Sport und Spiele sprechen, die ich früher gemacht habe."
+   ],
+   "grammar": [
+    "Pretérito imperfecto: regelmäßige Formen (-aba, -ía) und die drei unregelmäßigen Verben ser (era), ir (iba), ver (veía)",
+    "Gebrauch: Gewohnheiten, Beschreibungen, Alter und Uhrzeit in der Vergangenheit (tenía ocho años, eran las diez)",
+    "soler + infinitivo (solía jugar)",
+    "antes ... ahora; ya no / todavía",
+    "había (es gab) gegenüber hay",
+    "jugar a + Spiel/Sport, practicar, tocar + Instrument",
+    "Erste Unbestimmte: todos, algunos, nadie, ningún"
+   ],
+   "uses": [
+    "ocio"
+   ],
+   "vocabFields": [
+    {
+     "topic": "u06-infancia",
+     "title": "Kindheit und Lebensphasen",
+     "kind": "noun",
+     "scope": "Nomen für Lebensabschnitte und die Welt der Kindheit. Beispiele: la infancia, la niñez, la adolescencia, la juventud, la vejez, la generación, la época, el juguete, la muñeca, el recreo, el columpio, la travesura, el castigo, el premio, el apodo, la caricatura, la historieta, el escondite, la pelota, el dulce, el uniforme, la mascota, la memoria, el nacimiento, la educación. Nicht aufnehmen: el recuerdo, la costumbre, el cuento, el juego, el regalo, la fiesta, el cumpleaños (vorhanden); Verwandtschaft (u02); Schule und Lernen (u01); Feste und Traditionen (u17); Sportarten (anderes Feld dieser Einheit)."
+    },
+    {
+     "topic": "u06-deportes",
+     "title": "Sportarten, Wettkampf und Spiele",
+     "kind": "noun",
+     "scope": "Sportarten, Personen und Orte im Sport, Wettkampfbegriffe sowie Gesellschaftsspiele. Beispiele: el básquetbol, el béisbol, el tenis, el voleibol, la natación, el ciclismo, el atletismo, el boxeo, el senderismo, el yoga, el maratón, el jugador, el entrenador, el árbitro, el aficionado, el campeón, el campeonato, el torneo, la cancha, el estadio, la piscina, la pista, el gol, el empate, la victoria, la derrota, la medalla, la raqueta, el balón, el casco, el entrenamiento, el ajedrez, las cartas, el dado, el rompecabezas, el juego de mesa. Nicht aufnehmen: vorhanden sind el deporte, el fútbol, el partido, el equipo, el juego, el gimnasio, el videojuego, el pasatiempo, el paseo; Bewegungs- und Sportverben wie saltar, entrenar (u08); Musik, Kino, Kunst (u24)."
+    },
+    {
+     "topic": "u06-antes",
+     "title": "Zeitangaben für früher und heute",
+     "kind": "other",
+     "scope": "Ausdrücke, die Gewohnheit oder Hintergrund in der Vergangenheit markieren (Imperfecto-Auslöser), sowie Gegenstücke für die Gegenwart. Beispiele: de niño, de pequeño, de joven, en aquella época, en esa época, en aquel entonces, cuando era pequeño, cuando tenía diez años, todos los veranos, cada domingo, todas las tardes, casi todos los días, por lo general, de costumbre, como siempre, con frecuencia, a diario, durante años, ya no, hoy en día, actualmente, ahora, antiguamente, en mis tiempos, en los años noventa. Nicht aufnehmen: vorhanden sind antes, siempre, nunca, a veces, a menudo, de vez en cuando, mientras, todavía; Indefinido-Marker (u05); Präsens-Häufigkeit wie normalmente, todos los días (u01)."
+    }
+   ],
+   "sentenceFocus": "Imperfecto-Formen im Satz für Gewohnheiten und Beschreibungen (inklusive era, iba, veía und solía + infinitivo); viele Sätze stellen antes und ahora gegenüber.",
+   "dialogIdea": "Eine Enkelin fragt ihre Großmutter in Lima, wie das Leben war, als sie klein war: Schule, Spiele auf der Straße, Sonntage mit der Familie, und was heute anders ist."
+  },
+  {
+   "n": 7,
+   "title": "Geschichten erzählen: Natur, Tiere, Ausflüge",
+   "es": "Érase una vez",
+   "level": "A2",
+   "theme": "Du erzählst kleine Geschichten und Erlebnisse und entscheidest dabei bewusst zwischen Indefinido (Handlung) und Imperfecto (Hintergrund).",
+   "goals": [
+    "Ich kann ein Erlebnis mit Handlung und Hintergrund erzählen.",
+    "Ich kann beschreiben, wie das Wetter und die Umgebung waren, als etwas passierte.",
+    "Ich kann sagen, was gerade im Gang war, als etwas anderes geschah.",
+    "Ich kann über Tiere und Landschaften sprechen."
+   ],
+   "grammar": [
+    "Kontrast indefinido / imperfecto: Handlungskette gegenüber Hintergrund, einmaliges Ereignis gegenüber Gewohnheit",
+    "Unterbrochene Handlung: imperfecto bzw. estaba + gerundio ... cuando + indefinido",
+    "cuando und mientras mit beiden Zeiten",
+    "Bedeutungswechsel: conocí / conocía, supe / sabía, quise / quería, pude / podía, tuve / tenía",
+    "Indefinido mit Vokalwechsel in der 3. Person: pidió, durmió, sintió, murió, siguió",
+    "Wetter in der Vergangenheit: hacía frío, llovía, estaba nublado gegenüber llovió toda la noche"
+   ],
+   "uses": [
+    "naturaleza"
+   ],
+   "vocabFields": [
+    {
+     "topic": "u07-animales",
+     "title": "Tiere",
+     "kind": "noun",
+     "scope": "Haus-, Nutz- und Wildtiere, Insekten sowie Körperteile und Orte von Tieren. Beispiele: el caballo, la vaca, la oveja, la cabra, la gallina, el gallo, el pato, el conejo, el ratón, el burro, el toro, el león, el tigre, el elefante, el mono, el oso, el lobo, el zorro, la serpiente, la rana, la tortuga, el pez, el tiburón, la ballena, el delfín, la mariposa, la abeja, la mosca, el mosquito, la araña, la hormiga, el águila, el loro, la paloma, el ala, la cola, la pata, la pluma, el nido, la jaula, la granja. Nicht aufnehmen: el animal, el perro, el gato, el pájaro (vorhanden); la mascota (u06); el cerdo (als Fleisch in u04); la especie, la extinción (u13)."
+    },
+    {
+     "topic": "u07-paisaje",
+     "title": "Landschaft, Geografie und Himmel",
+     "kind": "noun",
+     "scope": "Landschaftsformen, Himmelsrichtungen und Naturerscheinungen. Beispiele: el paisaje, la selva, el desierto, el volcán, la costa, el valle, la cordillera, la sierra, la colina, el cerro, la cascada, la orilla, la cueva, la roca, el sendero, la cima, el océano, la ola, la bahía, el continente, la región, el norte, el sur, el este, el oeste, el horizonte, el amanecer, el atardecer, la sombra, el rayo, el trueno, el arcoíris, la gota, el charco, el lodo, el polvo, la rama, el tronco, la raíz, la semilla, el pasto. Nicht aufnehmen: vorhanden sind el sol, la luna, el cielo, la nube, la lluvia, la nieve, el viento, la tormenta, la niebla, el bosque, el árbol, la flor, el campo, la tierra, la piedra, la arena sowie la playa, el mar, la montaña, la isla, el lago, el río; Umweltprobleme und Naturkatastrophen wie la sequía, el terremoto (u13); el planeta, el universo (u24)."
+    },
+    {
+     "topic": "u07-ambiente",
+     "title": "Adjektive: Wetter, Landschaft, Stimmung",
+     "kind": "adj",
+     "scope": "Adjektive, mit denen man den Hintergrund einer Geschichte beschreibt: Wetter, Licht, Landschaft, Tiere. Beispiele: nublado, soleado, lluvioso, húmedo, seco, caluroso, templado, helado, despejado, oscuro, claro, salvaje, doméstico, profundo, enorme, inmenso, diminuto, hermoso, precioso, mojado, venenoso, manso, feroz, solitario, silencioso, misterioso, empinado, rocoso, tropical, árido, fértil. Nicht aufnehmen: vorhanden sind grande, pequeño, bonito, tranquilo, peligroso, frío, caliente, largo, ancho; Farben und Formen (u21); Bewertungen von Erlebnissen wie increíble, horrible (u11); raro, extraño (u18)."
+    }
+   ],
+   "sentenceFocus": "Jeder Satz kombiniert Indefinido und Imperfecto (Hintergrund + Ereignis, unterbrochene Handlung, Gewohnheit gegenüber Einzelfall); einige Sätze trainieren die Bedeutungswechsel-Verben und Wetterangaben in der Vergangenheit.",
+   "dialogIdea": "Zwei Freunde erzählen sich von einem Wanderausflug in den Anden, bei dem das Wetter umschlug und plötzlich eine Herde Lamas den Weg versperrte; der Zuhörer fragt nach Details."
+  },
+  {
+   "n": 8,
+   "title": "Erfahrungen, Körper und Bewegung",
+   "es": "¿Alguna vez has...?",
+   "level": "A2",
+   "theme": "Du sprichst im Perfecto über Erfahrungen und über das, was heute oder in letzter Zeit passiert ist, und grenzt es vom Indefinido ab.",
+   "goals": [
+    "Ich kann sagen, was ich schon einmal, noch nie oder noch nicht gemacht habe.",
+    "Ich kann erzählen, was heute oder diese Woche passiert ist.",
+    "Ich kann sagen, was mir wehtut und was ich mir verletzt habe.",
+    "Ich kann zwischen he hecho und hice sinnvoll wählen."
+   ],
+   "grammar": [
+    "Pretérito perfecto: haber im Präsens + participio",
+    "Unregelmäßige Partizipien: hecho, dicho, visto, escrito, puesto, vuelto, abierto, roto, muerto, resuelto",
+    "Marker: ya, todavía no, alguna vez, nunca, hoy, esta semana, últimamente",
+    "Perfecto gegenüber indefinido: Bezug zur Gegenwart gegenüber abgeschlossenem Zeitraum; Hinweis: in Lateinamerika steht oft Indefinido, wo Spanien Perfecto verwendet",
+    "Stellung der Objekt- und Reflexivpronomen vor haber (me he caído, lo he visto)",
+    "doler (me duele / me duelen), tener dolor de",
+    "acabar de + infinitivo für eben Geschehenes"
+   ],
+   "uses": [
+    "cuerpo"
+   ],
+   "vocabFields": [
+    {
+     "topic": "u08-organos",
+     "title": "Körper (Aufbau): Organe, Gelenke, Gesicht",
+     "kind": "noun",
+     "scope": "Zweite Schicht der Körperteile: innere Organe, Gelenke, Details von Gesicht und Hand. Beispiele: el hueso, el músculo, el pulmón, el hígado, el riñón, el cerebro, la garganta, el codo, el tobillo, la cadera, la cintura, la uña, la ceja, la pestaña, el labio, la lengua, la frente, la mejilla, la barbilla, el talón, el pulgar, el nervio, la vena, el sudor, la lágrima. Nicht aufnehmen: vorhanden sind la cabeza, la cara, el ojo, la oreja, la nariz, la boca, el diente, el pelo, el cuello, el hombro, el brazo, la mano, el dedo, la espalda, el pecho, el estómago, la pierna, la rodilla, el pie, el corazón, la piel, la sangre; Krankheiten, Verletzungen, Arzt (u16); Aussehen wie la barba, las arrugas (u02)."
+    },
+    {
+     "topic": "u08-movimiento",
+     "title": "Verben: Bewegung und Sport",
+     "kind": "verb",
+     "scope": "Verben für Körperbewegung, Körperhaltung und sportliche Aktivität. Beispiele: saltar, lanzar, patear, atrapar, entrenar, estirar, agacharse, levantar, empujar, jalar, caminar, sentarse, pararse, girar, moverse, vencer, perder, empatar, competir, participar, andar en bicicleta, trotar, escalar, patinar, esquiar, remar, bucear, pescar, montar a caballo, sudar, cansarse, agarrar, soltar, apretar, sostener, cargar. Nicht aufnehmen: vorhanden sind correr, nadar, bailar, subir, bajar, descansar, ganar, tocar; respirar und Krankheitsverben (u16); Tagesroutine wie levantarse, acostarse (u01); Unfallverben wie caerse, tropezar, resbalar (u10)."
+    },
+    {
+     "topic": "u08-experiencia",
+     "title": "Zeitangaben für Erfahrungen und Jüngstes",
+     "kind": "other",
+     "scope": "Ausdrücke, die typischerweise mit dem Perfecto stehen: Erfahrung, noch nicht Abgeschlossenes, laufender Zeitraum. Beispiele: alguna vez, todavía no, aún no, últimamente, recientemente, hace poco, hasta ahora, hoy, esta mañana, esta semana, este mes, este año, varias veces, muchas veces, un par de veces, jamás, en mi vida, por primera vez, nunca antes, desde entonces, en los últimos años, hasta el momento, ¿cuántas veces? Nicht aufnehmen: ya, todavía, nunca, una vez (vorhanden); Indefinido-Marker wie el lunes pasado (u05); por suerte, por desgracia, menos mal (u10)."
+    }
+   ],
+   "sentenceFocus": "Perfecto-Sätze mit unregelmäßigen Partizipien und richtiger Pronomenstellung; ein Drittel der Sätze stellt Perfecto und Indefinido am selben Verb gegenüber (hoy he ido / ayer fui).",
+   "dialogIdea": "Im Fitnessstudio in Madrid: Eine Trainerin befragt ein neues Mitglied, welche Sportarten es schon ausprobiert hat, ob es sich schon einmal verletzt hat und was ihm heute wehtut."
+  },
+  {
+   "n": 9,
+   "title": "Arbeit, Beruf und Ausbildung",
+   "es": "Mi vida profesional",
+   "level": "B1",
+   "theme": "Du sprichst über Beruf, Bewerbung und Werdegang und drückst mit Verbalperiphrasen aus, was beginnt, andauert, sich wiederholt oder aufhört.",
+   "goals": [
+    "Ich kann meinen beruflichen Werdegang und meine Aufgaben beschreiben.",
+    "Ich kann sagen, seit wann ich etwas tue, womit ich aufgehört habe und was ich weiterhin mache.",
+    "Ich kann in einem Bewerbungsgespräch über Stärken und Erfahrungen sprechen.",
+    "Ich kann Arbeitsbedingungen vergleichen und bewerten."
+   ],
+   "grammar": [
+    "Verbalperiphrasen (perífrasis verbales): empezar a, ponerse a, volver a, dejar de, acabar de, estar a punto de + infinitivo",
+    "seguir + gerundio, llevar + Zeitraum + gerundio, llevar + Zeitraum + sin + infinitivo",
+    "desde, desde hace, desde que, hace ... que (Vertiefung)",
+    "Wiederholung perfecto / indefinido im Lebenslauf (he trabajado / trabajé de ... a ...)",
+    "saber, conocer, poder: Fähigkeiten und Kenntnisse",
+    "Berufsangabe ohne Artikel (soy enfermera, trabajo de mesero, trabajo como ...)"
+   ],
+   "uses": [
+    "trabajo"
+   ],
+   "vocabFields": [
+    {
+     "topic": "u09-profesiones",
+     "title": "Berufe und Arbeitsleben",
+     "kind": "noun",
+     "scope": "Berufsbezeichnungen (mit maskuliner Grundform) und Nomen des Arbeitslebens. Berufe: el médico, el enfermero, el ingeniero, el arquitecto, el contador, el cocinero, el dentista, el electricista, el plomero, el mecánico, el carpintero, el albañil, el peluquero, el cajero, el chofer, el piloto, el secretario, el gerente, el empleado, el obrero, el empresario, el agricultor, el veterinario, el traductor, el programador, el diseñador. Arbeitsleben: el empleo, el puesto, el contrato, el currículum, la vacante, el ascenso, el despido, el desempleo, la huelga, el sindicato, el salario, las prestaciones, la jornada, las horas extra, la jubilación, las prácticas, la capacitación, el taller, la meta, el reto, la habilidad, el colega. Nicht aufnehmen: vorhanden sind el trabajo, la oficina, el jefe, el compañero, la empresa, la reunión, el sueldo, el horario, el proyecto, el cliente, la entrevista, la experiencia, el mesero; el vendedor (u12), el abogado, el juez, el bombero, la policía (u10), el periodista (u23), el científico, el escritor, el pintor (u24), el funcionario (u22), el dueño (u14), la fábrica, el negocio (u20)."
+    },
+    {
+     "topic": "u09-laboral",
+     "title": "Verben: Arbeiten und Lernen",
+     "kind": "verb",
+     "scope": "Verben aus Berufsleben und Ausbildung. Beispiele: contratar, despedir, renunciar, solicitar, postularse, ascender, dirigir, encargarse de, dedicarse a, organizar, desarrollar, colaborar, capacitarse, aprobar, reprobar, inscribirse, repasar, practicar, memorizar, traducir, pronunciar, corregir, enseñar, aprender, tomar apuntes, hacer prácticas, trabajar por cuenta propia. Nicht aufnehmen: vorhanden sind terminar, intentar, conseguir, ganar, cambiar, mandar; graduarse, jubilarse, lograr (u05); cumplir, firmar, presentar, registrarse (u22); Geldverben wie pagar, ahorrar, invertir (u20, u13); atender (u16)."
+    },
+    {
+     "topic": "u09-perfil",
+     "title": "Adjektive: Stelle und Bewerberprofil",
+     "kind": "adj",
+     "scope": "Adjektive für Arbeitsstellen, Arbeitsbedingungen und berufliche Eigenschaften. Beispiele: fijo, temporal, de tiempo completo, de medio tiempo, desempleado, jubilado, capacitado, exigente, eficiente, creativo, organizado, competente, profesional, independiente, motivado, estresante, bien pagado, mal pagado, bilingüe, experto, novato, estable, ambicioso, comprometido, dispuesto, práctico, teórico, flexible, exitoso, capaz, hábil, torpe, confiable, puntual, laboral, remoto, presencial. Nicht aufnehmen: vorhanden sind trabajador, perezoso, ocupado, estresado, cansado, paciente, honesto; allgemeine Charakteradjektive wie responsable, ordenado, sociable (u02); obligatorio, oficial (u22, u19)."
+    }
+   ],
+   "sentenceFocus": "Jede Periphrase mehrfach im Satzkontext (auch in Vergangenheitszeiten: dejé de fumar, llevaba dos años trabajando, acababa de llegar); dazu Sätze mit desde hace / desde que und perfecto / indefinido im Lebenslauf.",
+   "dialogIdea": "Bewerbungsgespräch in einem Hotel in Cancún: Die Personalchefin fragt nach bisherigen Stellen, warum die Bewerberin die letzte aufgegeben hat, was sie seit Jahren macht und wann sie anfangen könnte."
+  },
+  {
+   "n": 10,
+   "title": "Anekdoten, Unfälle und Vorfälle erzählen",
+   "es": "No te lo vas a creer",
+   "level": "B1",
+   "theme": "Du erzählst lebendig von Missgeschicken, Unfällen und Vorfällen, strukturierst die Geschichte mit Konnektoren und reagierst als Zuhörer.",
+   "goals": [
+    "Ich kann eine Anekdote zusammenhängend und spannend erzählen.",
+    "Ich kann einen Unfall, Diebstahl oder Notfall schildern und melden.",
+    "Ich kann sagen, was mir aus Versehen passiert ist.",
+    "Ich kann als Zuhörer nachfragen und Überraschung, Mitgefühl oder Zweifel zeigen."
+   ],
+   "grammar": [
+    "Vertiefung indefinido / imperfecto in längeren Erzählungen",
+    "Alle unregelmäßigen Indefinido-Gruppen: anduve, cupe, traje, conduje, traduje; -y-: leyó, cayó, oyó, construyó, huyó",
+    "estaba + gerundio gegenüber estuve + gerundio (Verlauf gegenüber abgeschlossene Dauer)",
+    "Beinahe-Ereignisse: iba a + infinitivo, estaba a punto de + infinitivo, por poco + presente",
+    "Unabsichtliches mit se + me/te/le: se me cayó, se me olvidó, se le rompieron",
+    "Erzählkonnektoren und Zuhörersignale (resulta que, total que, ¡no me digas!)"
+   ],
+   "uses": [],
+   "vocabFields": [
+    {
+     "topic": "u10-sucesos",
+     "title": "Unfälle, Notfälle, Kriminalität und Justiz",
+     "kind": "noun",
+     "scope": "Nomen für Vorfälle, über die man berichtet, sowie Grundbegriffe von Polizei und Justiz. Beispiele: el accidente, el choque, el incendio, la emergencia, la ambulancia, el bombero, la policía, el robo, el asalto, el ladrón, la víctima, el testigo, el herido, el daño, el peligro, el susto, el rescate, la alarma, la sirena, el delito, el crimen, la denuncia, la multa, la cárcel, el juez, el abogado, el juicio, la ley, la prueba, el sospechoso, el culpable, la anécdota, el suceso, el hecho, el malentendido, la casualidad, la confusión, el lío, la broma, la caída, el golpe, la explosión, el apagón. Nicht aufnehmen: el problema, la suerte, la sorpresa, el miedo, el error, la culpa (vorhanden); Naturkatastrophen (u13); Verletzungen und Krankheiten wie la herida, la fractura (u16); Reisepannen wie la cancelación, la avería (u11); Politik und Rechte (u19); Behördengänge (u22)."
+    },
+    {
+     "topic": "u10-incidentes",
+     "title": "Verben: Was passiert ist",
+     "kind": "verb",
+     "scope": "Ereignisverben für Unfälle, Missgeschicke, Verbrechen und Überraschungen. Beispiele: caerse, chocar, atropellar, robar, asaltar, romperse, olvidar, escapar, huir, perseguir, rescatar, salvar, quemarse, incendiarse, tropezar, resbalar, asustarse, darse cuenta de, ocurrir, suceder, equivocarse, confundir, encontrarse con, esconder, aparecer, golpear, pegar, estrellarse, explotar, detener, arrestar, denunciar, reaccionar, sorprender, enterarse de, descubrir, notar, fijarse en. Nicht aufnehmen: gritar, llorar, reírse, avisar, contar (vorhanden); perder, soltar (u08); desaparecer, destruir, dañar (u13); lastimarse, torcerse, cortarse (u16); Reiseverben wie cancelar, averiarse (u11); castigar, multar, prohibir (u22)."
+    },
+    {
+     "topic": "u10-relato",
+     "title": "Erzählkonnektoren und Reaktionen",
+     "kind": "other",
+     "scope": "Diskursmarker für mündliches Erzählen und Ausrufe des Zuhörers. Beispiele: resulta que, de pronto, de golpe, en eso, justo en ese momento, mientras tanto, al cabo de, total que, menos mal que, por suerte, por desgracia, afortunadamente, desgraciadamente, a propósito, sin querer, por poco, de todas formas, en fin, pues, ¿sabes qué?, no te lo vas a creer, ¡no me digas!, ¿en serio?, ¿de verdad?, ¡qué susto!, ¡qué horror!, ¡qué raro!, ¡qué mala suerte!, ¡qué vergüenza!, ¿y qué pasó?, ¡no puede ser! Nicht aufnehmen: vorhanden sind de repente, entonces, luego, después, al principio, al final, por fin, en ese momento, sin embargo, por eso, así que, o sea, es que; Datierungen (u05); en cuanto, hasta que (u20); Meinungs- und Argumentationsausdrücke (u19); Glückwünsche (u17)."
+    }
+   ],
+   "sentenceFocus": "Zwei- bis dreiteilige Erzählsätze mit Indefinido und Imperfecto, unregelmäßigen Indefinido-Stämmen, se me + Verb und iba a / estaba a punto de; jeder Satz enthält einen Erzählkonnektor.",
+   "dialogIdea": "In einer Bar in Buenos Aires erzählt jemand, wie ihm im Bus das Handy gestohlen wurde, während er eine Nachricht schrieb; die Freundin reagiert, fragt nach und überbietet mit ihrer eigenen Geschichte."
+  },
+  {
+   "n": 11,
+   "title": "Reisepannen: Was vorher schon passiert war",
+   "es": "El viaje desastroso",
+   "level": "B1",
+   "theme": "Du erzählst von Reisen, auf denen einiges schiefging, ordnest Ereignisse mit dem Pluscuamperfecto zeitlich ein, begründest und beschwerst dich.",
+   "goals": [
+    "Ich kann ausdrücken, was schon passiert war, bevor etwas anderes geschah.",
+    "Ich kann eine Reise mit ihren Pannen zusammenhängend erzählen und bewerten.",
+    "Ich kann Ursachen und Folgen verknüpfen.",
+    "Ich kann mich am Schalter oder schriftlich beschweren und eine Lösung verlangen."
+   ],
+   "grammar": [
+    "Pretérito pluscuamperfecto: había + participio",
+    "ya / todavía no / nunca + pluscuamperfecto (cuando llegamos, el tren ya había salido)",
+    "Zusammenspiel der vier Vergangenheitszeiten: indefinido, imperfecto, perfecto, pluscuamperfecto",
+    "Kausale und konsekutive Konnektoren: como, porque, ya que, por eso, así que, de modo que, por lo tanto",
+    "Reklamieren: Imperfecto und Condicional der Höflichkeit als feste Formeln (quería, quisiera)",
+    "Wiederholung unregelmäßige Partizipien"
+   ],
+   "uses": [],
+   "vocabFields": [
+    {
+     "topic": "u11-contratiempos",
+     "title": "Reisepannen, Auto und Straße",
+     "kind": "noun",
+     "scope": "Nomen für alles, was unterwegs schiefgehen kann, plus Auto- und Straßenwortschatz. Beispiele: la cancelación, la demora, la escala, la conexión, la pérdida, la reclamación, el reembolso, el mostrador, el control de seguridad, el pasajero, la tripulación, el equipaje de mano, el exceso de equipaje, la avería, la falla, la grúa, el taller mecánico, la gasolina, el motor, el volante, el freno, la llanta, el cinturón de seguridad, la licencia de manejar, la autopista, la carretera, el peaje, la desviación, el embotellamiento, la acera, el cruce, la avenida, el peatón, el letrero, el carril, el seguro de viaje, la agencia de viajes, la tarifa, el imprevisto, la solución, la molestia, la disculpa. Nicht aufnehmen: vorhanden sind el retraso, el vuelo, el equipaje, la maleta, la reserva, el carro, el tráfico, el semáforo, el estacionamiento, la gasolinera; Unterkunft und Sehenswürdigkeiten (u05); Unfall, Diebstahl, Polizei, la multa (u10); la queja (u14); la huelga (u09)."
+    },
+    {
+     "topic": "u11-viajar",
+     "title": "Verben: Reisen organisieren und Pannen lösen",
+     "kind": "verb",
+     "scope": "Verben für Buchung, Transport, Autofahren und das Lösen von Problemen unterwegs. Beispiele: reservar, cancelar, confirmar, documentar, despegar, aterrizar, abordar, hacer escala, hospedarse, alojarse, manejar, estacionar, frenar, acelerar, atrasarse, retrasarse, reclamar, reembolsar, perderse, extraviar, empacar, desempacar, recoger, acompañar, tardar, demorar, descomponerse, poncharse, llenar el tanque, rentar, solucionar, resolver. Nicht aufnehmen: vorhanden sind alquilar, cambiar, avisar, quejarse, regresar, llevar; viajar, visitar, llegar, recorrer (u05); esperar, despedirse (u17); devolver (u12); chocar, atropellar (u10); registrarse (u22); disculparse (u18)."
+    },
+    {
+     "topic": "u11-valorar",
+     "title": "Adjektive: Erlebnisse bewerten",
+     "kind": "adj",
+     "scope": "Adjektive, mit denen man Reisen, Orte, Service und Erlebnisse bewertet. Beispiele: increíble, horrible, inolvidable, agotador, emocionante, decepcionante, impresionante, terrible, maravilloso, espantoso, estupendo, fatal, genial, desastroso, inesperado, molesto, incómodo, cancelado, retrasado, directo, lejano, cercano, turístico, pintoresco, típico, auténtico, caótico, pésimo, excelente, regular, aceptable, interesante. Nicht aufnehmen: vorhanden sind bonito, caro, barato, cómodo, tranquilo, ruidoso, aburrido, divertido, cansado, perdido, decepcionado, sorprendido; raro, extraño, sorprendente, injusto (u18); disponible, gratis (u12); Wetter- und Landschaftsadjektive (u07); Wohnungsadjektive (u14)."
+    }
+   ],
+   "sentenceFocus": "Sätze mit Pluscuamperfecto in Verbindung mit Indefinido oder Imperfecto (Vorzeitigkeit), viele mit ya / todavía no und einem Kausal- oder Konsekutivkonnektor; einige Beschwerdesätze.",
+   "dialogIdea": "Am Schalter einer Fluggesellschaft in Ciudad de México: Ein Reisender erklärt, dass sein Anschlussflug schon abgeflogen war, als er ankam, und dass sein Koffer verloren gegangen ist; die Angestellte sucht eine Lösung."
+  },
+  {
+   "n": 12,
+   "title": "Einkaufen, Schenken, Umtauschen",
+   "es": "¿Se lo envuelvo?",
+   "level": "B1",
+   "theme": "Du kaufst ein, schenkst, leihst und tauschst um und verwendest dabei direkte und indirekte Objektpronomen einzeln und kombiniert.",
+   "goals": [
+    "Ich kann sagen, wem ich was gebe, schenke, leihe oder schicke, ohne die Nomen zu wiederholen.",
+    "Ich kann mich in Geschäften beraten lassen und etwas anprobieren.",
+    "Ich kann etwas reklamieren, umtauschen oder zurückgeben.",
+    "Ich kann Produkte vergleichen und eine Wahl begründen."
+   ],
+   "grammar": [
+    "Indirekte Objektpronomen (pronombres de objeto indirecto): me, te, le, nos, les",
+    "Kombination OI + OD: me lo, te la, nos los; le/les wird zu se (se lo doy)",
+    "Stellung: vor dem konjugierten Verb oder angehängt an Infinitiv und Gerundium (voy a dárselo / se lo voy a dar)",
+    "Verdopplung des Objekts: a ella le regalé ..., el libro lo compré ayer",
+    "Demonstrativpronomen und Indefinitpronomen beim Auswählen: este, ese, aquel; otro, el mismo, cualquiera",
+    "Wiederholung: Vergleich und Superlativ; Vergangenheitszeiten in Reklamationen (lo compré ayer y ya se había roto)"
+   ],
+   "uses": [
+    "compras"
+   ],
+   "vocabFields": [
+    {
+     "topic": "u12-tiendas",
+     "title": "Geschäfte, Einkauf und Kleidung (Aufbau)",
+     "kind": "noun",
+     "scope": "Geschäftsarten, Begriffe des Einkaufens und Umtauschens sowie weitere Kleidungsstücke und Accessoires. Beispiele: la panadería, la carnicería, la pescadería, la frutería, la pastelería, la ferretería, la papelería, la librería, la zapatería, la joyería, la peluquería, el centro comercial, el quiosco, el probador, la vitrina, el carrito, la canasta, la garantía, la devolución, el vendedor, la marca, el modelo, la calidad, la etiqueta, el envío, el pedido, la entrega, la compra, la venta, la rebaja, la moda, la manga, el botón, el bolsillo, el cierre, la bufanda, los guantes, la corbata, la blusa, la sudadera, las sandalias, la pijama, el collar, el anillo, la pulsera, los aretes, la cartera. Nicht aufnehmen: vorhanden sind la ropa, la camisa, el pantalón, la falda, el vestido, la chaqueta, el abrigo, el zapato, la talla, el precio, la oferta, el descuento, la caja, el recibo, la tarjeta, el efectivo, la tienda, el supermercado, el mercado; Geld und Bank (u20); Materialien wie el algodón, el cuero (u21); el mostrador (u11)."
+    },
+    {
+     "topic": "u12-dar",
+     "title": "Verben: Geben, Schenken, Anprobieren",
+     "kind": "verb",
+     "scope": "Verben mit zwei Objekten (jemandem etwas ...) und Verben des Einkaufens; ideal für Pronomenkombinationen. Beispiele: dar, regalar, prestar, devolver, enviar, entregar, mostrar, ofrecer, traer, pedir, recomendar, envolver, probarse, quedar bien, quedar mal, combinar, escoger, encargar, apartar, rebajar, regatear, buscar, encontrar, necesitar, quitar, agotarse. Nicht aufnehmen: vorhanden sind mandar, vender, gastar, elegir, probar, llevar, cambiar, usar, contar, explicar, prometer; pagar, cobrar, costar, deber, pedir prestado, sobrar, faltar (u20); reclamar, reembolsar (u11); enseñar (u09)."
+    },
+    {
+     "topic": "u12-productos",
+     "title": "Adjektive: Produkte und Kleidung",
+     "kind": "adj",
+     "scope": "Adjektive und adjektivische Ausdrücke für Passform, Zustand und Art von Waren. Beispiele: apretado, holgado, elegante, de moda, pasado de moda, anticuado, de marca, rebajado, gratis, disponible, usado, de segunda mano, útil, inútil, sencillo, formal, informal, deportivo, adecuado, perfecto, ideal, defectuoso, roto, manchado, arrugado, descompuesto, de buena calidad, de mala calidad, exclusivo, artesanal, hecho a mano, importado, favorito, preferido, mismo, distinto, parecido. Nicht aufnehmen: vorhanden sind nuevo, caro, barato, bonito, cómodo, moderno, largo, corto, ancho, estrecho, limpio, sucio; Farben, Formen, Materialeigenschaften wie suave, resistente, frágil (u21); económico, lujoso (u14); original, falso, válido (u22); incómodo (u11)."
+    }
+   ],
+   "sentenceFocus": "Sätze mit einem oder zwei Objektpronomen in allen Positionen (vor dem Verb, an Infinitiv und Gerundium angehängt), besonders se lo / se la, eingebettet in Kauf-, Geschenk- und Umtauschsituationen und in verschiedenen Zeiten.",
+   "dialogIdea": "In einem Bekleidungsgeschäft in Santiago: Ein Kunde will eine Jacke umtauschen, die ihm seine Schwester geschenkt hat; die Verkäuferin zeigt ihm andere Modelle, er probiert sie an und lässt eine als Geschenk einpacken."
+  },
+  {
+   "n": 13,
+   "title": "Zukunft und Umwelt",
+   "es": "El mundo de mañana",
+   "level": "B1",
+   "theme": "Du sprichst über Pläne, Vorhersagen und Bedingungen und diskutierst Umweltprobleme und was jeder dagegen tun kann.",
+   "goals": [
+    "Ich kann Vorhersagen über die Zukunft machen und Pläne formulieren.",
+    "Ich kann Bedingungen und ihre Folgen ausdrücken.",
+    "Ich kann über Umweltprobleme und mögliche Lösungen sprechen.",
+    "Ich kann Versprechen geben und Entwicklungen beschreiben."
+   ],
+   "grammar": [
+    "Futuro simple: regelmäßige Formen und die zwölf unregelmäßigen Stämme (tendr-, pondr-, saldr-, vendr-, podr-, sabr-, habr-, querr-, har-, dir-, cabr-, valdr-)",
+    "Wahl zwischen ir a + infinitivo, futuro simple und presente mit Zukunftsbedeutung",
+    "Reale Bedingungssätze: si + presente + futuro / presente / imperativo",
+    "habrá als Futur von hay",
+    "Entwicklungen: cada vez más / menos, seguir + gerundio, dejar de + infinitivo (Wiederholung)",
+    "Zukunftsmarker: dentro de, el año que viene, a partir de"
+   ],
+   "uses": [],
+   "vocabFields": [
+    {
+     "topic": "u13-medioambiente",
+     "title": "Umwelt, Energie und Naturkatastrophen",
+     "kind": "noun",
+     "scope": "Nomen zu Umweltproblemen, Ressourcen, Landwirtschaft und Katastrophen. Beispiele: el medio ambiente, la contaminación, el cambio climático, el calentamiento global, el reciclaje, el residuo, el desperdicio, la energía, la energía solar, el recurso, el petróleo, el gas, el carbón, la electricidad, el consumo, la escasez, la sequía, la inundación, el terremoto, el huracán, la deforestación, la especie, la extinción, el planeta, la capa de ozono, el humo, el envase, el contenedor, la huerta, el cultivo, la cosecha, la agricultura, la pesca, la reserva natural, el parque nacional, la amenaza, el riesgo, el desarrollo, el avance, la predicción, el pronóstico, el desastre. Nicht aufnehmen: vorhanden sind la naturaleza, el aire, el fuego, el clima, la temperatura, la basura, el bosque; Landschaft und Tiere (u07); Materialien wie el plástico, el vidrio (u21); el universo, la ciencia (u24); la solución (u11); Politik und Gesellschaft (u19)."
+    },
+    {
+     "topic": "u13-ecologia",
+     "title": "Verben: Schützen, Verbrauchen, Verändern",
+     "kind": "verb",
+     "scope": "Verben für umweltbezogenes Handeln sowie für Zunahme, Abnahme und Veränderung. Beispiele: reciclar, contaminar, proteger, cuidar, conservar, ahorrar, desperdiciar, malgastar, reducir, reutilizar, separar, tirar, sembrar, plantar, cultivar, cosechar, talar, destruir, dañar, amenazar, evitar, prevenir, aumentar, disminuir, mejorar, empeorar, desaparecer, extinguirse, derretirse, inundar, quemar, consumir, producir, generar, provocar, causar, afectar, predecir. Nicht aufnehmen: vorhanden sind cambiar, usar, gastar, limpiar; crecer, lograr (u05); salvar, rescatar, incendiarse (u10); Geldverben wie invertir, pagar (u20); prohibir, permitir (u22)."
+    },
+    {
+     "topic": "u13-futuro",
+     "title": "Zeitangaben und Bedingungen für die Zukunft",
+     "kind": "other",
+     "scope": "Zeitausdrücke für Zukünftiges und Ausdrücke für Bedingungen und Entwicklungen. Beispiele: mañana, pasado mañana, esta noche, dentro de (zeitlich), dentro de poco, la próxima semana, el mes que viene, el año que viene, algún día, en el futuro, a partir de, de ahora en adelante, más tarde, a largo plazo, a corto plazo, cuanto antes, tarde o temprano, cada vez más, cada vez menos, si, si no, en caso de, de lo contrario, en unos años, para 2050, hasta entonces, de aquí a diez años, el día de mañana. Nicht aufnehmen: pronto, luego, después, entonces (vorhanden); Wahrscheinlichkeitsausdrücke wie quizás, tal vez, a lo mejor, probablemente, seguramente (u24); Konjunktionen mit Subjuntivo wie cuando, en cuanto, hasta que, para que (u20)."
+    }
+   ],
+   "sentenceFocus": "Futuro-simple-Formen (regelmäßig und alle unregelmäßigen Stämme) in Vorhersagen, Plänen und Versprechen; mindestens acht Sätze mit si + presente; zwei bis drei Sätze vergleichen mit früher im Imperfecto (antes había ..., en el futuro habrá ...).",
+   "dialogIdea": "Zwei Studierende in Costa Rica bereiten einen Vortrag über ihre Stadt im Jahr 2050 vor und streiten freundlich darüber, wer optimistischer ist und was passiert, wenn niemand etwas ändert."
+  },
+  {
+   "n": 14,
+   "title": "Wohnungssuche, Zusammenleben und höfliche Bitten",
+   "es": "Me gustaría vivir aquí",
+   "level": "B1",
+   "theme": "Du suchst eine Wohnung, regelst das Zusammenleben mit Mitbewohnern und Nachbarn und formulierst Wünsche, Bitten und Ratschläge höflich im Condicional.",
+   "goals": [
+    "Ich kann höflich um etwas bitten und um Erlaubnis fragen.",
+    "Ich kann Wünsche äußern und sagen, was ich an jemandes Stelle tun würde.",
+    "Ich kann eine Wohnung besichtigen, Bedingungen erfragen und Wohnungen vergleichen.",
+    "Ich kann Probleme im Zusammenleben ansprechen und Vorschläge machen."
+   ],
+   "grammar": [
+    "Condicional simple: regelmäßige Formen und dieselben unregelmäßigen Stämme wie im Futuro (tendría, podría, haría, diría ...)",
+    "Höflichkeit: ¿podrías ...?, ¿te importaría + infinitivo?, me gustaría, querría / quisiera",
+    "Ratschläge: deberías, tendrías que, podrías, yo que tú / yo en tu lugar + condicional",
+    "Hypothetisches und Wünsche ohne si-Satz: me encantaría, sería genial, ¿qué harías?",
+    "lo + adjetivo: lo bueno, lo malo, lo mejor, lo más importante",
+    "Wiederholung Vergleich und Superlativ; Imperfecto für Beschreibungen der alten Wohnung"
+   ],
+   "uses": [],
+   "vocabFields": [
+    {
+     "topic": "u14-vivienda",
+     "title": "Mieten, Wohnformen und Zusammenleben",
+     "kind": "noun",
+     "scope": "Nomen zu Wohnungssuche, Mietverhältnis, Nebenkosten und Nachbarschaft. Beispiele: el inquilino, el propietario, el dueño, el casero, la renta, el depósito, la fianza, la hipoteca, los servicios, la luz, la calefacción, el aire acondicionado, el elevador, la mudanza, el anuncio, el ruido, la queja, el compañero de cuarto, la vivienda, el hogar, el departamento, el estudio, el condominio, la residencia, la zona, las afueras, el vecindario, el portero, el metro cuadrado, la vista, la reparación, la gotera, la humedad, la convivencia, el favor, la mensualidad, la inmobiliaria. Nicht aufnehmen: vorhanden sind la casa, el apartamento, la habitación, el alquiler, la llave, el jardín, el vecino, el barrio; Möbel, Geräte, Räume (u03); el contrato (u09); el permiso, la norma, el requisito (u22); el gasto, la deuda, la factura (u20)."
+    },
+    {
+     "topic": "u14-cortesia",
+     "title": "Höfliche Bitten, Ratschläge und Reaktionen",
+     "kind": "other",
+     "scope": "Feste Wendungen für Bitten, Erlaubnis, Vorschläge, Ratschläge sowie zustimmende und ablehnende Antworten. Beispiele: ¿podrías ...?, ¿te importaría ...?, ¿le molestaría ...?, ¿sería posible ...?, me gustaría, quisiera, yo que tú, yo en tu lugar, deberías, tendrías que, sería mejor, ¿te molesta si ...?, ¿me permite?, por favor, con mucho gusto, por supuesto, claro que sí, cómo no, lo siento, pero ..., no hay problema, qué pena, de acuerdo, está bien, con permiso, disculpe, perdón, ¿me harías un favor?, te lo agradezco, muy amable, no te preocupes, no hace falta, ¿qué te parece si ...?, ¿por qué no ...?, mejor no, ni modo. Nicht aufnehmen: Glückwünsche und Wunschformeln mit que + subjuntivo (u17); Meinungs- und Diskussionsausdrücke wie en mi opinión, estoy de acuerdo, depende de (u19); Restaurantformeln (u15); Zuhörer-Ausrufe wie ¡no me digas! (u10)."
+    },
+    {
+     "topic": "u14-espacios",
+     "title": "Adjektive: Wohnungen und Wohnlage",
+     "kind": "adj",
+     "scope": "Adjektive aus Wohnungsanzeigen und für das Zusammenleben. Beispiele: amplio, luminoso, amueblado, sin amueblar, céntrico, acogedor, espacioso, exterior, interior, compartido, propio, remodelado, bien ubicado, lujoso, económico, accesible, ventilado, incluido, mensual, anual, habitable, deteriorado, descuidado, residencial, alejado, razonable, considerado, respetuoso. Nicht aufnehmen: vorhanden sind grande, pequeño, nuevo, antiguo, limpio, sucio, ruidoso, tranquilo, cómodo, moderno, seguro, vacío, caro, barato; soleado, húmedo, oscuro, silencioso (u07); cercano, incómodo, molesto (u11); disponible, ideal, perfecto (u12); privado, público (u19)."
+    }
+   ],
+   "sentenceFocus": "Condicional-Formen (regelmäßig und unregelmäßig) in höflichen Bitten, Ratschlägen mit yo que tú / deberías und Wunschsätzen; einige Sätze kontrastieren Condicional mit Futuro (me gustaría / lo haré).",
+   "dialogIdea": "Wohnungsbesichtigung in Valencia: Eine Interessentin stellt dem Vermieter höfliche Fragen zu Miete, Nebenkosten und Haustieren; danach berät sie sich mit einem Freund, der ihr sagt, was er an ihrer Stelle tun würde."
+  },
+  {
+   "n": 15,
+   "title": "Kochen, Rezepte und Restaurant: Anweisungen geben",
+   "es": "Manos a la obra",
+   "level": "B1",
+   "theme": "Du gibst und verstehst Anweisungen im bejahten Imperativ: beim Kochen nach Rezept, im Restaurant und im Alltag.",
+   "goals": [
+    "Ich kann jemandem Schritt für Schritt erklären, wie man etwas zubereitet.",
+    "Ich kann Anweisungen und Bitten in der tú-, usted- und ustedes-Form geben.",
+    "Ich kann im Restaurant bestellen, nachfragen und reklamieren.",
+    "Ich kann Abläufe mit Adverbien und Reihenfolgewörtern gliedern."
+   ],
+   "grammar": [
+    "Imperativo afirmativo für tú, usted, ustedes: regelmäßige Formen",
+    "Unregelmäßige tú-Formen: di, haz, ve, pon, sal, sé, ten, ven; usted/ustedes-Formen vom yo-Stamm (ponga, traiga, vengan)",
+    "Angehängte Pronomen mit Akzent: pásamela, dígame, pruébelo, siéntate, siéntense",
+    "Adverbien auf -mente und Adverbien der Art und Weise (bien, despacio, con cuidado)",
+    "Gliederung: primero, luego, después, a continuación, por último",
+    "Wiederholung OD/OI-Pronomen; erster Blick auf se in Rezepten (se pelan las papas)"
+   ],
+   "uses": [],
+   "vocabFields": [
+    {
+     "topic": "u15-cocinar",
+     "title": "Verben: Kochen und Zubereiten",
+     "kind": "verb",
+     "scope": "Verben der Zubereitung, typischerweise im Imperativ gebraucht. Beispiele: hervir, freír, asar, hornear, cocer, picar, pelar, rallar, mezclar, batir, añadir, agregar, calentar, enfriar, servir, revolver, sazonar, tostar, exprimir, licuar, colar, amasar, untar, rellenar, dorar, cubrir, tapar, destapar, echar, medir, pesar, oler, saber a, dejar propina (als Wendung), merendar. Nicht aufnehmen: vorhanden sind cortar, lavar, preparar, probar, limpiar, invitar; cocinar, poner la mesa (u03); quemar, derretirse (u13); pedir, traer, recomendar (u12); desayunar, almorzar, cenar (u01); reservar (u11)."
+    },
+    {
+     "topic": "u15-mesa",
+     "title": "Küche, Tisch, Gerichte und Restaurant",
+     "kind": "noun",
+     "scope": "Besteck, Geschirr, Kochgeschirr, Rezept- und Restaurantbegriffe, typische Gerichte und Nährstoffe. Beispiele: el tenedor, el cuchillo, la cuchara, la cucharita, la servilleta, el mantel, la taza, la copa, la jarra, el tazón, la olla, la sartén, la tapa, la charola, la tabla, el abrelatas, la licuadora, la receta, el ingrediente, la porción, el menú, el plato fuerte, el plato del día, la guarnición, la bebida, la propina, el chef, el aperitivo, la merienda, el sabor, el olor, el caldo, la salsa, el guiso, el taco, la empanada, la paella, el ceviche, la arepa, el tamal, la masa, la cáscara, la dieta, la caloría, la vitamina, la proteína. Nicht aufnehmen: vorhanden sind el plato, el vaso, la botella, la cuenta, el mesero, el desayuno, el almuerzo, la cena, el postre, la sopa, la ensalada, el restaurante; einzelne Lebensmittel (u04); Haushaltsgeräte wie la estufa, el microondas (u03); el cocinero (u09); la receta médica (u16)."
+    },
+    {
+     "topic": "u15-instrucciones",
+     "title": "Reihenfolge, Art und Weise, Restaurantformeln",
+     "kind": "other",
+     "scope": "Adverbien und feste Wendungen für Anleitungen sowie Standardsätze im Restaurant. Beispiele: primero, a continuación, por último, poco a poco, con cuidado, a fuego lento, a fuego alto, al gusto, de inmediato, despacio, rápidamente, lentamente, cuidadosamente, fácilmente, completamente, bien, mal, así, de nuevo, otra vez, por separado, a la vez, ¡buen provecho!, para llevar, para comer aquí, ¿qué me recomienda?, ¿me trae la cuenta?, de entrada, de plato fuerte, de postre, de tomar, término medio, bien cocido, ¡cuidado!, ¡ojo!, ¡oiga!, ¡mire! Nicht aufnehmen: vorhanden sind luego, después, antes, al final; Mengenangaben wie un kilo de, una pizca de (u04); Höflichkeitsformeln wie por favor, con mucho gusto (u14); mientras tanto (u10); en seguida (u05)."
+    }
+   ],
+   "sentenceFocus": "Bejahter Imperativ in tú-, usted- und ustedes-Form mit regelmäßigen und unregelmäßigen Verben und angehängten Pronomen (inklusive Akzentsetzung); Rezeptschritte, Restaurant- und Alltagsanweisungen.",
+   "dialogIdea": "Videoanruf: Eine Mexikanerin erklärt ihrem deutschen Freund Schritt für Schritt, wie man Guacamole und Tacos macht, während er kocht, nachfragt und fast alles falsch macht."
+  },
+  {
+   "n": 16,
+   "title": "Gesundheit, Arztbesuch und gute Ratschläge",
+   "es": "¡No te preocupes!",
+   "level": "B1",
+   "theme": "Du beschreibst Beschwerden beim Arzt, verstehst Anweisungen und gibst Ratschläge und Verbote mit dem verneinten Imperativ; dabei lernst du die Formen des Presente de subjuntivo kennen.",
+   "goals": [
+    "Ich kann beim Arzt Symptome und ihren Verlauf beschreiben.",
+    "Ich kann sagen, was jemand nicht tun soll, und Ratschläge für einen gesunden Lebensstil geben.",
+    "Ich kann ärztliche Anweisungen verstehen und weitergeben.",
+    "Ich kann in der Apotheke oder Notaufnahme das Nötige erfragen."
+   ],
+   "grammar": [
+    "Imperativo negativo: no + presente de subjuntivo (no fumes, no coma, no se preocupen)",
+    "Formen des presente de subjuntivo (Einführung): regelmäßig -e/-a, Ableitung vom yo-Stamm (tenga, haga, diga, ponga, salga, venga, conozca)",
+    "Unregelmäßig: sea, vaya, esté, dé, sepa, haya",
+    "Pronomenstellung: bejaht angehängt (tómala), verneint vorangestellt (no la tomes)",
+    "Ratschläge ohne Subjuntivo: deberías, es mejor + infinitivo, te recomiendo + infinitivo, lo mejor es + infinitivo",
+    "doler, molestar, sentirse; tener que / hay que (Wiederholung)",
+    "Wiederholung perfecto / indefinido / imperfecto bei der Krankengeschichte (¿desde cuándo?, ¿qué comió ayer?)"
+   ],
+   "uses": [],
+   "vocabFields": [
+    {
+     "topic": "u16-salud",
+     "title": "Arzt, Krankheiten, Behandlung und Hygiene",
+     "kind": "noun",
+     "scope": "Nomen des Gesundheitswesens, Krankheiten, Verletzungen, Behandlungen, Medikamentenformen und Körperpflege. Beispiele: la cita, la consulta, el consultorio, la clínica, urgencias, la sala de espera, el paciente, el cirujano, el especialista, el seguro médico, la receta médica, la vacuna, la herida, la alergia, la tos, la infección, la inyección, el análisis de sangre, la radiografía, la operación, el tratamiento, el síntoma, la venda, la curita, la pomada, el jarabe, las gotas, el antibiótico, el analgésico, el termómetro, la presión, el mareo, la náusea, la fractura, la quemadura, el moretón, la picadura, la enfermedad, el virus, el embarazo, el parto, la discapacidad, la silla de ruedas, las muletas, el yeso, el reposo, el insomnio, la higiene, el cepillo de dientes, la pasta de dientes, el champú, el peine, el desodorante. Nicht aufnehmen: vorhanden sind la salud, el dolor, la fiebre, la gripe, el resfriado, la medicina, la pastilla, el hospital, la farmacia und alle Grundkörperteile; Organe und Gelenke (u08); el médico, el enfermero, el dentista (u09); la ambulancia, la emergencia, el herido (u10); la dieta, la vitamina (u15); el estrés (u18)."
+    },
+    {
+     "topic": "u16-sintomas",
+     "title": "Verben: Symptome, Behandlung, Lebensstil",
+     "kind": "verb",
+     "scope": "Verben für Beschwerden, medizinische Handlungen und gesunde bzw. ungesunde Gewohnheiten. Beispiele: doler, toser, estornudar, sangrar, vomitar, marearse, desmayarse, curar, curarse, recetar, operar, vacunar, mejorarse, enfermarse, contagiar, cuidarse, lastimarse, torcerse, fracturarse, cortarse, arder, hincharse, respirar, tragar, adelgazar, engordar, fumar, hacer ejercicio, ponerse a dieta, aliviar, sufrir, padecer, sentirse, recuperarse, examinar, revisar, atender, internar, inyectar, vendar, desinfectar, guardar reposo, pedir cita. Nicht aufnehmen: vorhanden sind descansar, preocuparse, quejarse, probar; mejorar, empeorar, evitar, prevenir (u13); relajarse, ducharse (u01); entrenar, estirar, sudar (u08); caerse, quemarse, golpear (u10); picar (u15)."
+    },
+    {
+     "topic": "u16-estado",
+     "title": "Adjektive: Gesundheitszustand und Lebensstil",
+     "kind": "adj",
+     "scope": "Adjektive für Krankheitsverlauf, körperlichen Zustand und Lebensweise. Beispiele: grave, leve, crónico, contagioso, alérgico, mareado, herido, hinchado, pálido, embarazada, resfriado, adolorido, inflamado, infectado, vacunado, fracturado, sedentario, activo, equilibrado, dañino, saludable, nutritivo, doloroso, adicto, inconsciente, consciente, delicado, urgente, físico, mental, médico, ronco, congestionado, deshidratado, en forma, discapacitado, ciego, sordo, zurdo. Nicht aufnehmen: vorhanden sind enfermo, sano, cansado, agotado, fuerte, débil, despierto, dormido, nervioso, estresado; necesario, recomendable, importante (u18); Geschmacksadjektive (u04); estable (u09)."
+    }
+   ],
+   "sentenceFocus": "Verneinter Imperativ in tú-, usted- und ustedes-Form (regelmäßige und unregelmäßige Subjuntivo-Formen), häufig als Paar bejaht/verneint mit Pronomen (tómala / no la tomes); dazu Sätze mit Symptomen in Perfecto, Indefinido und Imperfecto.",
+   "dialogIdea": "In einer Arztpraxis in Quito: Ein Patient schildert, seit wann er Magenschmerzen hat und was er gegessen hat; die Ärztin untersucht ihn, verschreibt etwas und sagt ihm klar, was er tun und was er lassen soll."
+  },
+  {
+   "n": 17,
+   "title": "Feste, Traditionen und gute Wünsche",
+   "es": "¡Que lo pases bien!",
+   "level": "B1",
+   "theme": "Du sprichst über Feste und Bräuche in der spanischsprachigen Welt, lädst ein, gratulierst und drückst Wünsche und Bitten mit dem Subjuntivo aus.",
+   "goals": [
+    "Ich kann sagen, was ich mir wünsche und was ich von anderen möchte.",
+    "Ich kann gratulieren, gute Wünsche aussprechen und Beileid ausdrücken.",
+    "Ich kann einladen, eine Einladung annehmen oder höflich ablehnen.",
+    "Ich kann Feste und Traditionen beschreiben und mit denen meines Landes vergleichen."
+   ],
+   "grammar": [
+    "Presente de subjuntivo systematisch: Stammvokalwechsel (quiera/queramos, pueda/podamos, pida/pidamos, duerma/durmamos, sienta/sintamos)",
+    "Orthografische Änderungen: busque, llegue, empiece, recoja",
+    "Wunsch und Wille: querer que, esperar que, desear que, preferir que, pedir que, necesitar que + subjuntivo",
+    "Gleiches Subjekt mit Infinitiv, verschiedenes Subjekt mit que + subjuntivo (quiero ir / quiero que vayas)",
+    "ojalá (que) + subjuntivo",
+    "Wunschformeln: que + subjuntivo (¡que te mejores!, ¡que tengas buen viaje!)",
+    "Wiederholung Imperfecto/Indefinido: wie man früher feierte, wie das letzte Fest war"
+   ],
+   "uses": [],
+   "vocabFields": [
+    {
+     "topic": "u17-fiestas",
+     "title": "Feste, Bräuche und Religion",
+     "kind": "noun",
+     "scope": "Feiertage, Familienfeiern, Festelemente und religiöse Grundbegriffe. Beispiele: la Navidad, la Nochebuena, el Año Nuevo, la Nochevieja, la Semana Santa, la Pascua, el Día de Muertos, el carnaval, el Día de la Independencia, la boda, el bautizo, la quinceañera, el aniversario, el funeral, el brindis, la vela, los fuegos artificiales, el desfile, el disfraz, la máscara, la tradición, el día festivo, la invitación, el anfitrión, la piñata, el adorno, el villancico, la celebración, la ceremonia, la misa, el santo, la Virgen, Dios, la religión, el cura, el templo. Nicht aufnehmen: vorhanden sind la fiesta, el cumpleaños, el regalo, el baile, la costumbre, la iglesia, el invitado, la canción; el pastel und andere Speisen (u04, u15); la tarjeta (vorhanden); Gefühlsnomen (u18)."
+    },
+    {
+     "topic": "u17-deseos",
+     "title": "Glückwünsche, Wünsche und Einladungsformeln",
+     "kind": "other",
+     "scope": "Feste Formeln für Glückwünsche, gute Wünsche, Anteilnahme sowie zum Einladen, Annehmen und Ablehnen. Beispiele: ¡felicidades!, ¡feliz cumpleaños!, ¡feliz Navidad!, ¡feliz Año Nuevo!, ¡enhorabuena!, ¡salud!, ¡buena suerte!, ¡buen viaje!, ¡bienvenido!, ojalá, ¡que te vaya bien!, ¡que te mejores!, ¡que lo pases bien!, ¡que descanses!, ¡que tengas un buen día!, ¡que cumplas muchos más!, igualmente, gracias por venir, con mucho cariño, lo siento mucho, mi más sentido pésame, te invito a ..., ¿te apuntas?, me encantaría, pero ..., cuenta conmigo, no voy a poder, ¡qué lástima!, otra vez será. Nicht aufnehmen: höfliche Bitten und Ratschläge wie ¿podrías ...?, yo que tú (u14); ¡buen provecho! (u15); Zuhörer-Ausrufe (u10); Meinungsausdrücke (u19)."
+    },
+    {
+     "topic": "u17-celebrar",
+     "title": "Verben: Feiern, Wünschen, Zusammenkommen",
+     "kind": "verb",
+     "scope": "Verben rund um Feste, soziale Rituale und Wünsche. Beispiele: celebrar, festejar, brindar, felicitar, desear, esperar, reunirse, juntarse, decorar, adornar, disfrazarse, soplar las velas, recibir, despedirse, abrazar, besar, emocionarse, divertirse, pasarla bien, quedar con, rezar, conmemorar, dar las gracias, hacer una fiesta, estrenar, trasnochar, acudir, asistir. Nicht aufnehmen: vorhanden sind invitar, agradecer, saludar, bailar, cantar, alegrarse, prometer; regalar, envolver, dar (u12); organizar (u09); sorprender (u10); cumplir años, casarse (u05); Gefühlsverben wie molestar, perdonar (u18)."
+    }
+   ],
+   "sentenceFocus": "Subjuntivo nach querer / esperar / desear / pedir / necesitar que und nach ojalá, mit vielen Stammwechsel-Verben; etwa ein Drittel der Sätze kontrastiert Infinitiv (gleiches Subjekt) und que + subjuntivo; einige feste Wunschformeln.",
+   "dialogIdea": "Zwei Geschwister planen in Guadalajara heimlich die Feier zum 70. Geburtstag ihrer Mutter: Wer soll was mitbringen, was erhoffen sie sich, und was soll auf keinen Fall passieren?"
+  },
+  {
+   "n": 18,
+   "title": "Gefühle und Beziehungen",
+   "es": "Me alegra que estés aquí",
+   "level": "B1",
+   "theme": "Du sprichst über Gefühle, Freundschaft, Partnerschaft und Konflikte und bewertest Situationen mit Gefühlsausdrücken und unpersönlichen Wendungen im Subjuntivo.",
+   "goals": [
+    "Ich kann sagen, was mich freut, stört, traurig macht oder beunruhigt.",
+    "Ich kann Verhalten bewerten und sagen, was wichtig, normal oder ungerecht ist.",
+    "Ich kann über Beziehungen und Konflikte sprechen und mich entschuldigen.",
+    "Ich kann beschreiben, wie sich jemand verändert hat."
+   ],
+   "grammar": [
+    "Subjuntivo nach Gefühlsausdrücken: me alegra / me molesta / me preocupa / me da miedo / me encanta / siento / es una lástima que + subjuntivo",
+    "Bewertung: es + adjetivo + que + subjuntivo (es importante, necesario, normal, mejor, raro que) gegenüber es + adjetivo + infinitivo",
+    "Gefühlsverben vom Typ gustar: molestar, preocupar, importar, dar miedo / pena / igual, caer bien / mal",
+    "Veränderungsverben (verbos de cambio): ponerse, volverse, hacerse, quedarse",
+    "Reziproke Verben: llevarse bien, pelearse, quererse, conocerse",
+    "Wiederholung Indefinido / Imperfecto / Pluscuamperfecto in Beziehungsgeschichten"
+   ],
+   "uses": [
+    "ideas"
+   ],
+   "vocabFields": [
+    {
+     "topic": "u18-emociones",
+     "title": "Gefühle und Beziehungen",
+     "kind": "noun",
+     "scope": "Nomen für Emotionen, Werte im Miteinander und Beziehungsereignisse. Beispiele: la rabia, el enojo, los celos, la vergüenza, la envidia, el orgullo, la confianza, el respeto, el cariño, la amistad, la soledad, la pena, la preocupación, el estrés, la ilusión, la decepción, la angustia, la felicidad, el odio, el humor, el ánimo, la relación, la pelea, la discusión, el consejo, el apoyo, el compromiso, la ruptura, el perdón, la paciencia, la ternura, la nostalgia, el aburrimiento, la emoción, el estado de ánimo, la autoestima, la empatía. Nicht aufnehmen: vorhanden sind el miedo, la alegría, la tristeza, el amor, la esperanza, la sorpresa, la duda, el sentimiento, las ganas, la culpa, la suerte, la mentira, la verdad; Verwandtschaft (u02); la convivencia, la queja (u14); la paz, la libertad, la igualdad (u19); el carácter, la personalidad (u02)."
+    },
+    {
+     "topic": "u18-relaciones",
+     "title": "Verben: Gefühle auslösen, Beziehungen leben",
+     "kind": "verb",
+     "scope": "Gefühlsverben vom Typ gustar, Beziehungs- und Konfliktverben sowie Veränderungsverben. Beispiele: molestar, fastidiar, importar, interesar, preocupar, dar miedo, dar pena, dar igual, caer bien, caer mal, llevarse bien, pelearse, reconciliarse, confiar, apoyar, respetar, soportar, aguantar, perdonar, disculparse, romper con, salir con, sentir, lamentar, temer, arrepentirse, ponerse, volverse, hacerse, animar, consolar, engañar, decepcionar, tranquilizar, calmarse, desahogarse. Nicht aufnehmen: vorhanden sind gustar, encantar, odiar, extrañar, preocuparse, alegrarse, enojarse, reírse, llorar, sonreír, quejarse, mentir, discutir; enamorarse, casarse, separarse (u05); abrazar, besar, emocionarse (u17); asustarse, sorprender (u10); criticar, defender (u22)."
+    },
+    {
+     "topic": "u18-valoraciones",
+     "title": "Adjektive: Situationen bewerten (es ... que)",
+     "kind": "adj",
+     "scope": "Wertende Adjektive, die typischerweise in es + adjetivo + que + subjuntivo stehen. Beispiele: necesario, normal, lógico, raro, extraño, injusto, justo, fantástico, bueno, malo, mejor, peor, posible, imposible, probable, conveniente, fundamental, esencial, ridículo, vergonzoso, preocupante, sorprendente, lamentable, natural, recomendable, absurdo, comprensible, inaceptable, indispensable, evidente, obvio, dudoso. Nicht aufnehmen: vorhanden sind importante, difícil, fácil, triste, feliz, contento, preocupado; increíble, horrible, maravilloso, terrible (u11); urgente, grave (u16); obligatorio, prohibido, legal (u22); útil, inútil (u12); curioso (u02)."
+    }
+   ],
+   "sentenceFocus": "Subjuntivo nach Gefühls- und Bewertungsausdrücken (me molesta que ..., es normal que ...), im Wechsel mit Infinitivkonstruktionen bei gleichem Subjekt; dazu Sätze mit ponerse / volverse / hacerse und einige Vergangenheitssätze über Beziehungen.",
+   "dialogIdea": "Zwei Freundinnen in einem Café in Medellín: Die eine ärgert sich über ihren Freund, der nie zuhört; die andere hört zu, bewertet die Lage und rät ihr, was wichtig wäre zu sagen."
+  },
+  {
+   "n": 19,
+   "title": "Meinungen, Gesellschaft und Politik",
+   "es": "Yo no creo que...",
+   "level": "B1",
+   "theme": "Du äußerst und begründest deine Meinung zu gesellschaftlichen Themen, stimmst zu oder widersprichst und strukturierst eine Argumentation.",
+   "goals": [
+    "Ich kann meine Meinung äußern und begründen.",
+    "Ich kann zustimmen, widersprechen und Zweifel ausdrücken.",
+    "Ich kann Vor- und Nachteile abwägen und eine Argumentation gliedern.",
+    "Ich kann über aktuelle gesellschaftliche Themen sprechen."
+   ],
+   "grammar": [
+    "Meinung: creo / pienso / opino / me parece que + indicativo gegenüber no creo / no pienso / no me parece que + subjuntivo",
+    "Gewissheit und Zweifel: es verdad / es cierto / está claro que + indicativo; no es verdad que / dudo que / es posible que / puede que + subjuntivo",
+    "Zustimmung und Widerspruch: (no) estoy de acuerdo con ..., tienes razón, yo no lo veo así",
+    "Einräumen und Entgegensetzen: aunque + indicativo, sin embargo, a pesar de + infinitivo/Nomen, en cambio",
+    "Argumentationskonnektoren: en primer lugar, además, por un lado ... por otro, por lo tanto, en resumen",
+    "lo que + Verb (lo que más me preocupa es ...)",
+    "Unbestimmte und Negation: alguien / nadie, algo / nada, algún / ningún, cualquier, todo; doppelte Verneinung (no ... nunca / nadie / nada), ni ... ni, tampoco"
+   ],
+   "uses": [],
+   "vocabFields": [
+    {
+     "topic": "u19-sociedad",
+     "title": "Gesellschaft, Politik und Rechte",
+     "kind": "noun",
+     "scope": "Grundwortschatz zu Staat, Politik, gesellschaftlichen Werten und Problemen. Beispiele: el gobierno, el presidente, el ministro, el partido político, las elecciones, el voto, el político, el ciudadano, la democracia, la dictadura, el derecho, el deber, la igualdad, la libertad, la justicia, la pobreza, la riqueza, la inmigración, la violencia, la corrupción, la paz, la guerra, la manifestación, la crisis, la población, la sociedad, la mayoría, la minoría, el poder, el Estado, la nación, la constitución, el ejército, el soldado, la discriminación, el racismo, la solidaridad, el feminismo, la reforma, el debate, el acuerdo, el conflicto. Nicht aufnehmen: vorhanden sind la opinión, la razón, el problema, el tema, el cambio, la idea, la decisión; la ley, el juez, el delito, la cárcel (u10); el desempleo, la huelga, el sindicato (u09); el impuesto, la economía, la inflación (u20); la noticia, la prensa (u23); Umwelt (u13); Behörden und Formulare (u22)."
+    },
+    {
+     "topic": "u19-opinion",
+     "title": "Meinung, Zustimmung und Argumentation",
+     "kind": "other",
+     "scope": "Ausdrücke zum Äußern von Meinung, zum Zustimmen und Widersprechen sowie Konnektoren zum Gliedern einer Argumentation. Beispiele: en mi opinión, desde mi punto de vista, a mí me parece que, para mí, estoy de acuerdo, no estoy de acuerdo, tienes razón, estoy a favor de, estoy en contra de, por un lado, por otro lado, en primer lugar, en segundo lugar, en cambio, por lo tanto, es decir, en resumen, en conclusión, de hecho, en realidad, sobre todo, al contrario, depende de, a pesar de, no obstante, puede ser, sin duda, la verdad es que, claro que no, eso sí, en general, yo diría que, ¡qué va! Nicht aufnehmen: vorhanden sind sin embargo, aunque, por eso, porque, así que, además, o sea, es que, por ejemplo, también, tampoco; Erzählkonnektoren (u10); Höflichkeitsformeln wie de acuerdo, por supuesto (u14); Wahrscheinlichkeitsausdrücke wie quizás, a lo mejor (u24); por- und para-Wendungen wie por lo menos, para nada (u04, u20)."
+    },
+    {
+     "topic": "u19-publico",
+     "title": "Adjektive: Gesellschaft und öffentliches Leben",
+     "kind": "adj",
+     "scope": "Adjektive, die man in Diskussionen über Politik, Wirtschaft und Gesellschaft braucht. Beispiele: político, social, público, privado, nacional, internacional, extranjero, local, mundial, pobre, libre, igual, desigual, democrático, corrupto, pacífico, violento, actual, solidario, tolerante, conservador, liberal, oficial, urbano, rural, polémico, mayoritario, cultural, religioso, humano, civil, militar, igualitario, machista, feminista, racista. Nicht aufnehmen: justo, injusto, necesario, posible (u18); legal, ilegal, obligatorio, prohibido (u22); grave, urgente (u16); económico (u14); Bewertungen von Erlebnissen (u11)."
+    }
+   ],
+   "sentenceFocus": "Paare aus creo que + indicativo und no creo que + subjuntivo, es verdad que / no es verdad que / es posible que, dazu Sätze mit aunque, a pesar de und Argumentationskonnektoren; einige Sätze mit doppelter Verneinung und Indefinita.",
+   "dialogIdea": "Abendessen unter Freunden in Madrid: Diskussion darüber, ob das Stadtzentrum für Autos gesperrt werden soll; man stimmt zu, widerspricht höflich, zweifelt Behauptungen an und fasst zusammen."
+  },
+  {
+   "n": 20,
+   "title": "Geld, Bank und Zukunftspläne",
+   "es": "Cuando tenga dinero...",
+   "level": "B1",
+   "theme": "Du erledigst Geldangelegenheiten, sprichst über Sparen, Ausgaben und Wirtschaft und verknüpfst Pläne mit Zeit- und Zwecksätzen im Subjuntivo.",
+   "goals": [
+    "Ich kann sagen, was ich tun werde, sobald etwas eintritt.",
+    "Ich kann Zweck und Grund klar unterscheiden und ausdrücken.",
+    "Ich kann in der Bank und beim Bezahlen das Nötige erledigen.",
+    "Ich kann über Preise, Einkommen und Ausgaben sprechen und Zahlen nennen."
+   ],
+   "grammar": [
+    "Temporalsätze mit Zukunftsbezug: cuando, en cuanto, tan pronto como, hasta que, después de que, antes de que + subjuntivo",
+    "Kontrast: cuando + indicativo bei Gewohnheit und Vergangenheit (cuando llego / cuando llegué / cuando llegue)",
+    "Finalsätze: para + infinitivo gegenüber para que + subjuntivo",
+    "por und para systematisch (Grund, Tausch, Dauer, Weg, Mittel gegenüber Zweck, Empfänger, Frist, Richtung, Meinung)",
+    "Präpositionen a, de, en, con, sin, sobre, hasta, desde und Verben mit fester Präposition: pensar en, soñar con, depender de, acordarse de, confiar en, invertir en, insistir en, tratar de",
+    "Große Zahlen, Prozent, Preise; Wiederholung si + presente und Futuro"
+   ],
+   "uses": [],
+   "vocabFields": [
+    {
+     "topic": "u20-dinero",
+     "title": "Geld, Bank und Wirtschaft",
+     "kind": "noun",
+     "scope": "Nomen zu Zahlungsverkehr, Bankgeschäften, persönlichen Finanzen und Grundbegriffen der Wirtschaft. Beispiele: la cuenta bancaria, el cajero automático, el préstamo, la deuda, el ahorro, el interés, el impuesto, la factura, el presupuesto, el gasto, el ingreso, la ganancia, la moneda, el billete, el cambio de moneda, la transferencia, la inversión, la bolsa de valores, la economía, el comercio, la industria, la fábrica, el negocio, el producto, el consumidor, la inflación, el crédito, la tarjeta de crédito, la tarjeta de débito, el saldo, la comisión, el vuelto, el costo, el valor, el pago, el cobro, la quiebra, el socio, la competencia, la exportación, la importación. Nicht aufnehmen: vorhanden sind el banco, el precio, la oferta, el descuento, el recibo, la tarjeta, el efectivo, el sueldo, la empresa, el cliente; el salario, el contrato, el desempleo (u09); la renta, la hipoteca, el depósito (u14); la garantía, la compra, la venta (u12); la pobreza, la riqueza, la crisis (u19); la propina (u15); la cantidad, el porcentaje (u24)."
+    },
+    {
+     "topic": "u20-finanzas",
+     "title": "Verben: Geld und Geschäfte",
+     "kind": "verb",
+     "scope": "Verben für Zahlen, Sparen, Leihen und wirtschaftliches Handeln. Beispiele: pagar, cobrar, costar, valer, deber, invertir, pedir prestado, retirar, sacar dinero, depositar, transferir, endeudarse, financiar, ganarse la vida, exportar, fabricar, negociar, calcular, sumar, restar, comparar, alcanzar, sobrar, faltar, abrir una cuenta, cambiar dinero, salir caro, bajar de precio, subir de precio, arruinarse, enriquecerse, heredar, donar. Nicht aufnehmen: vorhanden sind gastar, vender, ganar, alquilar, cambiar; ahorrar, consumir, producir, aumentar, disminuir (u13); prestar, devolver, regatear, rebajar (u12); firmar, solicitar (u22, u09); contratar (u09)."
+    },
+    {
+     "topic": "u20-porpara",
+     "title": "por, para und Konjunktionen für Zeit und Zweck",
+     "kind": "other",
+     "scope": "Feste Wendungen mit por und para, kausale Präpositionalausdrücke sowie die Konjunktionen dieser Einheit. Beispiele: para que, en cuanto, tan pronto como, hasta que, antes de que, después de que, por culpa de, gracias a, a causa de, debido a, por si acaso, por ciento, por cierto, por lo visto, por casualidad, para siempre, para nada, para colmo, para variar, por mi parte, por completo, por adelantado, a cambio de, en vez de, según, a través de, respecto a, con tal de, a plazos, en efectivo, al contado. Nicht aufnehmen: vorhanden sind cuando, por eso, por fin, por ejemplo, porque, mientras, hasta; por lo menos (u04); por lo general (u06); por suerte, por desgracia, por poco (u10); por favor, por supuesto (u14); por un lado, por lo tanto (u19); si, en caso de (u13)."
+    }
+   ],
+   "sentenceFocus": "Sätze mit cuando / en cuanto / hasta que / antes de que + subjuntivo und Hauptsatz im Futuro oder Imperativ, Paare para + infinitivo / para que + subjuntivo, por/para-Entscheidungen und Verben mit fester Präposition; zwei bis drei Kontrastsätze cuando + Vergangenheit.",
+   "dialogIdea": "In einer Bankfiliale in Lima: Ein junges Paar erkundigt sich nach einem Kredit; die Beraterin erklärt Bedingungen, und die beiden überlegen, was sie tun, sobald sie genug gespart haben."
+  },
+  {
+   "n": 21,
+   "title": "Dinge beschreiben: Gegenstände, Materialien, Erfindungen",
+   "es": "Una cosa que sirve para...",
+   "level": "B1",
+   "theme": "Du beschreibst und umschreibst Gegenstände, deren Namen du nicht kennst, sagst, wofür sie dienen und woraus sie sind, und formulierst, was du suchst.",
+   "goals": [
+    "Ich kann einen Gegenstand nach Form, Farbe, Material und Zweck beschreiben.",
+    "Ich kann ein Wort umschreiben, das mir fehlt.",
+    "Ich kann sagen, was für ein Ding, einen Ort oder eine Person ich suche.",
+    "Ich kann erklären, wie etwas funktioniert und was kaputt ist."
+   ],
+   "grammar": [
+    "Relativsätze (oraciones de relativo) mit que, donde, quien / quienes, lo que",
+    "Präposition + Artikel + que: la caja en la que ..., la persona con la que ..., el motivo por el que ...",
+    "Indikativ gegenüber Subjuntivo im Relativsatz: tengo un carro que gasta poco / busco un carro que gaste poco; no hay nadie que ...",
+    "ser / estar Vertiefung: ser de + Material, estar hecho de, estar + participio (está roto, está abierto)",
+    "Zweck und Funktion: servir para, se usa para, funcionar con",
+    "Wiederholung Vergleich, Superlativ und OD/OI-Pronomen"
+   ],
+   "uses": [],
+   "vocabFields": [
+    {
+     "topic": "u21-objetos",
+     "title": "Gegenstände, Werkzeug und Teile",
+     "kind": "noun",
+     "scope": "Alltagsgegenstände, Werkzeuge, Bürobedarf und Teile von Dingen. Beispiele: la herramienta, el martillo, el destornillador, las tijeras, la cuerda, el clavo, el tornillo, la pila, el cable, el aparato, la máquina, el mango, la cinta, el pegamento, la aguja, el hilo, el encendedor, la linterna, el invento, el objeto, el candado, la cadena, la rueda, el alambre, el tubo, la pieza, el borde, la punta, el agujero, la superficie, el lado, el fondo, la forma, el tamaño, la grapadora, el clip, el borrador, el marcador, la caja de herramientas, el paraguas, la funda. Nicht aufnehmen: la cosa, la caja, la llave, la bolsa, el reloj (vorhanden); Haushaltsgeräte, Möbel, Putzmittel (u03); Kochgeschirr, la tapa, la tabla (u15); elektronische Geräte wie la pantalla, el cargador (u23); el botón (u12); el envase (u13); el peso (u02); la regla (u22); la goma (als Material im anderen Feld dieser Einheit)."
+    },
+    {
+     "topic": "u21-materiales",
+     "title": "Materialien und Stoffe",
+     "kind": "noun",
+     "scope": "Materialbezeichnungen, die mit ser de / estar hecho de stehen. Beispiele: el algodón, la lana, el cuero, la seda, la tela, la madera, el metal, el hierro, el acero, el aluminio, el oro, la plata, el cobre, el plástico, el vidrio, el cristal, el papel, el cartón, la cerámica, el barro, el cemento, el ladrillo, el mármol, la goma, el hule, la cera, la paja, el bambú, la piel sintética, el líquido, el material, la sustancia. Nicht aufnehmen: la piedra, la arena, el hielo, el fuego, la piel (vorhanden); el petróleo, el gas, el carbón (u13); el polvo, el lodo (u07); Kleidungsstücke (u12); la harina und andere Lebensmittel (u04)."
+    },
+    {
+     "topic": "u21-formas",
+     "title": "Adjektive: Farben, Formen und Eigenschaften",
+     "kind": "adj",
+     "scope": "Farben, Formen, Muster und Materialeigenschaften. Beispiele: rojo, azul, verde, amarillo, negro, blanco, gris, café, rosado, morado, anaranjado, dorado, plateado, redondo, cuadrado, rectangular, triangular, ovalado, plano, liso, rayado, estampado, de colores, brillante, opaco, transparente, suave, duro, blando, áspero, resistente, frágil, impermeable, puntiagudo, afilado, hueco, sólido, grueso, fino, eléctrico, automático, manual, portátil, desechable, recargable. Nicht aufnehmen: vorhanden sind grande, pequeño, largo, corto, ancho, estrecho, pesado, ligero, lleno, vacío, nuevo, antiguo; claro, oscuro, enorme, diminuto (u07); roto, descompuesto, defectuoso, útil (u12); flexible, práctico (u09); crujiente, espeso (u04)."
+    }
+   ],
+   "sentenceFocus": "Relativsätze aller Typen (que, donde, lo que, Präposition + Artikel + que) in Beschreibungen und Umschreibungen; mindestens acht Paare Indikativ / Subjuntivo im Relativsatz (tengo ... que + ind / busco ... que + subj); einige Sätze mit estar hecho de und servir para.",
+   "dialogIdea": "In einer Ferretería in Montevideo: Eine Kundin kennt das Wort für das Werkzeug nicht, das sie braucht, und umschreibt es; der Verkäufer rät, fragt nach Form und Material und zeigt Alternativen."
+  },
+  {
+   "n": 22,
+   "title": "Regeln, Behörden und öffentliche Dienste",
+   "es": "Aquí no se puede",
+   "level": "B1",
+   "theme": "Du verstehst Regeln, Schilder und Formulare, erledigst Behördengänge und drückst Allgemeingültiges, Pflicht, Erlaubnis und Verbot aus.",
+   "goals": [
+    "Ich kann sagen, was man an einem Ort darf, muss und nicht darf.",
+    "Ich kann allgemeine Aussagen ohne bestimmtes Subjekt machen.",
+    "Ich kann auf einem Amt etwas beantragen, Formulare ausfüllen und Fristen erfragen.",
+    "Ich kann Regeln verschiedener Länder vergleichen und bewerten."
+   ],
+   "grammar": [
+    "Unpersönliches se und pasiva refleja: se habla español, se venden casas, aquí se vive bien",
+    "Pflicht, Erlaubnis, Verbot: hay que, tener que, deber + infinitivo; (no) se puede, está prohibido / permitido + infinitivo, es obligatorio + infinitivo",
+    "prohibir / permitir / dejar / exigir que + subjuntivo",
+    "Weitere unpersönliche Formen: 3. Person Plural (dicen que ...), uno, la gente",
+    "Passiv mit ser + participio verstehen (fue construido en 1920); estar + participio als Resultat",
+    "Wiederholung Imperativ (Schilder, Formulare) und Indefinita/Negation (nadie puede, ningún documento)",
+    "Wiederholung Imperfecto: Regeln früher (antes se podía fumar en los bares)"
+   ],
+   "uses": [],
+   "vocabFields": [
+    {
+     "topic": "u22-tramites",
+     "title": "Behörden, Formulare, Post und Personalien",
+     "kind": "noun",
+     "scope": "Nomen für Ämter und öffentliche Einrichtungen, Behördengänge, Post sowie Angaben zur Person. Beispiele: el trámite, el formulario, la solicitud, el permiso, la visa, el certificado, la copia, el requisito, el plazo, la tasa, la ventanilla, el turno, la fila, el funcionario, el ayuntamiento, la municipalidad, la embajada, el consulado, la comisaría, la oficina de correos, el paquete, la estampilla, el sobre, la carta, el buzón, la biblioteca, la guardería, el apellido, la dirección, la fecha de nacimiento, el estado civil, la firma, la nacionalidad, el domicilio, el código postal, la cédula, el documento, la norma, la regla, la obligación, la prohibición, la sanción. Nicht aufnehmen: vorhanden sind el pasaporte, el banco, el hospital, el correo, la tarjeta; la multa, la ley, la policía, el juez, la denuncia (u10); el gobierno, el derecho, el deber, el ciudadano (u19); el contrato, el currículum (u09); la licencia de manejar (u11); Geld- und Bankbegriffe (u20); el seguro médico (u16)."
+    },
+    {
+     "topic": "u22-normas",
+     "title": "Verben: Regeln, Anträge und öffentliches Handeln",
+     "kind": "verb",
+     "scope": "Verben für Vorschriften, Behördenvorgänge und politisch-gesellschaftliches Handeln. Beispiele: prohibir, permitir, obligar, cumplir, obedecer, multar, castigar, sancionar, autorizar, exigir, tramitar, renovar, llenar, firmar, presentar, hacer fila, registrarse, sellar, caducar, votar, gobernar, protestar, defender, luchar, proponer, criticar, garantizar, controlar, vigilar, fotocopiar, adjuntar, comprobar, demostrar. Nicht aufnehmen: vorhanden sind elegir, opinar, discutir, aceptar, avisar; solicitar, inscribirse, aprobar (u09); denunciar, detener, arrestar (u10); respetar, apoyar, confiar (u18); reclamar, confirmar (u11); pagar, cobrar (u20); proteger, evitar (u13)."
+    },
+    {
+     "topic": "u22-reglas",
+     "title": "Adjektive: Vorschriften und Dokumente",
+     "kind": "adj",
+     "scope": "Adjektive aus Regeln, Schildern, Formularen und amtlichen Mitteilungen. Beispiele: obligatorio, prohibido, permitido, legal, ilegal, válido, vencido, vigente, gratuito, correcto, incorrecto, completo, incompleto, inocente, estricto, personal, original, anterior, siguiente, exacto, falso, verdadero, común, especial, general, particular, máximo, mínimo, reservado, autorizado, firmado, sellado, pendiente, respectivo, correspondiente, mayor de edad, menor de edad. Nicht aufnehmen: vorhanden sind importante, seguro, peligroso, fácil, difícil; oficial, público, privado, nacional (u19); necesario, justo, injusto (u18); urgente (u16); disponible, gratis, exclusivo (u12); fijo, temporal (u09)."
+    }
+   ],
+   "sentenceFocus": "Sätze mit unpersönlichem se und pasiva refleja (Singular/Plural-Angleichung), Pflicht-, Erlaubnis- und Verbotsausdrücken sowie prohibir / permitir que + subjuntivo; einige Sätze im Imperfecto (antes se podía ...) und mit ser-Passiv zum Verstehen.",
+   "dialogIdea": "Auf dem Ausländeramt in Barcelona: Eine Deutsche will ihre Aufenthaltsbescheinigung beantragen; der Beamte erklärt, welche Unterlagen man braucht, was man nicht darf und bis wann alles eingereicht werden muss."
+  },
+  {
+   "n": 23,
+   "title": "Medien, Internet und was andere gesagt haben",
+   "es": "Me dijo que...",
+   "level": "B1",
+   "theme": "Du sprichst über Nachrichten, Medien und digitale Kommunikation und gibst wieder, was andere gesagt, gefragt oder verlangt haben.",
+   "goals": [
+    "Ich kann wiedergeben, was jemand gesagt oder gefragt hat.",
+    "Ich kann Bitten und Aufforderungen anderer weitergeben.",
+    "Ich kann eine Nachricht oder einen Artikel kurz zusammenfassen.",
+    "Ich kann über meine Mediennutzung sprechen und technische Probleme beschreiben."
+   ],
+   "grammar": [
+    "Indirekte Rede (estilo indirecto) im Präsens: dice que + indicativo; pregunta si / qué / cuándo / dónde",
+    "Weitergegebene Aufforderung: dice / pide que + subjuntivo (dice que vengas)",
+    "Zeitverschiebung nach dijo que: presente wird imperfecto, perfecto und indefinido werden pluscuamperfecto, futuro wird condicional, imperfecto bleibt",
+    "Anpassung von Pronomen, Possessiva, Orts- und Zeitangaben (aquí zu allí, mañana zu al día siguiente, este zu ese)",
+    "Redeeinleitende Verben: decir, contar, comentar, explicar, preguntar, responder, asegurar, añadir",
+    "Gesamtwiederholung der Vergangenheitszeiten in Nachrichten und Zusammenfassungen",
+    "Wiederholung OD/OI-Pronomen (me lo dijo, se lo conté)"
+   ],
+   "uses": [
+    "comunicacion"
+   ],
+   "vocabFields": [
+    {
+     "topic": "u23-medios",
+     "title": "Presse, Fernsehen und Radio",
+     "kind": "noun",
+     "scope": "Nomen der klassischen Medien und der Berichterstattung. Beispiele: la noticia, el periódico, la revista, el periodista, el artículo, el titular, la prensa, la radio, el canal, el programa, el noticiero, el reportaje, la publicidad, el locutor, el presentador, la audiencia, el oyente, el lector, la portada, la sección, el episodio, el documental, la telenovela, el concurso, la rueda de prensa, la fuente, el rumor, el comentario, la crítica, el suscriptor, la suscripción, el medio de comunicación, la información, la actualidad, la emisión, la transmisión en vivo. Nicht aufnehmen: vorhanden sind la película, el cine, la serie, la entrevista, la llamada, el correo, la pregunta, la respuesta; digitale Geräte und Internetbegriffe (anderes Feld dieser Einheit); el anuncio (u14); el pronóstico (u13); la temporada (u05); Kunst und Literatur (u24)."
+    },
+    {
+     "topic": "u23-digital",
+     "title": "Geräte, Internet und soziale Netzwerke",
+     "kind": "noun",
+     "scope": "Nomen für digitale Geräte, ihre Teile, Internet und Online-Kommunikation. Beispiele: la pantalla, el teclado, el mouse, la tableta, la laptop, la impresora, el cargador, la batería, los audífonos, la cámara, el micrófono, la contraseña, el usuario, la aplicación, el archivo, la carpeta, el enlace, la página web, el sitio, el buscador, el navegador, la red social, el perfil, el mensaje, el correo electrónico, el chat, la videollamada, la señal, el wifi, la conexión a internet, los datos, la descarga, la actualización, el dispositivo, la tecnología, la inteligencia artificial, el robot, la notificación, el seguidor, la publicación. Nicht aufnehmen: vorhanden sind la computadora, el celular, la llamada, el correo, el videojuego, la foto; Werkzeug, Kabel, Batterie-Kleinteile wie la pila, el cable (u21); Presse und Fernsehen (anderes Feld dieser Einheit); la conexión als Anschlussflug (u11)."
+    },
+    {
+     "topic": "u23-comunicar",
+     "title": "Verben: Berichten und digital kommunizieren",
+     "kind": "verb",
+     "scope": "Redeeinleitende Verben für die indirekte Rede und Verben der digitalen Kommunikation. Beispiele: decir, comentar, anunciar, informar, publicar, responder, asegurar, admitir, sugerir, advertir, rogar, insistir, repetir, aclarar, resumir, mencionar, señalar, transmitir, entrevistar, descargar, enviar un mensaje (als Wendung), borrar, instalar, conectarse, navegar, compartir, grabar, imprimir, encender, apagar, hacer clic, chatear, llamar, marcar, reenviar, actualizar, reiniciar, bloquear, seguir a alguien (als Wendung), subir una foto (als Wendung). Nicht aufnehmen: vorhanden sind preguntar, contestar, explicar, contar, gritar, prometer, opinar, avisar, mentir, quejarse; pedir, recomendar, enviar, mostrar (u12); confirmar (u11); criticar, proponer, exigir (u22); colgar (u03); añadir, agregar (u15); adjuntar (u22)."
+    }
+   ],
+   "sentenceFocus": "Umformung direkter Rede in indirekte Rede: mit dice que (ohne Zeitverschiebung), dijo que (presente zu imperfecto, indefinido/perfecto zu pluscuamperfecto, futuro zu condicional), indirekten Fragen und weitergegebenen Aufforderungen im presente de subjuntivo.",
+   "dialogIdea": "Zwei Kolleginnen in Bogotá: Die eine war nicht in der Besprechung und lässt sich berichten, was der Chef gesagt, gefragt und verlangt hat und was in der Rundmail stand, die sie nicht öffnen konnte."
+  },
+  {
+   "n": 24,
+   "title": "Kultur, Wissenschaft und Vermutungen: Bilanz ziehen",
+   "es": "¿Qué habrá pasado?",
+   "level": "B1",
+   "theme": "Du stellst Vermutungen über Gegenwart, Vergangenheit und Zukunft an, sprichst über Kunst, Literatur und Wissenschaft und ziehst Bilanz über alles, was du bis dahin erreicht haben wirst.",
+   "goals": [
+    "Ich kann sagen, was bis zu einem bestimmten Zeitpunkt geschehen sein wird.",
+    "Ich kann Vermutungen über Gegenwärtiges und Vergangenes äußern und abstufen.",
+    "Ich kann über ein Buch, einen Film oder ein Kunstwerk sprechen und es bewerten.",
+    "Ich kann die Zeiten des Spanischen bewusst wählen und eine längere Geschichte sicher erzählen."
+   ],
+   "grammar": [
+    "Futuro perfecto: habré + participio für abgeschlossene Zukunft (para 2030 habré terminado)",
+    "Futuro perfecto für Vermutungen über Vergangenes (se habrá perdido, habrá salido ya)",
+    "Futuro simple für Vermutungen über die Gegenwart (serán las diez, estará enfermo); condicional für Vermutungen über die Vergangenheit (serían las diez)",
+    "Abstufung der Wahrscheinlichkeit: a lo mejor + indicativo; quizás / tal vez / probablemente + indicativo oder subjuntivo; puede que / es posible que + subjuntivo; seguro que + indicativo",
+    "Gesamtüberblick über das Tempussystem: pluscuamperfecto, indefinido, imperfecto, perfecto, presente, futuro perfecto, futuro, condicional",
+    "Wiederholung Relativsätze und Bewertung mit Subjuntivo in Rezensionen (es una novela que ..., me encanta que ...)"
+   ],
+   "uses": [],
+   "vocabFields": [
+    {
+     "topic": "u24-arte",
+     "title": "Kunst, Literatur, Musik und Bühne",
+     "kind": "noun",
+     "scope": "Nomen für Kunstsparten, Kulturschaffende, Werke und ihre Teile. Beispiele: el escritor, el autor, el poeta, el pintor, el escultor, el músico, el cantante, el actor, la actriz, el director, el artista, el cuadro, la escultura, el retrato, la galería, el escenario, el teatro, la obra de teatro, el personaje, el protagonista, el argumento, la trama, el guion, el poema, la poesía, el capítulo, la escena, el ensayo, el espectáculo, la danza, la fotografía, la arquitectura, la orquesta, el instrumento, el piano, el violín, el tambor, la letra, el ritmo, la melodía, el público, el género, el estilo, la obra maestra, la literatura, la cultura, el festival, la reseña, la comedia, el drama. Nicht aufnehmen: vorhanden sind la música, la canción, el concierto, la película, el cine, la serie, el cuento, la novela, el baile, el dibujo, el arte, la pintura, la exposición, la obra, la guitarra, la entrada; el museo (u05); el premio (u06); Medienbegriffe wie el reportaje, el documental (u23); Feste (u17)."
+    },
+    {
+     "topic": "u24-ciencia",
+     "title": "Wissenschaft, Universum, Zahlen und Maße",
+     "kind": "noun",
+     "scope": "Grundbegriffe aus Wissenschaft und Forschung, Weltall sowie Zahlen- und Maßbegriffe. Beispiele: la ciencia, el científico, el experimento, el laboratorio, el descubrimiento, la investigación, el universo, el espacio, la galaxia, el astronauta, el cohete, el satélite, la gravedad, la fuerza, la célula, el átomo, el gen, la teoría, el método, el resultado, la causa, el efecto, la consecuencia, el misterio, el enigma, la hipótesis, el dato, la cifra, el porcentaje, el promedio, el número, la cantidad, la medida, la velocidad, la distancia, la altura, la profundidad, el volumen, el círculo, el triángulo, la línea, el ángulo, la biología, la química, la física, las matemáticas, la historia, la filosofía. Nicht aufnehmen: la estrella, la luna, el sol (vorhanden); la energía, el planeta, la especie (u13); la prueba (u10); el tamaño, la superficie, el invento (u21); la tecnología, el robot (u23); la mitad, el doble (u04); el peso (u02)."
+    },
+    {
+     "topic": "u24-suposiciones",
+     "title": "Vermutung, Wahrscheinlichkeit und Bilanz",
+     "kind": "other",
+     "scope": "Ausdrücke für Wahrscheinlichkeitsgrade, Vermutungen und Zeitpunkte, bis zu denen etwas abgeschlossen sein wird. Beispiele: quizás, tal vez, a lo mejor, probablemente, posiblemente, seguramente, seguro que, puede que, es posible que, es probable que, supongo que, me imagino que, lo más probable es que, quién sabe, ni idea, no tengo ni idea, a saber, para entonces, para esa fecha, para el año que viene, antes de las ocho, de aquí a un año, ya para entonces, en total, hasta la fecha, al fin y al cabo, a fin de cuentas, en definitiva. Nicht aufnehmen: reine Zukunftsmarker ohne Vermutungs- oder Bilanzcharakter wie mañana, el año que viene, algún día, tarde o temprano (u13); Meinungsausdrücke wie puede ser, sin duda, en resumen (u19); Erfahrungsmarker wie hasta ahora, alguna vez (u08)."
+    }
+   ],
+   "sentenceFocus": "Futuro-perfecto-Formen (auch mit unregelmäßigen Partizipien) in beiden Verwendungen, Vermutungssätze mit Futuro simple und Condicional sowie Wahrscheinlichkeitsausdrücke mit Indikativ oder Subjuntivo; ein Drittel der Sätze mischt bewusst mehrere Vergangenheitszeiten als Abschlusswiederholung.",
+   "dialogIdea": "Zwei Freunde warten vor einem Theater in Buenos Aires auf eine dritte, die nicht kommt und nicht antwortet: Sie stellen Vermutungen an, was passiert sein könnte, und überlegen dabei, was sie bis Ende des Jahres alles geschafft haben werden."
+  }
+ ]
+}

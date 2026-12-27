@@ -1,0 +1,174 @@
+{
+ "n": 8,
+ "title": "Erfahrungen, Körper und Bewegung",
+ "es": "¿Alguna vez has...?",
+ "level": "A2",
+ "goals": [
+  "Ich kann sagen, was ich schon einmal, noch nie oder noch nicht gemacht habe.",
+  "Ich kann erzählen, was heute oder diese Woche passiert ist.",
+  "Ich kann sagen, was mir wehtut und was ich mir verletzt habe.",
+  "Ich kann zwischen he hecho und hice sinnvoll wählen."
+ ],
+ "tenses": ["perf"],
+ "uses": ["cuerpo"],
+ "grammar": [
+  {
+   "title": "Pretérito perfecto: Bildung, unregelmäßige Partizipien, Pronomenstellung",
+   "html": "<p>Das <b>pretérito perfecto</b> besteht aus dem Präsens von <b>haber</b> und dem Partizip. Das Partizip bleibt immer unverändert auf <b>-o</b>, egal wer spricht.</p><table><tr><th>Person</th><th>haber</th><th>Partizip</th></tr><tr><td>yo</td><td><b>he</b></td><td>habl<b>ado</b></td></tr><tr><td>tú</td><td><b>has</b></td><td>com<b>ido</b></td></tr><tr><td>él, ella, usted</td><td><b>ha</b></td><td>viv<b>ido</b></td></tr><tr><td>nosotros</td><td><b>hemos</b></td><td>entren<b>ado</b></td></tr><tr><td>ellos, ustedes</td><td><b>han</b></td><td>dorm<b>ido</b></td></tr></table><p>Verben auf -ar bilden das Partizip auf <b>-ado</b>, Verben auf -er und -ir auf <b>-ido</b>. Nach Vokal trägt das i einen Akzent: <i>leído, caído, oído, traído</i>.</p><h3>Unregelmäßige Partizipien</h3><p>hacer: <b>hecho</b>, decir: <b>dicho</b>, ver: <b>visto</b>, escribir: <b>escrito</b>, poner: <b>puesto</b>, volver: <b>vuelto</b>, abrir: <b>abierto</b>, romper: <b>roto</b>, morir: <b>muerto</b>, resolver: <b>resuelto</b>.</p><ul><li><i>¿Qué <b>has hecho</b> hoy?</i> – Was hast du heute gemacht?</li><li><i>Todavía no <b>hemos visto</b> al entrenador.</i> – Wir haben den Trainer noch nicht gesehen.</li><li><i><b>Me he roto</b> el tobillo.</i> – Ich habe mir den Knöchel gebrochen.</li><li><i>¿Mis tenis? No <b>los he visto</b>.</i> – Meine Turnschuhe? Ich habe sie nicht gesehen.</li></ul><h3>Typische Fehler</h3><ul><li>Im Spanischen gibt es nur <b>haber</b> als Hilfsverb, nie ser oder estar: <i>he ido</i> (ich bin gegangen), <i>ha llegado</i> (er ist angekommen).</li><li>Zwischen haber und Partizip steht nichts. Objekt- und Reflexivpronomen sowie <i>no</i> stehen <b>vor</b> haber: <i>no lo he visto</i>, <i>me he caído</i>. Auch <i>ya</i> und <i>nunca</i> stehen davor oder dahinter: <i>ya he comido</i> oder <i>he comido ya</i>.</li><li><b>tener</b> ist kein Hilfsverb: nicht <i>tengo comido</i>, sondern <i>he comido</i>.</li></ul>"
+  },
+  {
+   "title": "Wann Perfecto, wann Indefinido? Die Signalwörter",
+   "html": "<p>Das <b>Perfecto</b> verbindet die Vergangenheit mit der Gegenwart. Du verwendest es</p><ul><li>für <b>Erfahrungen</b> ohne genauen Zeitpunkt: <i>¿<b>Alguna vez</b> has escalado?</i> – Bist du schon einmal geklettert? <i><b>Nunca</b> he esquiado.</i> – Ich bin noch nie Ski gefahren.</li><li>für Dinge, die <b>schon</b> oder <b>noch nicht</b> passiert sind: <i><b>Ya</b> he terminado.</i> <i><b>Todavía no</b> he desayunado.</i> – Ich habe noch nicht gefrühstückt.</li><li>für einen Zeitraum, der <b>noch andauert</b>: <i>hoy, esta mañana, esta semana, este mes, este año, últimamente, hasta ahora</i>.</li></ul><p>Das <b>Indefinido</b> steht bei einem <b>abgeschlossenen</b> Zeitraum oder Zeitpunkt: <i>ayer, anoche, el lunes, la semana pasada, el año pasado, en 2020, hace dos años</i>.</p><table><tr><th>Perfecto</th><th>Indefinido</th></tr><tr><td><i>Hoy <b>he ido</b> al gimnasio.</i></td><td><i>Ayer <b>fui</b> al gimnasio.</i></td></tr><tr><td><i>Este año <b>he viajado</b> poco.</i></td><td><i>El año pasado <b>viajé</b> mucho.</i></td></tr><tr><td><i>Nunca <b>me he roto</b> una pierna.</i></td><td><i>En 2020 <b>me rompí</b> el brazo.</i></td></tr></table><p>Wer nach einer Erfahrung fragt, nimmt das Perfecto; sobald ein konkreter Zeitpunkt genannt wird, folgt das Indefinido: <i>¿Has estado en Perú? – Sí, <b>estuve</b> allí en 2019.</i></p><h3>Lateinamerika und Spanien</h3><p>In Spanien sagt man <i>Hoy he desayunado tarde</i>. In fast ganz Lateinamerika hörst du in diesem Fall meist das Indefinido: <i>Hoy <b>desayuné</b> tarde.</i> Für Erfahrungen und bei <i>todavía no</i> ist das Perfecto aber überall üblich.</p><h3>Typische Fehler</h3><ul><li>Im Deutschen passt das Perfekt fast immer (gestern bin ich gegangen). Im Spanischen ist <i>ayer he ido</i> falsch: mit <i>ayer</i> immer <i>fui</i>.</li><li><i>hace dos años</i> ist abgeschlossen, also Indefinido: <i>Hace dos años <b>me rompí</b> el tobillo.</i></li></ul>"
+  },
+  {
+   "title": "doler, tener dolor de und acabar de + Infinitiv",
+   "html": "<p><b>doler</b> (o wird zu ue) funktioniert wie <i>gustar</i>: Das, was wehtut, ist das Subjekt, die Person steht als indirektes Objekt (<b>me, te, le, nos, les</b>). Tut eine Sache weh, steht <b>duele</b>, bei mehreren <b>duelen</b>.</p><ul><li><i>Me <b>duele</b> la garganta.</i> – Mir tut der Hals weh.</li><li><i>Me <b>duelen</b> los pies.</i> – Mir tun die Füße weh.</li><li><i>¿Te duele algo?</i> – Tut dir etwas weh?</li><li><i>A Marta le duele la cadera.</i> – Marta tut die Hüfte weh.</li></ul><p>Daneben gibt es <b>tener dolor de</b> + Körperteil ohne Artikel: <i>Tengo dolor de cabeza.</i> – Ich habe Kopfschmerzen. In der Vergangenheit beschreibt man Schmerzen meist im Imperfecto: <i>Ayer me dolía la espalda.</i></p><h3>Körperteile ohne Possessivbegleiter</h3><p>Spanisch verwendet bei Körperteilen den <b>bestimmten Artikel</b>, nicht mi, tu, su. Wem der Körperteil gehört, zeigt das Pronomen: <i>Me duele <b>la</b> rodilla</i> (nicht: mi rodilla). <i>Se ha roto <b>el</b> brazo.</i> – Er hat sich den Arm gebrochen.</p><h3>acabar de + Infinitiv</h3><p>Für etwas, das <b>gerade eben</b> geschehen ist, steht <b>acabar de</b> im Präsens mit Infinitiv, kein Perfecto und kein Wort für gerade:</p><ul><li><i><b>Acabo de</b> llegar del gimnasio.</i> – Ich bin gerade vom Fitnessstudio gekommen.</li><li><i><b>Acabamos de</b> comer.</i> – Wir haben eben gegessen.</li><li><i>Laura <b>acaba de</b> llamar.</i> – Laura hat gerade angerufen.</li></ul><h3>Typische Fehler</h3><ul><li>Nicht <i>yo duelo la cabeza</i> und nicht <i>mi cabeza duele</i>, sondern <i>me duele la cabeza</i>.</li><li>Plural beachten: <i>me duelen las piernas</i>.</li><li>Reflexivpronomen stehen bei acabar de vor acabar oder am Infinitiv: <i>me acabo de mudar</i> oder <i>acabo de mudarme</i>.</li></ul>"
+  }
+ ],
+ "vocab": [
+  {
+   "topic": "u08-organos",
+   "title": "Körper (Aufbau): Organe, Gelenke, Gesicht",
+   "kind": "noun",
+   "items": [
+    {"es": "el hueso", "de": "der Knochen", "ex": "Nunca me he roto un hueso.", "exDe": "Ich habe mir noch nie einen Knochen gebrochen.", "w": "hueso"},
+    {"es": "el músculo", "de": "der Muskel", "ex": "Me duelen los músculos de las piernas.", "exDe": "Mir tun die Beinmuskeln weh.", "w": "músculos"},
+    {"es": "el pulmón", "de": "die Lunge", "ex": "Fumar es muy malo para los pulmones.", "exDe": "Rauchen ist sehr schlecht für die Lunge.", "w": "pulmones"},
+    {"es": "el hígado", "de": "die Leber", "ex": "El alcohol es malo para el hígado.", "exDe": "Alkohol ist schlecht für die Leber.", "w": "hígado"},
+    {"es": "el riñón", "de": "die Niere", "ex": "Mi tío vive con un solo riñón.", "exDe": "Mein Onkel lebt mit nur einer Niere.", "w": "riñón"},
+    {"es": "el cerebro", "de": "das Gehirn", "ex": "El cerebro necesita descansar por la noche.", "exDe": "Das Gehirn muss sich nachts ausruhen.", "w": "cerebro"},
+    {"es": "la garganta", "de": "der Hals (innen), der Rachen", "ex": "Me duele la garganta desde ayer.", "exDe": "Mir tut seit gestern der Hals weh.", "w": "garganta"},
+    {"es": "el codo", "de": "der Ellbogen", "ex": "Me he lastimado el codo en el gimnasio.", "exDe": "Ich habe mir im Fitnessstudio den Ellbogen verletzt.", "w": "codo"},
+    {"es": "el tobillo", "de": "der Knöchel", "ex": "Se rompió el tobillo en un partido de fútbol.", "exDe": "Er hat sich bei einem Fußballspiel den Knöchel gebrochen.", "w": "tobillo"},
+    {"es": "la cadera", "de": "die Hüfte", "ex": "A mi abuela le duele mucho la cadera.", "exDe": "Meiner Großmutter tut die Hüfte sehr weh.", "w": "cadera"},
+    {"es": "la cintura", "de": "die Taille", "ex": "El pantalón me queda grande de la cintura.", "exDe": "Die Hose ist mir an der Taille zu weit.", "w": "cintura"},
+    {"es": "la uña", "de": "der Nagel (Finger, Zeh)", "ex": "Todavía no me he cortado las uñas.", "exDe": "Ich habe mir die Nägel noch nicht geschnitten.", "w": "uñas"},
+    {"es": "la ceja", "de": "die Augenbraue", "ex": "Mi hermano tiene las cejas muy oscuras.", "exDe": "Mein Bruder hat sehr dunkle Augenbrauen.", "w": "cejas"},
+    {"es": "la pestaña", "de": "die Wimper", "ex": "Tenía una pestaña en el ojo.", "exDe": "Ich hatte eine Wimper im Auge.", "w": "pestaña"},
+    {"es": "el labio", "de": "die Lippe", "ex": "En invierno siempre tenía los labios secos.", "exDe": "Im Winter hatte ich immer trockene Lippen.", "w": "labios"},
+    {"es": "la lengua", "de": "die Zunge", "ex": "Me quemé la lengua con la sopa.", "exDe": "Ich habe mir an der Suppe die Zunge verbrannt.", "w": "lengua"},
+    {"es": "la frente", "de": "die Stirn", "ex": "El niño tenía la frente muy caliente.", "exDe": "Das Kind hatte eine sehr heiße Stirn.", "w": "frente"},
+    {"es": "la mejilla", "de": "die Wange", "ex": "Mi abuela me dio un beso en la mejilla.", "exDe": "Meine Großmutter gab mir einen Kuss auf die Wange.", "w": "mejilla"},
+    {"es": "la barbilla", "de": "das Kinn", "ex": "Me he cortado la barbilla esta mañana.", "exDe": "Ich habe mich heute Morgen am Kinn geschnitten.", "w": "barbilla"},
+    {"es": "el talón", "de": "die Ferse", "ex": "Los zapatos nuevos me lastimaron el talón.", "exDe": "Die neuen Schuhe haben mir die Ferse wund gescheuert.", "w": "talón"},
+    {"es": "el pulgar", "de": "der Daumen", "ex": "Me duele el pulgar de tanto usar el celular.", "exDe": "Mir tut der Daumen weh, weil ich so viel das Handy benutze.", "w": "pulgar"},
+    {"es": "el nervio", "de": "der Nerv", "ex": "El dolor viene de un nervio de la espalda.", "exDe": "Der Schmerz kommt von einem Nerv im Rücken.", "w": "nervio"},
+    {"es": "la vena", "de": "die Vene, die Ader", "ex": "La enfermera no encontraba la vena.", "exDe": "Die Krankenschwester fand die Vene nicht.", "w": "vena"},
+    {"es": "el sudor", "de": "der Schweiß", "ex": "Tenía la camiseta llena de sudor.", "exDe": "Mein T-Shirt war voller Schweiß.", "w": "sudor"}
+   ]
+  },
+  {
+   "topic": "u08-movimiento",
+   "title": "Verben: Bewegung und Sport",
+   "kind": "verb",
+   "items": [
+    {"es": "saltar", "de": "springen", "ex": "El gato saltó de la mesa al sofá.", "exDe": "Die Katze sprang vom Tisch aufs Sofa.", "w": "saltó"},
+    {"es": "lanzar", "de": "werfen", "ex": "El niño lanzó la pelota muy lejos.", "exDe": "Der Junge warf den Ball sehr weit.", "w": "lanzó"},
+    {"es": "patear", "de": "treten, kicken", "ex": "Pateó la pelota contra la pared.", "exDe": "Er trat den Ball gegen die Wand.", "w": "Pateó", "alt": "In Spanien eher: dar una patada, chutar (den Ball)."},
+    {"es": "entrenar", "de": "trainieren", "ex": "Esta semana he entrenado tres veces.", "exDe": "Diese Woche habe ich dreimal trainiert.", "w": "entrenado"},
+    {"es": "estirar", "de": "dehnen, strecken", "ex": "Siempre estiro las piernas antes de correr.", "exDe": "Ich dehne immer die Beine vor dem Laufen.", "w": "estiro"},
+    {"es": "agacharse", "de": "sich bücken", "ex": "Me agaché para buscar las llaves.", "exDe": "Ich bückte mich, um die Schlüssel zu suchen.", "w": "Me agaché"},
+    {"es": "levantar", "de": "heben, hochheben", "ex": "No puedo levantar el brazo derecho.", "exDe": "Ich kann den rechten Arm nicht heben.", "w": "levantar"},
+    {"es": "empujar", "de": "schieben, drücken, schubsen", "ex": "Empujamos el carro hasta la gasolinera.", "exDe": "Wir schoben das Auto bis zur Tankstelle.", "w": "Empujamos"},
+    {"es": "jalar", "de": "ziehen", "ex": "Jalé la puerta, pero no se abrió.", "exDe": "Ich zog an der Tür, aber sie ging nicht auf.", "w": "Jalé", "alt": "Lateinamerika; in Spanien: tirar (de)."},
+    {"es": "caminar", "de": "zu Fuß gehen, laufen", "ex": "Hoy hemos caminado diez kilómetros.", "exDe": "Heute sind wir zehn Kilometer gelaufen.", "w": "caminado"},
+    {"es": "cargar", "de": "tragen, schleppen", "ex": "Ayer cargué cajas todo el día.", "exDe": "Gestern habe ich den ganzen Tag Kisten geschleppt.", "w": "cargué"},
+    {"es": "girar", "de": "drehen; abbiegen", "ex": "Giré la cabeza y vi a mi entrenador.", "exDe": "Ich drehte den Kopf und sah meinen Trainer.", "w": "Giré"},
+    {"es": "moverse", "de": "sich bewegen", "ex": "Me dolía todo y no podía moverme.", "exDe": "Mir tat alles weh und ich konnte mich nicht bewegen.", "w": "moverme"},
+    {"es": "vencer", "de": "besiegen", "ex": "Nuestro equipo venció al mejor del país.", "exDe": "Unsere Mannschaft besiegte die beste des Landes.", "w": "venció"},
+    {"es": "perder", "de": "verlieren", "ex": "Ayer perdimos el partido dos a uno.", "exDe": "Gestern haben wir das Spiel zwei zu eins verloren.", "w": "perdimos"},
+    {"es": "empatar", "de": "unentschieden spielen", "ex": "Los dos equipos empataron a cero.", "exDe": "Die beiden Mannschaften spielten null zu null.", "w": "empataron"},
+    {"es": "competir", "de": "an Wettkämpfen teilnehmen, gegeneinander antreten", "ex": "Mi hermana compite contra las mejores del país.", "exDe": "Meine Schwester tritt gegen die Besten des Landes an.", "w": "compite"},
+    {"es": "participar", "de": "teilnehmen", "ex": "¿Has participado alguna vez en un maratón?", "exDe": "Hast du schon einmal an einem Marathon teilgenommen?", "w": "participado"},
+    {"es": "andar en bicicleta", "de": "Fahrrad fahren", "ex": "De niño andaba en bicicleta todos los días.", "exDe": "Als Kind fuhr ich jeden Tag Fahrrad.", "w": "andaba en bicicleta", "alt": "In Spanien: montar en bicicleta."},
+    {"es": "escalar", "de": "klettern, besteigen", "ex": "Nunca he escalado una montaña tan alta.", "exDe": "Ich habe noch nie einen so hohen Berg bestiegen.", "w": "escalado"},
+    {"es": "cansarse", "de": "müde werden, ermüden", "ex": "Me canso rápido cuando subo escaleras.", "exDe": "Ich werde schnell müde, wenn ich Treppen steige.", "w": "Me canso"},
+    {"es": "agarrar", "de": "greifen, packen, festhalten", "ex": "Agarré la maleta y salí corriendo.", "exDe": "Ich packte den Koffer und rannte los.", "w": "Agarré", "alt": "In Spanien sagt man meist coger."},
+    {"es": "trotar", "de": "joggen", "ex": "Troto media hora antes del trabajo.", "exDe": "Ich jogge eine halbe Stunde vor der Arbeit.", "w": "Troto", "alt": "Lateinamerika; in Spanien: salir a correr, hacer footing."},
+    {"es": "patinar", "de": "Schlittschuh laufen, skaten", "ex": "Aprendí a patinar a los seis años.", "exDe": "Ich habe mit sechs Jahren Schlittschuhlaufen gelernt.", "w": "patinar"}
+   ]
+  },
+  {
+   "topic": "u08-experiencia",
+   "title": "Zeitangaben für Erfahrungen und Jüngstes",
+   "kind": "other",
+   "items": [
+    {"es": "alguna vez", "de": "schon einmal, jemals", "ex": "¿Has estado alguna vez en Perú?", "exDe": "Warst du schon einmal in Peru?", "w": "alguna vez"},
+    {"es": "todavía no", "de": "noch nicht", "ex": "Todavía no he desayunado.", "exDe": "Ich habe noch nicht gefrühstückt.", "w": "Todavía no"},
+    {"es": "aún no", "de": "noch nicht", "ex": "Aún no han llegado mis padres.", "exDe": "Meine Eltern sind noch nicht angekommen.", "w": "Aún no"},
+    {"es": "últimamente", "de": "in letzter Zeit", "ex": "Últimamente he dormido muy mal.", "exDe": "In letzter Zeit habe ich sehr schlecht geschlafen.", "w": "Últimamente"},
+    {"es": "recientemente", "de": "kürzlich, neulich", "ex": "Recientemente han abierto un gimnasio aquí.", "exDe": "Kürzlich wurde hier ein Fitnessstudio eröffnet.", "w": "Recientemente"},
+    {"es": "hoy", "de": "heute", "ex": "Hoy no he salido de casa.", "exDe": "Heute bin ich nicht aus dem Haus gegangen.", "w": "Hoy"},
+    {"es": "hasta ahora", "de": "bis jetzt, bisher", "ex": "Hasta ahora no hemos tenido problemas.", "exDe": "Bis jetzt haben wir keine Probleme gehabt.", "w": "Hasta ahora"},
+    {"es": "esta mañana", "de": "heute Morgen", "ex": "Esta mañana he ido al médico.", "exDe": "Heute Morgen bin ich zum Arzt gegangen.", "w": "Esta mañana"},
+    {"es": "esta semana", "de": "diese Woche", "ex": "Esta semana he trabajado demasiado.", "exDe": "Diese Woche habe ich zu viel gearbeitet.", "w": "Esta semana"},
+    {"es": "este mes", "de": "diesen Monat", "ex": "Este mes hemos gastado mucho dinero.", "exDe": "Diesen Monat haben wir viel Geld ausgegeben.", "w": "Este mes"},
+    {"es": "este año", "de": "dieses Jahr", "ex": "Este año no he viajado al extranjero.", "exDe": "Dieses Jahr bin ich nicht ins Ausland gereist.", "w": "Este año"},
+    {"es": "varias veces", "de": "mehrmals", "ex": "He visto esa película varias veces.", "exDe": "Ich habe diesen Film mehrmals gesehen.", "w": "varias veces"},
+    {"es": "muchas veces", "de": "oft, viele Male", "ex": "Hemos comido muchas veces en ese restaurante.", "exDe": "Wir haben oft in diesem Restaurant gegessen.", "w": "muchas veces"},
+    {"es": "un par de veces", "de": "ein paar Mal", "ex": "Solo he esquiado un par de veces.", "exDe": "Ich bin erst ein paar Mal Ski gefahren.", "w": "un par de veces"},
+    {"es": "jamás", "de": "niemals, nie im Leben", "ex": "Jamás he visto algo así.", "exDe": "So etwas habe ich noch nie gesehen.", "w": "Jamás"},
+    {"es": "en mi vida", "de": "in meinem (ganzen) Leben", "ex": "No he fumado en mi vida.", "exDe": "Ich habe in meinem ganzen Leben nicht geraucht.", "w": "en mi vida"},
+    {"es": "pocas veces", "de": "selten, nur wenige Male", "ex": "He montado a caballo pocas veces.", "exDe": "Ich bin nur wenige Male geritten.", "w": "pocas veces"},
+    {"es": "nunca antes", "de": "noch nie zuvor", "ex": "Nunca antes he tenido tanto dolor.", "exDe": "Ich habe noch nie zuvor solche Schmerzen gehabt.", "w": "Nunca antes"},
+    {"es": "desde entonces", "de": "seitdem", "ex": "Me lastimé en mayo; desde entonces no he corrido.", "exDe": "Ich habe mich im Mai verletzt; seitdem bin ich nicht gelaufen.", "w": "desde entonces"},
+    {"es": "en los últimos años", "de": "in den letzten Jahren", "ex": "En los últimos años la ciudad ha cambiado mucho.", "exDe": "In den letzten Jahren hat sich die Stadt sehr verändert.", "w": "En los últimos años"},
+    {"es": "hasta el momento", "de": "bislang, bis zum jetzigen Zeitpunkt", "ex": "Hasta el momento nadie ha llamado.", "exDe": "Bislang hat niemand angerufen.", "w": "Hasta el momento"},
+    {"es": "¿cuántas veces?", "de": "wie oft?, wie viele Male?", "ex": "¿Cuántas veces has ido al gimnasio este mes?", "exDe": "Wie oft bist du diesen Monat ins Fitnessstudio gegangen?", "w": "Cuántas veces"},
+    {"es": "estos días", "de": "in diesen Tagen, zurzeit", "ex": "Estos días he tenido mucho trabajo.", "exDe": "In diesen Tagen habe ich viel Arbeit gehabt.", "w": "Estos días"},
+    {"es": "más de una vez", "de": "mehr als einmal", "ex": "Me he perdido aquí más de una vez.", "exDe": "Ich habe mich hier mehr als einmal verlaufen.", "w": "más de una vez"}
+   ]
+  }
+ ],
+ "sentences": [
+  {"es": "¿Alguna vez has hecho yoga?", "de": "Hast du schon einmal Yoga gemacht?", "form": "has hecho", "verb": "hacer", "tense": "perf", "person": 1},
+  {"es": "Todavía no he visto al nuevo entrenador.", "de": "Ich habe den neuen Trainer noch nicht gesehen.", "form": "he visto", "verb": "ver", "tense": "perf", "person": 0},
+  {"es": "Mi hermano se ha roto el tobillo esta mañana.", "de": "Mein Bruder hat sich heute Morgen den Knöchel gebrochen.", "form": "ha roto", "verb": "romper", "tense": "perf", "person": 2},
+  {"es": "¿Dónde has puesto mis tenis? No los encuentro.", "de": "Wo hast du meine Turnschuhe hingelegt? Ich finde sie nicht.", "form": "has puesto", "verb": "poner", "tense": "perf", "person": 1},
+  {"es": "Los médicos nos han dicho que no es grave.", "de": "Die Ärzte haben uns gesagt, dass es nichts Ernstes ist.", "form": "han dicho", "verb": "decir", "tense": "perf", "person": 5},
+  {"es": "Este mes todavía no hemos vuelto al gimnasio.", "de": "Diesen Monat sind wir noch nicht wieder ins Fitnessstudio gegangen.", "form": "hemos vuelto", "verb": "volver", "tense": "perf", "person": 3},
+  {"es": "Esta semana han abierto un gimnasio en mi barrio.", "de": "Diese Woche wurde in meinem Viertel ein Fitnessstudio eröffnet.", "form": "han abierto", "verb": "abrir", "tense": "perf", "person": 5},
+  {"es": "Nunca he escrito con la mano izquierda.", "de": "Ich habe noch nie mit der linken Hand geschrieben.", "form": "he escrito", "verb": "escribir", "tense": "perf", "person": 0},
+  {"es": "Hoy me he levantado con dolor de espalda.", "de": "Heute bin ich mit Rückenschmerzen aufgestanden.", "form": "me he levantado", "verb": "levantarse", "tense": "perf", "person": 0},
+  {"es": "¿Por qué te has sentado en el suelo?", "de": "Warum hast du dich auf den Boden gesetzt?", "form": "te has sentado", "verb": "sentarse", "tense": "perf", "person": 1},
+  {"es": "Este año han muerto muchos árboles del parque.", "de": "Dieses Jahr sind viele Bäume im Park eingegangen.", "form": "han muerto", "verb": "morir", "tense": "perf", "person": 5},
+  {"es": "Hoy he ido al gimnasio, pero ayer no fui.", "de": "Heute bin ich ins Fitnessstudio gegangen, aber gestern nicht.", "form": "he ido", "verb": "ir", "tense": "perf", "person": 0},
+  {"es": "Este año he viajado poco; el año pasado viajé mucho.", "de": "Dieses Jahr bin ich wenig gereist; letztes Jahr bin ich viel gereist.", "form": "viajé", "verb": "viajar", "tense": "indef", "person": 0},
+  {"es": "Ayer hice ejercicio, pero hoy no he hecho nada.", "de": "Gestern habe ich Sport gemacht, aber heute habe ich nichts gemacht.", "form": "hice", "verb": "hacer", "tense": "indef", "person": 0},
+  {"es": "Esta mañana he visto a Laura; anoche no la vi.", "de": "Heute Morgen habe ich Laura gesehen; gestern Abend habe ich sie nicht gesehen.", "form": "vi", "verb": "ver", "tense": "indef", "person": 0},
+  {"es": "El lunes corrí diez kilómetros, pero hoy no he corrido.", "de": "Am Montag bin ich zehn Kilometer gelaufen, aber heute bin ich nicht gelaufen.", "form": "he corrido", "verb": "correr", "tense": "perf", "person": 0},
+  {"es": "El mes pasado dormí mal, pero esta semana he dormido bien.", "de": "Letzten Monat habe ich schlecht geschlafen, aber diese Woche habe ich gut geschlafen.", "form": "he dormido", "verb": "dormir", "tense": "perf", "person": 0},
+  {"es": "Ayer me rompí un dedo; nunca me he roto otro hueso.", "de": "Gestern habe ich mir einen Finger gebrochen; einen anderen Knochen habe ich mir noch nie gebrochen.", "form": "he roto", "verb": "romper", "tense": "perf", "person": 0},
+  {"es": "Últimamente han caminado mucho; el domingo caminaron tres horas.", "de": "In letzter Zeit sind sie viel gelaufen; am Sonntag sind sie drei Stunden gelaufen.", "form": "caminaron", "verb": "caminar", "tense": "indef", "person": 5},
+  {"es": "¿Has visto mis llaves? —No, no las he visto.", "de": "Hast du meine Schlüssel gesehen? – Nein, ich habe sie nicht gesehen.", "form": "las", "hint": "sie (direktes Objekt, feminin Plural)"},
+  {"es": "Esta mañana me he caído en la escalera.", "de": "Heute Morgen bin ich auf der Treppe hingefallen.", "form": "me", "hint": "Reflexivpronomen (yo) von caerse"},
+  {"es": "Me duelen los pies porque he caminado mucho.", "de": "Mir tun die Füße weh, weil ich viel gelaufen bin.", "form": "duelen", "hint": "doler, Präsens (Subjekt: los pies)"},
+  {"es": "A Marta le duele la garganta desde esta mañana.", "de": "Marta tut seit heute Morgen der Hals weh.", "form": "le", "hint": "ihr (indirektes Objekt zu: a Marta)"},
+  {"es": "Acabo de llegar del gimnasio y estoy agotado.", "de": "Ich bin gerade vom Fitnessstudio gekommen und bin erschöpft.", "form": "Acabo de", "hint": "gerade eben etwas getan haben (yo), + Infinitiv"}
+ ],
+ "dialog": {
+  "title": "Der erste Tag im Fitnessstudio",
+  "lines": [
+   {"who": "Lucía", "es": "Hola, Daniel. ¿Has entrenado alguna vez en un gimnasio?", "de": "Hallo, Daniel. Hast du schon einmal in einem Fitnessstudio trainiert?"},
+   {"who": "Daniel", "es": "Sí, pero últimamente no he hecho mucho ejercicio.", "de": "Ja, aber in letzter Zeit habe ich nicht viel Sport gemacht."},
+   {"who": "Lucía", "es": "¿Qué deportes has probado hasta ahora?", "de": "Welche Sportarten hast du bisher ausprobiert?"},
+   {"who": "Daniel", "es": "He jugado al fútbol muchas veces y de niño nadaba.", "de": "Ich habe oft Fußball gespielt, und als Kind bin ich geschwommen."},
+   {"who": "Lucía", "es": "¿Y has escalado alguna vez?", "de": "Und bist du schon einmal geklettert?"},
+   {"who": "Daniel", "es": "No, jamás. Tampoco he levantado pesas en mi vida.", "de": "Nein, noch nie. Ich habe auch in meinem ganzen Leben keine Gewichte gehoben."},
+   {"who": "Lucía", "es": "No pasa nada. ¿Te has roto algún hueso?", "de": "Das macht nichts. Hast du dir schon einmal einen Knochen gebrochen?"},
+   {"who": "Daniel", "es": "Sí, hace dos años me rompí el tobillo jugando al fútbol.", "de": "Ja, vor zwei Jahren habe ich mir beim Fußballspielen den Knöchel gebrochen."},
+   {"who": "Lucía", "es": "Entiendo. ¿Y hoy te duele algo?", "de": "Verstehe. Und tut dir heute etwas weh?"},
+   {"who": "Daniel", "es": "Me duelen un poco la cintura y el codo derecho.", "de": "Mir tun die Taille und der rechte Ellbogen ein bisschen weh."},
+   {"who": "Lucía", "es": "¿Has cargado algo pesado esta semana?", "de": "Hast du diese Woche etwas Schweres getragen?"},
+   {"who": "Daniel", "es": "Sí, acabo de mudarme y he cargado muchas cajas.", "de": "Ja, ich bin gerade umgezogen und habe viele Kisten geschleppt."},
+   {"who": "Lucía", "es": "Entonces hoy vamos a estirar los músculos y caminar un poco.", "de": "Dann dehnen wir heute die Muskeln und gehen ein bisschen zu Fuß."},
+   {"who": "Daniel", "es": "Perfecto. Todavía no he visto las máquinas. ¿Dónde están?", "de": "Perfekt. Ich habe die Geräte noch nicht gesehen. Wo sind sie?"}
+  ],
+  "questions": [
+   {"q": "Welche Sportarten hat Daniel schon gemacht?", "options": ["Fußball und Schwimmen", "Klettern und Gewichtheben", "Tennis und Skifahren"], "answer": "Fußball und Schwimmen"},
+   {"q": "Was ist Daniel vor zwei Jahren passiert?", "options": ["Er hat sich den Ellbogen gebrochen.", "Er hat sich den Knöchel gebrochen.", "Er ist nach Madrid gezogen."], "answer": "Er hat sich den Knöchel gebrochen."},
+   {"q": "Was tut Daniel heute weh?", "options": ["Der Knöchel und das Knie", "Der Rücken und der Hals", "Die Taille und der rechte Ellbogen"], "answer": "Die Taille und der rechte Ellbogen"},
+   {"q": "Warum hat Daniel diese Woche viele Kisten getragen?", "options": ["Weil er im Fitnessstudio arbeitet.", "Weil er gerade umgezogen ist.", "Weil er einem Freund geholfen hat."], "answer": "Weil er gerade umgezogen ist."}
+  ]
+ }
+}

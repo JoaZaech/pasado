@@ -1,0 +1,174 @@
+{
+ "n": 15,
+ "title": "Kochen, Rezepte und Restaurant: Anweisungen geben",
+ "es": "Manos a la obra",
+ "level": "B1",
+ "goals": [
+  "Ich kann jemandem Schritt für Schritt erklären, wie man etwas zubereitet.",
+  "Ich kann Anweisungen und Bitten in der tú-, usted- und ustedes-Form geben.",
+  "Ich kann im Restaurant bestellen, nachfragen und reklamieren.",
+  "Ich kann Abläufe mit Adverbien und Reihenfolgewörtern gliedern."
+ ],
+ "tenses": ["imp"],
+ "uses": [],
+ "grammar": [
+  {
+   "title": "Imperativo afirmativo: tú, usted und ustedes",
+   "html": "<p>Mit dem bejahten Imperativ gibst du Anweisungen, Bitten und Ratschläge: im Rezept, im Restaurant, im Alltag. Mit <i>por favor</i> klingt er völlig normal und nicht unhöflich. In Lateinamerika brauchst du drei Formen: <b>tú</b> (eine Person, vertraut), <b>usted</b> (eine Person, höflich) und <b>ustedes</b> (mehrere Personen).</p><table><tr><th></th><th>tú</th><th>usted</th><th>ustedes</th></tr><tr><td>mezclar</td><td><b>mezcla</b></td><td><b>mezcle</b></td><td><b>mezclen</b></td></tr><tr><td>comer</td><td><b>come</b></td><td><b>coma</b></td><td><b>coman</b></td></tr><tr><td>añadir</td><td><b>añade</b></td><td><b>añada</b></td><td><b>añadan</b></td></tr></table><p>Die tú-Form ist gleich der 3. Person Singular im Präsens, mit allen Stammwechseln: <i>calienta, hierve, sirve, revuelve</i>. Für usted und ustedes nimmst du die yo-Form im Präsens, streichst das -o und tauschst den Vokal: -ar bekommt <b>-e / -en</b>, -er und -ir bekommen <b>-a / -an</b>. Deshalb: pongo, <b>ponga</b>; traigo, <b>traiga</b>; vengo, <b>vengan</b>; hago, <b>haga</b>; digo, <b>diga</b>. Ganz unregelmäßig sind <b>vaya</b> (ir), <b>sea</b> (ser) und <b>dé</b> (dar). Achte auf die Schreibung: <i>pique, pague, empiece</i>.</p><h3>Acht unregelmäßige tú-Formen</h3><p>decir: <b>di</b>, hacer: <b>haz</b>, ir: <b>ve</b>, poner: <b>pon</b>, salir: <b>sal</b>, ser: <b>sé</b>, tener: <b>ten</b>, venir: <b>ven</b>.</p><ul><li><i>Pon la olla en la estufa.</i> Stell den Topf auf den Herd.</li><li><i>Ten cuidado con el cuchillo.</i> Pass auf mit dem Messer.</li><li><i>Traiga otra cuchara, por favor.</i> Bringen Sie bitte noch einen Löffel.</li><li><i>Pelen las papas y hiérvanlas.</i> Schält die Kartoffeln und kocht sie.</li></ul><p><b>Typische Fehler:</b> Das Subjektpronomen bleibt weg (nicht <i>pon tú</i>). Die usted-Form endet anders als das Präsens: <i>usted habla</i> ist eine Aussage, <i>hable</i> die Aufforderung. In diesem Kurs gibt es kein vosotros: Für „ihr“ gilt immer die ustedes-Form.</p>"
+  },
+  {
+   "title": "Angehängte Pronomen und Akzent: pásamela, dígame, siéntense",
+   "html": "<p>Beim bejahten Imperativ stehen alle Pronomen <b>hinter</b> dem Verb und werden mit ihm zu einem Wort zusammengeschrieben. Das gilt für Objektpronomen (me, te, lo, la, le, nos, los, las, les) und für Reflexivpronomen (te, se).</p><ul><li><i>Prueba la salsa.</i> wird zu <i><b>Pruébala</b>.</i> Probier sie.</li><li><i><b>Dígame</b>, ¿qué desea?</i> Sagen Sie (mir), was wünschen Sie?</li><li><i><b>Siéntate</b> aquí. <b>Siéntense</b>, por favor.</i> Setz dich hierher. Setzen Sie sich / setzt euch bitte.</li><li><i>¿La sal? <b>Pásamela</b>.</i> Das Salz? Reich es mir.</li><li><i><b>Tráigale</b> un tenedor al niño.</i> Bringen Sie dem Kind eine Gabel.</li></ul><h3>Reihenfolge</h3><p>Wie immer steht zuerst das indirekte, dann das direkte Objekt: <i>pása<b>me</b><b>la</b></i> (mir + sie). Aus le/les vor lo, la, los, las wird <b>se</b>: <i>dáselo</i> (gib es ihm), <i>sírvanselas</i> (servieren Sie sie ihnen).</p><h3>Akzent</h3><p>Die Betonung bleibt dort, wo sie ohne Pronomen war. Weil das Wort länger wird, musst du sie fast immer mit einem Akzent markieren: <i>pasa, <b>pá</b>same, <b>pá</b>samela; lava, <b>lá</b>valas; corte, <b>cór</b>telo</i>. Nur einsilbige Formen mit einem einzigen Pronomen bleiben ohne Akzent: <i>ponlo, dime, hazlo, dame</i>. Mit zwei Pronomen aber: <i><b>pón</b>telo, <b>dí</b>melo, <b>dá</b>melo</i>.</p><p><b>Typische Fehler:</b> Deutsche stellen das Pronomen gern davor (<i>me pasa la sal</i> ist eine Aussage: Er reicht mir das Salz) oder schreiben getrennt (<i>pasa me</i>). Reflexive Verben brauchen ihr Pronomen auch im Imperativ: <i>lávate las manos</i>, nicht <i>lava las manos</i>. Beim verneinten Imperativ (Einheit 16) steht das Pronomen dagegen vor dem Verb.</p>"
+  },
+  {
+   "title": "Wie und in welcher Reihenfolge: Adverbien auf -mente, primero ... por último, se in Rezepten",
+   "html": "<h3>Adverbien auf -mente</h3><p>Aus einem Adjektiv machst du ein Adverb, indem du <b>-mente</b> an die <b>weibliche</b> Form hängst: lento, lenta, <b>lentamente</b>; rápido, <b>rápidamente</b>; cuidadoso, <b>cuidadosamente</b>. Adjektive auf -e oder Konsonant bleiben unverändert: fácil, <b>fácilmente</b>; suave, <b>suavemente</b>. Ein Akzent des Adjektivs bleibt erhalten. Stehen zwei solche Adverbien nebeneinander, bekommt nur das letzte die Endung: <i>lenta y cuidadosamente</i>.</p><p>Sehr häufig sind kurze Adverbien und Wendungen: <b>bien</b>, <b>mal</b>, <b>despacio</b>, <b>así</b>, <b>con cuidado</b>, <b>poco a poco</b>, <b>a fuego lento</b>. Zu bueno und malo gehören die Adverbien bien und mal: <i>Mezcla <b>bien</b></i>, nie <i>mezcla bueno</i>.</p><h3>Schritte gliedern</h3><p><b>primero</b> (zuerst), <b>luego / después</b> (dann, danach), <b>a continuación</b> (anschließend), <b>por último</b> (zuletzt).</p><ul><li><i>Primero pica la cebolla.</i> Zuerst hack die Zwiebel.</li><li><i>Luego fríela a fuego lento.</i> Dann brate sie bei schwacher Hitze.</li><li><i>A continuación, agrega los tomates poco a poco.</i> Gib anschließend nach und nach die Tomaten dazu.</li><li><i>Por último, revuelve todo cuidadosamente.</i> Zum Schluss rühr alles vorsichtig um.</li></ul><h3>se in Rezepten</h3><p>Geschriebene Rezepte verwenden oft <b>se + Verb</b> statt des Imperativs, auf Deutsch „man“ oder Passiv. Das Verb richtet sich nach dem Nomen: <i><b>Se pela</b> la papa</i> (Man schält die Kartoffel), aber <i><b>se pelan</b> las papas</i> und <i><b>se añaden</b> dos huevos</i>.</p><p><b>Typische Fehler:</b> -mente an die männliche Form hängen (<i>lentomente</i>), Adjektiv statt Adverb benutzen (<i>habla lento</i> hört man umgangssprachlich, sicherer ist <i>despacio</i> oder <i>lentamente</i>) und bei se den Plural vergessen.</p>"
+  }
+ ],
+ "vocab": [
+  {
+   "topic": "u15-cocinar",
+   "title": "Verben: Kochen und Zubereiten",
+   "kind": "verb",
+   "items": [
+    {"es": "hervir", "de": "kochen, sieden (lassen)", "ex": "Hierve el agua con un poco de sal.", "exDe": "Koch das Wasser mit etwas Salz auf.", "w": "Hierve"},
+    {"es": "freír", "de": "braten, frittieren", "ex": "Fríe la cebolla en aceite caliente.", "exDe": "Brate die Zwiebel in heißem Öl an.", "w": "Fríe"},
+    {"es": "asar", "de": "grillen, (im Ofen) braten", "ex": "Ayer asamos carne en el jardín.", "exDe": "Gestern haben wir im Garten Fleisch gegrillt.", "w": "asamos"},
+    {"es": "hornear", "de": "backen", "ex": "Mi abuela horneaba pan todos los domingos.", "exDe": "Meine Großmutter backte jeden Sonntag Brot.", "w": "horneaba"},
+    {"es": "cocer", "de": "kochen, garen", "ex": "Cocí las papas durante veinte minutos.", "exDe": "Ich habe die Kartoffeln zwanzig Minuten lang gekocht.", "w": "Cocí"},
+    {"es": "picar", "de": "hacken, klein schneiden", "ex": "Pica el ajo muy fino, por favor.", "exDe": "Hack den Knoblauch bitte sehr fein.", "w": "Pica", "alt": "picar bedeutet auch: scharf sein (el chile pica) und stechen, jucken"},
+    {"es": "pelar", "de": "schälen", "ex": "Primero pelen las papas y las zanahorias.", "exDe": "Schält zuerst die Kartoffeln und die Karotten.", "w": "pelen"},
+    {"es": "rallar", "de": "reiben, raspeln", "ex": "Rallé queso para la pasta.", "exDe": "Ich habe Käse für die Pasta gerieben.", "w": "Rallé"},
+    {"es": "mezclar", "de": "mischen, vermengen", "ex": "Mezcle la harina con los huevos.", "exDe": "Vermengen Sie das Mehl mit den Eiern.", "w": "Mezcle"},
+    {"es": "batir", "de": "schlagen, verquirlen", "ex": "Batí los huevos con un tenedor.", "exDe": "Ich habe die Eier mit einer Gabel verquirlt.", "w": "Batí"},
+    {"es": "añadir", "de": "hinzufügen, dazugeben", "ex": "Añade sal y un poco de limón.", "exDe": "Gib Salz und etwas Zitrone dazu.", "w": "Añade"},
+    {"es": "agregar", "de": "hinzufügen, dazugeben", "ex": "Agregué demasiado chile a la salsa.", "exDe": "Ich habe zu viel Chili in die Soße gegeben.", "w": "Agregué", "alt": "in Lateinamerika häufiger als añadir"},
+    {"es": "calentar", "de": "erhitzen, aufwärmen", "ex": "Calienta el aceite en la sartén.", "exDe": "Erhitze das Öl in der Pfanne.", "w": "Calienta"},
+    {"es": "enfriar", "de": "abkühlen (lassen), kühlen", "ex": "Dejé enfriar el pastel antes de cortarlo.", "exDe": "Ich ließ den Kuchen abkühlen, bevor ich ihn anschnitt.", "w": "enfriar"},
+    {"es": "servir", "de": "servieren, auftragen", "ex": "Sirvieron la sopa bien caliente.", "exDe": "Sie servierten die Suppe schön heiß.", "w": "Sirvieron"},
+    {"es": "revolver", "de": "umrühren", "ex": "Revuelve la salsa con una cuchara.", "exDe": "Rühr die Soße mit einem Löffel um.", "w": "Revuelve", "alt": "in Spanien eher: remover"},
+    {"es": "tostar", "de": "toasten, rösten", "ex": "Tosté el pan y le puse mantequilla.", "exDe": "Ich habe das Brot getoastet und Butter daraufgestrichen.", "w": "Tosté"},
+    {"es": "exprimir", "de": "auspressen", "ex": "Exprime dos limones sobre el aguacate.", "exDe": "Press zwei Zitronen über der Avocado aus.", "w": "Exprime"},
+    {"es": "licuar", "de": "(im Mixer) pürieren, mixen", "ex": "Ayer licuamos los tomates con ajo y cebolla.", "exDe": "Gestern haben wir die Tomaten mit Knoblauch und Zwiebel püriert.", "w": "licuamos", "alt": "Lateinamerika; in Spanien: triturar"},
+    {"es": "tapar", "de": "zudecken, abdecken", "ex": "Tapa la olla y espera diez minutos.", "exDe": "Deck den Topf zu und warte zehn Minuten.", "w": "Tapa"},
+    {"es": "echar", "de": "hineingeben, hineintun, schütten", "ex": "Le eché mucha sal a la sopa.", "exDe": "Ich habe viel Salz in die Suppe getan.", "w": "eché"},
+    {"es": "medir", "de": "messen, abmessen", "ex": "Mide bien el arroz y el agua.", "exDe": "Miss den Reis und das Wasser genau ab.", "w": "Mide"},
+    {"es": "pesar", "de": "wiegen", "ex": "Pesé la harina: eran doscientos gramos.", "exDe": "Ich habe das Mehl gewogen: Es waren zweihundert Gramm.", "w": "Pesé"},
+    {"es": "oler", "de": "riechen", "ex": "La cocina olía a pan recién hecho.", "exDe": "Die Küche roch nach frisch gebackenem Brot.", "w": "olía"}
+   ]
+  },
+  {
+   "topic": "u15-mesa",
+   "title": "Küche, Tisch, Gerichte und Restaurant",
+   "kind": "noun",
+   "items": [
+    {"es": "el tenedor", "de": "die Gabel", "ex": "El tenedor se cayó al suelo.", "exDe": "Die Gabel ist auf den Boden gefallen.", "w": "tenedor"},
+    {"es": "el cuchillo", "de": "das Messer", "ex": "Ten cuidado, ese cuchillo corta muy bien.", "exDe": "Pass auf, dieses Messer schneidet sehr gut.", "w": "cuchillo"},
+    {"es": "la cuchara", "de": "der Löffel", "ex": "Tráigame una cuchara para la sopa, por favor.", "exDe": "Bringen Sie mir bitte einen Löffel für die Suppe.", "w": "cuchara"},
+    {"es": "la servilleta", "de": "die Serviette", "ex": "Pásame una servilleta, por favor.", "exDe": "Reich mir bitte eine Serviette.", "w": "servilleta"},
+    {"es": "la taza", "de": "die Tasse", "ex": "Rompí mi taza favorita esta mañana.", "exDe": "Ich habe heute Morgen meine Lieblingstasse zerbrochen.", "w": "taza"},
+    {"es": "la copa", "de": "das (Stiel-)Glas, das Weinglas", "ex": "Pedimos dos copas de vino tinto.", "exDe": "Wir haben zwei Gläser Rotwein bestellt.", "w": "copas"},
+    {"es": "la jarra", "de": "der Krug, die Karaffe", "ex": "Pon la jarra de agua en la mesa.", "exDe": "Stell den Wasserkrug auf den Tisch.", "w": "jarra"},
+    {"es": "la olla", "de": "der (Koch-)Topf", "ex": "Puse el pollo en una olla grande.", "exDe": "Ich habe das Hähnchen in einen großen Topf gegeben.", "w": "olla"},
+    {"es": "la sartén", "de": "die Pfanne", "ex": "Calienta bien la sartén antes de freír.", "exDe": "Erhitze die Pfanne gut, bevor du brätst.", "w": "sartén", "alt": "in Teilen Lateinamerikas auch: el sartén"},
+    {"es": "la tapa", "de": "der Deckel", "ex": "No encontraba la tapa de la olla.", "exDe": "Ich fand den Deckel des Topfes nicht.", "w": "tapa", "alt": "in Spanien außerdem: las tapas (kleine Häppchen zum Getränk)"},
+    {"es": "la receta", "de": "das (Koch-)Rezept", "ex": "Mi abuela me dio la receta del guacamole.", "exDe": "Meine Großmutter hat mir das Guacamole-Rezept gegeben.", "w": "receta"},
+    {"es": "el ingrediente", "de": "die Zutat", "ex": "Compré todos los ingredientes en el mercado.", "exDe": "Ich habe alle Zutaten auf dem Markt gekauft.", "w": "ingredientes"},
+    {"es": "la porción", "de": "die Portion", "ex": "Las porciones eran enormes en ese restaurante.", "exDe": "Die Portionen waren riesig in diesem Restaurant.", "w": "porciones"},
+    {"es": "el menú", "de": "die Speisekarte, das Menü", "ex": "¿Nos trae el menú, por favor?", "exDe": "Bringen Sie uns bitte die Speisekarte?", "w": "menú", "alt": "in Spanien heißt die Speisekarte meist la carta"},
+    {"es": "el plato fuerte", "de": "das Hauptgericht", "ex": "De plato fuerte pedí pescado con arroz.", "exDe": "Als Hauptgericht habe ich Fisch mit Reis bestellt.", "w": "plato fuerte", "alt": "in Spanien: el segundo (plato) oder el plato principal"},
+    {"es": "la guarnición", "de": "die Beilage", "ex": "La carne venía con una guarnición de verduras.", "exDe": "Das Fleisch kam mit einer Gemüsebeilage.", "w": "guarnición"},
+    {"es": "la bebida", "de": "das Getränk", "ex": "Las bebidas no estaban incluidas en el precio.", "exDe": "Die Getränke waren nicht im Preis inbegriffen.", "w": "bebidas"},
+    {"es": "la propina", "de": "das Trinkgeld", "ex": "Le dejamos una buena propina al mesero.", "exDe": "Wir haben dem Kellner ein gutes Trinkgeld gegeben.", "w": "propina"},
+    {"es": "el sabor", "de": "der Geschmack", "ex": "Esta salsa tiene un sabor muy fuerte.", "exDe": "Diese Soße hat einen sehr kräftigen Geschmack.", "w": "sabor"},
+    {"es": "el olor", "de": "der Geruch", "ex": "Me encanta el olor a café recién hecho.", "exDe": "Ich liebe den Geruch von frisch gekochtem Kaffee.", "w": "olor"},
+    {"es": "la salsa", "de": "die Soße", "ex": "Prueba la salsa: ¿le falta sal?", "exDe": "Probier die Soße: Fehlt ihr Salz?", "w": "salsa"},
+    {"es": "el caldo", "de": "die Brühe", "ex": "Cuando estaba enfermo, tomaba caldo de pollo.", "exDe": "Wenn ich krank war, trank ich Hühnerbrühe.", "w": "caldo"},
+    {"es": "la dieta", "de": "die Diät, die Ernährungsweise", "ex": "El año pasado hice una dieta muy estricta.", "exDe": "Letztes Jahr habe ich eine sehr strenge Diät gemacht.", "w": "dieta"},
+    {"es": "la vitamina", "de": "das Vitamin", "ex": "Las naranjas tienen mucha vitamina C.", "exDe": "Orangen haben viel Vitamin C.", "w": "vitamina"}
+   ]
+  },
+  {
+   "topic": "u15-instrucciones",
+   "title": "Reihenfolge, Art und Weise, Restaurantformeln",
+   "kind": "other",
+   "items": [
+    {"es": "primero", "de": "zuerst", "ex": "Primero lava bien los tomates.", "exDe": "Wasch zuerst die Tomaten gründlich.", "w": "Primero"},
+    {"es": "a continuación", "de": "anschließend, als Nächstes", "ex": "A continuación, añade la cebolla picada.", "exDe": "Gib anschließend die gehackte Zwiebel dazu.", "w": "A continuación"},
+    {"es": "por último", "de": "zuletzt, zum Schluss", "ex": "Por último, sirve los tacos con limón.", "exDe": "Servier zum Schluss die Tacos mit Limette.", "w": "Por último"},
+    {"es": "poco a poco", "de": "nach und nach", "ex": "Agrega el agua poco a poco.", "exDe": "Gib das Wasser nach und nach dazu.", "w": "poco a poco"},
+    {"es": "con cuidado", "de": "vorsichtig", "ex": "Corté el aguacate con cuidado.", "exDe": "Ich habe die Avocado vorsichtig aufgeschnitten.", "w": "con cuidado"},
+    {"es": "a fuego lento", "de": "bei schwacher Hitze", "ex": "Cocinó la salsa a fuego lento una hora.", "exDe": "Er kochte die Soße eine Stunde bei schwacher Hitze.", "w": "a fuego lento"},
+    {"es": "al gusto", "de": "nach Geschmack", "ex": "Añade sal y chile al gusto.", "exDe": "Gib Salz und Chili nach Geschmack dazu.", "w": "al gusto"},
+    {"es": "de inmediato", "de": "sofort, umgehend", "ex": "El mesero nos trajo el menú de inmediato.", "exDe": "Der Kellner brachte uns sofort die Speisekarte.", "w": "de inmediato"},
+    {"es": "despacio", "de": "langsam", "ex": "Habla más despacio, por favor.", "exDe": "Sprich bitte langsamer.", "w": "despacio"},
+    {"es": "rápidamente", "de": "schnell", "ex": "La cebolla se quemó rápidamente.", "exDe": "Die Zwiebel ist schnell angebrannt.", "w": "rápidamente"},
+    {"es": "lentamente", "de": "langsam", "ex": "Revuelve la sopa lentamente.", "exDe": "Rühr die Suppe langsam um.", "w": "lentamente"},
+    {"es": "completamente", "de": "vollständig, ganz", "ex": "El pollo no estaba completamente cocido.", "exDe": "Das Hähnchen war nicht ganz durch.", "w": "completamente"},
+    {"es": "bien", "de": "gut (Adverb)", "ex": "Mezcla bien todos los ingredientes.", "exDe": "Vermenge alle Zutaten gut.", "w": "bien"},
+    {"es": "mal", "de": "schlecht (Adverb)", "ex": "Ayer comimos muy mal en ese restaurante.", "exDe": "Gestern haben wir in diesem Restaurant sehr schlecht gegessen.", "w": "mal"},
+    {"es": "así", "de": "so, auf diese Weise", "ex": "Mira, hazlo así, con el cuchillo.", "exDe": "Schau, mach es so, mit dem Messer.", "w": "así"},
+    {"es": "otra vez", "de": "noch einmal, schon wieder", "ex": "Olvidé la sal otra vez.", "exDe": "Ich habe schon wieder das Salz vergessen.", "w": "otra vez"},
+    {"es": "por separado", "de": "getrennt, separat", "ex": "Freí la carne y las verduras por separado.", "exDe": "Ich habe das Fleisch und das Gemüse getrennt gebraten.", "w": "por separado"},
+    {"es": "a la vez", "de": "gleichzeitig", "ex": "Hice la salsa y el arroz a la vez.", "exDe": "Ich habe die Soße und den Reis gleichzeitig gemacht.", "w": "a la vez"},
+    {"es": "¡buen provecho!", "de": "Guten Appetit!", "ex": "Aquí tienen sus tacos. ¡Buen provecho!", "exDe": "Hier sind Ihre Tacos. Guten Appetit!", "w": "Buen provecho", "alt": "in Spanien meist: ¡que aproveche!"},
+    {"es": "para llevar", "de": "zum Mitnehmen", "ex": "Pedimos dos empanadas para llevar.", "exDe": "Wir haben zwei Empanadas zum Mitnehmen bestellt.", "w": "para llevar"},
+    {"es": "¿qué me recomienda?", "de": "Was empfehlen Sie mir?", "ex": "No conozco estos platos. ¿Qué me recomienda?", "exDe": "Ich kenne diese Gerichte nicht. Was empfehlen Sie mir?", "w": "Qué me recomienda"},
+    {"es": "¿me trae la cuenta?", "de": "Bringen Sie mir die Rechnung?", "ex": "Ya terminamos. ¿Me trae la cuenta, por favor?", "exDe": "Wir sind fertig. Bringen Sie mir bitte die Rechnung?", "w": "Me trae la cuenta"},
+    {"es": "de tomar", "de": "zu trinken (bei der Bestellung)", "ex": "De tomar, quiero un jugo de naranja.", "exDe": "Zu trinken möchte ich einen Orangensaft.", "w": "De tomar", "alt": "in Spanien: de beber / para beber"},
+    {"es": "término medio", "de": "medium (gebraten)", "ex": "Pedí la carne término medio.", "exDe": "Ich habe das Fleisch medium bestellt.", "w": "término medio", "alt": "in Spanien: al punto"}
+   ]
+  }
+ ],
+ "sentences": [
+  {"es": "Pon la olla en la estufa, por favor.", "de": "Stell bitte den Topf auf den Herd.", "form": "Pon", "verb": "poner", "tense": "imp", "person": 1},
+  {"es": "Haz la salsa con tomates maduros.", "de": "Mach die Soße mit reifen Tomaten.", "form": "Haz", "verb": "hacer", "tense": "imp", "person": 1},
+  {"es": "Señor, venga por aquí, su mesa está lista.", "de": "Kommen Sie hier entlang, mein Herr, Ihr Tisch ist fertig.", "form": "venga", "verb": "venir", "tense": "imp", "person": 2},
+  {"es": "Chicos, tengan cuidado con ese cuchillo.", "de": "Kinder, passt auf mit diesem Messer.", "form": "tengan", "verb": "tener", "tense": "imp", "person": 5},
+  {"es": "Ve al mercado y compra aguacates.", "de": "Geh zum Markt und kauf Avocados.", "form": "Ve", "verb": "ir", "tense": "imp", "person": 1},
+  {"es": "Sal de la cocina, que estoy friendo cebolla.", "de": "Geh aus der Küche, ich brate gerade Zwiebeln.", "form": "Sal", "verb": "salir", "tense": "imp", "person": 1},
+  {"es": "Di la verdad: ¿te gustó mi sopa?", "de": "Sag die Wahrheit: Hat dir meine Suppe geschmeckt?", "form": "Di", "verb": "decir", "tense": "imp", "person": 1},
+  {"es": "Sé paciente, la carne todavía está cruda.", "de": "Sei geduldig, das Fleisch ist noch roh.", "form": "Sé", "verb": "ser", "tense": "imp", "person": 1},
+  {"es": "Mesero, traiga otra jarra de agua, por favor.", "de": "Herr Ober, bringen Sie bitte noch einen Krug Wasser.", "form": "traiga", "verb": "traer", "tense": "imp", "person": 2},
+  {"es": "Siéntense, por favor, la cena ya está lista.", "de": "Setzt euch bitte, das Abendessen ist schon fertig.", "form": "Siéntense", "verb": "sentarse", "tense": "imp", "person": 5},
+  {"es": "Siéntate aquí y prueba el guacamole.", "de": "Setz dich hierher und probier die Guacamole.", "form": "Siéntate", "verb": "sentarse", "tense": "imp", "person": 1},
+  {"es": "Sirvan el plato fuerte con una guarnición de arroz.", "de": "Serviert das Hauptgericht mit Reis als Beilage.", "form": "Sirvan", "verb": "servir", "tense": "imp", "person": 5},
+  {"es": "Primero lávense las manos y después piquen la cebolla.", "de": "Wascht euch zuerst die Hände und hackt danach die Zwiebel.", "form": "lávense", "verb": "lavarse", "tense": "imp", "person": 5},
+  {"es": "Señora, espere un momento, ya le traigo el menú.", "de": "Warten Sie einen Moment, ich bringe Ihnen gleich die Speisekarte.", "form": "espere", "verb": "esperar", "tense": "imp", "person": 2},
+  {"es": "Pida el plato del día, señor, siempre es muy rico.", "de": "Bestellen Sie das Tagesgericht, es ist immer sehr lecker.", "form": "Pida", "verb": "pedir", "tense": "imp", "person": 2},
+  {"es": "Empiecen sin mí, voy a llegar tarde a la cena.", "de": "Fangt ohne mich an, ich komme zu spät zum Abendessen.", "form": "Empiecen", "verb": "empezar", "tense": "imp", "person": 5},
+  {"es": "Vuelve a la cocina, ¡la sartén está en el fuego!", "de": "Geh zurück in die Küche, die Pfanne steht auf dem Feuer!", "form": "Vuelve", "verb": "volver", "tense": "imp", "person": 1},
+  {"es": "¿La sal? Pásamela, por favor.", "de": "Das Salz? Reich es mir bitte.", "form": "Pásamela", "hint": "pasar, Imperativ (tú) + mir + sie (la sal), ein Wort"},
+  {"es": "Dígame, ¿qué me recomienda de plato fuerte?", "de": "Sagen Sie, was empfehlen Sie mir als Hauptgericht?", "form": "Dígame", "hint": "decir, Imperativ (usted) + mir, ein Wort"},
+  {"es": "Este ceviche está delicioso, señor: pruébelo.", "de": "Dieses Ceviche ist köstlich, mein Herr: Probieren Sie es.", "form": "pruébelo", "hint": "probar, Imperativ (usted) + es (el ceviche), ein Wort"},
+  {"es": "Las papas están sucias: lávalas antes de pelarlas.", "de": "Die Kartoffeln sind schmutzig: Wasch sie, bevor du sie schälst.", "form": "lávalas", "hint": "lavar, Imperativ (tú) + sie (las papas), ein Wort"},
+  {"es": "Los niños tienen hambre: denles un poco de pan.", "de": "Die Kinder haben Hunger: Gebt ihnen ein bisschen Brot.", "form": "denles", "hint": "dar, Imperativ (ustedes) + ihnen, ein Wort"},
+  {"es": "Corta el aguacate cuidadosamente, ese cuchillo es peligroso.", "de": "Schneide die Avocado vorsichtig, dieses Messer ist gefährlich.", "form": "cuidadosamente", "hint": "vorsichtig (Adverb auf -mente, von cuidadoso)"},
+  {"es": "Mezcla todo y por último añade el limón.", "de": "Vermenge alles und gib zuletzt die Limette dazu.", "form": "por último", "hint": "zuletzt (Reihenfolge, zwei Wörter, mit por)"}
+ ],
+ "dialog": {
+  "title": "Guacamole per Videoanruf",
+  "lines": [
+   {"who": "Lupita", "es": "¿Listo, Jonas? Primero lávate las manos y saca los aguacates.", "de": "Bereit, Jonas? Wasch dir zuerst die Hände und hol die Avocados heraus."},
+   {"who": "Jonas", "es": "Listo. ¿Y ahora qué hago con los aguacates?", "de": "Fertig. Und was mache ich jetzt mit den Avocados?"},
+   {"who": "Lupita", "es": "Córtalos por la mitad con cuidado y sácales el hueso.", "de": "Schneide sie vorsichtig in der Mitte durch und nimm den Kern heraus."},
+   {"who": "Jonas", "es": "Hecho. Ahora los pongo en la licuadora, ¿verdad?", "de": "Erledigt. Jetzt gebe ich sie in den Mixer, oder?"},
+   {"who": "Lupita", "es": "¡No, espera! Ponlos en un tazón y aplástalos con un tenedor.", "de": "Nein, warte! Gib sie in eine Schüssel und zerdrück sie mit einer Gabel."},
+   {"who": "Jonas", "es": "Uy, perdón. ¿Y la cebolla? Ya la freí con mucho aceite.", "de": "Ups, Entschuldigung. Und die Zwiebel? Ich habe sie schon mit viel Öl gebraten."},
+   {"who": "Lupita", "es": "¡Ay, Jonas! La cebolla va cruda. Pica otra y añádela.", "de": "Ach, Jonas! Die Zwiebel kommt roh hinein. Hack eine neue und gib sie dazu."},
+   {"who": "Jonas", "es": "Está bien. También le eché azúcar, porque no encontré la sal.", "de": "In Ordnung. Ich habe auch Zucker hineingetan, weil ich das Salz nicht gefunden habe."},
+   {"who": "Lupita", "es": "¿Azúcar? Mejor empieza otra vez. Exprime un limón y agrega sal.", "de": "Zucker? Fang lieber noch einmal an. Press eine Limette aus und gib Salz dazu."},
+   {"who": "Jonas", "es": "De acuerdo. ¿Y las tortillas? Las metí al microondas diez minutos.", "de": "Einverstanden. Und die Tortillas? Ich habe sie zehn Minuten in die Mikrowelle gesteckt."},
+   {"who": "Lupita", "es": "¡Diez minutos! Sácalas ya y caliéntalas en la sartén, a fuego lento.", "de": "Zehn Minuten! Nimm sie sofort heraus und wärm sie in der Pfanne auf, bei schwacher Hitze."},
+   {"who": "Jonas", "es": "Listo. Dime la verdad: ¿se ve bien mi guacamole?", "de": "Fertig. Sag mir die Wahrheit: Sieht meine Guacamole gut aus?"},
+   {"who": "Lupita", "es": "Mmm... Hazme un favor: la próxima vez, ven a mi casa.", "de": "Hm ... Tu mir einen Gefallen: Komm nächstes Mal zu mir nach Hause."},
+   {"who": "Jonas", "es": "Trato hecho. Pero tú cocinas y yo llevo las bebidas.", "de": "Abgemacht. Aber du kochst und ich bringe die Getränke mit."}
+  ],
+  "questions": [
+   {"q": "Was soll Jonas als Erstes tun?", "options": ["Sich die Hände waschen", "Die Zwiebel braten", "Die Tortillas aufwärmen"], "answer": "Sich die Hände waschen"},
+   {"q": "Womit soll Jonas die Avocados zerdrücken?", "options": ["Im Mixer", "Mit einer Gabel", "Mit einem Löffel"], "answer": "Mit einer Gabel"},
+   {"q": "Was hat Jonas statt Salz in die Guacamole gegeben?", "options": ["Limettensaft", "Chili", "Zucker"], "answer": "Zucker"},
+   {"q": "Was schlägt Lupita am Ende vor?", "options": ["Dass sie zusammen ins Restaurant gehen", "Dass Jonas das nächste Mal zu ihr kommt", "Dass Jonas das Rezept noch einmal liest"], "answer": "Dass Jonas das nächste Mal zu ihr kommt"}
+  ]
+ }
+}

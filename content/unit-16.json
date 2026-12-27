@@ -1,0 +1,174 @@
+{
+ "n": 16,
+ "title": "Gesundheit, Arztbesuch und gute Ratschläge",
+ "es": "¡No te preocupes!",
+ "level": "B1",
+ "goals": [
+  "Ich kann beim Arzt Symptome und ihren Verlauf beschreiben.",
+  "Ich kann sagen, was jemand nicht tun soll, und Ratschläge für einen gesunden Lebensstil geben.",
+  "Ich kann ärztliche Anweisungen verstehen und weitergeben.",
+  "Ich kann in der Apotheke oder Notaufnahme das Nötige erfragen."
+ ],
+ "tenses": ["subj", "imp"],
+ "uses": [],
+ "grammar": [
+  {
+   "title": "Verneinter Imperativ und die Formen des Presente de subjuntivo",
+   "html": "<p>Wenn du sagst, was jemand <b>nicht</b> tun soll, reicht es nicht, <i>no</i> vor den bejahten Imperativ zu setzen. Der verneinte Imperativ wird immer mit <b>no + presente de subjuntivo</b> gebildet.</p><h3>Bildung: Die Endungen tauschen den Vokal</h3><p>Nimm die yo-Form des Präsens, streiche das <b>-o</b> und hänge bei Verben auf -ar ein <b>e</b>, bei Verben auf -er und -ir ein <b>a</b> an.</p><table><tr><th></th><th>tomar</th><th>comer</th><th>abrir</th></tr><tr><td>tú</td><td>no tom<b>es</b></td><td>no com<b>as</b></td><td>no abr<b>as</b></td></tr><tr><td>usted</td><td>no tom<b>e</b></td><td>no com<b>a</b></td><td>no abr<b>a</b></td></tr><tr><td>ustedes</td><td>no tom<b>en</b></td><td>no com<b>an</b></td><td>no abr<b>an</b></td></tr></table><p>Weil die yo-Form die Grundlage ist, bleibt ihre Unregelmäßigkeit erhalten: tengo – <b>no tengas</b>, hago – <b>no haga</b>, digo – <b>no digas</b>, pongo – <b>no pongan</b>, salgo – <b>no salgas</b>, vengo – <b>no vengan</b>, conozco – <b>no conozca</b>.</p><p>Sechs Verben musst du auswendig lernen: ser – <b>sea</b>, ir – <b>vaya</b>, estar – <b>esté</b>, dar – <b>dé</b>, saber – <b>sepa</b>, haber – <b>haya</b>.</p><ul><li><i>No fumes aquí, por favor.</i> – Rauch hier bitte nicht.</li><li><i>No coma nada frito esta semana.</i> – Essen Sie diese Woche nichts Frittiertes.</li><li><i>No salgas con esa tos.</i> – Geh mit diesem Husten nicht raus.</li><li><i>No vayan al trabajo con fiebre.</i> – Gehen Sie nicht mit Fieber zur Arbeit.</li><li><i>No sea terco, pida una cita.</i> – Seien Sie nicht stur, machen Sie einen Termin.</li></ul><p><b>Typische Fehler:</b> <i>no fuma</i> oder <i>no toma</i> als Verbot an eine Person, die du duzt – richtig ist <i>no fumes</i>, <i>no tomes</i>. Bei usted und ustedes ist die Form bejaht und verneint dieselbe (<i>tome – no tome</i>); nur bei tú gibt es zwei verschiedene Formen (<i>toma – no tomes</i>, <i>ven – no vengas</i>).</p>"
+  },
+  {
+   "title": "Wohin mit dem Pronomen? tómala – no la tomes",
+   "html": "<p>Beim Imperativ hängt die Stellung der Pronomen davon ab, ob der Satz bejaht oder verneint ist.</p><ul><li><b>Bejaht:</b> Die Pronomen werden an das Verb angehängt und mit ihm zusammengeschrieben. Meist braucht das Verb dann einen Akzent, damit die Betonung gleich bleibt: <b>tómala</b>, <b>siéntese</b>, <b>póntelas</b>.</li><li><b>Verneint:</b> Die Pronomen stehen einzeln zwischen <i>no</i> und dem Verb: <b>no la tomes</b>, <b>no se siente</b>, <b>no te las pongas</b>.</li></ul><table><tr><th>bejaht</th><th>verneint</th></tr><tr><td>Tómala ahora.</td><td>No la tomes ahora.</td></tr><tr><td>Preocúpate por tu salud.</td><td>No te preocupes.</td></tr><tr><td>Dígaselo al doctor.</td><td>No se lo diga al doctor.</td></tr><tr><td>Levántense despacio.</td><td>No se levanten todavía.</td></tr></table><p>Die Reihenfolge der Pronomen ändert sich nie: zuerst das Reflexivpronomen oder das indirekte Objekt, dann das direkte Objekt (<i>te las</i>, <i>se lo</i>, <i>me la</i>).</p><ul><li><i>¿La pastilla? Tómala con agua, no la tomes con leche.</i> – Die Tablette? Nimm sie mit Wasser, nimm sie nicht mit Milch.</li><li><i>No se preocupe, señora, no es grave.</i> – Machen Sie sich keine Sorgen, Señora, es ist nichts Ernstes.</li><li><i>Esa pomada no sirve, no te la pongas.</i> – Diese Salbe taugt nichts, trag sie nicht auf.</li><li><i>No le des jarabe al bebé.</i> – Gib dem Baby keinen Saft.</li></ul><p><b>Typische Fehler:</b> Deutsche stellen das Pronomen gern wie im Deutschen hinter das Verb (<i>no tomes la</i>, <i>no preocúpate</i>). Verneint steht es immer <b>davor</b> und getrennt. Vergiss bei reflexiven Verben das Pronomen nicht: <i>no preocupes</i> ist falsch, richtig ist <i>no te preocupes</i>.</p>"
+  },
+  {
+   "title": "Ratschläge ohne Subjuntivo und Beschwerden beschreiben",
+   "html": "<p>Ein Imperativ klingt schnell hart. Für freundliche Ratschläge gibt es Wendungen, auf die einfach ein <b>Infinitiv</b> folgt:</p><ul><li><b>Deberías</b> + Infinitiv: <i>Deberías dormir más.</i> – Du solltest mehr schlafen.</li><li><b>Es mejor</b> + Infinitiv: <i>Es mejor guardar reposo.</i> – Es ist besser, sich zu schonen.</li><li><b>Te recomiendo</b> + Infinitiv: <i>Te recomiendo ver a un especialista.</i> – Ich empfehle dir, zu einem Facharzt zu gehen.</li><li><b>Lo mejor es</b> + Infinitiv: <i>Lo mejor es pedir cita hoy.</i> – Am besten machst du heute einen Termin.</li><li><b>Tener que</b> (persönlich) und <b>hay que</b> (allgemein): <i>Tiene que tomar mucha agua.</i> – Sie müssen viel Wasser trinken. <i>Hay que lavar la herida.</i> – Man muss die Wunde waschen.</li></ul><h3>doler, molestar, sentirse</h3><p><b>Doler</b> und <b>molestar</b> funktionieren wie <i>gustar</i>: Der Körperteil ist das Subjekt, die Person steht als indirektes Objekt, und der Körperteil hat den Artikel statt eines Possessivs: <i>Me duele <b>la</b> cabeza. Le duel<b>en</b> los oídos. ¿Te molesta la luz?</i> <b>Sentirse</b> steht mit Adjektiv oder Adverb: <i>Me siento mal, me siento mareado.</i></p><h3>Die Krankengeschichte: drei Vergangenheiten</h3><ul><li><b>Perfecto</b> für den Zeitraum bis jetzt: <i>Hoy no he comido nada.</i> – Heute habe ich nichts gegessen.</li><li><b>Indefinido</b> für das einzelne Ereignis: <i>Anoche vomité dos veces.</i> – Letzte Nacht habe ich mich zweimal übergeben.</li><li><b>Imperfecto</b> für Zustand und Hintergrund: <i>Me dolía todo el cuerpo y tenía fiebre.</i> – Mir tat alles weh und ich hatte Fieber.</li></ul><p>Nach der Dauer fragt die Ärztin mit <i>¿Desde cuándo le duele?</i> – du antwortest mit <i>desde el sábado</i> oder <i>desde hace tres días</i>, das Verb bleibt im Präsens.</p><p><b>Typische Fehler:</b> <i>Mi cabeza duele</i> oder <i>me duele mi cabeza</i> statt <i>me duele la cabeza</i>; <i>deberías que dormir</i> oder <i>es mejor que guardar</i> statt des einfachen Infinitivs; <i>estoy mal</i> für „mir ist schlecht“ ist möglich, aber <i>me siento mal</i> ist beim Arzt üblicher.</p>"
+  }
+ ],
+ "vocab": [
+  {
+   "topic": "u16-salud",
+   "title": "Arzt, Krankheiten, Behandlung und Hygiene",
+   "kind": "noun",
+   "items": [
+    {"es": "la cita", "de": "der Termin", "ex": "Pedí una cita para el lunes.", "exDe": "Ich habe um einen Termin für Montag gebeten.", "w": "cita"},
+    {"es": "la consulta", "de": "die Sprechstunde, der Arztbesuch", "ex": "La consulta duró solo diez minutos.", "exDe": "Der Arztbesuch dauerte nur zehn Minuten.", "w": "consulta"},
+    {"es": "el consultorio", "de": "die Arztpraxis", "ex": "No llegues tarde al consultorio.", "exDe": "Komm nicht zu spät in die Praxis.", "w": "consultorio", "alt": "In Spanien meist: la consulta."},
+    {"es": "la clínica", "de": "die Klinik", "ex": "Mi hijo nació en una clínica privada.", "exDe": "Mein Sohn ist in einer Privatklinik geboren.", "w": "clínica"},
+    {"es": "la sala de espera", "de": "das Wartezimmer", "ex": "Había mucha gente en la sala de espera.", "exDe": "Im Wartezimmer waren viele Leute.", "w": "sala de espera"},
+    {"es": "el paciente", "de": "der Patient", "ex": "El paciente ya se siente mejor.", "exDe": "Der Patient fühlt sich schon besser.", "w": "paciente"},
+    {"es": "el especialista", "de": "der Facharzt", "ex": "Deberías ver a un especialista.", "exDe": "Du solltest zu einem Facharzt gehen.", "w": "especialista"},
+    {"es": "el seguro médico", "de": "die Krankenversicherung", "ex": "¿Tiene usted seguro médico?", "exDe": "Haben Sie eine Krankenversicherung?", "w": "seguro médico"},
+    {"es": "la receta médica", "de": "das (ärztliche) Rezept", "ex": "No vendemos antibióticos sin receta médica.", "exDe": "Wir verkaufen keine Antibiotika ohne Rezept.", "w": "receta médica"},
+    {"es": "la vacuna", "de": "die Impfung, der Impfstoff", "ex": "Ayer me pusieron la vacuna contra la gripe.", "exDe": "Gestern habe ich die Grippeimpfung bekommen.", "w": "vacuna"},
+    {"es": "la herida", "de": "die Wunde", "ex": "No toques la herida con las manos sucias.", "exDe": "Fass die Wunde nicht mit schmutzigen Händen an.", "w": "herida"},
+    {"es": "la alergia", "de": "die Allergie", "ex": "De niña tenía alergia a los gatos.", "exDe": "Als Kind hatte ich eine Katzenallergie.", "w": "alergia"},
+    {"es": "la tos", "de": "der Husten", "ex": "Llevo una semana con esta tos.", "exDe": "Ich habe diesen Husten seit einer Woche.", "w": "tos"},
+    {"es": "la infección", "de": "die Infektion, die Entzündung", "ex": "Tuve una infección en el oído.", "exDe": "Ich hatte eine Ohrenentzündung.", "w": "infección"},
+    {"es": "la inyección", "de": "die Spritze", "ex": "La enfermera me puso una inyección.", "exDe": "Die Krankenschwester hat mir eine Spritze gegeben.", "w": "inyección"},
+    {"es": "el análisis de sangre", "de": "die Blutuntersuchung", "ex": "Me hicieron un análisis de sangre esta mañana.", "exDe": "Heute Morgen wurde mir Blut abgenommen und untersucht.", "w": "análisis de sangre"},
+    {"es": "la radiografía", "de": "das Röntgenbild", "ex": "En la radiografía no se veía nada raro.", "exDe": "Auf dem Röntgenbild war nichts Auffälliges zu sehen.", "w": "radiografía"},
+    {"es": "la operación", "de": "die Operation", "ex": "La operación salió muy bien.", "exDe": "Die Operation ist sehr gut verlaufen.", "w": "operación"},
+    {"es": "el tratamiento", "de": "die Behandlung", "ex": "No deje el tratamiento antes de tiempo.", "exDe": "Brechen Sie die Behandlung nicht vorzeitig ab.", "w": "tratamiento"},
+    {"es": "el síntoma", "de": "das Symptom", "ex": "¿Cuándo empezaron los síntomas?", "exDe": "Wann haben die Symptome angefangen?", "w": "síntomas"},
+    {"es": "la enfermedad", "de": "die Krankheit", "ex": "Es una enfermedad muy común en los niños.", "exDe": "Das ist eine sehr häufige Krankheit bei Kindern.", "w": "enfermedad"},
+    {"es": "el jarabe", "de": "der Hustensaft, der Sirup", "ex": "Toma el jarabe antes de dormir.", "exDe": "Nimm den Hustensaft vor dem Schlafen.", "w": "jarabe"},
+    {"es": "las gotas", "de": "die Tropfen", "ex": "Póngase las gotas tres veces al día.", "exDe": "Nehmen Sie die Tropfen dreimal täglich.", "w": "gotas"},
+    {"es": "la pomada", "de": "die Salbe", "ex": "No uses esa pomada en la cara.", "exDe": "Benutz diese Salbe nicht im Gesicht.", "w": "pomada"}
+   ]
+  },
+  {
+   "topic": "u16-sintomas",
+   "title": "Verben: Symptome, Behandlung, Lebensstil",
+   "kind": "verb",
+   "items": [
+    {"es": "doler", "de": "wehtun, schmerzen", "ex": "Ayer me dolía mucho la cabeza.", "exDe": "Gestern tat mir der Kopf sehr weh.", "w": "dolía"},
+    {"es": "toser", "de": "husten", "ex": "El niño tosió toda la noche.", "exDe": "Das Kind hat die ganze Nacht gehustet.", "w": "tosió"},
+    {"es": "estornudar", "de": "niesen", "ex": "No estornudes sin taparte la boca.", "exDe": "Nies nicht, ohne dir den Mund zuzuhalten.", "w": "estornudes"},
+    {"es": "vomitar", "de": "sich übergeben", "ex": "Anoche vomité todo lo que comí.", "exDe": "Gestern Abend habe ich alles erbrochen, was ich gegessen hatte.", "w": "vomité"},
+    {"es": "marearse", "de": "schwindlig werden, reisekrank werden", "ex": "Siempre me mareo en el barco.", "exDe": "Auf dem Schiff wird mir immer übel.", "w": "me mareo"},
+    {"es": "desmayarse", "de": "ohnmächtig werden", "ex": "Mi tía se desmayó por el calor.", "exDe": "Meine Tante ist wegen der Hitze ohnmächtig geworden.", "w": "se desmayó"},
+    {"es": "curar", "de": "heilen", "ex": "Este jarabe cura la tos rápido.", "exDe": "Dieser Saft heilt den Husten schnell.", "w": "cura"},
+    {"es": "recetar", "de": "verschreiben", "ex": "La doctora me recetó un antibiótico.", "exDe": "Die Ärztin hat mir ein Antibiotikum verschrieben.", "w": "recetó"},
+    {"es": "operar", "de": "operieren", "ex": "Lo operaron de la rodilla el martes.", "exDe": "Er wurde am Dienstag am Knie operiert.", "w": "operaron"},
+    {"es": "vacunar", "de": "impfen", "ex": "Vacunaron a todos los niños de la escuela.", "exDe": "Alle Kinder der Schule wurden geimpft.", "w": "Vacunaron"},
+    {"es": "mejorarse", "de": "gesund werden, sich erholen", "ex": "Con este tratamiento se mejoró en tres días.", "exDe": "Mit dieser Behandlung wurde er in drei Tagen gesund.", "w": "se mejoró"},
+    {"es": "enfermarse", "de": "krank werden", "ex": "Me enfermé durante las vacaciones.", "exDe": "Ich bin im Urlaub krank geworden.", "w": "Me enfermé", "alt": "In Spanien ohne se: enfermar."},
+    {"es": "contagiar", "de": "anstecken", "ex": "No vayas a clase, vas a contagiar a todos.", "exDe": "Geh nicht in den Unterricht, du steckst alle an.", "w": "contagiar"},
+    {"es": "cuidarse", "de": "auf sich achten, sich schonen", "ex": "Tienes que cuidarte más.", "exDe": "Du musst mehr auf dich achten.", "w": "cuidarte"},
+    {"es": "lastimarse", "de": "sich verletzen, sich wehtun", "ex": "Me lastimé la mano jugando tenis.", "exDe": "Ich habe mir beim Tennisspielen die Hand verletzt.", "w": "Me lastimé", "alt": "In Spanien eher: hacerse daño."},
+    {"es": "torcerse", "de": "sich verstauchen", "ex": "Se torció el tobillo en el partido.", "exDe": "Er hat sich beim Spiel den Knöchel verstaucht.", "w": "Se torció"},
+    {"es": "cortarse", "de": "sich schneiden", "ex": "Me corté el dedo con un cuchillo.", "exDe": "Ich habe mir mit einem Messer in den Finger geschnitten.", "w": "Me corté"},
+    {"es": "respirar", "de": "atmen", "ex": "Respire profundo, por favor.", "exDe": "Atmen Sie bitte tief ein.", "w": "Respire"},
+    {"es": "tragar", "de": "schlucken", "ex": "Me duele la garganta cuando trago.", "exDe": "Mir tut der Hals weh, wenn ich schlucke.", "w": "trago"},
+    {"es": "adelgazar", "de": "abnehmen", "ex": "Mi papá adelgazó cinco kilos en dos meses.", "exDe": "Mein Vater hat in zwei Monaten fünf Kilo abgenommen.", "w": "adelgazó"},
+    {"es": "engordar", "de": "zunehmen", "ex": "No quiero engordar en las vacaciones.", "exDe": "Ich will im Urlaub nicht zunehmen.", "w": "engordar"},
+    {"es": "fumar", "de": "rauchen", "ex": "No fumes dentro de la casa.", "exDe": "Rauch nicht im Haus.", "w": "fumes"},
+    {"es": "hacer ejercicio", "de": "Sport treiben, sich bewegen", "ex": "Antes hacía ejercicio todos los días.", "exDe": "Früher habe ich jeden Tag Sport gemacht.", "w": "hacía ejercicio"},
+    {"es": "sentirse", "de": "sich fühlen", "ex": "¿Cómo se siente hoy, don Carlos?", "exDe": "Wie fühlen Sie sich heute, Don Carlos?", "w": "se siente"}
+   ]
+  },
+  {
+   "topic": "u16-estado",
+   "title": "Adjektive: Gesundheitszustand und Lebensstil",
+   "kind": "adj",
+   "items": [
+    {"es": "grave", "de": "ernst, schwer (Krankheit)", "ex": "No se preocupe, no es nada grave.", "exDe": "Keine Sorge, es ist nichts Ernstes.", "w": "grave"},
+    {"es": "leve", "de": "leicht (Krankheit, Verletzung)", "ex": "Solo tuvo una herida leve.", "exDe": "Er hatte nur eine leichte Wunde.", "w": "leve"},
+    {"es": "crónico", "de": "chronisch", "ex": "Mi abuelo tenía una tos crónica.", "exDe": "Mein Großvater hatte einen chronischen Husten.", "w": "crónica"},
+    {"es": "contagioso", "de": "ansteckend", "ex": "La gripe es muy contagiosa.", "exDe": "Die Grippe ist sehr ansteckend.", "w": "contagiosa"},
+    {"es": "alérgico", "de": "allergisch", "ex": "Soy alérgico a la penicilina.", "exDe": "Ich bin allergisch gegen Penicillin.", "w": "alérgico"},
+    {"es": "mareado", "de": "schwindlig, benommen", "ex": "Me levanté muy mareado esta mañana.", "exDe": "Mir war heute Morgen beim Aufstehen sehr schwindlig.", "w": "mareado"},
+    {"es": "herido", "de": "verletzt", "ex": "Por suerte, nadie resultó herido.", "exDe": "Zum Glück wurde niemand verletzt.", "w": "herido"},
+    {"es": "hinchado", "de": "geschwollen", "ex": "Tenía el tobillo muy hinchado.", "exDe": "Mein Knöchel war stark geschwollen.", "w": "hinchado"},
+    {"es": "pálido", "de": "blass", "ex": "Estás muy pálido, siéntate un momento.", "exDe": "Du bist ganz blass, setz dich einen Moment.", "w": "pálido"},
+    {"es": "adolorido", "de": "schmerzend, mit Muskelkater", "ex": "Ayer hice ejercicio y hoy estoy adolorido.", "exDe": "Gestern habe ich Sport gemacht und heute tut mir alles weh.", "w": "adolorido", "alt": "In Spanien: dolorido."},
+    {"es": "inflamado", "de": "entzündet", "ex": "Tiene la garganta muy inflamada.", "exDe": "Ihr Hals ist stark entzündet.", "w": "inflamada"},
+    {"es": "infectado", "de": "infiziert, entzündet (Wunde)", "ex": "La herida estaba infectada.", "exDe": "Die Wunde war entzündet.", "w": "infectada"},
+    {"es": "vacunado", "de": "geimpft", "ex": "¿Está vacunado contra la gripe?", "exDe": "Sind Sie gegen Grippe geimpft?", "w": "vacunado"},
+    {"es": "sedentario", "de": "bewegungsarm, sitzend", "ex": "No lleves una vida tan sedentaria.", "exDe": "Führ kein so bewegungsarmes Leben.", "w": "sedentaria"},
+    {"es": "activo", "de": "aktiv", "ex": "Mi abuela siempre fue una mujer muy activa.", "exDe": "Meine Großmutter war immer eine sehr aktive Frau.", "w": "activa"},
+    {"es": "saludable", "de": "gesund (gut für die Gesundheit)", "ex": "Deberías comer algo más saludable.", "exDe": "Du solltest etwas Gesünderes essen.", "w": "saludable"},
+    {"es": "nutritivo", "de": "nahrhaft", "ex": "Los frijoles son muy nutritivos.", "exDe": "Bohnen sind sehr nahrhaft.", "w": "nutritivos"},
+    {"es": "doloroso", "de": "schmerzhaft", "ex": "La inyección no fue dolorosa.", "exDe": "Die Spritze war nicht schmerzhaft.", "w": "dolorosa"},
+    {"es": "dañino", "de": "schädlich", "ex": "Fumar es dañino para los pulmones.", "exDe": "Rauchen ist schädlich für die Lunge.", "w": "dañino"},
+    {"es": "inconsciente", "de": "bewusstlos", "ex": "Estuvo inconsciente unos minutos.", "exDe": "Er war einige Minuten bewusstlos.", "w": "inconsciente"},
+    {"es": "urgente", "de": "dringend", "ex": "Necesito una cita urgente con el dentista.", "exDe": "Ich brauche dringend einen Termin beim Zahnarzt.", "w": "urgente"},
+    {"es": "físico", "de": "körperlich", "ex": "Es mejor hacer actividad física cada día.", "exDe": "Es ist besser, sich jeden Tag körperlich zu betätigen.", "w": "física"},
+    {"es": "mental", "de": "psychisch, geistig", "ex": "La salud mental también es importante.", "exDe": "Die psychische Gesundheit ist auch wichtig.", "w": "mental"},
+    {"es": "ronco", "de": "heiser", "ex": "Grité tanto en el estadio que me quedé ronco.", "exDe": "Ich habe im Stadion so geschrien, dass ich heiser wurde.", "w": "ronco"}
+   ]
+  }
+ ],
+ "sentences": [
+  {"es": "No te preocupes, no es nada grave.", "de": "Mach dir keine Sorgen, es ist nichts Ernstes.", "form": "te preocupes", "verb": "preocuparse", "tense": "subj", "person": 1},
+  {"es": "Señora, no tome este jarabe con el estómago vacío.", "de": "Señora, nehmen Sie diesen Saft nicht auf nüchternen Magen.", "form": "tome", "verb": "tomar", "tense": "subj", "person": 2},
+  {"es": "Niños, no coman dulces antes de la cena.", "de": "Kinder, esst vor dem Abendessen keine Süßigkeiten.", "form": "coman", "verb": "comer", "tense": "subj", "person": 5},
+  {"es": "No salgas a la calle con esa tos.", "de": "Geh mit diesem Husten nicht auf die Straße.", "form": "salgas", "verb": "salir", "tense": "subj", "person": 1},
+  {"es": "Don Luis, no haga ejercicio hasta el lunes.", "de": "Don Luis, treiben Sie bis Montag keinen Sport.", "form": "haga", "verb": "hacer", "tense": "subj", "person": 2},
+  {"es": "No le digas a mamá que me desmayé.", "de": "Sag Mama nicht, dass ich ohnmächtig geworden bin.", "form": "digas", "verb": "decir", "tense": "subj", "person": 1},
+  {"es": "No pongan la pomada sobre la herida abierta.", "de": "Tragen Sie die Salbe nicht auf die offene Wunde auf.", "form": "pongan", "verb": "poner", "tense": "subj", "person": 5},
+  {"es": "No vayas al trabajo si tienes fiebre.", "de": "Geh nicht zur Arbeit, wenn du Fieber hast.", "form": "vayas", "verb": "ir", "tense": "subj", "person": 1},
+  {"es": "No sea terco y pida una cita hoy mismo.", "de": "Seien Sie nicht stur und machen Sie noch heute einen Termin.", "form": "sea", "verb": "ser", "tense": "subj", "person": 2},
+  {"es": "No le des antibióticos al niño sin receta médica.", "de": "Gib dem Kind keine Antibiotika ohne Rezept.", "form": "des", "verb": "dar", "tense": "subj", "person": 1},
+  {"es": "No te levantes todavía, estás muy mareado.", "de": "Steh noch nicht auf, dir ist sehr schwindlig.", "form": "te levantes", "verb": "levantarse", "tense": "subj", "person": 1},
+  {"es": "No tengas miedo, la inyección no duele.", "de": "Hab keine Angst, die Spritze tut nicht weh.", "form": "tengas", "verb": "tener", "tense": "subj", "person": 1},
+  {"es": "Tome las gotas cada ocho horas, no lo olvide.", "de": "Nehmen Sie die Tropfen alle acht Stunden, vergessen Sie es nicht.", "form": "olvide", "verb": "olvidar", "tense": "subj", "person": 2},
+  {"es": "Toma la pastilla ahora, no la tomes de noche.", "de": "Nimm die Tablette jetzt, nimm sie nicht nachts.", "form": "la tomes", "hint": "tomar + Pronomen (la pastilla), Imperativo verneint (tú)"},
+  {"es": "Esa pomada no le sirve, señor: no se la ponga.", "de": "Diese Salbe hilft Ihnen nicht, Señor: Tragen Sie sie nicht auf.", "form": "se la ponga", "hint": "ponerse + Pronomen (la pomada), Imperativo verneint (usted)"},
+  {"es": "¿Las gotas? Póntelas por la mañana, no por la noche.", "de": "Die Tropfen? Nimm sie morgens, nicht abends.", "form": "Póntelas", "hint": "ponerse + Pronomen (las gotas), Imperativo bejaht (tú)"},
+  {"es": "Siéntese aquí y respire profundo, por favor.", "de": "Setzen Sie sich hierhin und atmen Sie bitte tief ein.", "form": "Siéntese", "verb": "sentarse", "tense": "imp", "person": 2},
+  {"es": "Deberías dormir más y fumar menos.", "de": "Du solltest mehr schlafen und weniger rauchen.", "form": "Deberías", "verb": "deber", "tense": "cond", "person": 1},
+  {"es": "Lo mejor es pedir cita con un especialista.", "de": "Am besten machst du einen Termin bei einem Facharzt.", "form": "Lo mejor es", "hint": "Ratschlag: „das Beste ist“ (+ Infinitiv)"},
+  {"es": "Me duelen mucho la garganta y los oídos.", "de": "Mir tun der Hals und die Ohren sehr weh.", "form": "duelen", "hint": "doler, Präsens (Subjekt: Hals und Ohren)"},
+  {"es": "Anoche vomité dos veces y no dormí nada.", "de": "Letzte Nacht habe ich mich zweimal übergeben und gar nicht geschlafen.", "form": "dormí", "verb": "dormir", "tense": "indef", "person": 0},
+  {"es": "Ayer me sentí mal después del almuerzo.", "de": "Gestern habe ich mich nach dem Mittagessen schlecht gefühlt.", "form": "me sentí", "verb": "sentirse", "tense": "indef", "person": 0},
+  {"es": "Hoy no he comido nada porque tengo náuseas.", "de": "Heute habe ich nichts gegessen, weil mir übel ist.", "form": "he comido", "verb": "comer", "tense": "perf", "person": 0},
+  {"es": "De niño yo era alérgico a la leche.", "de": "Als Kind war ich allergisch gegen Milch.", "form": "era", "verb": "ser", "tense": "imperf", "person": 0}
+ ],
+ "dialog": {
+  "title": "In der Arztpraxis in Quito",
+  "lines": [
+   {"who": "Dra. Paredes", "es": "Buenos días, señor Vega. Siéntese, por favor. ¿Qué le pasa?", "de": "Guten Morgen, Herr Vega. Setzen Sie sich bitte. Was fehlt Ihnen?"},
+   {"who": "Andrés", "es": "Buenos días, doctora. Me duele mucho el estómago.", "de": "Guten Morgen, Frau Doktor. Ich habe starke Magenschmerzen."},
+   {"who": "Dra. Paredes", "es": "¿Desde cuándo tiene ese dolor?", "de": "Seit wann haben Sie diese Schmerzen?"},
+   {"who": "Andrés", "es": "Desde el sábado. Anoche vomité dos veces y casi no dormí.", "de": "Seit Samstag. Letzte Nacht habe ich mich zweimal übergeben und kaum geschlafen."},
+   {"who": "Dra. Paredes", "es": "¿Qué comió el sábado? ¿Algo diferente?", "de": "Was haben Sie am Samstag gegessen? Etwas anderes als sonst?"},
+   {"who": "Andrés", "es": "Comí mariscos en un puesto de la calle. Estaban un poco tibios.", "de": "Ich habe an einem Straßenstand Meeresfrüchte gegessen. Sie waren etwas lauwarm."},
+   {"who": "Dra. Paredes", "es": "Ya veo. Acuéstese aquí y respire profundo. ¿Le duele cuando toco?", "de": "Verstehe. Legen Sie sich hierhin und atmen Sie tief ein. Tut es weh, wenn ich drücke?"},
+   {"who": "Andrés", "es": "¡Ay! Sí, ahí me duele bastante.", "de": "Au! Ja, da tut es ziemlich weh."},
+   {"who": "Dra. Paredes", "es": "Es una infección leve, no se preocupe. Le voy a recetar unas pastillas.", "de": "Es ist eine leichte Infektion, keine Sorge. Ich verschreibe Ihnen Tabletten."},
+   {"who": "Andrés", "es": "¿Cómo las tomo, doctora?", "de": "Wie nehme ich sie ein, Frau Doktor?"},
+   {"who": "Dra. Paredes", "es": "Tómelas cada ocho horas, pero no las tome con el estómago vacío.", "de": "Nehmen Sie sie alle acht Stunden, aber nicht auf nüchternen Magen."},
+   {"who": "Andrés", "es": "De acuerdo. ¿Y qué puedo comer?", "de": "In Ordnung. Und was darf ich essen?"},
+   {"who": "Dra. Paredes", "es": "Arroz y sopa. No coma nada frito y no tome café.", "de": "Reis und Suppe. Essen Sie nichts Frittiertes und trinken Sie keinen Kaffee."},
+   {"who": "Andrés", "es": "Entendido. Si no me mejoro, vuelvo el viernes. ¡Gracias, doctora!", "de": "Verstanden. Wenn es nicht besser wird, komme ich am Freitag wieder. Danke, Frau Doktor!"}
+  ],
+  "questions": [
+   {"q": "Seit wann hat Andrés Magenschmerzen?", "options": ["Seit Samstag", "Seit gestern Abend", "Seit Freitag"], "answer": "Seit Samstag"},
+   {"q": "Was hat er am Samstag gegessen?", "options": ["Meeresfrüchte an einem Straßenstand", "Frittiertes Hähnchen im Restaurant", "Reis und Suppe zu Hause"], "answer": "Meeresfrüchte an einem Straßenstand"},
+   {"q": "Wie soll er die Tabletten einnehmen?", "options": ["Alle acht Stunden, aber nicht auf nüchternen Magen", "Einmal täglich vor dem Frühstück", "Nur abends mit einem Kaffee"], "answer": "Alle acht Stunden, aber nicht auf nüchternen Magen"},
+   {"q": "Was soll Andrés nicht tun?", "options": ["Frittiertes essen und Kaffee trinken", "Reis und Suppe essen", "Am Freitag wiederkommen"], "answer": "Frittiertes essen und Kaffee trinken"}
+  ]
+ }
+}

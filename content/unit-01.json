@@ -1,0 +1,174 @@
+{
+ "n": 1,
+ "title": "Alltag, Gewohnheiten und Spanischlernen",
+ "es": "Mi día a día y el español",
+ "level": "A2",
+ "goals": [
+  "Ich kann meinen Tagesablauf und meine Gewohnheiten beschreiben.",
+  "Ich kann sagen, wie oft und seit wann ich etwas mache.",
+  "Ich kann über Pläne und Verpflichtungen sprechen.",
+  "Ich kann erklären, was mir beim Spanischlernen leicht- oder schwerfällt."
+ ],
+ "tenses": ["pres"],
+ "uses": ["tiempo", "acciones"],
+ "grammar": [
+  {
+   "title": "Das Präsens: regelmäßige Verben, Stammvokalwechsel und unregelmäßige Formen",
+   "html": "<p>Mit dem <b>presente</b> sagst du, was jetzt ist, was du regelmäßig tust und – mit einer Zeitangabe – auch, was fest geplant ist: <i>Mañana trabajo hasta las seis.</i></p><table><tr><th></th><th>hablar</th><th>comer</th><th>vivir</th></tr><tr><td>yo</td><td>habl<b>o</b></td><td>com<b>o</b></td><td>viv<b>o</b></td></tr><tr><td>tú</td><td>habl<b>as</b></td><td>com<b>es</b></td><td>viv<b>es</b></td></tr><tr><td>él, ella, usted</td><td>habl<b>a</b></td><td>com<b>e</b></td><td>viv<b>e</b></td></tr><tr><td>nosotros</td><td>habl<b>amos</b></td><td>com<b>emos</b></td><td>viv<b>imos</b></td></tr><tr><td>ellos, ustedes</td><td>habl<b>an</b></td><td>com<b>en</b></td><td>viv<b>en</b></td></tr></table><h3>Stammvokalwechsel</h3><p>Bei vielen Verben ändert sich der betonte Stammvokal – in allen Formen außer <i>nosotros</i>:</p><ul><li><b>e &gt; ie</b>: empezar – emp<b>ie</b>zo, emp<b>ie</b>zas, emp<b>ie</b>za, empezamos, emp<b>ie</b>zan (auch: entender, querer, pensar, despertarse)</li><li><b>o &gt; ue</b>: dormir – d<b>ue</b>rmo, dormimos (auch: almorzar, volver, poder, acostarse)</li><li><b>e &gt; i</b>: pedir – p<b>i</b>do, pedimos (auch: repetir, vestirse, seguir)</li></ul><h3>Unregelmäßige yo-Formen</h3><p>Nur die Ich-Form ist besonders: <b>hago</b>, <b>salgo</b>, <b>pongo</b>, <b>traigo</b>, <b>conozco</b>, <b>sé</b>, <b>doy</b>. Ganz unregelmäßig sind <b>ser</b> (soy, eres, es, somos, son), <b>estar</b> (estoy, estás, está, estamos, están), <b>ir</b> (voy, vas, va, vamos, van) und <b>tener</b> (tengo, tienes, tiene, tenemos, tienen).</p><ul><li><i>Salgo de casa a las siete.</i> – Ich gehe um sieben aus dem Haus.</li><li><i>¿A qué hora empieza el curso?</i> – Um wie viel Uhr fängt der Kurs an?</li><li><i>No sé el significado de esta palabra.</i> – Ich kenne die Bedeutung dieses Wortes nicht.</li><li><i>Almorzamos a la una, pero ellos almuerzan a las dos.</i> – Wir essen um eins zu Mittag, aber sie essen um zwei.</li></ul><p><b>Typische Fehler:</b> das Pronomen mitzusprechen wie im Deutschen (<i>yo hablo, yo como ...</i>) – die Endung reicht; den Vokalwechsel auch bei <i>nosotros</i> zu machen (falsch: <i>empiezamos</i>); und <i>sé</i> ohne Akzent zu schreiben.</p>"
+  },
+  {
+   "title": "Reflexive Verben, Pläne und Pflichten",
+   "html": "<p>Viele Verben des Tagesablaufs sind <b>reflexiv</b>: Das Pronomen <b>me, te, se, nos, se</b> steht <em>vor</em> dem konjugierten Verb.</p><table><tr><th></th><th>levantarse</th><th>acostarse (o &gt; ue)</th></tr><tr><td>yo</td><td><b>me</b> levanto</td><td><b>me</b> acuesto</td></tr><tr><td>tú</td><td><b>te</b> levantas</td><td><b>te</b> acuestas</td></tr><tr><td>él, ella, usted</td><td><b>se</b> levanta</td><td><b>se</b> acuesta</td></tr><tr><td>nosotros</td><td><b>nos</b> levantamos</td><td><b>nos</b> acostamos</td></tr><tr><td>ellos, ustedes</td><td><b>se</b> levantan</td><td><b>se</b> acuestan</td></tr></table><p>Nach einem Infinitiv wird das Pronomen angehängt und passt sich der Person an: <i>Tengo que levantar<b>me</b> temprano.</i> Genauso richtig ist: <i><b>Me</b> tengo que levantar temprano.</i></p><h3>Pläne und Pflichten</h3><ul><li><b>ir a + Infinitiv</b> (Plan, nahe Zukunft): <i>Esta noche voy a estudiar.</i> – Heute Abend werde ich lernen.</li><li><b>tener que + Infinitiv</b> (jemand Bestimmtes muss): <i>Tienes que estudiar el vocabulario.</i> – Du musst die Vokabeln lernen.</li><li><b>hay que + Infinitiv</b> (man muss, allgemein): <i>Hay que practicar todos los días.</i> – Man muss jeden Tag üben.</li></ul><ul><li><i>Me ducho por la mañana.</i> – Ich dusche morgens.</li><li><i>Mi hermana se acuesta tarde.</i> – Meine Schwester geht spät ins Bett.</li><li><i>Vamos a cenar a las ocho.</i> – Wir werden um acht zu Abend essen.</li></ul><p><b>Typische Fehler:</b> Nicht jedes deutsche „sich“-Verb ist im Spanischen reflexiv und umgekehrt: aufstehen = <i>levantarse</i>, ins Bett gehen = <i>acostarse</i>, aber sich ausruhen = <i>descansar</i>. Bei Körperteilen steht der Artikel, kein Possessiv: <i>Me lavo <b>las</b> manos</i> (nicht: <i>mis manos</i>). Und <i>hay que</i> hat nie ein Subjekt: „Ich muss“ heißt immer <i>tengo que</i>. Das <i>a</i> in <i>voy a estudiar</i> darf nicht fehlen.</p>"
+  },
+  {
+   "title": "Seit wann? desde, desde hace, hace ... que – dazu Fragewörter und Uhrzeit",
+   "html": "<p>Für etwas, das in der Vergangenheit begonnen hat und noch andauert, nimmt das Spanische wie das Deutsche das <b>Präsens</b>.</p><ul><li><b>desde</b> + Zeitpunkt: <i>Vivo aquí desde enero.</i> – Ich wohne seit Januar hier.</li><li><b>desde hace</b> + Zeitraum: <i>Estudio español desde hace dos años.</i> – Ich lerne seit zwei Jahren Spanisch.</li><li><b>hace</b> + Zeitraum + <b>que</b>: <i>Hace dos años que estudio español.</i> – dieselbe Bedeutung, die Dauer wird betont.</li></ul><p>Die Frage dazu: <i>¿Desde cuándo vives aquí?</i> oder <i>¿Cuánto tiempo hace que vives aquí?</i></p><h3>Fragewörter</h3><p>Alle tragen einen Akzent: <b>qué</b> (was, welche/r + Nomen), <b>cuál</b> (welche/r, Auswahl), <b>cómo</b> (wie), <b>cuándo</b> (wann), <b>cuánto/a/os/as</b> (wie viel/e), <b>por qué</b> (warum; die Antwort beginnt mit <i>porque</i>).</p><ul><li><i>¿Cuál es tu materia favorita?</i> – Was ist dein Lieblingsfach?</li><li><i>¿Cuántas veces por semana tienes clase?</i> – Wie oft pro Woche hast du Unterricht?</li></ul><h3>Uhrzeit</h3><p><i>¿Qué hora es?</i> – <b>Es la una.</b> / <b>Son las dos y media.</b> / <b>Son las siete y cuarto.</b> / <b>Son las diez menos cuarto.</b> „Um wie viel Uhr?“ heißt <i>¿A qué hora?</i>, die Antwort beginnt mit <b>a</b>: <i>a las ocho en punto, a eso de las nueve, a las seis de la mañana.</i></p><p><b>Typische Fehler:</b> <i>desde dos años</i> – vor einem Zeitraum muss <b>hace</b> stehen; „halb neun“ ist <i>las ocho y media</i> (acht und eine halbe), nicht <i>las nueve y media</i>; <i>¿Cuál es tu nombre?</i> statt <i>¿Qué es ...?</i>, wenn man aus mehreren Möglichkeiten eine erfragt; und <i>por qué</i> (Frage, getrennt, mit Akzent) gegenüber <i>porque</i> (Antwort).</p>"
+  }
+ ],
+ "vocab": [
+  {
+   "topic": "u01-rutina",
+   "title": "Verben: Tagesablauf",
+   "kind": "verb",
+   "items": [
+    {"es": "despertarse", "de": "aufwachen", "ex": "Hoy me desperté a las seis sin despertador.", "exDe": "Heute bin ich um sechs ohne Wecker aufgewacht.", "w": "me desperté"},
+    {"es": "levantarse", "de": "aufstehen", "ex": "El sábado nos levantamos a las diez.", "exDe": "Am Samstag sind wir um zehn aufgestanden.", "w": "nos levantamos"},
+    {"es": "ducharse", "de": "(sich) duschen", "ex": "Mi hermano se ducha por la noche.", "exDe": "Mein Bruder duscht abends.", "w": "se ducha"},
+    {"es": "bañarse", "de": "baden, sich waschen", "ex": "Los niños se bañaron antes de cenar.", "exDe": "Die Kinder haben vor dem Abendessen gebadet.", "w": "se bañaron", "alt": "In Lateinamerika oft auch für „duschen“."},
+    {"es": "lavarse", "de": "sich waschen", "ex": "Me lavo las manos antes de comer.", "exDe": "Ich wasche mir vor dem Essen die Hände.", "w": "Me lavo"},
+    {"es": "secarse", "de": "sich abtrocknen", "ex": "Mi hija se seca el pelo con una toalla.", "exDe": "Meine Tochter trocknet sich die Haare mit einem Handtuch.", "w": "se seca"},
+    {"es": "vestirse", "de": "sich anziehen", "ex": "Mi hijo ya se viste solo.", "exDe": "Mein Sohn zieht sich schon allein an.", "w": "se viste"},
+    {"es": "peinarse", "de": "sich kämmen", "ex": "Ella se peinó frente al espejo.", "exDe": "Sie hat sich vor dem Spiegel gekämmt.", "w": "se peinó"},
+    {"es": "cepillarse los dientes", "de": "sich die Zähne putzen", "ex": "Me cepillo los dientes después de cada comida.", "exDe": "Ich putze mir nach jeder Mahlzeit die Zähne.", "w": "Me cepillo los dientes", "alt": "In Spanien meist: lavarse los dientes."},
+    {"es": "afeitarse", "de": "sich rasieren", "ex": "Mi papá se afeita todas las mañanas.", "exDe": "Mein Papa rasiert sich jeden Morgen.", "w": "se afeita", "alt": "In Mexiko auch: rasurarse."},
+    {"es": "maquillarse", "de": "sich schminken", "ex": "Mi mamá se maquilló en cinco minutos.", "exDe": "Meine Mama hat sich in fünf Minuten geschminkt.", "w": "se maquilló"},
+    {"es": "arreglarse", "de": "sich fertig machen, sich zurechtmachen", "ex": "Tengo que arreglarme para la fiesta.", "exDe": "Ich muss mich für die Party fertig machen.", "w": "arreglarme"},
+    {"es": "desayunar", "de": "frühstücken", "ex": "Esta mañana desayuné café con pan.", "exDe": "Heute Morgen habe ich Kaffee mit Brot gefrühstückt.", "w": "desayuné"},
+    {"es": "almorzar", "de": "zu Mittag essen", "ex": "¿Dónde almuerzas entre semana?", "exDe": "Wo isst du unter der Woche zu Mittag?", "w": "almuerzas"},
+    {"es": "cenar", "de": "zu Abend essen", "ex": "Hoy vamos a cenar en casa.", "exDe": "Heute werden wir zu Hause zu Abend essen.", "w": "cenar"},
+    {"es": "acostarse", "de": "ins Bett gehen, sich hinlegen", "ex": "Anoche mis padres se acostaron a las diez.", "exDe": "Gestern Abend sind meine Eltern um zehn ins Bett gegangen.", "w": "se acostaron"},
+    {"es": "dormirse", "de": "einschlafen", "ex": "El bebé se durmió en el carro.", "exDe": "Das Baby ist im Auto eingeschlafen.", "w": "se durmió"},
+    {"es": "quedarse", "de": "bleiben", "ex": "Ayer me quedé en casa todo el día.", "exDe": "Gestern bin ich den ganzen Tag zu Hause geblieben.", "w": "me quedé"},
+    {"es": "apurarse", "de": "sich beeilen", "ex": "Tenemos que apurarnos, ya es tarde.", "exDe": "Wir müssen uns beeilen, es ist schon spät.", "w": "apurarnos", "alt": "In Spanien: darse prisa."},
+    {"es": "relajarse", "de": "sich entspannen", "ex": "El domingo me relajé en el parque.", "exDe": "Am Sonntag habe ich mich im Park entspannt.", "w": "me relajé"},
+    {"es": "madrugar", "de": "(sehr) früh aufstehen", "ex": "Mañana tengo que madrugar para ir al aeropuerto.", "exDe": "Morgen muss ich früh aufstehen, um zum Flughafen zu fahren.", "w": "madrugar"},
+    {"es": "tardar", "de": "(Zeit) brauchen, dauern", "ex": "Ayer tardé una hora en llegar al trabajo.", "exDe": "Gestern habe ich eine Stunde bis zur Arbeit gebraucht.", "w": "tardé"},
+    {"es": "soler", "de": "etwas gewöhnlich tun, pflegen zu", "ex": "Suelo cenar a las ocho.", "exDe": "Ich esse gewöhnlich um acht zu Abend.", "w": "Suelo"},
+    {"es": "sentarse", "de": "sich (hin)setzen", "ex": "Ayer me senté cerca de la ventana.", "exDe": "Gestern habe ich mich in die Nähe des Fensters gesetzt.", "w": "me senté"}
+   ]
+  },
+  {
+   "topic": "u01-aprender",
+   "title": "Sprache lernen und Schule",
+   "kind": "noun",
+   "items": [
+    {"es": "la palabra", "de": "das Wort", "ex": "No conozco esta palabra.", "exDe": "Ich kenne dieses Wort nicht.", "w": "palabra"},
+    {"es": "la frase", "de": "der Satz", "ex": "¿Puedes repetir la frase, por favor?", "exDe": "Kannst du den Satz bitte wiederholen?", "w": "frase"},
+    {"es": "el significado", "de": "die Bedeutung", "ex": "Busqué el significado en internet.", "exDe": "Ich habe die Bedeutung im Internet gesucht.", "w": "significado"},
+    {"es": "la gramática", "de": "die Grammatik", "ex": "La gramática española no es tan difícil.", "exDe": "Die spanische Grammatik ist nicht so schwer.", "w": "gramática"},
+    {"es": "el vocabulario", "de": "der Wortschatz, die Vokabeln", "ex": "Anoche estudié el vocabulario de la lección.", "exDe": "Gestern Abend habe ich die Vokabeln der Lektion gelernt.", "w": "vocabulario"},
+    {"es": "la pronunciación", "de": "die Aussprache", "ex": "Tu pronunciación es muy buena.", "exDe": "Deine Aussprache ist sehr gut.", "w": "pronunciación"},
+    {"es": "el acento", "de": "der Akzent", "ex": "Mi maestra tiene acento colombiano.", "exDe": "Meine Lehrerin hat einen kolumbianischen Akzent.", "w": "acento"},
+    {"es": "la traducción", "de": "die Übersetzung", "ex": "La traducción de este texto fue difícil.", "exDe": "Die Übersetzung dieses Textes war schwer.", "w": "traducción"},
+    {"es": "el diccionario", "de": "das Wörterbuch", "ex": "Ayer compré un diccionario de español.", "exDe": "Gestern habe ich ein Spanischwörterbuch gekauft.", "w": "diccionario"},
+    {"es": "el nivel", "de": "das Niveau, die Stufe", "ex": "Quiero llegar al nivel B1 este año.", "exDe": "Ich möchte dieses Jahr das Niveau B1 erreichen.", "w": "nivel"},
+    {"es": "el curso", "de": "der Kurs", "ex": "El curso empezó el lunes pasado.", "exDe": "Der Kurs hat letzten Montag angefangen.", "w": "curso"},
+    {"es": "la lección", "de": "die Lektion", "ex": "Hoy vamos a empezar la lección cinco.", "exDe": "Heute fangen wir mit Lektion fünf an.", "w": "lección"},
+    {"es": "el ejercicio", "de": "die Übung", "ex": "Ayer hice todos los ejercicios.", "exDe": "Gestern habe ich alle Übungen gemacht.", "w": "ejercicios"},
+    {"es": "la nota", "de": "die Note", "ex": "Mi hija sacó una buena nota en matemáticas.", "exDe": "Meine Tochter hat in Mathe eine gute Note bekommen.", "w": "nota", "alt": "Auch: die Notiz. In Mexiko für Schulnoten oft: la calificación."},
+    {"es": "los apuntes", "de": "die Notizen, die Mitschrift", "ex": "Ayer tomé muchos apuntes en clase.", "exDe": "Gestern habe ich mir im Unterricht viele Notizen gemacht.", "w": "apuntes"},
+    {"es": "la materia", "de": "das (Schul-)Fach", "ex": "Mi materia favorita es la historia.", "exDe": "Mein Lieblingsfach ist Geschichte.", "w": "materia", "alt": "In Spanien: la asignatura."},
+    {"es": "el colegio", "de": "die Schule", "ex": "Los niños van al colegio en autobús.", "exDe": "Die Kinder fahren mit dem Bus zur Schule.", "w": "colegio"},
+    {"es": "la primaria", "de": "die Grundschule", "ex": "Mi hijo está en tercero de primaria.", "exDe": "Mein Sohn ist in der dritten Klasse der Grundschule.", "w": "primaria"},
+    {"es": "la secundaria", "de": "die weiterführende Schule, die Sekundarstufe", "ex": "Mi hermana enseña inglés en una secundaria.", "exDe": "Meine Schwester unterrichtet Englisch an einer weiterführenden Schule.", "w": "secundaria"},
+    {"es": "la beca", "de": "das Stipendium", "ex": "Mi prima recibió una beca para estudiar en México.", "exDe": "Meine Cousine hat ein Stipendium bekommen, um in Mexiko zu studieren.", "w": "beca"},
+    {"es": "el título", "de": "der Abschluss, der Titel", "ex": "Necesito el título para ese trabajo.", "exDe": "Ich brauche den Abschluss für diese Stelle.", "w": "título"},
+    {"es": "el maestro", "de": "der Lehrer (v. a. Grundschule)", "ex": "El maestro explicó todo con paciencia.", "exDe": "Der Lehrer hat alles mit Geduld erklärt.", "w": "maestro"},
+    {"es": "el alumno", "de": "der Schüler", "ex": "Ayer llegaron dos alumnos nuevos a mi clase.", "exDe": "Gestern sind zwei neue Schüler in meine Klasse gekommen.", "w": "alumnos"},
+    {"es": "el salón de clases", "de": "das Klassenzimmer", "ex": "El salón de clases tiene ventanas grandes.", "exDe": "Das Klassenzimmer hat große Fenster.", "w": "salón de clases", "alt": "In Spanien: el aula."}
+   ]
+  },
+  {
+   "topic": "u01-frecuencia",
+   "title": "Häufigkeit und Tageszeiten",
+   "kind": "other",
+   "items": [
+    {"es": "normalmente", "de": "normalerweise", "ex": "Normalmente almuerzo en la oficina.", "exDe": "Normalerweise esse ich im Büro zu Mittag.", "w": "Normalmente"},
+    {"es": "generalmente", "de": "im Allgemeinen, meistens", "ex": "Generalmente voy al trabajo en metro.", "exDe": "Meistens fahre ich mit der U-Bahn zur Arbeit.", "w": "Generalmente"},
+    {"es": "casi siempre", "de": "fast immer", "ex": "Casi siempre ceno con mi familia.", "exDe": "Ich esse fast immer mit meiner Familie zu Abend.", "w": "Casi siempre"},
+    {"es": "todos los días", "de": "jeden Tag", "ex": "Hablo con mi mamá todos los días.", "exDe": "Ich spreche jeden Tag mit meiner Mama.", "w": "todos los días"},
+    {"es": "cada semana", "de": "jede Woche", "ex": "Cada semana aprendo veinte palabras nuevas.", "exDe": "Jede Woche lerne ich zwanzig neue Wörter.", "w": "Cada semana"},
+    {"es": "una vez al mes", "de": "einmal im Monat", "ex": "Visito a mis abuelos una vez al mes.", "exDe": "Ich besuche meine Großeltern einmal im Monat.", "w": "una vez al mes"},
+    {"es": "dos veces por semana", "de": "zweimal pro Woche", "ex": "Tengo clase de español dos veces por semana.", "exDe": "Ich habe zweimal pro Woche Spanischunterricht.", "w": "dos veces por semana", "alt": "Auch: dos veces a la semana."},
+    {"es": "rara vez", "de": "selten", "ex": "Rara vez desayuno antes de las ocho.", "exDe": "Ich frühstücke selten vor acht.", "w": "Rara vez"},
+    {"es": "temprano", "de": "früh", "ex": "Mañana tengo que levantarme temprano.", "exDe": "Morgen muss ich früh aufstehen.", "w": "temprano"},
+    {"es": "tarde", "de": "spät", "ex": "Anoche me acosté muy tarde.", "exDe": "Gestern Abend bin ich sehr spät ins Bett gegangen.", "w": "tarde"},
+    {"es": "a tiempo", "de": "pünktlich, rechtzeitig", "ex": "Ayer el autobús no llegó a tiempo.", "exDe": "Gestern ist der Bus nicht pünktlich gekommen.", "w": "a tiempo"},
+    {"es": "entre semana", "de": "unter der Woche", "ex": "Entre semana no salgo con mis amigos.", "exDe": "Unter der Woche gehe ich nicht mit meinen Freunden aus.", "w": "Entre semana"},
+    {"es": "por la mañana", "de": "morgens, am Vormittag", "ex": "Me ducho por la mañana.", "exDe": "Ich dusche morgens.", "w": "por la mañana", "alt": "In Lateinamerika auch: en la mañana."},
+    {"es": "por la tarde", "de": "nachmittags", "ex": "Voy al gimnasio por la tarde.", "exDe": "Ich gehe nachmittags ins Fitnessstudio.", "w": "por la tarde", "alt": "In Lateinamerika auch: en la tarde."},
+    {"es": "por la noche", "de": "abends, nachts", "ex": "Leo un poco por la noche.", "exDe": "Abends lese ich ein bisschen.", "w": "por la noche", "alt": "In Lateinamerika auch: en la noche."},
+    {"es": "de lunes a viernes", "de": "von Montag bis Freitag", "ex": "Trabajo de lunes a viernes.", "exDe": "Ich arbeite von Montag bis Freitag.", "w": "de lunes a viernes"},
+    {"es": "a eso de las ocho", "de": "so gegen acht (Uhr)", "ex": "Anoche volví a casa a eso de las ocho.", "exDe": "Gestern Abend bin ich so gegen acht nach Hause gekommen.", "w": "a eso de las ocho"},
+    {"es": "en punto", "de": "Punkt, genau (Uhrzeit)", "ex": "La reunión empezó a las nueve en punto.", "exDe": "Die Besprechung hat Punkt neun angefangen.", "w": "en punto"},
+    {"es": "y media", "de": "halb (eine halbe Stunde nach)", "ex": "La clase empieza a las ocho y media.", "exDe": "Der Unterricht beginnt um halb neun.", "w": "y media"},
+    {"es": "y cuarto", "de": "Viertel nach", "ex": "Son las siete y cuarto.", "exDe": "Es ist Viertel nach sieben.", "w": "y cuarto"},
+    {"es": "menos cuarto", "de": "Viertel vor", "ex": "Son las diez menos cuarto.", "exDe": "Es ist Viertel vor zehn.", "w": "menos cuarto", "alt": "In Lateinamerika oft: un cuarto para las diez."},
+    {"es": "al mediodía", "de": "mittags, um die Mittagszeit", "ex": "Ayer almorcé al mediodía con una amiga.", "exDe": "Gestern habe ich mittags mit einer Freundin gegessen.", "w": "al mediodía"},
+    {"es": "todo el día", "de": "den ganzen Tag", "ex": "Ayer estuve en la oficina todo el día.", "exDe": "Gestern war ich den ganzen Tag im Büro.", "w": "todo el día"},
+    {"es": "los fines de semana", "de": "an den Wochenenden, am Wochenende (immer)", "ex": "Los fines de semana duermo hasta tarde.", "exDe": "An den Wochenenden schlafe ich lange.", "w": "Los fines de semana"}
+   ]
+  }
+ ],
+ "sentences": [
+  {"es": "Entre semana me despierto a las seis en punto.", "de": "Unter der Woche wache ich Punkt sechs auf.", "form": "me despierto", "verb": "despertarse", "tense": "pres", "person": 0},
+  {"es": "Mi hermana se acuesta tarde casi todos los días.", "de": "Meine Schwester geht fast jeden Tag spät ins Bett.", "form": "se acuesta", "verb": "acostarse", "tense": "pres", "person": 2},
+  {"es": "¿A qué hora almuerzas normalmente en el trabajo?", "de": "Um wie viel Uhr isst du normalerweise bei der Arbeit zu Mittag?", "form": "almuerzas", "verb": "almorzar", "tense": "pres", "person": 1},
+  {"es": "Normalmente salgo de casa a las siete y media.", "de": "Normalerweise gehe ich um halb acht aus dem Haus.", "form": "salgo", "verb": "salir", "tense": "pres", "person": 0},
+  {"es": "Por la mañana hago los ejercicios del curso.", "de": "Morgens mache ich die Übungen aus dem Kurs.", "form": "hago", "verb": "hacer", "tense": "pres", "person": 0},
+  {"es": "Nunca sé el significado de esa palabra.", "de": "Ich weiß nie, was dieses Wort bedeutet.", "form": "sé", "verb": "saber", "tense": "pres", "person": 0},
+  {"es": "Mi compañera se viste rápido y siempre llega a tiempo.", "de": "Meine Mitbewohnerin zieht sich schnell an und kommt immer pünktlich.", "form": "se viste", "verb": "vestirse", "tense": "pres", "person": 2},
+  {"es": "Todos los días pongo el diccionario en mi mochila.", "de": "Jeden Tag stecke ich das Wörterbuch in meinen Rucksack.", "form": "pongo", "verb": "poner", "tense": "pres", "person": 0},
+  {"es": "¿A qué hora empieza la lección los martes?", "de": "Um wie viel Uhr beginnt die Lektion dienstags?", "form": "empieza", "verb": "empezar", "tense": "pres", "person": 2},
+  {"es": "Mis alumnos piden más ejercicios de pronunciación cada semana.", "de": "Meine Schüler bitten jede Woche um mehr Ausspracheübungen.", "form": "piden", "verb": "pedir", "tense": "pres", "person": 5},
+  {"es": "Entre semana vuelvo a casa a eso de las seis.", "de": "Unter der Woche komme ich so gegen sechs nach Hause.", "form": "vuelvo", "verb": "volver", "tense": "pres", "person": 0},
+  {"es": "Ya conozco a todos los alumnos de mi nivel.", "de": "Ich kenne schon alle Schüler meiner Stufe.", "form": "conozco", "verb": "conocer", "tense": "pres", "person": 0},
+  {"es": "Siempre traigo mis apuntes a la clase de español.", "de": "Ich bringe immer meine Notizen in den Spanischunterricht mit.", "form": "traigo", "verb": "traer", "tense": "pres", "person": 0},
+  {"es": "Doy clases de alemán dos veces por semana.", "de": "Ich gebe zweimal pro Woche Deutschunterricht.", "form": "Doy", "verb": "dar", "tense": "pres", "person": 0},
+  {"es": "Mañana voy a estudiar el vocabulario por la tarde.", "de": "Morgen werde ich nachmittags die Vokabeln lernen.", "form": "voy", "verb": "ir", "tense": "pres", "person": 0},
+  {"es": "Esta noche vamos a cenar a eso de las nueve.", "de": "Heute Abend werden wir so gegen neun zu Abend essen.", "form": "vamos", "verb": "ir", "tense": "pres", "person": 3},
+  {"es": "Hoy tengo que apurarme porque la clase empieza temprano.", "de": "Heute muss ich mich beeilen, weil der Unterricht früh anfängt.", "form": "tengo", "verb": "tener", "tense": "pres", "person": 0},
+  {"es": "Para sacar buenas notas hay que estudiar todos los días.", "de": "Um gute Noten zu bekommen, muss man jeden Tag lernen.", "form": "hay que", "hint": "man muss (unpersönliche Pflicht)"},
+  {"es": "Estudio español desde hace dos años.", "de": "Ich lerne seit zwei Jahren Spanisch.", "form": "desde hace", "hint": "seit (+ Zeitraum, zwei Wörter)"},
+  {"es": "Vivo en Bogotá desde enero y trabajo de lunes a viernes.", "de": "Ich wohne seit Januar in Bogotá und arbeite von Montag bis Freitag.", "form": "desde", "hint": "seit (+ Zeitpunkt)"},
+  {"es": "Hace seis meses que tomo un curso de español.", "de": "Seit sechs Monaten mache ich einen Spanischkurs.", "form": "Hace", "hint": "seit: ... + Zeitraum + que"},
+  {"es": "¿Cuál es tu materia favorita en el colegio?", "de": "Was ist dein Lieblingsfach in der Schule?", "form": "Cuál", "hint": "Fragewort: Auswahl aus mehreren (welches?)"},
+  {"es": "¿Cuánto tiempo tardas en llegar al colegio por la mañana?", "de": "Wie lange brauchst du morgens bis zur Schule?", "form": "Cuánto", "hint": "Fragewort: wie viel (Zeit)?"},
+  {"es": "Mi papá se afeita todos los días antes de desayunar.", "de": "Mein Papa rasiert sich jeden Tag vor dem Frühstück.", "form": "se", "hint": "Reflexivpronomen (él)"}
+ ],
+ "dialog": {
+  "title": "Neue Mitbewohner in Bogotá",
+  "lines": [
+   {"who": "Valentina", "es": "Lukas, ¿a qué hora te levantas entre semana?", "de": "Lukas, um wie viel Uhr stehst du unter der Woche auf?"},
+   {"who": "Lukas", "es": "Me levanto a las cinco y media. Empiezo a trabajar a las siete.", "de": "Ich stehe um halb sechs auf. Ich fange um sieben an zu arbeiten."},
+   {"who": "Valentina", "es": "¡Qué temprano! Yo me despierto a eso de las ocho.", "de": "So früh! Ich wache so gegen acht auf."},
+   {"who": "Lukas", "es": "¿Y a qué hora sales de casa?", "de": "Und um wie viel Uhr gehst du aus dem Haus?"},
+   {"who": "Valentina", "es": "Salgo a las nueve. Trabajo de lunes a viernes, hasta las seis.", "de": "Ich gehe um neun los. Ich arbeite von Montag bis Freitag, bis sechs."},
+   {"who": "Lukas", "es": "Entonces yo me ducho primero. Normalmente me acuesto a las diez.", "de": "Dann dusche ich zuerst. Normalerweise gehe ich um zehn ins Bett."},
+   {"who": "Valentina", "es": "Yo me acuesto tarde, casi siempre veo series por la noche.", "de": "Ich gehe spät ins Bett, abends schaue ich fast immer Serien."},
+   {"who": "Lukas", "es": "Oye, ¿por qué estudias alemán?", "de": "Sag mal, warum lernst du Deutsch?"},
+   {"who": "Valentina", "es": "Porque voy a hacer una maestría en Berlín. Estudio alemán desde hace un año.", "de": "Weil ich einen Master in Berlin machen werde. Ich lerne seit einem Jahr Deutsch."},
+   {"who": "Lukas", "es": "Yo aprendo español desde hace dos años. La pronunciación es difícil.", "de": "Ich lerne seit zwei Jahren Spanisch. Die Aussprache ist schwer."},
+   {"who": "Valentina", "es": "Pero hablas muy bien. ¿Tienes que hablar español en el trabajo?", "de": "Aber du sprichst sehr gut. Musst du bei der Arbeit Spanisch sprechen?"},
+   {"who": "Lukas", "es": "Sí, todos los días. Por eso tomo un curso dos veces por semana.", "de": "Ja, jeden Tag. Deshalb mache ich zweimal pro Woche einen Kurs."},
+   {"who": "Valentina", "es": "Si quieres, practicamos juntos: una noche en español, otra en alemán.", "de": "Wenn du willst, üben wir zusammen: einen Abend auf Spanisch, einen auf Deutsch."},
+   {"who": "Lukas", "es": "¡Perfecto! Empezamos esta noche, pero tengo que acostarme temprano.", "de": "Perfekt! Wir fangen heute Abend an, aber ich muss früh ins Bett."}
+  ],
+  "questions": [
+   {"q": "Um wie viel Uhr steht Lukas unter der Woche auf?", "options": ["Um halb sechs", "Um sieben", "Gegen acht"], "answer": "Um halb sechs"},
+   {"q": "Warum lernt Valentina Deutsch?", "options": ["Weil sie in Berlin einen Master machen will", "Weil sie bei der Arbeit Deutsch sprechen muss", "Weil ihre Familie in Deutschland lebt"], "answer": "Weil sie in Berlin einen Master machen will"},
+   {"q": "Seit wann lernt Lukas Spanisch?", "options": ["Seit zwei Jahren", "Seit einem Jahr", "Seit Januar"], "answer": "Seit zwei Jahren"},
+   {"q": "Was schlägt Valentina am Ende vor?", "options": ["Abwechselnd einen Abend Spanisch und einen Abend Deutsch zu üben", "Gemeinsam einen Sprachkurs zu besuchen", "Jeden Morgen zusammen zu frühstücken"], "answer": "Abwechselnd einen Abend Spanisch und einen Abend Deutsch zu üben"}
+  ]
+ }
+}

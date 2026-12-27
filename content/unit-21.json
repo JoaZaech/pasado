@@ -1,0 +1,173 @@
+{
+ "n": 21,
+ "title": "Dinge beschreiben: Gegenstände, Materialien, Erfindungen",
+ "es": "Una cosa que sirve para...",
+ "level": "B1",
+ "goals": [
+  "Ich kann einen Gegenstand nach Form, Farbe, Material und Zweck beschreiben.",
+  "Ich kann ein Wort umschreiben, das mir fehlt.",
+  "Ich kann sagen, was für ein Ding, einen Ort oder eine Person ich suche.",
+  "Ich kann erklären, wie etwas funktioniert und was kaputt ist."
+ ],
+ "tenses": ["subj"],
+ "uses": [],
+ "grammar": [
+  {
+   "title": "Relativsätze: que, donde, quien, lo que",
+   "html": "<p>Mit einem Relativsatz beschreibst du ein Ding oder eine Person genauer. Das ist das wichtigste Mittel, um ein Wort zu umschreiben, das dir fehlt: <i>Es una cosa <b>que</b> sirve para cortar papel.</i></p><table><tr><th>Form</th><th>Gebrauch</th><th>Beispiel</th></tr><tr><td><b>que</b></td><td>Personen und Sachen, Subjekt oder Objekt</td><td><i>El martillo <b>que</b> compré es muy pesado.</i> – Der Hammer, den ich gekauft habe, ist sehr schwer.</td></tr><tr><td><b>donde</b></td><td>Orte</td><td><i>Esta es la tienda <b>donde</b> venden herramientas.</i> – Das ist der Laden, wo sie Werkzeug verkaufen.</td></tr><tr><td><b>quien / quienes</b></td><td>nur Personen, vor allem nach Präposition</td><td><i>El señor <b>con quien</b> hablé es el dueño.</i> – Der Herr, mit dem ich gesprochen habe, ist der Besitzer.</td></tr><tr><td><b>lo que</b></td><td>das, was (ohne Bezugswort)</td><td><i>No entiendo <b>lo que</b> dice.</i> – Ich verstehe nicht, was er sagt.</td></tr></table><p><b>Präposition + Artikel + que:</b> Die Präposition steht immer vor dem Relativpronomen, und der Artikel richtet sich nach dem Bezugswort: <i>la caja <b>en la que</b> guardo los clavos</i> (die Kiste, in der ich die Nägel aufbewahre), <i>el cable <b>con el que</b> cargo el celular</i> (das Kabel, mit dem ich das Handy lade), <i>el motivo <b>por el que</b> vine</i> (der Grund, aus dem ich gekommen bin).</p><p><b>Typische Fehler:</b></p><ul><li>Das Relativpronomen fällt nie weg und heißt nie <i>qué</i> mit Akzent.</li><li>Im Spanischen steht vor dem bestimmenden Relativsatz kein Komma: <i>la llave que busco</i>.</li><li>Deutsch was wird nach einem Bezugswort zu <b>que</b>, ohne Bezugswort zu <b>lo que</b>: <i>todo lo que tengo</i> – alles, was ich habe.</li><li>Die Präposition darf nicht ans Satzende rutschen: nicht <i>la persona que hablé con</i>, sondern <i>la persona <b>con la que</b> hablé</i>.</li></ul>"
+  },
+  {
+   "title": "Indikativ oder Subjuntivo im Relativsatz",
+   "html": "<p>Im Relativsatz entscheidet nicht das Verb des Hauptsatzes, sondern die Frage: <b>Kenne ich das Ding, oder suche ich nur irgendeines mit dieser Eigenschaft?</b></p><table><tr><th>Indikativ: bekannt, existiert</th><th>Subjuntivo: unbekannt, gesucht, nicht vorhanden</th></tr><tr><td><i>Tengo un carro que <b>gasta</b> poco.</i><br>Ich habe ein Auto, das wenig verbraucht.</td><td><i>Busco un carro que <b>gaste</b> poco.</i><br>Ich suche ein Auto, das wenig verbraucht.</td></tr><tr><td><i>Conozco una tienda donde <b>venden</b> pilas.</i><br>Ich kenne einen Laden, wo sie Batterien verkaufen.</td><td><i>¿Conoces una tienda donde <b>vendan</b> pilas?</i><br>Kennst du einen Laden, wo sie Batterien verkaufen?</td></tr><tr><td><i>Hay alguien que <b>sabe</b> arreglarlo.</i><br>Es gibt jemanden, der es reparieren kann.</td><td><i>No hay nadie que <b>sepa</b> arreglarlo.</i><br>Es gibt niemanden, der es reparieren kann.</td></tr></table><p>Der Subjuntivo steht typischerweise nach <b>buscar, necesitar, querer</b> + unbestimmtem Artikel, in Fragen nach etwas Unbekanntem (<i>¿Tiene algo que <b>sirva</b> para esto?</i> – Haben Sie etwas, das dafür taugt?) und nach verneinter Existenz: <b>no hay nadie que, no hay nada que, no tengo ningún ... que</b>.</p><p>Weitere Beispiele: <i>Necesito una caja en la que <b>quepa</b> todo.</i> – Ich brauche eine Kiste, in die alles passt. <i>Quiero un candado que <b>sea</b> más resistente.</i> – Ich möchte ein Schloss, das stabiler ist.</p><p><b>Typische Fehler:</b></p><ul><li>Im Deutschen gibt es diesen Unterschied nicht, deshalb setzen Deutschsprachige fast immer den Indikativ. Merke: <i>busco un / una ... que</i> + Subjuntivo.</li><li>Mit bestimmtem Artikel ist das Ding meist bekannt, also Indikativ: <i>Busco <b>el</b> martillo que <b>estaba</b> aquí.</i></li><li>Nach <i>no hay nadie que</i> ist der Subjuntivo Pflicht.</li></ul>"
+  },
+  {
+   "title": "Material, Zustand und Zweck: ser de, estar hecho de, servir para",
+   "html": "<p><b>Material</b> gibst du mit <b>ser de</b> oder <b>estar hecho de</b> an. Das Partizip <i>hecho</i> wird angeglichen:</p><ul><li><i>El anillo <b>es de</b> oro.</i> – Der Ring ist aus Gold.</li><li><i>La mesa <b>está hecha de</b> madera.</i> – Der Tisch ist aus Holz gemacht.</li><li><i>¿<b>De qué</b> están hechas estas bolsas?</i> – Woraus sind diese Tüten gemacht?</li></ul><p><b>Zustand als Ergebnis:</b> <b>estar + participio</b> beschreibt, wie etwas jetzt ist. Das Partizip verhält sich wie ein Adjektiv: <i>La linterna <b>está rota</b>.</i> (Die Taschenlampe ist kaputt.) <i>Las ventanas <b>están abiertas</b>.</i> (Die Fenster sind offen.) <i>El cable <b>está cortado</b>.</i> (Das Kabel ist durchgeschnitten.)</p><p><b>Zweck und Funktion:</b></p><table><tr><th>Ausdruck</th><th>Beispiel</th></tr><tr><td><b>servir para</b> + Infinitiv</td><td><i>¿Para qué <b>sirve</b> esto? – <b>Sirve para</b> abrir botellas.</i> – Wozu dient das? – Zum Öffnen von Flaschen.</td></tr><tr><td><b>se usa para</b> + Infinitiv</td><td><i>El pegamento <b>se usa para</b> unir dos piezas.</i> – Klebstoff verwendet man, um zwei Teile zu verbinden.</td></tr><tr><td><b>funcionar con</b></td><td><i>Este aparato <b>funciona con</b> pilas.</i> – Dieses Gerät läuft mit Batterien.</td></tr></table><p>Zum Vergleichen wiederholst du <b>más / menos ... que</b>, <b>tan ... como</b> und den Superlativ: <i>Este es <b>el más resistente</b> de todos.</i> (Das ist der robusteste von allen.) Denk auch an die Objektpronomen: <i>¿El martillo? <b>Se lo</b> presté a Ana.</i> (Den habe ich Ana geliehen.)</p><p><b>Typische Fehler:</b></p><ul><li>Material nie mit <i>estar de</i>: nicht <i>está de madera</i>, sondern <i>es de madera</i> oder <i>está hecho de madera</i>.</li><li>Nicht <i>es roto</i>: Ein Zustand steht mit <b>estar</b>.</li><li>Deutsch aus ist hier <b>de</b>, nicht <i>desde</i> oder <i>fuera de</i>.</li><li>Nach <i>servir para</i> folgt der Infinitiv, kein <i>que</i>.</li></ul>"
+  }
+ ],
+ "vocab": [
+  {
+   "topic": "u21-objetos",
+   "title": "Gegenstände, Werkzeug und Teile",
+   "kind": "noun",
+   "items": [
+    {"es": "la herramienta", "de": "das Werkzeug", "ex": "Busco una herramienta que sirva para cortar metal.", "exDe": "Ich suche ein Werkzeug, mit dem man Metall schneiden kann.", "w": "herramienta"},
+    {"es": "el martillo", "de": "der Hammer", "ex": "Me golpeé el dedo con el martillo.", "exDe": "Ich habe mir mit dem Hammer auf den Finger gehauen.", "w": "martillo"},
+    {"es": "el destornillador", "de": "der Schraubenzieher", "ex": "Necesito un destornillador que sea más pequeño.", "exDe": "Ich brauche einen Schraubenzieher, der kleiner ist.", "w": "destornillador", "alt": "Mexiko auch: el desarmador"},
+    {"es": "las tijeras", "de": "die Schere", "ex": "Corté la tela con unas tijeras de cocina.", "exDe": "Ich habe den Stoff mit einer Küchenschere geschnitten.", "w": "tijeras"},
+    {"es": "la cuerda", "de": "das Seil, die Schnur", "ex": "Amarramos las maletas al techo con una cuerda.", "exDe": "Wir haben die Koffer mit einem Seil am Dach festgebunden.", "w": "cuerda"},
+    {"es": "el clavo", "de": "der Nagel (aus Metall)", "ex": "Puse un clavo en la pared para el espejo.", "exDe": "Ich habe für den Spiegel einen Nagel in die Wand geschlagen.", "w": "clavo"},
+    {"es": "el tornillo", "de": "die Schraube", "ex": "A esta silla le falta un tornillo.", "exDe": "An diesem Stuhl fehlt eine Schraube.", "w": "tornillo"},
+    {"es": "la pila", "de": "die Batterie", "ex": "Ayer le cambié la pila al reloj.", "exDe": "Gestern habe ich die Batterie der Uhr gewechselt.", "w": "pila"},
+    {"es": "el cable", "de": "das Kabel", "ex": "¿Tienes un cable que sirva para este celular?", "exDe": "Hast du ein Kabel, das zu diesem Handy passt?", "w": "cable"},
+    {"es": "el aparato", "de": "das Gerät", "ex": "Es un aparato que se usa para medir la temperatura.", "exDe": "Es ist ein Gerät, mit dem man die Temperatur misst.", "w": "aparato"},
+    {"es": "la máquina", "de": "die Maschine", "ex": "La máquina de coser de mi abuela todavía funciona.", "exDe": "Die Nähmaschine meiner Oma funktioniert noch.", "w": "máquina"},
+    {"es": "el mango", "de": "der Griff, der Stiel", "ex": "Se rompió el mango del cuchillo.", "exDe": "Der Griff des Messers ist abgebrochen.", "w": "mango"},
+    {"es": "la cinta", "de": "das Band, das Klebeband", "ex": "Cerré el paquete con cinta.", "exDe": "Ich habe das Paket mit Klebeband verschlossen.", "w": "cinta", "alt": "Klebeband genauer: la cinta adhesiva"},
+    {"es": "el pegamento", "de": "der Klebstoff", "ex": "Este pegamento sirve para madera y papel.", "exDe": "Dieser Klebstoff eignet sich für Holz und Papier.", "w": "pegamento"},
+    {"es": "la aguja", "de": "die Nadel", "ex": "Perdí la aguja con la que estaba cosiendo.", "exDe": "Ich habe die Nadel verloren, mit der ich genäht habe.", "w": "aguja"},
+    {"es": "el hilo", "de": "der Faden, das Garn", "ex": "Necesito hilo negro para coser este botón.", "exDe": "Ich brauche schwarzen Faden, um diesen Knopf anzunähen.", "w": "hilo"},
+    {"es": "la linterna", "de": "die Taschenlampe", "ex": "Llevamos una linterna porque no había luz.", "exDe": "Wir haben eine Taschenlampe mitgenommen, weil es kein Licht gab.", "w": "linterna"},
+    {"es": "el invento", "de": "die Erfindung", "ex": "El teléfono fue un invento muy importante.", "exDe": "Das Telefon war eine sehr wichtige Erfindung.", "w": "invento"},
+    {"es": "el objeto", "de": "der Gegenstand", "ex": "Encontré un objeto extraño en el jardín.", "exDe": "Ich habe im Garten einen seltsamen Gegenstand gefunden.", "w": "objeto"},
+    {"es": "el candado", "de": "das Vorhängeschloss", "ex": "Dejé la bicicleta en la calle con un candado.", "exDe": "Ich habe das Fahrrad mit einem Schloss auf der Straße stehen lassen.", "w": "candado"},
+    {"es": "la rueda", "de": "das Rad, die Rolle", "ex": "La maleta que compré tiene cuatro ruedas.", "exDe": "Der Koffer, den ich gekauft habe, hat vier Rollen.", "w": "ruedas"},
+    {"es": "la pieza", "de": "das Teil, das Einzelteil", "ex": "Al mueble le faltaba una pieza.", "exDe": "Dem Möbelstück fehlte ein Teil.", "w": "pieza"},
+    {"es": "la punta", "de": "die Spitze", "ex": "La punta del lápiz se rompió otra vez.", "exDe": "Die Spitze des Bleistifts ist schon wieder abgebrochen.", "w": "punta"},
+    {"es": "el agujero", "de": "das Loch", "ex": "Mi calcetín tiene un agujero enorme.", "exDe": "Meine Socke hat ein riesiges Loch.", "w": "agujero", "alt": "Lateinamerika auch: el hoyo"}
+   ]
+  },
+  {
+   "topic": "u21-materiales",
+   "title": "Materialien und Stoffe",
+   "kind": "noun",
+   "items": [
+    {"es": "el algodón", "de": "die Baumwolle", "ex": "Esta camiseta es de algodón.", "exDe": "Dieses T-Shirt ist aus Baumwolle.", "w": "algodón"},
+    {"es": "la lana", "de": "die Wolle", "ex": "Mi abuela me hizo un suéter de lana.", "exDe": "Meine Oma hat mir einen Wollpullover gemacht.", "w": "lana"},
+    {"es": "el cuero", "de": "das Leder", "ex": "Compré un cinturón de cuero en Argentina.", "exDe": "Ich habe in Argentinien einen Ledergürtel gekauft.", "w": "cuero", "alt": "Spanien und Mexiko oft: la piel"},
+    {"es": "la seda", "de": "die Seide", "ex": "Le regalé una bufanda de seda a mi mamá.", "exDe": "Ich habe meiner Mama einen Seidenschal geschenkt.", "w": "seda"},
+    {"es": "la tela", "de": "der Stoff", "ex": "Busco una tela que no se arrugue.", "exDe": "Ich suche einen Stoff, der nicht knittert.", "w": "tela"},
+    {"es": "la madera", "de": "das Holz", "ex": "La mesa está hecha de madera.", "exDe": "Der Tisch ist aus Holz gemacht.", "w": "madera"},
+    {"es": "el metal", "de": "das Metall", "ex": "La puerta era de metal y pesaba mucho.", "exDe": "Die Tür war aus Metall und wog viel.", "w": "metal"},
+    {"es": "el hierro", "de": "das Eisen", "ex": "El puente antiguo está hecho de hierro.", "exDe": "Die alte Brücke ist aus Eisen gebaut.", "w": "hierro"},
+    {"es": "el acero", "de": "der Stahl", "ex": "Quiero un cuchillo que sea de acero.", "exDe": "Ich möchte ein Messer, das aus Stahl ist.", "w": "acero"},
+    {"es": "el aluminio", "de": "das Aluminium", "ex": "Envolví el pan en papel de aluminio.", "exDe": "Ich habe das Brot in Alufolie eingewickelt.", "w": "aluminio"},
+    {"es": "el oro", "de": "das Gold", "ex": "Mi abuelo tenía un reloj de oro.", "exDe": "Mein Opa hatte eine goldene Uhr.", "w": "oro"},
+    {"es": "la plata", "de": "das Silber", "ex": "Le compré un anillo de plata.", "exDe": "Ich habe ihr einen Silberring gekauft.", "w": "plata", "alt": "In Südamerika umgangssprachlich auch: Geld"},
+    {"es": "el cobre", "de": "das Kupfer", "ex": "Los cables tienen cobre por dentro.", "exDe": "Die Kabel haben innen Kupfer.", "w": "cobre"},
+    {"es": "el plástico", "de": "das Plastik, der Kunststoff", "ex": "Ya no uso bolsas de plástico.", "exDe": "Ich benutze keine Plastiktüten mehr.", "w": "plástico"},
+    {"es": "el vidrio", "de": "das Glas (Material)", "ex": "Las botellas de vidrio se pueden reciclar.", "exDe": "Glasflaschen kann man recyceln.", "w": "vidrio", "alt": "Spanien für Fensterglas meist: el cristal"},
+    {"es": "el cristal", "de": "das Kristall, das (feine) Glas", "ex": "Se rompió el cristal de mis lentes.", "exDe": "Das Glas meiner Brille ist zerbrochen.", "w": "cristal"},
+    {"es": "el papel", "de": "das Papier", "ex": "Escribí la dirección en un papel.", "exDe": "Ich habe die Adresse auf einen Zettel geschrieben.", "w": "papel"},
+    {"es": "el cartón", "de": "die Pappe, der Karton", "ex": "Guardé los libros en cajas de cartón.", "exDe": "Ich habe die Bücher in Pappkartons verstaut.", "w": "cartón"},
+    {"es": "la cerámica", "de": "die Keramik", "ex": "Compramos unos platos de cerámica en Puebla.", "exDe": "Wir haben in Puebla Keramikteller gekauft.", "w": "cerámica"},
+    {"es": "el barro", "de": "der Ton, der Lehm", "ex": "En ese pueblo hacen ollas de barro.", "exDe": "In diesem Dorf stellen sie Tontöpfe her.", "w": "barro"},
+    {"es": "el cemento", "de": "der Zement", "ex": "El piso del garaje es de cemento.", "exDe": "Der Boden der Garage ist aus Zement.", "w": "cemento"},
+    {"es": "el ladrillo", "de": "der Ziegelstein", "ex": "Vivían en una casa de ladrillo.", "exDe": "Sie wohnten in einem Backsteinhaus.", "w": "ladrillo"},
+    {"es": "la goma", "de": "der Gummi", "ex": "Las botas de lluvia están hechas de goma.", "exDe": "Regenstiefel sind aus Gummi gemacht.", "w": "goma", "alt": "Mexiko und Mittelamerika: el hule"},
+    {"es": "el material", "de": "das Material", "ex": "¿De qué material está hecha esta mochila?", "exDe": "Aus welchem Material ist dieser Rucksack gemacht?", "w": "material"}
+   ]
+  },
+  {
+   "topic": "u21-formas",
+   "title": "Adjektive: Farben, Formen und Eigenschaften",
+   "kind": "adj",
+   "items": [
+    {"es": "rojo", "de": "rot", "ex": "Ayer me compré un paraguas rojo.", "exDe": "Gestern habe ich mir einen roten Regenschirm gekauft.", "w": "rojo"},
+    {"es": "azul", "de": "blau", "ex": "Busco una camisa que sea azul.", "exDe": "Ich suche ein Hemd, das blau ist.", "w": "azul"},
+    {"es": "verde", "de": "grün", "ex": "La caja verde es la que necesito.", "exDe": "Die grüne Kiste ist die, die ich brauche.", "w": "verde"},
+    {"es": "amarillo", "de": "gelb", "ex": "El taxi que tomamos era amarillo.", "exDe": "Das Taxi, das wir genommen haben, war gelb.", "w": "amarillo"},
+    {"es": "negro", "de": "schwarz", "ex": "Mi tío siempre llevaba un abrigo negro.", "exDe": "Mein Onkel trug immer einen schwarzen Mantel.", "w": "negro"},
+    {"es": "blanco", "de": "weiß", "ex": "Pintamos el cuarto de blanco.", "exDe": "Wir haben das Zimmer weiß gestrichen.", "w": "blanco"},
+    {"es": "gris", "de": "grau", "ex": "El cielo estuvo gris todo el día.", "exDe": "Der Himmel war den ganzen Tag grau.", "w": "gris"},
+    {"es": "café", "de": "braun", "ex": "Mi hija tiene los ojos de color café.", "exDe": "Meine Tochter hat braune Augen.", "w": "café", "alt": "Spanien und Río de la Plata: marrón"},
+    {"es": "rosado", "de": "rosa", "ex": "Le regalé un vestido rosado a mi sobrina.", "exDe": "Ich habe meiner Nichte ein rosa Kleid geschenkt.", "w": "rosado", "alt": "auch: rosa"},
+    {"es": "morado", "de": "lila, violett", "ex": "El suéter morado te queda muy bien.", "exDe": "Der lila Pullover steht dir sehr gut.", "w": "morado", "alt": "auch: violeta; Spanien: lila"},
+    {"es": "redondo", "de": "rund", "ex": "Compramos una mesa redonda para la sala.", "exDe": "Wir haben einen runden Tisch fürs Wohnzimmer gekauft.", "w": "redonda"},
+    {"es": "cuadrado", "de": "quadratisch, viereckig", "ex": "El espejo del baño es cuadrado.", "exDe": "Der Spiegel im Bad ist quadratisch.", "w": "cuadrado"},
+    {"es": "plano", "de": "flach, eben", "ex": "Necesito un plato que sea plano.", "exDe": "Ich brauche einen Teller, der flach ist.", "w": "plano"},
+    {"es": "liso", "de": "glatt, einfarbig", "ex": "Prefiero una tela lisa, sin dibujos.", "exDe": "Ich bevorzuge einen einfarbigen Stoff ohne Muster.", "w": "lisa"},
+    {"es": "brillante", "de": "glänzend", "ex": "El piso quedó limpio y brillante.", "exDe": "Der Boden wurde sauber und glänzend.", "w": "brillante"},
+    {"es": "transparente", "de": "durchsichtig", "ex": "Guardé el arroz en una caja transparente.", "exDe": "Ich habe den Reis in einer durchsichtigen Dose aufbewahrt.", "w": "transparente"},
+    {"es": "suave", "de": "weich, sanft", "ex": "Esta toalla es muy suave.", "exDe": "Dieses Handtuch ist sehr weich.", "w": "suave"},
+    {"es": "duro", "de": "hart", "ex": "El pan de ayer ya está duro.", "exDe": "Das Brot von gestern ist schon hart.", "w": "duro"},
+    {"es": "blando", "de": "weich (nachgiebig)", "ex": "El colchón del hotel era demasiado blando.", "exDe": "Die Matratze im Hotel war zu weich.", "w": "blando"},
+    {"es": "resistente", "de": "widerstandsfähig, robust", "ex": "Busco una mochila que sea resistente.", "exDe": "Ich suche einen Rucksack, der robust ist.", "w": "resistente"},
+    {"es": "frágil", "de": "zerbrechlich", "ex": "Ten cuidado, ese vaso es muy frágil.", "exDe": "Pass auf, dieses Glas ist sehr zerbrechlich.", "w": "frágil"},
+    {"es": "afilado", "de": "scharf (geschliffen)", "ex": "Este cuchillo no está bien afilado.", "exDe": "Dieses Messer ist nicht gut geschliffen.", "w": "afilado"},
+    {"es": "grueso", "de": "dick (Material)", "ex": "Me puse un suéter grueso porque hacía frío.", "exDe": "Ich habe einen dicken Pullover angezogen, weil es kalt war.", "w": "grueso"},
+    {"es": "eléctrico", "de": "elektrisch", "ex": "Mi hermano se compró un carro eléctrico.", "exDe": "Mein Bruder hat sich ein Elektroauto gekauft.", "w": "eléctrico"}
+   ]
+  }
+ ],
+ "sentences": [
+  {"es": "Tengo unas tijeras que sirven para cortar tela.", "de": "Ich habe eine Schere, mit der man Stoff schneiden kann.", "form": "sirven", "verb": "servir", "tense": "pres", "person": 5},
+  {"es": "Busco unas tijeras que sirvan para cortar cuero.", "de": "Ich suche eine Schere, mit der man Leder schneiden kann.", "form": "sirvan", "verb": "servir", "tense": "subj", "person": 5},
+  {"es": "Conozco una tienda donde venden herramientas baratas.", "de": "Ich kenne einen Laden, wo sie günstiges Werkzeug verkaufen.", "form": "venden", "verb": "vender", "tense": "pres", "person": 5},
+  {"es": "¿Conoces alguna tienda donde vendan pilas para este aparato?", "de": "Kennst du irgendeinen Laden, wo sie Batterien für dieses Gerät verkaufen?", "form": "vendan", "verb": "vender", "tense": "subj", "person": 5},
+  {"es": "En el taller hay alguien que sabe arreglar esta máquina.", "de": "In der Werkstatt gibt es jemanden, der diese Maschine reparieren kann.", "form": "sabe", "verb": "saber", "tense": "pres", "person": 2},
+  {"es": "Aquí no hay nadie que sepa arreglar este aparato.", "de": "Hier gibt es niemanden, der dieses Gerät reparieren kann.", "form": "sepa", "verb": "saber", "tense": "subj", "person": 2},
+  {"es": "Compré una linterna que tiene una luz muy fuerte.", "de": "Ich habe eine Taschenlampe gekauft, die ein sehr starkes Licht hat.", "form": "tiene", "verb": "tener", "tense": "pres", "person": 2},
+  {"es": "Necesito una linterna que tenga un mango de goma.", "de": "Ich brauche eine Taschenlampe, die einen Gummigriff hat.", "form": "tenga", "verb": "tener", "tense": "subj", "person": 2},
+  {"es": "Tenemos un candado que es de acero.", "de": "Wir haben ein Vorhängeschloss, das aus Stahl ist.", "form": "es", "verb": "ser", "tense": "pres", "person": 2},
+  {"es": "Queremos un candado que sea más resistente.", "de": "Wir möchten ein Vorhängeschloss, das robuster ist.", "form": "sea", "verb": "ser", "tense": "subj", "person": 2},
+  {"es": "El portero tiene una llave que abre todas las puertas.", "de": "Der Hausmeister hat einen Schlüssel, der alle Türen öffnet.", "form": "abre", "verb": "abrir", "tense": "pres", "person": 2},
+  {"es": "No tengo ninguna llave que abra este candado.", "de": "Ich habe keinen Schlüssel, der dieses Vorhängeschloss öffnet.", "form": "abra", "verb": "abrir", "tense": "subj", "person": 2},
+  {"es": "Te presto un cable con el que puedes cargar el celular.", "de": "Ich leihe dir ein Kabel, mit dem du das Handy laden kannst.", "form": "puedes", "verb": "poder", "tense": "pres", "person": 1},
+  {"es": "¿Tienes un cable con el que yo pueda cargar la computadora?", "de": "Hast du ein Kabel, mit dem ich den Computer laden kann?", "form": "pueda", "verb": "poder", "tense": "subj", "person": 0},
+  {"es": "Mi vecino tiene una máquina que hace mucho ruido.", "de": "Mein Nachbar hat eine Maschine, die viel Lärm macht.", "form": "hace", "verb": "hacer", "tense": "pres", "person": 2},
+  {"es": "Busco una máquina de coser que no haga tanto ruido.", "de": "Ich suche eine Nähmaschine, die nicht so viel Lärm macht.", "form": "haga", "verb": "hacer", "tense": "subj", "person": 2},
+  {"es": "La caja en la que guardo los clavos es de cartón.", "de": "Die Schachtel, in der ich die Nägel aufbewahre, ist aus Pappe.", "form": "en la que", "hint": "in der (Präposition + Artikel + que)"},
+  {"es": "No entiendo lo que me explicó el vendedor.", "de": "Ich verstehe nicht, was mir der Verkäufer erklärt hat.", "form": "lo que", "hint": "das, was (ohne Bezugswort)"},
+  {"es": "Esta es la ferretería donde compré el martillo.", "de": "Das ist der Eisenwarenladen, wo ich den Hammer gekauft habe.", "form": "donde", "hint": "wo (Relativsatz mit Ort)"},
+  {"es": "El señor con quien hablé me recomendó este pegamento.", "de": "Der Herr, mit dem ich gesprochen habe, hat mir diesen Klebstoff empfohlen.", "form": "con quien", "hint": "mit dem (Präposition + Relativpronomen nur für Personen)"},
+  {"es": "Esa mesa redonda está hecha de madera y metal.", "de": "Dieser runde Tisch ist aus Holz und Metall gemacht.", "form": "está hecha", "hint": "ist gemacht (estar + Partizip von hacer, angeglichen)"},
+  {"es": "¿Para qué sirve este objeto tan raro?", "de": "Wozu dient dieser so seltsame Gegenstand?", "form": "sirve", "verb": "servir", "tense": "pres", "person": 2},
+  {"es": "La rueda no gira porque está rota.", "de": "Das Rad dreht sich nicht, weil es kaputt ist.", "form": "está", "verb": "estar", "tense": "pres", "person": 2},
+  {"es": "Ese es el motivo por el que cambié las pilas.", "de": "Das ist der Grund, aus dem ich die Batterien gewechselt habe.", "form": "por el que", "hint": "aus dem / weshalb (Präposition + Artikel + que)"}
+ ],
+ "dialog": {
+  "title": "Im Eisenwarenladen in Montevideo",
+  "lines": [
+   {"who": "Lucía", "es": "Buenas tardes. Busco una herramienta, pero no sé cómo se llama.", "de": "Guten Tag. Ich suche ein Werkzeug, aber ich weiß nicht, wie es heißt."},
+   {"who": "Martín", "es": "No se preocupe. Dígame lo que quiere hacer. ¿Para qué sirve?", "de": "Keine Sorge. Sagen Sie mir, was Sie machen wollen. Wozu dient es?"},
+   {"who": "Lucía", "es": "Sirve para sacar tornillos. Es largo y tiene un mango de plástico.", "de": "Es dient dazu, Schrauben herauszudrehen. Es ist lang und hat einen Plastikgriff."},
+   {"who": "Martín", "es": "Ah, usted busca un destornillador. ¿Qué forma tiene la cabeza del tornillo?", "de": "Ah, Sie suchen einen Schraubenzieher. Welche Form hat der Kopf der Schraube?"},
+   {"who": "Lucía", "es": "Tiene forma de cruz. Necesito uno que sea pequeño y resistente.", "de": "Sie hat die Form eines Kreuzes. Ich brauche einen, der klein und robust ist."},
+   {"who": "Martín", "es": "Este está hecho de acero y el mango es de goma.", "de": "Dieser ist aus Stahl gemacht, und der Griff ist aus Gummi."},
+   {"who": "Lucía", "es": "¿No tiene alguno que funcione con pilas? Tengo que sacar muchos tornillos.", "de": "Haben Sie keinen, der mit Batterien läuft? Ich muss viele Schrauben herausdrehen."},
+   {"who": "Martín", "es": "Sí, este es eléctrico y funciona con una pila recargable, pero cuesta más.", "de": "Doch, dieser ist elektrisch und läuft mit einem Akku, aber er kostet mehr."},
+   {"who": "Lucía", "es": "Es justo lo que necesito. El que tenía en casa está roto.", "de": "Das ist genau das, was ich brauche. Der, den ich zu Hause hatte, ist kaputt."},
+   {"who": "Martín", "es": "¿Algo más? ¿Tiene una caja en la que pueda guardar las piezas?", "de": "Noch etwas? Haben Sie eine Kiste, in der Sie die Teile aufbewahren können?"},
+   {"who": "Lucía", "es": "No. ¿Me muestra una que no sea muy grande?", "de": "Nein. Zeigen Sie mir eine, die nicht sehr groß ist?"},
+   {"who": "Martín", "es": "Claro. Esta es de plástico transparente y es la más barata.", "de": "Klar. Diese ist aus durchsichtigem Plastik und die günstigste."},
+   {"who": "Lucía", "es": "Perfecto, me llevo las dos cosas. Gracias por la ayuda.", "de": "Perfekt, ich nehme beide Sachen. Danke für die Hilfe."}
+  ],
+  "questions": [
+   {"q": "Warum umschreibt Lucía das Werkzeug?", "options": ["Sie kennt das Wort dafür nicht.", "Der Verkäufer versteht kein Spanisch.", "Sie hat den Einkaufszettel vergessen."], "answer": "Sie kennt das Wort dafür nicht."},
+   {"q": "Welches Werkzeug sucht sie?", "options": ["Einen Hammer.", "Einen Schraubenzieher.", "Eine Schere."], "answer": "Einen Schraubenzieher."},
+   {"q": "Warum möchte Lucía lieber das elektrische Modell?", "options": ["Weil es billiger ist.", "Weil es aus Gummi ist.", "Weil sie viele Schrauben herausdrehen muss."], "answer": "Weil sie viele Schrauben herausdrehen muss."},
+   {"q": "Wie ist die Kiste, die Martín ihr zeigt?", "options": ["Aus durchsichtigem Plastik und die günstigste.", "Aus Holz und sehr groß.", "Aus Stahl und die teuerste."], "answer": "Aus durchsichtigem Plastik und die günstigste."}
+  ]
+ }
+}

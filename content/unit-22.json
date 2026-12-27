@@ -1,0 +1,174 @@
+{
+ "n": 22,
+ "title": "Regeln, Behörden und öffentliche Dienste",
+ "es": "Aquí no se puede",
+ "level": "B1",
+ "goals": [
+  "Ich kann sagen, was man an einem Ort darf, muss und nicht darf.",
+  "Ich kann allgemeine Aussagen ohne bestimmtes Subjekt machen.",
+  "Ich kann auf einem Amt etwas beantragen, Formulare ausfüllen und Fristen erfragen.",
+  "Ich kann Regeln verschiedener Länder vergleichen und bewerten."
+ ],
+ "tenses": ["pres", "subj"],
+ "uses": [],
+ "grammar": [
+  {
+   "title": "Unpersönliches se und andere Wege, „man“ zu sagen",
+   "html": "<p>Das Deutsche hat <em>man</em>, das Spanische nicht. Am häufigsten nimmst du stattdessen <b>se + Verb in der 3. Person</b>. Es gibt zwei Fälle:</p><table><tr><th>Typ</th><th>Regel</th><th>Beispiel</th></tr><tr><td>pasiva refleja</td><td>Es gibt ein Nomen: Das Verb richtet sich danach (Singular oder Plural).</td><td><i>Se <b>vende</b> una casa. / Se <b>venden</b> casas.</i></td></tr><tr><td>unpersönliches se</td><td>Kein Nomen, oder Infinitiv, Adverb, Person mit <b>a</b>: Das Verb steht immer im Singular.</td><td><i>Aquí se <b>vive</b> bien. / No se <b>puede</b> entrar.</i></td></tr></table><ul><li><i>En esta oficina <b>se habla</b> español.</i> – In diesem Büro spricht man Spanisch.</li><li><i>¿Qué documentos <b>se necesitan</b>?</i> – Welche Unterlagen braucht man?</li><li><i>Antes <b>se podía</b> fumar en los bares.</i> – Früher durfte man in Bars rauchen.</li></ul><h3>Weitere Möglichkeiten</h3><ul><li><b>3. Person Plural</b> ohne Subjekt, wenn „irgendwelche Leute“ gemeint sind und du selbst nicht dazugehörst: <i><b>Dicen</b> que el plazo termina mañana.</i> – Es heißt, die Frist endet morgen.</li><li><b>uno</b> (Frauen auch <b>una</b>), wenn du eigentlich von dir selbst sprichst, und immer bei reflexiven Verben: <i><b>Uno</b> se cansa de esperar.</i> – Man wird das Warten leid.</li><li><b>la gente</b> + Singular: <i>La gente no <b>lee</b> los letreros.</i> – Die Leute lesen die Schilder nicht.</li></ul><p><b>Typische Fehler:</b> Den Plural vergessen (<i>se vende casas</i> ist falsch, richtig: <i>se <b>venden</b> casas</i>). Bei reflexiven Verben zweimal se setzen (<i>se se levanta</i> geht nicht, richtig: <i>uno se levanta</i>). Und <i>la gente</i> ist Singular: <i>la gente <b>dice</b></i>, nicht <i>dicen</i>.</p>"
+  },
+  {
+   "title": "Pflicht, Erlaubnis und Verbot",
+   "html": "<p>Für Regeln brauchst du einige feste Ausdrücke. Alle stehen mit dem <b>Infinitiv</b>, solange kein neues Subjekt genannt wird.</p><table><tr><th>Bedeutung</th><th>Ausdruck</th><th>Beispiel</th></tr><tr><td>Pflicht, allgemein</td><td><b>hay que</b>, <b>es obligatorio</b></td><td><i>Hay que llenar este formulario.</i></td></tr><tr><td>Pflicht, bestimmte Person</td><td><b>tener que</b>, <b>deber</b></td><td><i>Usted debe firmar aquí.</i></td></tr><tr><td>Erlaubnis</td><td><b>se puede</b>, <b>está permitido</b></td><td><i>¿Se puede pagar con tarjeta?</i></td></tr><tr><td>Verbot</td><td><b>no se puede</b>, <b>está prohibido</b></td><td><i>Está prohibido tomar fotos.</i></td></tr></table><p><b>hay que</b> ist unpersönlich und hat nur diese eine Form pro Zeit (früher: <i>había que</i>); <b>tener que</b> nennt, wer etwas tun muss. <b>deber</b> klingt formeller und steht oft in Vorschriften. Achtung: <i>no hay que</i> und <i>no tienes que</i> heißen „man muss nicht / du brauchst nicht“; „man darf nicht“ ist <i>no se puede</i> oder <i>no se debe</i>.</p><h3>Mit neuem Subjekt: que + subjuntivo</h3><p>Nach <b>prohibir, permitir, dejar, exigir</b> folgt <b>que + subjuntivo</b>, wenn eine andere Person handeln soll:</p><ul><li><i>El jefe no permite que <b>comamos</b> en la oficina.</i> – Der Chef erlaubt nicht, dass wir im Büro essen.</li><li><i>Exigen que <b>traigamos</b> el original.</i> – Sie verlangen, dass wir das Original mitbringen.</li><li><i>La ley prohíbe que los menores <b>compren</b> alcohol.</i> – Das Gesetz verbietet, dass Minderjährige Alkohol kaufen.</li></ul><p>Bei prohibir, permitir und dejar geht auch Pronomen + Infinitiv: <i>No <b>me dejan</b> entrar.</i> – Sie lassen mich nicht hinein.</p><p><b>Typische Fehler:</b> <i>es prohibido</i> statt <i><b>está</b> prohibido</i>; ein <i>de</i> vor dem Infinitiv (<i>está prohibido de fumar</i> ist falsch); „dürfen“ wörtlich suchen, obwohl es einfach <b>poder</b> ist.</p>"
+  },
+  {
+   "title": "Passiv verstehen, Schilder lesen, Regeln von früher",
+   "html": "<p>In Zeitungen, auf Tafeln und in amtlichen Texten begegnet dir das Passiv mit <b>ser + participio</b>. Das Partizip wird wie ein Adjektiv angeglichen, der Handelnde steht mit <b>por</b>:</p><ul><li><i>El ayuntamiento <b>fue construido</b> en 1920.</i> – Das Rathaus wurde 1920 gebaut.</li><li><i>Las solicitudes <b>fueron aprobadas</b> por el director.</i> – Die Anträge wurden vom Direktor genehmigt.</li></ul><p>Beim Sprechen ist dieses Passiv selten. Du musst es verstehen, sagst aber selbst lieber <i>se construyó en 1920</i> oder <i>lo construyeron en 1920</i>.</p><p><b>estar + participio</b> beschreibt dagegen das Ergebnis, also einen Zustand:</p><ul><li><i>La oficina <b>está cerrada</b>.</i> – Das Büro ist geschlossen (Zustand).</li><li><i>La oficina <b>fue cerrada</b> por la policía.</i> – Das Büro wurde von der Polizei geschlossen (Vorgang).</li></ul><p>Deutsch „ist geschlossen“ ist also fast immer <b>estar</b>, „wurde geschlossen“ ist <b>ser</b>.</p><h3>Schilder und Formulare</h3><p>Hier findest du den Imperativ mit usted, verneint mit <b>no + subjuntivo</b>, und oft auch den bloßen Infinitiv: <i><b>Espere</b> su turno. <b>No fume.</b> No estacionar.</i> Dazu passen die Indefinita und die Verneinung: <i><b>Nadie</b> puede entrar sin permiso. <b>Ningún</b> documento es válido sin firma.</i> Steht das Negationswort hinter dem Verb, brauchst du zusätzlich <b>no</b>: <i>No puede entrar nadie.</i></p><h3>Regeln von früher</h3><p>Was früher allgemein galt, steht im <b>imperfecto</b>: <i>Antes <b>se podía</b> fumar en los aviones. En mi escuela <b>estaba prohibido</b> usar el celular. No <b>había que</b> pedir turno.</i></p>"
+  }
+ ],
+ "vocab": [
+  {
+   "topic": "u22-tramites",
+   "title": "Behörden, Formulare, Post und Personalien",
+   "kind": "noun",
+   "items": [
+    {"es": "el trámite", "de": "der Behördengang, die Formalität", "ex": "Ayer hice un trámite en el banco.", "exDe": "Gestern habe ich etwas Amtliches bei der Bank erledigt.", "w": "trámite"},
+    {"es": "el formulario", "de": "das Formular", "ex": "Hay que llenar el formulario con letra clara.", "exDe": "Man muss das Formular in deutlicher Schrift ausfüllen.", "w": "formulario"},
+    {"es": "la solicitud", "de": "der Antrag", "ex": "Presenté la solicitud la semana pasada.", "exDe": "Ich habe den Antrag letzte Woche eingereicht.", "w": "solicitud"},
+    {"es": "el permiso", "de": "die Genehmigung, die Erlaubnis", "ex": "Se necesita un permiso para trabajar aquí.", "exDe": "Man braucht eine Genehmigung, um hier zu arbeiten.", "w": "permiso"},
+    {"es": "la visa", "de": "das Visum", "ex": "Me dieron la visa en dos semanas.", "exDe": "Ich habe das Visum in zwei Wochen bekommen.", "w": "visa", "alt": "In Spanien: el visado"},
+    {"es": "el certificado", "de": "die Bescheinigung, das Zeugnis", "ex": "Me pidieron un certificado de nacimiento.", "exDe": "Man hat von mir eine Geburtsurkunde verlangt.", "w": "certificado"},
+    {"es": "la copia", "de": "die Kopie", "ex": "Traje dos copias del pasaporte.", "exDe": "Ich habe zwei Kopien des Reisepasses mitgebracht.", "w": "copias"},
+    {"es": "el requisito", "de": "die Voraussetzung, die Anforderung", "ex": "No cumplía todos los requisitos para la beca.", "exDe": "Ich erfüllte nicht alle Voraussetzungen für das Stipendium.", "w": "requisitos"},
+    {"es": "el plazo", "de": "die Frist", "ex": "El plazo para entregar los papeles terminó ayer.", "exDe": "Die Frist für die Abgabe der Unterlagen ist gestern abgelaufen.", "w": "plazo"},
+    {"es": "la ventanilla", "de": "der Schalter", "ex": "Se paga en la ventanilla número tres.", "exDe": "Bezahlt wird an Schalter Nummer drei.", "w": "ventanilla"},
+    {"es": "el turno", "de": "die Reihe (dran sein), die Wartenummer", "ex": "Esperé mi turno casi una hora.", "exDe": "Ich habe fast eine Stunde gewartet, bis ich an der Reihe war.", "w": "turno"},
+    {"es": "la fila", "de": "die Schlange, die Reihe", "ex": "Había una fila enorme en el banco.", "exDe": "In der Bank war eine riesige Schlange.", "w": "fila", "alt": "In Spanien: la cola"},
+    {"es": "el funcionario", "de": "der Beamte", "ex": "El funcionario me explicó todo con paciencia.", "exDe": "Der Beamte hat mir alles geduldig erklärt.", "w": "funcionario"},
+    {"es": "el ayuntamiento", "de": "das Rathaus, die Stadtverwaltung", "ex": "El ayuntamiento está cerrado los sábados.", "exDe": "Das Rathaus ist samstags geschlossen.", "w": "ayuntamiento", "alt": "In Lateinamerika oft: la municipalidad, la alcaldía"},
+    {"es": "la embajada", "de": "die Botschaft", "ex": "Llamé a la embajada alemana en Lima.", "exDe": "Ich habe die deutsche Botschaft in Lima angerufen.", "w": "embajada"},
+    {"es": "la oficina de correos", "de": "das Postamt", "ex": "La oficina de correos abría a las ocho.", "exDe": "Das Postamt machte um acht Uhr auf.", "w": "oficina de correos"},
+    {"es": "el paquete", "de": "das Paket", "ex": "Desde aquí se envían paquetes a todo el mundo.", "exDe": "Von hier werden Pakete in die ganze Welt verschickt.", "w": "paquetes"},
+    {"es": "la carta", "de": "der Brief", "ex": "Recibí una carta del ayuntamiento.", "exDe": "Ich habe einen Brief vom Rathaus bekommen.", "w": "carta"},
+    {"es": "el apellido", "de": "der Nachname", "ex": "Escriba aquí su apellido, por favor.", "exDe": "Schreiben Sie bitte hier Ihren Nachnamen hin.", "w": "apellido"},
+    {"es": "la dirección", "de": "die Adresse, die Anschrift", "ex": "Olvidé escribir la dirección en el sobre.", "exDe": "Ich habe vergessen, die Adresse auf den Umschlag zu schreiben.", "w": "dirección"},
+    {"es": "la fecha de nacimiento", "de": "das Geburtsdatum", "ex": "Falta tu fecha de nacimiento en el formulario.", "exDe": "Im Formular fehlt dein Geburtsdatum.", "w": "fecha de nacimiento"},
+    {"es": "la firma", "de": "die Unterschrift", "ex": "Aquí abajo falta su firma.", "exDe": "Hier unten fehlt Ihre Unterschrift.", "w": "firma"},
+    {"es": "el documento", "de": "das Dokument, die Unterlage", "ex": "¿Qué documentos se necesitan para este trámite?", "exDe": "Welche Unterlagen braucht man für diesen Vorgang?", "w": "documentos"},
+    {"es": "la regla", "de": "die Regel", "ex": "En mi escuela había reglas muy estrictas.", "exDe": "An meiner Schule gab es sehr strenge Regeln.", "w": "reglas"}
+   ]
+  },
+  {
+   "topic": "u22-normas",
+   "title": "Verben: Regeln, Anträge und öffentliches Handeln",
+   "kind": "verb",
+   "items": [
+    {"es": "prohibir", "de": "verbieten", "ex": "El año pasado prohibieron fumar en los parques.", "exDe": "Letztes Jahr wurde das Rauchen in den Parks verboten.", "w": "prohibieron"},
+    {"es": "permitir", "de": "erlauben", "ex": "No se permite entrar con perros.", "exDe": "Es ist nicht erlaubt, mit Hunden hineinzugehen.", "w": "permite"},
+    {"es": "obligar", "de": "zwingen, verpflichten", "ex": "Nos obligaron a esperar afuera.", "exDe": "Man hat uns gezwungen, draußen zu warten.", "w": "obligaron"},
+    {"es": "cumplir", "de": "erfüllen, einhalten", "ex": "Todos tienen que cumplir las reglas.", "exDe": "Alle müssen die Regeln einhalten.", "w": "cumplir"},
+    {"es": "obedecer", "de": "gehorchen, befolgen", "ex": "De niño siempre obedecía a mis padres.", "exDe": "Als Kind habe ich meinen Eltern immer gehorcht.", "w": "obedecía"},
+    {"es": "multar", "de": "mit einem Bußgeld belegen", "ex": "Me multaron por estacionar en la esquina.", "exDe": "Ich habe ein Bußgeld bekommen, weil ich an der Ecke geparkt habe.", "w": "multaron"},
+    {"es": "castigar", "de": "bestrafen", "ex": "Antes castigaban a los niños en la escuela.", "exDe": "Früher bestrafte man die Kinder in der Schule.", "w": "castigaban"},
+    {"es": "autorizar", "de": "genehmigen", "ex": "El ayuntamiento autorizó la fiesta en la plaza.", "exDe": "Das Rathaus hat das Fest auf dem Platz genehmigt.", "w": "autorizó"},
+    {"es": "exigir", "de": "verlangen, fordern", "ex": "Exigen que traigamos el pasaporte original.", "exDe": "Sie verlangen, dass wir den Originalpass mitbringen.", "w": "Exigen"},
+    {"es": "tramitar", "de": "beantragen, (amtlich) abwickeln", "ex": "Estoy tramitando mi visa de trabajo.", "exDe": "Ich beantrage gerade mein Arbeitsvisum.", "w": "tramitando"},
+    {"es": "renovar", "de": "verlängern, erneuern", "ex": "Tengo que renovar el pasaporte este año.", "exDe": "Ich muss dieses Jahr den Reisepass verlängern.", "w": "renovar"},
+    {"es": "llenar", "de": "ausfüllen, füllen", "ex": "Llené el formulario en diez minutos.", "exDe": "Ich habe das Formular in zehn Minuten ausgefüllt.", "w": "Llené", "alt": "In Spanien bei Formularen: rellenar"},
+    {"es": "firmar", "de": "unterschreiben", "ex": "Firme aquí abajo, por favor.", "exDe": "Unterschreiben Sie bitte hier unten.", "w": "Firme"},
+    {"es": "presentar", "de": "einreichen, vorlegen", "ex": "Hay que presentar la solicitud antes del viernes.", "exDe": "Man muss den Antrag vor Freitag einreichen.", "w": "presentar"},
+    {"es": "hacer fila", "de": "Schlange stehen, anstehen", "ex": "Ayer hicimos fila durante dos horas.", "exDe": "Gestern haben wir zwei Stunden lang angestanden.", "w": "hicimos fila", "alt": "In Spanien: hacer cola"},
+    {"es": "registrarse", "de": "sich anmelden, sich registrieren", "ex": "Ayer me registré en el ayuntamiento.", "exDe": "Gestern habe ich mich im Rathaus angemeldet.", "w": "me registré"},
+    {"es": "caducar", "de": "ablaufen, ungültig werden", "ex": "Mi pasaporte caducó el mes pasado.", "exDe": "Mein Reisepass ist letzten Monat abgelaufen.", "w": "caducó", "alt": "In Lateinamerika meist: vencer, vencerse"},
+    {"es": "votar", "de": "wählen, abstimmen", "ex": "En mi país se vota los domingos.", "exDe": "In meinem Land wird sonntags gewählt.", "w": "vota"},
+    {"es": "protestar", "de": "protestieren", "ex": "Los vecinos protestaron contra la nueva regla.", "exDe": "Die Nachbarn haben gegen die neue Regel protestiert.", "w": "protestaron"},
+    {"es": "defender", "de": "verteidigen", "ex": "El abogado defendió muy bien a su cliente.", "exDe": "Der Anwalt hat seinen Mandanten sehr gut verteidigt.", "w": "defendió"},
+    {"es": "proponer", "de": "vorschlagen", "ex": "Propongo que hagamos una lista de los documentos.", "exDe": "Ich schlage vor, dass wir eine Liste der Unterlagen machen.", "w": "Propongo"},
+    {"es": "criticar", "de": "kritisieren", "ex": "Mucha gente criticó la decisión del ayuntamiento.", "exDe": "Viele Leute haben die Entscheidung des Rathauses kritisiert.", "w": "criticó"},
+    {"es": "adjuntar", "de": "beifügen, anhängen", "ex": "Adjunte una copia de su pasaporte.", "exDe": "Fügen Sie eine Kopie Ihres Reisepasses bei.", "w": "Adjunte"},
+    {"es": "comprobar", "de": "überprüfen, nachweisen", "ex": "Comprueba si todos los datos están bien.", "exDe": "Überprüfe, ob alle Angaben stimmen.", "w": "Comprueba"}
+   ]
+  },
+  {
+   "topic": "u22-reglas",
+   "title": "Adjektive: Vorschriften und Dokumente",
+   "kind": "adj",
+   "items": [
+    {"es": "obligatorio", "de": "verpflichtend, vorgeschrieben", "ex": "En Alemania es obligatorio tener seguro médico.", "exDe": "In Deutschland ist eine Krankenversicherung Pflicht.", "w": "obligatorio"},
+    {"es": "prohibido", "de": "verboten", "ex": "Está prohibido tomar fotos en el museo.", "exDe": "Es ist verboten, im Museum zu fotografieren.", "w": "prohibido"},
+    {"es": "permitido", "de": "erlaubt", "ex": "Antes estaba permitido fumar en los aviones.", "exDe": "Früher war es erlaubt, in Flugzeugen zu rauchen.", "w": "permitido"},
+    {"es": "legal", "de": "legal, gesetzlich", "ex": "¿Es legal manejar sin zapatos?", "exDe": "Ist es legal, ohne Schuhe Auto zu fahren?", "w": "legal"},
+    {"es": "ilegal", "de": "illegal", "ex": "Vender esos productos era ilegal.", "exDe": "Diese Produkte zu verkaufen war illegal.", "w": "ilegal"},
+    {"es": "válido", "de": "gültig", "ex": "Este boleto solo es válido hoy.", "exDe": "Diese Fahrkarte ist nur heute gültig.", "w": "válido"},
+    {"es": "vencido", "de": "abgelaufen", "ex": "Viajé con el pasaporte vencido sin saberlo.", "exDe": "Ich bin mit abgelaufenem Reisepass gereist, ohne es zu wissen.", "w": "vencido", "alt": "In Spanien: caducado"},
+    {"es": "vigente", "de": "gültig, geltend", "ex": "Necesita un pasaporte vigente para viajar.", "exDe": "Sie brauchen einen gültigen Reisepass, um zu reisen.", "w": "vigente"},
+    {"es": "gratuito", "de": "kostenlos, gebührenfrei", "ex": "El trámite fue gratuito y muy rápido.", "exDe": "Der Vorgang war kostenlos und ging sehr schnell.", "w": "gratuito"},
+    {"es": "correcto", "de": "richtig, korrekt", "ex": "Escribí la dirección correcta en el sobre.", "exDe": "Ich habe die richtige Adresse auf den Umschlag geschrieben.", "w": "correcta"},
+    {"es": "incorrecto", "de": "falsch, fehlerhaft", "ex": "La fecha de nacimiento era incorrecta.", "exDe": "Das Geburtsdatum war falsch.", "w": "incorrecta"},
+    {"es": "completo", "de": "vollständig", "ex": "Escriba su nombre completo, por favor.", "exDe": "Schreiben Sie bitte Ihren vollständigen Namen.", "w": "completo"},
+    {"es": "incompleto", "de": "unvollständig", "ex": "Me devolvieron la solicitud porque estaba incompleta.", "exDe": "Man hat mir den Antrag zurückgegeben, weil er unvollständig war.", "w": "incompleta"},
+    {"es": "estricto", "de": "streng", "ex": "Las reglas del edificio son muy estrictas.", "exDe": "Die Regeln im Gebäude sind sehr streng.", "w": "estrictas"},
+    {"es": "personal", "de": "persönlich", "ex": "Nunca doy mis datos personales por teléfono.", "exDe": "Ich gebe meine persönlichen Daten nie am Telefon heraus.", "w": "personales"},
+    {"es": "original", "de": "original, Original-", "ex": "Traje el certificado original y dos copias.", "exDe": "Ich habe die Originalbescheinigung und zwei Kopien mitgebracht.", "w": "original"},
+    {"es": "anterior", "de": "vorherig, früher", "ex": "Perdí mi pasaporte anterior en un viaje.", "exDe": "Meinen vorherigen Reisepass habe ich auf einer Reise verloren.", "w": "anterior"},
+    {"es": "siguiente", "de": "nächster, folgend", "ex": "Pase a la siguiente ventanilla, por favor.", "exDe": "Gehen Sie bitte zum nächsten Schalter.", "w": "siguiente"},
+    {"es": "falso", "de": "falsch, gefälscht", "ex": "El hombre mostró un documento falso.", "exDe": "Der Mann zeigte ein gefälschtes Dokument.", "w": "falso"},
+    {"es": "máximo", "de": "maximal, Höchst-", "ex": "El plazo máximo es de treinta días.", "exDe": "Die Höchstfrist beträgt dreißig Tage.", "w": "máximo"},
+    {"es": "mínimo", "de": "minimal, Mindest-", "ex": "La edad mínima para votar es de dieciocho años.", "exDe": "Das Mindestalter zum Wählen liegt bei achtzehn Jahren.", "w": "mínima"},
+    {"es": "mayor de edad", "de": "volljährig", "ex": "Para entrar hay que ser mayor de edad.", "exDe": "Um hineinzudürfen, muss man volljährig sein.", "w": "mayor de edad"},
+    {"es": "menor de edad", "de": "minderjährig", "ex": "No pudo entrar porque era menor de edad.", "exDe": "Er durfte nicht hinein, weil er minderjährig war.", "w": "menor de edad"},
+    {"es": "pendiente", "de": "ausstehend, offen", "ex": "Todavía tengo un trámite pendiente en el banco.", "exDe": "Ich habe noch einen offenen Vorgang bei der Bank.", "w": "pendiente"}
+   ]
+  }
+ ],
+ "sentences": [
+  {"es": "En esta oficina también se habla alemán.", "de": "In diesem Büro spricht man auch Deutsch.", "form": "habla", "verb": "hablar", "tense": "pres", "person": 2},
+  {"es": "En la oficina de correos se venden sobres.", "de": "Im Postamt werden Umschläge verkauft.", "form": "venden", "verb": "vender", "tense": "pres", "person": 5},
+  {"es": "En este barrio se vive muy bien.", "de": "In diesem Viertel lebt man sehr gut.", "form": "vive", "verb": "vivir", "tense": "pres", "person": 2},
+  {"es": "¿Qué documentos se necesitan para renovar el pasaporte?", "de": "Welche Unterlagen braucht man, um den Reisepass zu verlängern?", "form": "necesitan", "verb": "necesitar", "tense": "pres", "person": 5},
+  {"es": "Antes no se necesitaba visa para entrar al país.", "de": "Früher brauchte man kein Visum, um in das Land einzureisen.", "form": "necesitaba", "verb": "necesitar", "tense": "imperf", "person": 2},
+  {"es": "Aquí no se puede estacionar los domingos.", "de": "Hier darf man sonntags nicht parken.", "form": "puede", "verb": "poder", "tense": "pres", "person": 2},
+  {"es": "Antes se podía fumar en los restaurantes.", "de": "Früher durfte man in Restaurants rauchen.", "form": "podía", "verb": "poder", "tense": "imperf", "person": 2},
+  {"es": "Primero hay que llenar el formulario completo.", "de": "Zuerst muss man das ganze Formular ausfüllen.", "form": "hay que", "hint": "man muss (unpersönlich, zwei Wörter)"},
+  {"es": "En el museo está prohibido tomar fotos.", "de": "Im Museum ist es verboten zu fotografieren.", "form": "prohibido", "hint": "verboten"},
+  {"es": "En el carro es obligatorio usar el cinturón.", "de": "Im Auto ist es Pflicht, den Gurt anzulegen.", "form": "obligatorio", "hint": "Pflicht, vorgeschrieben"},
+  {"es": "El jefe no permite que comamos en la oficina.", "de": "Der Chef erlaubt nicht, dass wir im Büro essen.", "form": "comamos", "verb": "comer", "tense": "subj", "person": 3},
+  {"es": "La ley prohíbe que los menores compren alcohol.", "de": "Das Gesetz verbietet, dass Minderjährige Alkohol kaufen.", "form": "compren", "verb": "comprar", "tense": "subj", "person": 5},
+  {"es": "Mis padres no dejan que yo llegue tarde.", "de": "Meine Eltern lassen nicht zu, dass ich spät nach Hause komme.", "form": "llegue", "verb": "llegar", "tense": "subj", "person": 0},
+  {"es": "Exigen que traigamos el certificado original.", "de": "Sie verlangen, dass wir die Originalbescheinigung mitbringen.", "form": "traigamos", "verb": "traer", "tense": "subj", "person": 3},
+  {"es": "De niño no me dejaban salir de noche.", "de": "Als Kind ließ man mich abends nicht ausgehen.", "form": "dejaban", "verb": "dejar", "tense": "imperf", "person": 5},
+  {"es": "Dicen que el plazo termina el viernes.", "de": "Es heißt, dass die Frist am Freitag endet.", "form": "Dicen", "verb": "decir", "tense": "pres", "person": 5},
+  {"es": "Uno nunca sabe qué documentos van a pedir.", "de": "Man weiß nie, welche Unterlagen sie verlangen werden.", "form": "Uno", "hint": "man (ein Wort, kein se)"},
+  {"es": "El ayuntamiento fue construido en 1920.", "de": "Das Rathaus wurde 1920 gebaut.", "form": "fue construido", "hint": "construir, Passiv mit ser, Vergangenheit"},
+  {"es": "La embajada ya está cerrada a esta hora.", "de": "Die Botschaft ist um diese Zeit schon geschlossen.", "form": "cerrada", "hint": "cerrar, Partizip (Zustand)"},
+  {"es": "Por favor, espere su turno en la sala.", "de": "Bitte warten Sie im Saal, bis Sie an der Reihe sind.", "form": "espere", "verb": "esperar", "tense": "imp", "person": 2},
+  {"es": "Todos deben cumplir las reglas del edificio.", "de": "Alle müssen die Regeln des Gebäudes einhalten.", "form": "deben", "verb": "deber", "tense": "pres", "person": 5},
+  {"es": "Tienes que presentar la solicitud antes del lunes.", "de": "Du musst den Antrag vor Montag einreichen.", "form": "Tienes", "verb": "tener", "tense": "pres", "person": 1},
+  {"es": "No hable por celular en la ventanilla.", "de": "Telefonieren Sie nicht am Schalter.", "form": "hable", "verb": "hablar", "tense": "subj", "person": 2},
+  {"es": "Ningún documento es válido sin firma.", "de": "Kein Dokument ist ohne Unterschrift gültig.", "form": "Ningún", "hint": "kein (vor maskulinem Nomen)"}
+ ],
+ "dialog": {
+  "title": "Auf dem Ausländeramt in Barcelona",
+  "lines": [
+   {"who": "Lena", "es": "Buenos días. Quiero solicitar el certificado de residencia. ¿Qué se necesita?", "de": "Guten Tag. Ich möchte die Aufenthaltsbescheinigung beantragen. Was braucht man dafür?"},
+   {"who": "Funcionario", "es": "Hay que presentar el pasaporte vigente, una copia y este formulario.", "de": "Man muss den gültigen Reisepass, eine Kopie und dieses Formular vorlegen."},
+   {"who": "Lena", "es": "¿Se puede llenar el formulario aquí mismo?", "de": "Kann man das Formular gleich hier ausfüllen?"},
+   {"who": "Funcionario", "es": "Sí, pero es obligatorio escribir con letra clara y firmar abajo.", "de": "Ja, aber Sie müssen deutlich schreiben und unten unterschreiben."},
+   {"who": "Lena", "es": "También traje mi contrato de trabajo. ¿Se necesita el original?", "de": "Ich habe auch meinen Arbeitsvertrag dabei. Braucht man das Original?"},
+   {"who": "Funcionario", "es": "Sí, se exige el original. Las copias solas no se aceptan.", "de": "Ja, das Original wird verlangt. Kopien allein werden nicht angenommen."},
+   {"who": "Lena", "es": "¿Y la tasa? ¿Se paga en esta ventanilla?", "de": "Und die Gebühr? Bezahlt man sie an diesem Schalter?"},
+   {"who": "Funcionario", "es": "No, aquí no se puede pagar. Se paga en el banco.", "de": "Nein, hier kann man nicht bezahlen. Bezahlt wird bei der Bank."},
+   {"who": "Lena", "es": "Entiendo. ¿Hasta cuándo tengo que entregar todo?", "de": "Verstehe. Bis wann muss ich alles abgeben?"},
+   {"who": "Funcionario", "es": "El plazo es de diez días. Después hay que pedir otra cita.", "de": "Die Frist beträgt zehn Tage. Danach muss man einen neuen Termin holen."},
+   {"who": "Lena", "es": "¿Me permite tomar una foto de la lista de requisitos?", "de": "Darf ich ein Foto von der Liste der Anforderungen machen?"},
+   {"who": "Funcionario", "es": "Está prohibido tomar fotos aquí, pero le doy una copia.", "de": "Fotografieren ist hier verboten, aber ich gebe Ihnen eine Kopie."},
+   {"who": "Lena", "es": "Muchas gracias. Entonces vuelvo el jueves con todo.", "de": "Vielen Dank. Dann komme ich am Donnerstag mit allem wieder."},
+   {"who": "Funcionario", "es": "Muy bien. No olvide traer el recibo del banco.", "de": "Sehr gut. Vergessen Sie nicht, die Quittung von der Bank mitzubringen."}
+  ],
+  "questions": [
+   {"q": "Was will Lena auf dem Amt erledigen?", "options": ["Sie will ihre Aufenthaltsbescheinigung beantragen.", "Sie will ihren Reisepass verlängern.", "Sie will ein Bußgeld bezahlen."], "answer": "Sie will ihre Aufenthaltsbescheinigung beantragen."},
+   {"q": "Was gilt für den Arbeitsvertrag?", "options": ["Eine Kopie genügt.", "Das Original wird verlangt.", "Er wird gar nicht gebraucht."], "answer": "Das Original wird verlangt."},
+   {"q": "Wo wird die Gebühr bezahlt?", "options": ["Am selben Schalter.", "Im Postamt.", "Bei der Bank."], "answer": "Bei der Bank."},
+   {"q": "Warum bekommt Lena eine Kopie der Liste?", "options": ["Weil Fotografieren im Amt verboten ist.", "Weil ihr Handy nicht funktioniert.", "Weil die Liste nur am Schalter gültig ist."], "answer": "Weil Fotografieren im Amt verboten ist."}
+  ]
+ }
+}

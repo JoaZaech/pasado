@@ -1,0 +1,1323 @@
+[
+ {
+  "topic": "cuerpo",
+  "title": "Körper & Gesundheit",
+  "kind": "noun",
+  "items": [
+   {
+    "es": "el cuerpo",
+    "de": "der Körper",
+    "ex": "Me duele todo el cuerpo.",
+    "exDe": "Mir tut der ganze Körper weh.",
+    "w": "cuerpo"
+   },
+   {
+    "es": "la cabeza",
+    "de": "der Kopf",
+    "ex": "Ayer me dolía mucho la cabeza.",
+    "exDe": "Gestern tat mir der Kopf sehr weh.",
+    "w": "cabeza"
+   },
+   {
+    "es": "la cara",
+    "de": "das Gesicht",
+    "ex": "Me lavé la cara con agua fría.",
+    "exDe": "Ich habe mir das Gesicht mit kaltem Wasser gewaschen.",
+    "w": "cara"
+   },
+   {
+    "es": "el ojo",
+    "de": "das Auge",
+    "ex": "Ella tiene los ojos verdes.",
+    "exDe": "Sie hat grüne Augen.",
+    "w": "ojos"
+   },
+   {
+    "es": "la oreja",
+    "de": "das Ohr",
+    "ex": "De niño tenía las orejas grandes.",
+    "exDe": "Als Kind hatte ich große Ohren.",
+    "w": "orejas"
+   },
+   {
+    "es": "la nariz",
+    "de": "die Nase",
+    "ex": "Tengo la nariz roja por el frío.",
+    "exDe": "Ich habe wegen der Kälte eine rote Nase.",
+    "w": "nariz"
+   },
+   {
+    "es": "la boca",
+    "de": "der Mund",
+    "ex": "Abrió la boca, pero no dijo nada.",
+    "exDe": "Er öffnete den Mund, sagte aber nichts.",
+    "w": "boca"
+   },
+   {
+    "es": "el diente",
+    "de": "der Zahn",
+    "ex": "Me cepillo los dientes después de comer.",
+    "exDe": "Ich putze mir nach dem Essen die Zähne.",
+    "w": "dientes"
+   },
+   {
+    "es": "el pelo",
+    "de": "das Haar",
+    "ex": "Me corté el pelo la semana pasada.",
+    "exDe": "Ich habe mir letzte Woche die Haare schneiden lassen.",
+    "w": "pelo",
+    "alt": "auch: el cabello"
+   },
+   {
+    "es": "el cuello",
+    "de": "der Hals; der Nacken",
+    "ex": "Dormí mal y ahora me duele el cuello.",
+    "exDe": "Ich habe schlecht geschlafen und jetzt tut mir der Nacken weh.",
+    "w": "cuello"
+   },
+   {
+    "es": "el hombro",
+    "de": "die Schulter",
+    "ex": "Puso la mano en mi hombro.",
+    "exDe": "Sie legte die Hand auf meine Schulter.",
+    "w": "hombro"
+   },
+   {
+    "es": "el brazo",
+    "de": "der Arm",
+    "ex": "Se rompió el brazo jugando fútbol.",
+    "exDe": "Er hat sich beim Fußballspielen den Arm gebrochen.",
+    "w": "brazo"
+   },
+   {
+    "es": "la mano",
+    "de": "die Hand",
+    "ex": "¿Ya te lavaste las manos?",
+    "exDe": "Hast du dir schon die Hände gewaschen?",
+    "w": "manos"
+   },
+   {
+    "es": "el dedo",
+    "de": "der Finger",
+    "ex": "Me corté el dedo con un cuchillo.",
+    "exDe": "Ich habe mir mit einem Messer in den Finger geschnitten.",
+    "w": "dedo"
+   },
+   {
+    "es": "la espalda",
+    "de": "der Rücken",
+    "ex": "Trabajo sentado y me duele la espalda.",
+    "exDe": "Ich arbeite im Sitzen und mir tut der Rücken weh.",
+    "w": "espalda"
+   },
+   {
+    "es": "el pecho",
+    "de": "die Brust",
+    "ex": "Siento una presión en el pecho.",
+    "exDe": "Ich spüre einen Druck in der Brust.",
+    "w": "pecho"
+   },
+   {
+    "es": "el estómago",
+    "de": "der Magen",
+    "ex": "Comí demasiado y me dolió el estómago.",
+    "exDe": "Ich habe zu viel gegessen und danach tat mir der Magen weh.",
+    "w": "estómago"
+   },
+   {
+    "es": "la pierna",
+    "de": "das Bein",
+    "ex": "Mañana me van a doler las piernas.",
+    "exDe": "Morgen werden mir die Beine wehtun.",
+    "w": "piernas"
+   },
+   {
+    "es": "la rodilla",
+    "de": "das Knie",
+    "ex": "Tengo un problema en la rodilla izquierda.",
+    "exDe": "Ich habe ein Problem am linken Knie.",
+    "w": "rodilla"
+   },
+   {
+    "es": "el pie",
+    "de": "der Fuß",
+    "ex": "Vamos a pie, está muy cerca.",
+    "exDe": "Wir gehen zu Fuß, es ist ganz nah.",
+    "w": "pie"
+   },
+   {
+    "es": "el corazón",
+    "de": "das Herz",
+    "ex": "Mi abuelo tenía problemas del corazón.",
+    "exDe": "Mein Großvater hatte Herzprobleme.",
+    "w": "corazón"
+   },
+   {
+    "es": "la piel",
+    "de": "die Haut",
+    "ex": "Demasiado sol es malo para la piel.",
+    "exDe": "Zu viel Sonne ist schlecht für die Haut.",
+    "w": "piel"
+   },
+   {
+    "es": "la sangre",
+    "de": "das Blut",
+    "ex": "Me sacaron sangre en el hospital.",
+    "exDe": "Mir wurde im Krankenhaus Blut abgenommen.",
+    "w": "sangre"
+   },
+   {
+    "es": "la salud",
+    "de": "die Gesundheit",
+    "ex": "La salud es lo más importante.",
+    "exDe": "Die Gesundheit ist das Wichtigste.",
+    "w": "salud"
+   },
+   {
+    "es": "el dolor",
+    "de": "der Schmerz",
+    "ex": "El dolor desapareció después de dos días.",
+    "exDe": "Der Schmerz verschwand nach zwei Tagen.",
+    "w": "dolor"
+   },
+   {
+    "es": "la fiebre",
+    "de": "das Fieber",
+    "ex": "Anoche tuve fiebre y no dormí nada.",
+    "exDe": "Letzte Nacht hatte ich Fieber und habe gar nicht geschlafen.",
+    "w": "fiebre"
+   },
+   {
+    "es": "la gripe",
+    "de": "die Grippe",
+    "ex": "Creo que tengo gripe.",
+    "exDe": "Ich glaube, ich habe Grippe.",
+    "w": "gripe",
+    "alt": "Mexiko/Kolumbien: la gripa"
+   },
+   {
+    "es": "el resfriado",
+    "de": "die Erkältung",
+    "ex": "Tengo un resfriado desde el lunes.",
+    "exDe": "Ich habe seit Montag eine Erkältung.",
+    "w": "resfriado",
+    "alt": "Lateinamerika auch: el resfrío"
+   },
+   {
+    "es": "la medicina",
+    "de": "das Medikament; die Medizin",
+    "ex": "¿Ya tomaste la medicina?",
+    "exDe": "Hast du das Medikament schon genommen?",
+    "w": "medicina",
+    "alt": "auch: el medicamento"
+   },
+   {
+    "es": "la pastilla",
+    "de": "die Tablette",
+    "ex": "Tomo una pastilla cada mañana.",
+    "exDe": "Ich nehme jeden Morgen eine Tablette.",
+    "w": "pastilla"
+   }
+  ]
+ },
+ {
+  "topic": "compras",
+  "title": "Kleidung & Einkaufen",
+  "kind": "noun",
+  "items": [
+   {
+    "es": "la ropa",
+    "de": "die Kleidung",
+    "ex": "Necesito comprar ropa nueva para el invierno.",
+    "exDe": "Ich muss neue Kleidung für den Winter kaufen.",
+    "w": "ropa"
+   },
+   {
+    "es": "la camisa",
+    "de": "das Hemd",
+    "ex": "Planché la camisa blanca para la entrevista.",
+    "exDe": "Ich habe das weiße Hemd für das Vorstellungsgespräch gebügelt.",
+    "w": "camisa"
+   },
+   {
+    "es": "la camiseta",
+    "de": "das T-Shirt",
+    "ex": "Me regalaron una camiseta de mi equipo.",
+    "exDe": "Ich habe ein T-Shirt meiner Mannschaft geschenkt bekommen.",
+    "w": "camiseta",
+    "alt": "Mexiko: la playera"
+   },
+   {
+    "es": "el pantalón",
+    "de": "die Hose",
+    "ex": "Este pantalón me queda muy grande.",
+    "exDe": "Diese Hose ist mir viel zu groß.",
+    "w": "pantalón",
+    "alt": "oft im Plural: los pantalones"
+   },
+   {
+    "es": "los jeans",
+    "de": "die Jeans",
+    "ex": "Casi siempre uso jeans.",
+    "exDe": "Ich trage fast immer Jeans.",
+    "w": "jeans",
+    "alt": "Spanien: los vaqueros"
+   },
+   {
+    "es": "la falda",
+    "de": "der Rock",
+    "ex": "Llevaba una falda larga y roja.",
+    "exDe": "Sie trug einen langen roten Rock.",
+    "w": "falda"
+   },
+   {
+    "es": "el vestido",
+    "de": "das Kleid",
+    "ex": "Compró un vestido para la boda.",
+    "exDe": "Sie hat ein Kleid für die Hochzeit gekauft.",
+    "w": "vestido"
+   },
+   {
+    "es": "la chaqueta",
+    "de": "die Jacke",
+    "ex": "Olvidé mi chaqueta en el restaurante.",
+    "exDe": "Ich habe meine Jacke im Restaurant vergessen.",
+    "w": "chaqueta",
+    "alt": "Mexiko: la chamarra"
+   },
+   {
+    "es": "el abrigo",
+    "de": "der Mantel",
+    "ex": "Ponte el abrigo, hace mucho frío.",
+    "exDe": "Zieh den Mantel an, es ist sehr kalt.",
+    "w": "abrigo"
+   },
+   {
+    "es": "el suéter",
+    "de": "der Pullover",
+    "ex": "Mi abuela me hizo este suéter.",
+    "exDe": "Meine Oma hat mir diesen Pullover gemacht.",
+    "w": "suéter",
+    "alt": "Spanien: el jersey"
+   },
+   {
+    "es": "el zapato",
+    "de": "der Schuh",
+    "ex": "Estos zapatos son muy cómodos.",
+    "exDe": "Diese Schuhe sind sehr bequem.",
+    "w": "zapatos"
+   },
+   {
+    "es": "los tenis",
+    "de": "die Turnschuhe",
+    "ex": "Voy a comprar unos tenis para correr.",
+    "exDe": "Ich werde mir Turnschuhe zum Laufen kaufen.",
+    "w": "tenis",
+    "alt": "Spanien: las zapatillas (deportivas)"
+   },
+   {
+    "es": "la bota",
+    "de": "der Stiefel",
+    "ex": "En invierno siempre usaba botas.",
+    "exDe": "Im Winter trug ich immer Stiefel.",
+    "w": "botas"
+   },
+   {
+    "es": "el calcetín",
+    "de": "die Socke",
+    "ex": "No encuentro mis calcetines negros.",
+    "exDe": "Ich finde meine schwarzen Socken nicht.",
+    "w": "calcetines",
+    "alt": "Lateinamerika auch: la media"
+   },
+   {
+    "es": "el sombrero",
+    "de": "der Hut",
+    "ex": "Se puso el sombrero y salió.",
+    "exDe": "Er setzte den Hut auf und ging hinaus.",
+    "w": "sombrero"
+   },
+   {
+    "es": "la gorra",
+    "de": "die Kappe",
+    "ex": "Perdí mi gorra en la playa.",
+    "exDe": "Ich habe meine Kappe am Strand verloren.",
+    "w": "gorra"
+   },
+   {
+    "es": "el bolso",
+    "de": "die Handtasche",
+    "ex": "Dejé las llaves en el bolso.",
+    "exDe": "Ich habe die Schlüssel in der Handtasche gelassen.",
+    "w": "bolso",
+    "alt": "Lateinamerika auch: la cartera"
+   },
+   {
+    "es": "la bolsa",
+    "de": "die Tüte",
+    "ex": "¿Me da una bolsa, por favor?",
+    "exDe": "Geben Sie mir bitte eine Tüte?",
+    "w": "bolsa"
+   },
+   {
+    "es": "los lentes",
+    "de": "die Brille",
+    "ex": "Sin lentes no veo nada.",
+    "exDe": "Ohne Brille sehe ich nichts.",
+    "w": "lentes",
+    "alt": "Spanien: las gafas"
+   },
+   {
+    "es": "el reloj",
+    "de": "die Uhr",
+    "ex": "Mi reloj se paró anoche.",
+    "exDe": "Meine Uhr ist letzte Nacht stehen geblieben.",
+    "w": "reloj"
+   },
+   {
+    "es": "el cinturón",
+    "de": "der Gürtel",
+    "ex": "Este cinturón es de cuero.",
+    "exDe": "Dieser Gürtel ist aus Leder.",
+    "w": "cinturón"
+   },
+   {
+    "es": "el traje",
+    "de": "der Anzug",
+    "ex": "Llevaba un traje gris muy elegante.",
+    "exDe": "Er trug einen sehr eleganten grauen Anzug.",
+    "w": "traje"
+   },
+   {
+    "es": "la talla",
+    "de": "die Größe (Kleidung)",
+    "ex": "¿Qué talla usa usted?",
+    "exDe": "Welche Größe tragen Sie?",
+    "w": "talla"
+   },
+   {
+    "es": "el precio",
+    "de": "der Preis",
+    "ex": "Los precios subieron mucho este año.",
+    "exDe": "Die Preise sind dieses Jahr stark gestiegen.",
+    "w": "precios"
+   },
+   {
+    "es": "la oferta",
+    "de": "das Angebot",
+    "ex": "Hoy hay una oferta de zapatos.",
+    "exDe": "Heute gibt es ein Angebot für Schuhe.",
+    "w": "oferta"
+   },
+   {
+    "es": "el descuento",
+    "de": "der Rabatt",
+    "ex": "Me dieron un descuento del veinte por ciento.",
+    "exDe": "Ich habe zwanzig Prozent Rabatt bekommen.",
+    "w": "descuento"
+   },
+   {
+    "es": "la caja",
+    "de": "die Kasse; die Schachtel",
+    "ex": "Puede pagar en la caja número tres.",
+    "exDe": "Sie können an Kasse Nummer drei bezahlen.",
+    "w": "caja"
+   },
+   {
+    "es": "el recibo",
+    "de": "die Quittung",
+    "ex": "Guardé el recibo por si acaso.",
+    "exDe": "Ich habe die Quittung für alle Fälle aufbewahrt.",
+    "w": "recibo"
+   },
+   {
+    "es": "la tarjeta",
+    "de": "die Karte (Bank-, Kreditkarte)",
+    "ex": "¿Puedo pagar con tarjeta?",
+    "exDe": "Kann ich mit Karte zahlen?",
+    "w": "tarjeta"
+   },
+   {
+    "es": "el efectivo",
+    "de": "das Bargeld",
+    "ex": "Pagué en efectivo porque no aceptaban tarjeta.",
+    "exDe": "Ich habe bar bezahlt, weil sie keine Karte akzeptierten.",
+    "w": "efectivo"
+   }
+  ]
+ },
+ {
+  "topic": "naturaleza",
+  "title": "Natur & Wetter",
+  "kind": "noun",
+  "items": [
+   {
+    "es": "la naturaleza",
+    "de": "die Natur",
+    "ex": "Me encanta caminar en la naturaleza.",
+    "exDe": "Ich liebe es, in der Natur zu wandern.",
+    "w": "naturaleza"
+   },
+   {
+    "es": "el sol",
+    "de": "die Sonne",
+    "ex": "Ayer hizo mucho sol todo el día.",
+    "exDe": "Gestern schien den ganzen Tag die Sonne.",
+    "w": "sol"
+   },
+   {
+    "es": "la luna",
+    "de": "der Mond",
+    "ex": "Anoche la luna estaba llena.",
+    "exDe": "Letzte Nacht war Vollmond.",
+    "w": "luna"
+   },
+   {
+    "es": "la estrella",
+    "de": "der Stern",
+    "ex": "En el campo se ven muchas estrellas.",
+    "exDe": "Auf dem Land sieht man viele Sterne.",
+    "w": "estrellas"
+   },
+   {
+    "es": "el cielo",
+    "de": "der Himmel",
+    "ex": "El cielo estaba gris esta mañana.",
+    "exDe": "Der Himmel war heute Morgen grau.",
+    "w": "cielo"
+   },
+   {
+    "es": "la nube",
+    "de": "die Wolke",
+    "ex": "Hoy no hay ni una nube.",
+    "exDe": "Heute ist keine einzige Wolke zu sehen.",
+    "w": "nube"
+   },
+   {
+    "es": "la lluvia",
+    "de": "der Regen",
+    "ex": "La lluvia no paró en toda la noche.",
+    "exDe": "Der Regen hat die ganze Nacht nicht aufgehört.",
+    "w": "lluvia"
+   },
+   {
+    "es": "la nieve",
+    "de": "der Schnee",
+    "ex": "De niño jugaba mucho en la nieve.",
+    "exDe": "Als Kind spielte ich viel im Schnee.",
+    "w": "nieve"
+   },
+   {
+    "es": "el viento",
+    "de": "der Wind",
+    "ex": "Hace mucho viento, cierra la ventana.",
+    "exDe": "Es ist sehr windig, mach das Fenster zu.",
+    "w": "viento"
+   },
+   {
+    "es": "la tormenta",
+    "de": "das Gewitter; der Sturm",
+    "ex": "Anoche hubo una tormenta muy fuerte.",
+    "exDe": "Letzte Nacht gab es ein sehr starkes Gewitter.",
+    "w": "tormenta"
+   },
+   {
+    "es": "la niebla",
+    "de": "der Nebel",
+    "ex": "Había mucha niebla en la carretera.",
+    "exDe": "Auf der Landstraße war viel Nebel.",
+    "w": "niebla"
+   },
+   {
+    "es": "el calor",
+    "de": "die Hitze; die Wärme",
+    "ex": "En verano hace demasiado calor.",
+    "exDe": "Im Sommer ist es zu heiß.",
+    "w": "calor"
+   },
+   {
+    "es": "el frío",
+    "de": "die Kälte",
+    "ex": "Ayer hizo un frío horrible.",
+    "exDe": "Gestern war es furchtbar kalt.",
+    "w": "frío"
+   },
+   {
+    "es": "la temperatura",
+    "de": "die Temperatur",
+    "ex": "Mañana va a bajar la temperatura.",
+    "exDe": "Morgen wird die Temperatur sinken.",
+    "w": "temperatura"
+   },
+   {
+    "es": "el aire",
+    "de": "die Luft",
+    "ex": "Necesito un poco de aire fresco.",
+    "exDe": "Ich brauche ein bisschen frische Luft.",
+    "w": "aire"
+   },
+   {
+    "es": "el fuego",
+    "de": "das Feuer",
+    "ex": "Hicimos un fuego para calentarnos.",
+    "exDe": "Wir haben ein Feuer gemacht, um uns aufzuwärmen.",
+    "w": "fuego"
+   },
+   {
+    "es": "el hielo",
+    "de": "das Eis (gefroren)",
+    "ex": "Me resbalé en el hielo.",
+    "exDe": "Ich bin auf dem Eis ausgerutscht.",
+    "w": "hielo"
+   },
+   {
+    "es": "el pájaro",
+    "de": "der Vogel",
+    "ex": "Los pájaros cantan por la mañana.",
+    "exDe": "Die Vögel singen am Morgen.",
+    "w": "pájaros"
+   },
+   {
+    "es": "el bosque",
+    "de": "der Wald",
+    "ex": "Nos perdimos en el bosque.",
+    "exDe": "Wir haben uns im Wald verlaufen.",
+    "w": "bosque"
+   },
+   {
+    "es": "el árbol",
+    "de": "der Baum",
+    "ex": "Plantamos un árbol en el jardín.",
+    "exDe": "Wir haben einen Baum im Garten gepflanzt.",
+    "w": "árbol"
+   },
+   {
+    "es": "la flor",
+    "de": "die Blume",
+    "ex": "Le voy a regalar flores a mi mamá.",
+    "exDe": "Ich werde meiner Mama Blumen schenken.",
+    "w": "flores"
+   },
+   {
+    "es": "la planta",
+    "de": "die Pflanze",
+    "ex": "Tengo que regar las plantas.",
+    "exDe": "Ich muss die Pflanzen gießen.",
+    "w": "plantas"
+   },
+   {
+    "es": "el campo",
+    "de": "das Land (ländliche Gegend); das Feld",
+    "ex": "Mis abuelos vivían en el campo.",
+    "exDe": "Meine Großeltern lebten auf dem Land.",
+    "w": "campo"
+   },
+   {
+    "es": "la tierra",
+    "de": "die Erde; der Boden",
+    "ex": "La tierra aquí es muy buena para cultivar.",
+    "exDe": "Die Erde hier ist sehr gut für den Anbau.",
+    "w": "tierra"
+   },
+   {
+    "es": "la piedra",
+    "de": "der Stein",
+    "ex": "El niño tiró una piedra al agua.",
+    "exDe": "Der Junge warf einen Stein ins Wasser.",
+    "w": "piedra"
+   },
+   {
+    "es": "la arena",
+    "de": "der Sand",
+    "ex": "Los niños juegan en la arena.",
+    "exDe": "Die Kinder spielen im Sand.",
+    "w": "arena"
+   },
+   {
+    "es": "la hoja",
+    "de": "das Blatt",
+    "ex": "Las hojas ya se pusieron amarillas.",
+    "exDe": "Die Blätter sind schon gelb geworden.",
+    "w": "hojas"
+   },
+   {
+    "es": "el animal",
+    "de": "das Tier",
+    "ex": "¿Cuál es tu animal favorito?",
+    "exDe": "Was ist dein Lieblingstier?",
+    "w": "animal"
+   },
+   {
+    "es": "el perro",
+    "de": "der Hund",
+    "ex": "Saqué al perro a pasear esta mañana.",
+    "exDe": "Ich bin heute Morgen mit dem Hund Gassi gegangen.",
+    "w": "perro"
+   },
+   {
+    "es": "el gato",
+    "de": "die Katze",
+    "ex": "Mi gato duerme todo el día.",
+    "exDe": "Meine Katze schläft den ganzen Tag.",
+    "w": "gato"
+   }
+  ]
+ },
+ {
+  "topic": "tiempo",
+  "title": "Zeit & Alltag",
+  "kind": "noun",
+  "items": [
+   {
+    "es": "el tiempo",
+    "de": "die Zeit; das Wetter",
+    "ex": "No tuve tiempo para llamarte.",
+    "exDe": "Ich hatte keine Zeit, dich anzurufen.",
+    "w": "tiempo"
+   },
+   {
+    "es": "el día",
+    "de": "der Tag",
+    "ex": "Fue un día muy largo.",
+    "exDe": "Es war ein sehr langer Tag.",
+    "w": "día"
+   },
+   {
+    "es": "la semana",
+    "de": "die Woche",
+    "ex": "La próxima semana empiezo un curso.",
+    "exDe": "Nächste Woche fange ich einen Kurs an.",
+    "w": "semana"
+   },
+   {
+    "es": "el mes",
+    "de": "der Monat",
+    "ex": "El mes pasado estuve enfermo.",
+    "exDe": "Letzten Monat war ich krank.",
+    "w": "mes"
+   },
+   {
+    "es": "el año",
+    "de": "das Jahr",
+    "ex": "Este año quiero aprender más español.",
+    "exDe": "Dieses Jahr möchte ich mehr Spanisch lernen.",
+    "w": "año"
+   },
+   {
+    "es": "la hora",
+    "de": "die Stunde; die Uhrzeit",
+    "ex": "Esperé una hora en la fila.",
+    "exDe": "Ich habe eine Stunde in der Schlange gewartet.",
+    "w": "hora"
+   },
+   {
+    "es": "el minuto",
+    "de": "die Minute",
+    "ex": "Llego en cinco minutos.",
+    "exDe": "Ich bin in fünf Minuten da.",
+    "w": "minutos"
+   },
+   {
+    "es": "el segundo",
+    "de": "die Sekunde",
+    "ex": "Espera un segundo, ya vuelvo.",
+    "exDe": "Warte eine Sekunde, ich bin gleich zurück.",
+    "w": "segundo"
+   },
+   {
+    "es": "el momento",
+    "de": "der Moment",
+    "ex": "En ese momento sonó el teléfono.",
+    "exDe": "In diesem Moment klingelte das Telefon.",
+    "w": "momento"
+   },
+   {
+    "es": "la vez",
+    "de": "das Mal",
+    "ex": "Fue la primera vez que lo vi.",
+    "exDe": "Es war das erste Mal, dass ich ihn sah.",
+    "w": "vez"
+   },
+   {
+    "es": "la mañana",
+    "de": "der Morgen; der Vormittag",
+    "ex": "Esta mañana me levanté muy temprano.",
+    "exDe": "Heute Morgen bin ich sehr früh aufgestanden.",
+    "w": "mañana"
+   },
+   {
+    "es": "la tarde",
+    "de": "der Nachmittag",
+    "ex": "Por la tarde voy a estudiar.",
+    "exDe": "Am Nachmittag werde ich lernen.",
+    "w": "tarde"
+   },
+   {
+    "es": "la noche",
+    "de": "die Nacht; der Abend",
+    "ex": "Trabajé toda la noche.",
+    "exDe": "Ich habe die ganze Nacht gearbeitet.",
+    "w": "noche"
+   },
+   {
+    "es": "el mediodía",
+    "de": "der Mittag",
+    "ex": "Siempre almorzamos al mediodía.",
+    "exDe": "Wir essen immer um zwölf Uhr zu Mittag.",
+    "w": "mediodía"
+   },
+   {
+    "es": "la medianoche",
+    "de": "die Mitternacht",
+    "ex": "Volvimos a casa a medianoche.",
+    "exDe": "Wir sind um Mitternacht nach Hause gekommen.",
+    "w": "medianoche"
+   },
+   {
+    "es": "el fin de semana",
+    "de": "das Wochenende",
+    "ex": "¿Qué hiciste el fin de semana?",
+    "exDe": "Was hast du am Wochenende gemacht?",
+    "w": "fin de semana"
+   },
+   {
+    "es": "la fecha",
+    "de": "das Datum",
+    "ex": "¿Cuál es la fecha de hoy?",
+    "exDe": "Welches Datum haben wir heute?",
+    "w": "fecha"
+   },
+   {
+    "es": "el siglo",
+    "de": "das Jahrhundert",
+    "ex": "Esta iglesia es del siglo dieciocho.",
+    "exDe": "Diese Kirche ist aus dem achtzehnten Jahrhundert.",
+    "w": "siglo"
+   },
+   {
+    "es": "el pasado",
+    "de": "die Vergangenheit",
+    "ex": "En el pasado la gente escribía cartas.",
+    "exDe": "Früher schrieben die Leute Briefe.",
+    "w": "pasado"
+   },
+   {
+    "es": "el futuro",
+    "de": "die Zukunft",
+    "ex": "En el futuro quiero vivir en México.",
+    "exDe": "In Zukunft möchte ich in Mexiko leben.",
+    "w": "futuro"
+   },
+   {
+    "es": "el principio",
+    "de": "der Anfang",
+    "ex": "Al principio no entendía nada.",
+    "exDe": "Am Anfang verstand ich nichts.",
+    "w": "principio"
+   },
+   {
+    "es": "el final",
+    "de": "das Ende",
+    "ex": "El final de la historia fue triste.",
+    "exDe": "Das Ende der Geschichte war traurig.",
+    "w": "final"
+   },
+   {
+    "es": "el rato",
+    "de": "die Weile",
+    "ex": "Vuelvo en un rato.",
+    "exDe": "Ich komme gleich wieder.",
+    "w": "rato"
+   },
+   {
+    "es": "la rutina",
+    "de": "die Routine",
+    "ex": "Mi rutina cambió mucho este año.",
+    "exDe": "Meine Routine hat sich dieses Jahr stark verändert.",
+    "w": "rutina"
+   },
+   {
+    "es": "la costumbre",
+    "de": "die Gewohnheit",
+    "ex": "Tengo la costumbre de levantarme temprano.",
+    "exDe": "Ich habe die Gewohnheit, früh aufzustehen.",
+    "w": "costumbre"
+   },
+   {
+    "es": "el calendario",
+    "de": "der Kalender",
+    "ex": "Lo voy a anotar en el calendario.",
+    "exDe": "Ich werde es im Kalender notieren.",
+    "w": "calendario"
+   },
+   {
+    "es": "la primavera",
+    "de": "der Frühling",
+    "ex": "En primavera todo se pone verde.",
+    "exDe": "Im Frühling wird alles grün.",
+    "w": "primavera"
+   },
+   {
+    "es": "el verano",
+    "de": "der Sommer",
+    "ex": "El verano pasado fuimos a Colombia.",
+    "exDe": "Letzten Sommer sind wir nach Kolumbien gefahren.",
+    "w": "verano"
+   },
+   {
+    "es": "el otoño",
+    "de": "der Herbst",
+    "ex": "En otoño caen las hojas.",
+    "exDe": "Im Herbst fallen die Blätter.",
+    "w": "otoño"
+   },
+   {
+    "es": "el invierno",
+    "de": "der Winter",
+    "ex": "El invierno pasado nevó muchísimo.",
+    "exDe": "Letzten Winter hat es sehr viel geschneit.",
+    "w": "invierno"
+   }
+  ]
+ },
+ {
+  "topic": "ocio",
+  "title": "Freizeit & Kultur",
+  "kind": "noun",
+  "items": [
+   {
+    "es": "el tiempo libre",
+    "de": "die Freizeit",
+    "ex": "¿Qué haces en tu tiempo libre?",
+    "exDe": "Was machst du in deiner Freizeit?",
+    "w": "tiempo libre"
+   },
+   {
+    "es": "el deporte",
+    "de": "der Sport",
+    "ex": "Antes hacía más deporte que ahora.",
+    "exDe": "Früher habe ich mehr Sport gemacht als jetzt.",
+    "w": "deporte"
+   },
+   {
+    "es": "el fútbol",
+    "de": "der Fußball",
+    "ex": "Jugábamos fútbol todos los domingos.",
+    "exDe": "Wir haben jeden Sonntag Fußball gespielt.",
+    "w": "fútbol",
+    "alt": "Mexiko: el futbol (ohne Akzent)"
+   },
+   {
+    "es": "el partido",
+    "de": "das Spiel (Sport)",
+    "ex": "¿Viste el partido de anoche?",
+    "exDe": "Hast du das Spiel gestern Abend gesehen?",
+    "w": "partido"
+   },
+   {
+    "es": "el equipo",
+    "de": "die Mannschaft; das Team",
+    "ex": "Mi equipo ganó dos a uno.",
+    "exDe": "Meine Mannschaft hat zwei zu eins gewonnen.",
+    "w": "equipo"
+   },
+   {
+    "es": "el juego",
+    "de": "das Spiel",
+    "ex": "Este juego es muy divertido.",
+    "exDe": "Dieses Spiel macht viel Spaß.",
+    "w": "juego"
+   },
+   {
+    "es": "la música",
+    "de": "die Musik",
+    "ex": "Escucho música mientras cocino.",
+    "exDe": "Ich höre Musik, während ich koche.",
+    "w": "música"
+   },
+   {
+    "es": "la canción",
+    "de": "das Lied",
+    "ex": "Esa canción me gustaba mucho de joven.",
+    "exDe": "Dieses Lied mochte ich als Jugendlicher sehr.",
+    "w": "canción"
+   },
+   {
+    "es": "el concierto",
+    "de": "das Konzert",
+    "ex": "El concierto empezó a las nueve.",
+    "exDe": "Das Konzert begann um neun.",
+    "w": "concierto"
+   },
+   {
+    "es": "la película",
+    "de": "der Film",
+    "ex": "Anoche vimos una película de terror.",
+    "exDe": "Gestern Abend haben wir einen Horrorfilm gesehen.",
+    "w": "película"
+   },
+   {
+    "es": "el cine",
+    "de": "das Kino",
+    "ex": "¿Vamos al cine este sábado?",
+    "exDe": "Gehen wir diesen Samstag ins Kino?",
+    "w": "cine"
+   },
+   {
+    "es": "la serie",
+    "de": "die Serie",
+    "ex": "Estoy viendo una serie muy buena.",
+    "exDe": "Ich schaue gerade eine sehr gute Serie.",
+    "w": "serie"
+   },
+   {
+    "es": "el cuento",
+    "de": "die Geschichte; das Märchen",
+    "ex": "Mi abuela me contaba cuentos cada noche.",
+    "exDe": "Meine Oma erzählte mir jeden Abend Geschichten.",
+    "w": "cuentos"
+   },
+   {
+    "es": "la novela",
+    "de": "der Roman",
+    "ex": "Mi mamá lee novelas románticas.",
+    "exDe": "Meine Mama liest Liebesromane.",
+    "w": "novelas",
+    "alt": "Lateinamerika auch kurz für: la telenovela"
+   },
+   {
+    "es": "la fiesta",
+    "de": "die Party; das Fest",
+    "ex": "La fiesta terminó muy tarde.",
+    "exDe": "Die Party endete sehr spät.",
+    "w": "fiesta"
+   },
+   {
+    "es": "el cumpleaños",
+    "de": "der Geburtstag",
+    "ex": "Mañana es mi cumpleaños.",
+    "exDe": "Morgen ist mein Geburtstag.",
+    "w": "cumpleaños"
+   },
+   {
+    "es": "el regalo",
+    "de": "das Geschenk",
+    "ex": "Le compré un regalo a mi hermana.",
+    "exDe": "Ich habe meiner Schwester ein Geschenk gekauft.",
+    "w": "regalo"
+   },
+   {
+    "es": "el baile",
+    "de": "der Tanz",
+    "ex": "Voy a tomar clases de baile.",
+    "exDe": "Ich werde Tanzunterricht nehmen.",
+    "w": "baile"
+   },
+   {
+    "es": "el dibujo",
+    "de": "die Zeichnung",
+    "ex": "Mi hija hizo un dibujo muy bonito.",
+    "exDe": "Meine Tochter hat eine sehr schöne Zeichnung gemacht.",
+    "w": "dibujo"
+   },
+   {
+    "es": "el arte",
+    "de": "die Kunst",
+    "ex": "Me interesa mucho el arte moderno.",
+    "exDe": "Moderne Kunst interessiert mich sehr.",
+    "w": "arte"
+   },
+   {
+    "es": "la pintura",
+    "de": "das Gemälde; die Malerei; die Farbe",
+    "ex": "Vimos pinturas muy famosas.",
+    "exDe": "Wir haben sehr berühmte Gemälde gesehen.",
+    "w": "pinturas"
+   },
+   {
+    "es": "la exposición",
+    "de": "die Ausstellung",
+    "ex": "Hay una exposición nueva este mes.",
+    "exDe": "Diesen Monat gibt es eine neue Ausstellung.",
+    "w": "exposición"
+   },
+   {
+    "es": "la obra",
+    "de": "das Werk; das (Theater-)Stück",
+    "ex": "La obra de teatro duró tres horas.",
+    "exDe": "Das Theaterstück dauerte drei Stunden.",
+    "w": "obra"
+   },
+   {
+    "es": "la guitarra",
+    "de": "die Gitarre",
+    "ex": "De joven tocaba la guitarra.",
+    "exDe": "Als Jugendlicher spielte ich Gitarre.",
+    "w": "guitarra"
+   },
+   {
+    "es": "el pasatiempo",
+    "de": "das Hobby",
+    "ex": "Mi pasatiempo favorito es cocinar.",
+    "exDe": "Mein Lieblingshobby ist Kochen.",
+    "w": "pasatiempo",
+    "alt": "auch: el hobby"
+   },
+   {
+    "es": "el paseo",
+    "de": "der Spaziergang",
+    "ex": "Dimos un paseo por el parque.",
+    "exDe": "Wir haben einen Spaziergang durch den Park gemacht.",
+    "w": "paseo"
+   },
+   {
+    "es": "el gimnasio",
+    "de": "das Fitnessstudio",
+    "ex": "Voy al gimnasio tres veces por semana.",
+    "exDe": "Ich gehe dreimal pro Woche ins Fitnessstudio.",
+    "w": "gimnasio"
+   },
+   {
+    "es": "el videojuego",
+    "de": "das Videospiel",
+    "ex": "Los niños juegan videojuegos toda la tarde.",
+    "exDe": "Die Kinder spielen den ganzen Nachmittag Videospiele.",
+    "w": "videojuegos"
+   },
+   {
+    "es": "la entrada",
+    "de": "die Eintrittskarte; der Eingang",
+    "ex": "Ya compré las entradas para el concierto.",
+    "exDe": "Ich habe die Karten für das Konzert schon gekauft.",
+    "w": "entradas",
+    "alt": "Lateinamerika oft: el boleto"
+   },
+   {
+    "es": "el chiste",
+    "de": "der Witz",
+    "ex": "Nos contó un chiste muy malo.",
+    "exDe": "Er hat uns einen sehr schlechten Witz erzählt.",
+    "w": "chiste"
+   }
+  ]
+ },
+ {
+  "topic": "ideas",
+  "title": "Gefühle & abstrakte Begriffe",
+  "kind": "noun",
+  "items": [
+   {
+    "es": "el problema",
+    "de": "das Problem",
+    "ex": "Tuvimos un problema con el carro.",
+    "exDe": "Wir hatten ein Problem mit dem Auto.",
+    "w": "problema"
+   },
+   {
+    "es": "la idea",
+    "de": "die Idee",
+    "ex": "Tengo una idea para el sábado.",
+    "exDe": "Ich habe eine Idee für Samstag.",
+    "w": "idea"
+   },
+   {
+    "es": "la razón",
+    "de": "der Grund; die Vernunft",
+    "ex": "Tenías razón, me equivoqué.",
+    "exDe": "Du hattest recht, ich habe mich geirrt.",
+    "w": "razón",
+    "alt": "tener razón = recht haben"
+   },
+   {
+    "es": "la suerte",
+    "de": "das Glück (Zufall)",
+    "ex": "Tuve mucha suerte en el examen.",
+    "exDe": "Ich hatte in der Prüfung viel Glück.",
+    "w": "suerte"
+   },
+   {
+    "es": "la verdad",
+    "de": "die Wahrheit",
+    "ex": "Siempre me dijo la verdad.",
+    "exDe": "Sie hat mir immer die Wahrheit gesagt.",
+    "w": "verdad"
+   },
+   {
+    "es": "la mentira",
+    "de": "die Lüge",
+    "ex": "Eso es una mentira.",
+    "exDe": "Das ist eine Lüge.",
+    "w": "mentira"
+   },
+   {
+    "es": "el miedo",
+    "de": "die Angst",
+    "ex": "De niño tenía miedo a los perros.",
+    "exDe": "Als Kind hatte ich Angst vor Hunden.",
+    "w": "miedo"
+   },
+   {
+    "es": "la alegría",
+    "de": "die Freude",
+    "ex": "¡Qué alegría verte otra vez!",
+    "exDe": "Was für eine Freude, dich wiederzusehen!",
+    "w": "alegría"
+   },
+   {
+    "es": "la tristeza",
+    "de": "die Traurigkeit",
+    "ex": "Sentí mucha tristeza cuando se fue.",
+    "exDe": "Ich war sehr traurig, als er ging.",
+    "w": "tristeza"
+   },
+   {
+    "es": "el amor",
+    "de": "die Liebe",
+    "ex": "Fue amor a primera vista.",
+    "exDe": "Es war Liebe auf den ersten Blick.",
+    "w": "amor"
+   },
+   {
+    "es": "la esperanza",
+    "de": "die Hoffnung",
+    "ex": "Todavía tengo esperanza.",
+    "exDe": "Ich habe noch Hoffnung.",
+    "w": "esperanza"
+   },
+   {
+    "es": "la sorpresa",
+    "de": "die Überraschung",
+    "ex": "Le preparamos una sorpresa a Ana.",
+    "exDe": "Wir haben für Ana eine Überraschung vorbereitet.",
+    "w": "sorpresa"
+   },
+   {
+    "es": "la duda",
+    "de": "der Zweifel; die (Rück-)Frage",
+    "ex": "Si tienes dudas, pregúntame.",
+    "exDe": "Wenn du Fragen hast, frag mich.",
+    "w": "dudas"
+   },
+   {
+    "es": "la opinión",
+    "de": "die Meinung",
+    "ex": "En mi opinión, es demasiado caro.",
+    "exDe": "Meiner Meinung nach ist es zu teuer.",
+    "w": "opinión"
+   },
+   {
+    "es": "el sentimiento",
+    "de": "das Gefühl",
+    "ex": "Le cuesta hablar de sus sentimientos.",
+    "exDe": "Es fällt ihm schwer, über seine Gefühle zu sprechen.",
+    "w": "sentimientos"
+   },
+   {
+    "es": "la vida",
+    "de": "das Leben",
+    "ex": "Viví allí casi toda mi vida.",
+    "exDe": "Ich habe fast mein ganzes Leben dort gelebt.",
+    "w": "vida"
+   },
+   {
+    "es": "las ganas",
+    "de": "die Lust",
+    "ex": "No tenía ganas de salir anoche.",
+    "exDe": "Ich hatte gestern Abend keine Lust auszugehen.",
+    "w": "ganas",
+    "alt": "tener ganas de = Lust haben auf"
+   },
+   {
+    "es": "el sueño",
+    "de": "der Traum; die Müdigkeit",
+    "ex": "Anoche tuve un sueño muy raro.",
+    "exDe": "Letzte Nacht hatte ich einen sehr seltsamen Traum.",
+    "w": "sueño"
+   },
+   {
+    "es": "el éxito",
+    "de": "der Erfolg",
+    "ex": "El proyecto fue un gran éxito.",
+    "exDe": "Das Projekt war ein großer Erfolg.",
+    "w": "éxito"
+   },
+   {
+    "es": "el error",
+    "de": "der Fehler",
+    "ex": "Cometí un error en el correo.",
+    "exDe": "Ich habe in der E-Mail einen Fehler gemacht.",
+    "w": "error"
+   },
+   {
+    "es": "la culpa",
+    "de": "die Schuld",
+    "ex": "No fue mi culpa.",
+    "exDe": "Es war nicht meine Schuld.",
+    "w": "culpa"
+   },
+   {
+    "es": "la ayuda",
+    "de": "die Hilfe",
+    "ex": "Gracias por tu ayuda.",
+    "exDe": "Danke für deine Hilfe.",
+    "w": "ayuda"
+   },
+   {
+    "es": "el cambio",
+    "de": "die Veränderung; das Wechselgeld",
+    "ex": "Va a haber muchos cambios este año.",
+    "exDe": "Dieses Jahr wird es viele Veränderungen geben.",
+    "w": "cambios"
+   },
+   {
+    "es": "la diferencia",
+    "de": "der Unterschied",
+    "ex": "No veo ninguna diferencia.",
+    "exDe": "Ich sehe keinen Unterschied.",
+    "w": "diferencia"
+   },
+   {
+    "es": "el ejemplo",
+    "de": "das Beispiel",
+    "ex": "¿Me puedes dar un ejemplo?",
+    "exDe": "Kannst du mir ein Beispiel geben?",
+    "w": "ejemplo"
+   },
+   {
+    "es": "la manera",
+    "de": "die Art und Weise",
+    "ex": "Lo hice a mi manera.",
+    "exDe": "Ich habe es auf meine Art gemacht.",
+    "w": "manera"
+   },
+   {
+    "es": "la cosa",
+    "de": "die Sache; das Ding",
+    "ex": "Tengo muchas cosas que hacer hoy.",
+    "exDe": "Ich habe heute viel zu tun.",
+    "w": "cosas"
+   },
+   {
+    "es": "el tema",
+    "de": "das Thema",
+    "ex": "Ayer hablamos de ese tema.",
+    "exDe": "Gestern haben wir über dieses Thema gesprochen.",
+    "w": "tema"
+   },
+   {
+    "es": "la decisión",
+    "de": "die Entscheidung",
+    "ex": "Fue una decisión muy difícil.",
+    "exDe": "Es war eine sehr schwierige Entscheidung.",
+    "w": "decisión"
+   },
+   {
+    "es": "la posibilidad",
+    "de": "die Möglichkeit",
+    "ex": "No había otra posibilidad.",
+    "exDe": "Es gab keine andere Möglichkeit.",
+    "w": "posibilidad"
+   }
+  ]
+ }
+]

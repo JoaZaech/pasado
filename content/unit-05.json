@@ -1,0 +1,174 @@
+{
+ "n": 5,
+ "title": "Erzählen, was passiert ist: Reisen und Lebenslauf",
+ "es": "¿Qué pasó?",
+ "level": "A2",
+ "goals": [
+  "Ich kann erzählen, was ich gestern, letzte Woche oder im Urlaub gemacht habe.",
+  "Ich kann die wichtigsten Stationen eines Lebenslaufs nennen und datieren.",
+  "Ich kann Ereignisse in eine zeitliche Reihenfolge bringen.",
+  "Ich kann nach vergangenen Ereignissen fragen."
+ ],
+ "tenses": ["indef"],
+ "uses": ["viajes", "conectores"],
+ "grammar": [
+  {
+   "title": "Pretérito indefinido: regelmäßige Formen",
+   "html": "<p>Mit dem <b>pretérito indefinido</b> erzählst du, was zu einem bestimmten Zeitpunkt in der Vergangenheit passiert ist und abgeschlossen ist: gestern, letzte Woche, 2019, auf einer Reise, in einem Lebenslauf. Im Deutschen steht dafür meist das Perfekt („ich habe gekauft“) – im Spanischen, vor allem in Lateinamerika, ist das Indefinido hier die normale Erzählzeit.</p><table><tr><th></th><th>viajar</th><th>comer</th><th>vivir</th></tr><tr><td>yo</td><td>viaj<b>é</b></td><td>com<b>í</b></td><td>viv<b>í</b></td></tr><tr><td>tú</td><td>viaj<b>aste</b></td><td>com<b>iste</b></td><td>viv<b>iste</b></td></tr><tr><td>él, ella, usted</td><td>viaj<b>ó</b></td><td>com<b>ió</b></td><td>viv<b>ió</b></td></tr><tr><td>nosotros</td><td>viaj<b>amos</b></td><td>com<b>imos</b></td><td>viv<b>imos</b></td></tr><tr><td>ellos, ustedes</td><td>viaj<b>aron</b></td><td>com<b>ieron</b></td><td>viv<b>ieron</b></td></tr></table><p>Die Verben auf -er und -ir haben dieselben Endungen. Bei -ar und -ir ist die nosotros-Form gleich wie im Präsens (<i>llegamos, vivimos</i>); der Zeitmarker zeigt, was gemeint ist.</p><ul><li><i>Ayer <b>compré</b> los boletos.</i> – Gestern habe ich die Tickets gekauft.</li><li><i>Mi abuela <b>nació</b> en 1948.</i> – Meine Großmutter wurde 1948 geboren.</li><li><i>¿Dónde <b>comieron</b> ustedes anoche?</i> – Wo habt ihr gestern Abend gegessen?</li><li><i><b>Vivimos</b> tres años en Lima.</i> – Wir haben drei Jahre in Lima gelebt.</li></ul><h3>Schreibung in der yo-Form</h3><p>Damit die Aussprache gleich bleibt, ändert sich vor -é der Buchstabe: -car wird zu <b>-qué</b> (<i>busqué, saqué</i>), -gar zu <b>-gué</b> (<i>llegué, pagué</i>), -zar zu <b>-cé</b> (<i>empecé</i>). Alle anderen Personen sind regelmäßig: <i>llegaste, llegó</i>.</p><h3>Typische Fehler</h3><ul><li>Den Akzent vergessen: <i>hablo</i> heißt „ich spreche“, <i>habl<b>ó</b></i> „er/sie sprach“.</li><li>Wie im Deutschen ein Perfekt bauen: Mit <i>ayer</i> oder <i>el año pasado</i> sagt man <i>ayer <b>fui</b></i>, nicht <i>ayer he ido</i>.</li></ul>"
+  },
+  {
+   "title": "Die wichtigsten unregelmäßigen Formen",
+   "html": "<p>Gerade die häufigsten Verben sind im Indefinido unregelmäßig. Die gute Nachricht: Die meisten folgen einem einzigen Muster. Sie haben einen <b>eigenen Stamm</b> und alle dieselben Endungen <b>-e, -iste, -o, -imos, -ieron</b> – ganz ohne Akzent.</p><table><tr><th>Verb</th><th>Stamm</th><th>yo</th><th>él, ella, usted</th></tr><tr><td>tener</td><td>tuv-</td><td><b>tuve</b></td><td>tuvo</td></tr><tr><td>estar</td><td>estuv-</td><td><b>estuve</b></td><td>estuvo</td></tr><tr><td>poder</td><td>pud-</td><td><b>pude</b></td><td>pudo</td></tr><tr><td>poner</td><td>pus-</td><td><b>puse</b></td><td>puso</td></tr><tr><td>saber</td><td>sup-</td><td><b>supe</b></td><td>supo</td></tr><tr><td>hacer</td><td>hic-</td><td><b>hice</b></td><td>hi<b>z</b>o</td></tr><tr><td>querer</td><td>quis-</td><td><b>quise</b></td><td>quiso</td></tr><tr><td>venir</td><td>vin-</td><td><b>vine</b></td><td>vino</td></tr><tr><td>decir</td><td>dij-</td><td><b>dije</b></td><td>dijo</td></tr></table><p>Achtung: <i>hizo</i> mit z, und nach j fällt das i weg: <i>dij<b>eron</b></i> (nicht <i>dijieron</i>).</p><p><b>Ser</b> und <b>ir</b> haben dieselben Formen: <b>fui, fuiste, fue, fuimos, fueron</b>. Der Zusammenhang entscheidet. <b>Dar</b> und <b>ver</b> sind kurz und ohne Akzent: <i>di, diste, dio, dimos, dieron</i> und <i>vi, viste, vio, vimos, vieron</i>.</p><ul><li><i>El sábado <b>fuimos</b> al puerto.</i> – Am Samstag sind wir zum Hafen gegangen.</li><li><i>La excursión <b>fue</b> muy bonita.</i> – Der Ausflug war sehr schön.</li><li><i>Ayer no <b>pude</b> ir porque <b>tuve</b> que trabajar.</i> – Gestern konnte ich nicht hingehen, weil ich arbeiten musste.</li><li><i>¿Qué <b>hicieron</b> ustedes anoche?</i> – Was habt ihr gestern Abend gemacht?</li><li><i>Mi jefe <b>dijo</b> que sí.</i> – Mein Chef hat Ja gesagt.</li></ul><h3>Typische Fehler</h3><ul><li>Akzente wie bei den regelmäßigen Verben setzen: richtig ist <i>hice, hizo, fue, dio, vio</i>, nicht <i>hicé, hizó, fué</i>.</li><li>Den Präsensstamm benutzen: <i>tuve</i> statt <i>tení</i>, <i>estuve</i> statt <i>esté</i>, <i>puse</i> statt <i>poní</i>.</li></ul><p>Merke dir schon jetzt eine Form für Lebensläufe: <i>murió</i> (er/sie starb) von <i>morir</i>.</p>"
+  },
+  {
+   "title": "Zeitangaben, Präpositionen und Fragen in der Vergangenheit",
+   "html": "<p>Das Indefinido steht fast immer zusammen mit einer Angabe, die das Ereignis auf einen abgeschlossenen Zeitpunkt oder Zeitraum festlegt: <i>ayer, anoche, el lunes pasado, el año pasado, en 2019, en enero</i>.</p><h3>hace + Zeitraum</h3><p>„Vor zwei Jahren“ heißt <b>hace dos años</b>. <i>Hace</i> steht vor dem Zeitraum, nie dahinter: <i>Llegué <b>hace</b> una hora.</i> – Ich bin vor einer Stunde angekommen.</p><h3>Datum, Alter und Dauer</h3><table><tr><th>Spanisch</th><th>Deutsch</th></tr><tr><td><b>en</b> 2015, <b>en</b> mayo</td><td>2015, im Mai</td></tr><tr><td><b>el</b> 3 de mayo, <b>el</b> lunes</td><td>am 3. Mai, am Montag</td></tr><tr><td><b>a los</b> veinte años</td><td>mit zwanzig Jahren</td></tr><tr><td><b>de</b> 2010 <b>a</b> 2015</td><td>von 2010 bis 2015</td></tr><tr><td><b>desde</b> enero <b>hasta</b> marzo</td><td>von Januar bis März</td></tr><tr><td><b>durante</b> tres años</td><td>drei Jahre lang</td></tr></table><ul><li><i>Nací <b>en</b> 1990 y <b>a los</b> dieciocho años me fui a Berlín.</i> – Ich wurde 1990 geboren und mit achtzehn ging ich nach Berlin.</li><li><i>Trabajé allí <b>de</b> 2012 <b>a</b> 2016.</i> – Ich habe dort von 2012 bis 2016 gearbeitet.</li><li><i>Vivimos en Chile <b>durante</b> dos años.</i> – Wir haben zwei Jahre lang in Chile gelebt.</li></ul><h3>Fragen</h3><ul><li><i><b>¿Qué hiciste</b> ayer?</i> – Was hast du gestern gemacht?</li><li><i><b>¿Cuándo</b> llegaron ustedes?</i> – Wann seid ihr angekommen?</li><li><i><b>¿Cuánto tiempo</b> estuviste en Cartagena?</i> – Wie lange warst du in Cartagena?</li><li><i><b>¿Con quién</b> fuiste?</i> – Mit wem bist du gefahren?</li></ul><h3>Typische Fehler</h3><ul><li>Jahreszahlen brauchen <b>en</b>: <i>en 2019</i>, nicht nur <i>2019</i>. Wochentage und Daten haben dagegen den Artikel und kein <i>en</i>: <i>el lunes</i>.</li><li>Das Alter steht mit <b>a los</b>, nicht mit <i>con</i>: <i>a los treinta años</i>.</li><li><i>Hace</i> nicht nachstellen: <i>hace tres días</i>, nicht <i>tres días hace</i>.</li></ul>"
+  }
+ ],
+ "vocab": [
+  {
+   "topic": "u05-vida",
+   "title": "Verben: Lebensereignisse und Reisen",
+   "kind": "verb",
+   "items": [
+    {"es": "nacer", "de": "geboren werden", "ex": "Mi hija nació en enero de 2020.", "exDe": "Meine Tochter wurde im Januar 2020 geboren.", "w": "nació"},
+    {"es": "crecer", "de": "aufwachsen, wachsen", "ex": "Crecí en un pueblo pequeño de Alemania.", "exDe": "Ich bin in einem kleinen Dorf in Deutschland aufgewachsen.", "w": "Crecí"},
+    {"es": "mudarse", "de": "umziehen", "ex": "El año pasado nos mudamos a Bogotá.", "exDe": "Letztes Jahr sind wir nach Bogotá gezogen.", "w": "nos mudamos"},
+    {"es": "casarse", "de": "heiraten", "ex": "Mis padres se casaron en 1990.", "exDe": "Meine Eltern haben 1990 geheiratet.", "w": "se casaron"},
+    {"es": "divorciarse", "de": "sich scheiden lassen", "ex": "Mis tíos se divorciaron hace tres años.", "exDe": "Mein Onkel und meine Tante haben sich vor drei Jahren scheiden lassen.", "w": "se divorciaron"},
+    {"es": "separarse", "de": "sich trennen", "ex": "Muchas parejas se separan después de pocos años.", "exDe": "Viele Paare trennen sich nach wenigen Jahren.", "w": "se separan"},
+    {"es": "enamorarse", "de": "sich verlieben", "ex": "En la universidad me enamoré de una compañera.", "exDe": "An der Universität habe ich mich in eine Kommilitonin verliebt.", "w": "me enamoré"},
+    {"es": "graduarse", "de": "seinen Abschluss machen", "ex": "Mi hermano se gradúa este año.", "exDe": "Mein Bruder macht dieses Jahr seinen Abschluss.", "w": "se gradúa"},
+    {"es": "jubilarse", "de": "in Rente gehen", "ex": "Mi padre quiere jubilarse a los sesenta años.", "exDe": "Mein Vater möchte mit sechzig in Rente gehen.", "w": "jubilarse"},
+    {"es": "morir", "de": "sterben", "ex": "Frida Kahlo murió en 1954.", "exDe": "Frida Kahlo starb 1954.", "w": "murió"},
+    {"es": "conocer", "de": "kennenlernen, kennen", "ex": "Conocí a mi esposa en una fiesta.", "exDe": "Ich habe meine Frau auf einer Party kennengelernt.", "w": "Conocí"},
+    {"es": "empezar", "de": "anfangen, beginnen", "ex": "Mañana empiezo un curso de español.", "exDe": "Morgen fange ich einen Spanischkurs an.", "w": "empiezo"},
+    {"es": "viajar", "de": "reisen", "ex": "Cada verano viajamos a México.", "exDe": "Jeden Sommer reisen wir nach Mexiko.", "w": "viajamos"},
+    {"es": "visitar", "de": "besuchen, besichtigen", "ex": "Ayer visitamos a unos amigos en Puebla.", "exDe": "Gestern haben wir Freunde in Puebla besucht.", "w": "visitamos"},
+    {"es": "pasar", "de": "verbringen", "ex": "Siempre paso las vacaciones con mi familia.", "exDe": "Ich verbringe die Ferien immer mit meiner Familie.", "w": "paso"},
+    {"es": "cumplir años", "de": "Geburtstag haben", "ex": "Mi abuela cumple años en marzo.", "exDe": "Meine Großmutter hat im März Geburtstag.", "w": "cumple años"},
+    {"es": "decidir", "de": "entscheiden, beschließen", "ex": "Tú decides adónde vamos este año.", "exDe": "Du entscheidest, wohin wir dieses Jahr fahren.", "w": "decides"},
+    {"es": "lograr", "de": "schaffen, erreichen", "ex": "Por fin logré comprar los boletos.", "exDe": "Endlich habe ich es geschafft, die Tickets zu kaufen.", "w": "logré"},
+    {"es": "emigrar", "de": "auswandern", "ex": "Mis abuelos emigraron a Argentina en 1950.", "exDe": "Meine Großeltern sind 1950 nach Argentinien ausgewandert.", "w": "emigraron"},
+    {"es": "volver", "de": "zurückkehren, zurückkommen", "ex": "Vuelvo a casa el domingo por la noche.", "exDe": "Ich komme am Sonntagabend nach Hause zurück.", "w": "Vuelvo"},
+    {"es": "irse", "de": "weggehen, wegfahren", "ex": "El viernes me voy de vacaciones.", "exDe": "Am Freitag fahre ich in den Urlaub.", "w": "me voy"},
+    {"es": "llegar", "de": "ankommen", "ex": "Anoche llegué al hotel muy tarde.", "exDe": "Gestern Abend bin ich sehr spät im Hotel angekommen.", "w": "llegué"},
+    {"es": "recorrer", "de": "bereisen, durchqueren", "ex": "Queremos recorrer toda la costa en carro.", "exDe": "Wir wollen die ganze Küste mit dem Auto bereisen.", "w": "recorrer"},
+    {"es": "durar", "de": "dauern", "ex": "El vuelo duró casi doce horas.", "exDe": "Der Flug dauerte fast zwölf Stunden.", "w": "duró"}
+   ]
+  },
+  {
+   "topic": "u05-alojamiento",
+   "title": "Unterkunft, Flughafen und Sehenswürdigkeiten",
+   "kind": "noun",
+   "items": [
+    {"es": "el hostal", "de": "das Hostel, die Pension", "ex": "Dormimos en un hostal barato del centro.", "exDe": "Wir haben in einem günstigen Hostel im Zentrum geschlafen.", "w": "hostal"},
+    {"es": "el alojamiento", "de": "die Unterkunft", "ex": "Todavía estoy buscando alojamiento en Lima.", "exDe": "Ich suche immer noch eine Unterkunft in Lima.", "w": "alojamiento"},
+    {"es": "la recepción", "de": "die Rezeption", "ex": "Dejé la llave en la recepción.", "exDe": "Ich habe den Schlüssel an der Rezeption abgegeben.", "w": "recepción"},
+    {"es": "el huésped", "de": "der Gast (im Hotel)", "ex": "El hotel tiene pocos huéspedes en invierno.", "exDe": "Das Hotel hat im Winter wenige Gäste.", "w": "huéspedes"},
+    {"es": "la habitación doble", "de": "das Doppelzimmer", "ex": "Pagamos cien dólares por la habitación doble.", "exDe": "Wir haben hundert Dollar für das Doppelzimmer bezahlt.", "w": "habitación doble"},
+    {"es": "el pase de abordar", "de": "die Bordkarte", "ex": "Tengo el pase de abordar en el celular.", "exDe": "Ich habe die Bordkarte auf dem Handy.", "w": "pase de abordar", "alt": "In Spanien: la tarjeta de embarque."},
+    {"es": "la puerta de embarque", "de": "das Gate, der Flugsteig", "ex": "Corrimos hasta la puerta de embarque.", "exDe": "Wir sind bis zum Gate gerannt.", "w": "puerta de embarque"},
+    {"es": "el asiento", "de": "der Sitzplatz", "ex": "Mi asiento está al lado de la ventana.", "exDe": "Mein Sitzplatz ist am Fenster.", "w": "asiento"},
+    {"es": "el andén", "de": "der Bahnsteig", "ex": "El tren salió del andén dos.", "exDe": "Der Zug ist von Bahnsteig zwei abgefahren.", "w": "andén"},
+    {"es": "la terminal", "de": "das Terminal", "ex": "Nuestro vuelo sale de la terminal uno.", "exDe": "Unser Flug geht von Terminal eins.", "w": "terminal"},
+    {"es": "el barco", "de": "das Schiff", "ex": "Fuimos a la isla en barco.", "exDe": "Wir sind mit dem Schiff zur Insel gefahren.", "w": "barco"},
+    {"es": "el puerto", "de": "der Hafen", "ex": "Dimos un paseo por el puerto.", "exDe": "Wir haben einen Spaziergang am Hafen gemacht.", "w": "puerto"},
+    {"es": "la excursión", "de": "der Ausflug", "ex": "Ayer hicimos una excursión a las montañas.", "exDe": "Gestern haben wir einen Ausflug in die Berge gemacht.", "w": "excursión"},
+    {"es": "el guía", "de": "der Reiseführer (Person)", "ex": "El guía habló mucho de la historia.", "exDe": "Der Reiseführer hat viel über die Geschichte gesprochen.", "w": "guía", "alt": "Eine Frau: la guía. Das Buch heißt ebenfalls la guía."},
+    {"es": "el itinerario", "de": "die Reiseroute", "ex": "Cambiamos el itinerario por la lluvia.", "exDe": "Wir haben die Reiseroute wegen des Regens geändert.", "w": "itinerario"},
+    {"es": "el destino", "de": "das Reiseziel", "ex": "Cartagena es un destino muy popular.", "exDe": "Cartagena ist ein sehr beliebtes Reiseziel.", "w": "destino"},
+    {"es": "la temporada", "de": "die Saison", "ex": "En temporada alta todo es más caro.", "exDe": "In der Hochsaison ist alles teurer.", "w": "temporada"},
+    {"es": "la aduana", "de": "der Zoll", "ex": "Pasamos por la aduana sin problemas.", "exDe": "Wir sind ohne Probleme durch den Zoll gekommen.", "w": "aduana"},
+    {"es": "el extranjero", "de": "das Ausland", "ex": "Mi hermana vive en el extranjero.", "exDe": "Meine Schwester lebt im Ausland.", "w": "extranjero"},
+    {"es": "el monumento", "de": "das Denkmal, die Sehenswürdigkeit", "ex": "Vimos muchos monumentos en Roma.", "exDe": "Wir haben in Rom viele Sehenswürdigkeiten gesehen.", "w": "monumentos"},
+    {"es": "el castillo", "de": "die Burg, das Schloss", "ex": "Subimos al castillo a pie.", "exDe": "Wir sind zu Fuß zur Burg hinaufgegangen.", "w": "castillo"},
+    {"es": "la catedral", "de": "die Kathedrale", "ex": "La catedral está enfrente de la plaza.", "exDe": "Die Kathedrale liegt gegenüber vom Platz.", "w": "catedral"},
+    {"es": "las ruinas", "de": "die Ruinen", "ex": "Las ruinas de Machu Picchu son impresionantes.", "exDe": "Die Ruinen von Machu Picchu sind beeindruckend.", "w": "ruinas"},
+    {"es": "el museo", "de": "das Museum", "ex": "El museo cierra los lunes.", "exDe": "Das Museum ist montags geschlossen.", "w": "museo"}
+   ]
+  },
+  {
+   "topic": "u05-fechas",
+   "title": "Zeitangaben für abgeschlossene Ereignisse",
+   "kind": "other",
+   "items": [
+    {"es": "el lunes pasado", "de": "letzten Montag", "ex": "El lunes pasado empecé un trabajo nuevo.", "exDe": "Letzten Montag habe ich eine neue Arbeit angefangen.", "w": "El lunes pasado"},
+    {"es": "el otro día", "de": "neulich", "ex": "El otro día vi a Marta en el mercado.", "exDe": "Neulich habe ich Marta auf dem Markt gesehen.", "w": "El otro día"},
+    {"es": "el fin de semana pasado", "de": "letztes Wochenende", "ex": "El fin de semana pasado fuimos a la playa.", "exDe": "Letztes Wochenende sind wir an den Strand gefahren.", "w": "El fin de semana pasado"},
+    {"es": "el mes pasado", "de": "letzten Monat", "ex": "El mes pasado estuve en Colombia.", "exDe": "Letzten Monat war ich in Kolumbien.", "w": "El mes pasado"},
+    {"es": "en 2019", "de": "(im Jahr) 2019", "ex": "Terminé la universidad en 2019.", "exDe": "Ich habe 2019 die Universität abgeschlossen.", "w": "en 2019"},
+    {"es": "en enero", "de": "im Januar", "ex": "Mi hijo nació en enero.", "exDe": "Mein Sohn wurde im Januar geboren.", "w": "en enero"},
+    {"es": "hace un rato", "de": "vorhin, vor einer Weile", "ex": "Tu hermano llamó hace un rato.", "exDe": "Dein Bruder hat vorhin angerufen.", "w": "hace un rato"},
+    {"es": "hace mucho", "de": "vor langer Zeit", "ex": "Vendimos esa casa hace mucho.", "exDe": "Wir haben dieses Haus vor langer Zeit verkauft.", "w": "hace mucho"},
+    {"es": "hace poco", "de": "vor Kurzem", "ex": "Conocí a tus padres hace poco.", "exDe": "Ich habe deine Eltern vor Kurzem kennengelernt.", "w": "hace poco"},
+    {"es": "a los veinte años", "de": "mit zwanzig Jahren", "ex": "Me fui a España a los veinte años.", "exDe": "Mit zwanzig Jahren bin ich nach Spanien gegangen.", "w": "a los veinte años"},
+    {"es": "durante", "de": "während, ... lang", "ex": "Viví en Chile durante tres años.", "exDe": "Ich habe drei Jahre lang in Chile gelebt.", "w": "durante"},
+    {"es": "al día siguiente", "de": "am nächsten Tag", "ex": "Al día siguiente salimos muy temprano.", "exDe": "Am nächsten Tag sind wir sehr früh losgefahren.", "w": "Al día siguiente"},
+    {"es": "dos años después", "de": "zwei Jahre später", "ex": "Dos años después tuvieron su primer hijo.", "exDe": "Zwei Jahre später bekamen sie ihr erstes Kind.", "w": "Dos años después"},
+    {"es": "en aquel momento", "de": "in jenem Moment, damals", "ex": "En aquel momento no supe qué decir.", "exDe": "In jenem Moment wusste ich nicht, was ich sagen sollte.", "w": "En aquel momento"},
+    {"es": "esa noche", "de": "an jenem Abend, in jener Nacht", "ex": "Esa noche cenamos en el puerto.", "exDe": "An jenem Abend haben wir am Hafen zu Abend gegessen.", "w": "Esa noche"},
+    {"es": "aquel día", "de": "an jenem Tag", "ex": "Aquel día perdí el tren.", "exDe": "An jenem Tag habe ich den Zug verpasst.", "w": "Aquel día"},
+    {"es": "por primera vez", "de": "zum ersten Mal", "ex": "En 2015 viajé a México por primera vez.", "exDe": "2015 bin ich zum ersten Mal nach Mexiko gereist.", "w": "por primera vez"},
+    {"es": "por última vez", "de": "zum letzten Mal", "ex": "Vi a mi abuelo por última vez en mayo.", "exDe": "Ich habe meinen Großvater im Mai zum letzten Mal gesehen.", "w": "por última vez"},
+    {"es": "a principios de", "de": "Anfang (+ Monat, Jahr)", "ex": "Llegamos a Quito a principios de julio.", "exDe": "Wir sind Anfang Juli in Quito angekommen.", "w": "a principios de"},
+    {"es": "a mediados de", "de": "Mitte (+ Monat, Jahr)", "ex": "Volví a mediados de agosto.", "exDe": "Ich bin Mitte August zurückgekommen.", "w": "a mediados de"},
+    {"es": "a finales de", "de": "Ende (+ Monat, Jahr)", "ex": "Me mudé a finales de 2020.", "exDe": "Ich bin Ende 2020 umgezogen.", "w": "a finales de"},
+    {"es": "finalmente", "de": "schließlich, letztendlich", "ex": "Finalmente encontramos un hostal con habitaciones libres.", "exDe": "Schließlich haben wir ein Hostel mit freien Zimmern gefunden.", "w": "Finalmente"},
+    {"es": "al poco tiempo", "de": "kurz darauf", "ex": "Al poco tiempo se separaron.", "exDe": "Kurz darauf haben sie sich getrennt.", "w": "Al poco tiempo"},
+    {"es": "en seguida", "de": "sofort, gleich", "ex": "Llamé al hotel y contestaron en seguida.", "exDe": "Ich habe im Hotel angerufen und sie haben sofort geantwortet.", "w": "en seguida", "alt": "Auch zusammengeschrieben: enseguida."}
+   ]
+  }
+ ],
+ "sentences": [
+  {"es": "Ayer tuve que trabajar hasta las nueve.", "de": "Gestern musste ich bis neun Uhr arbeiten.", "form": "tuve", "verb": "tener", "tense": "indef", "person": 0},
+  {"es": "El sábado pasado estuvimos en casa de mis abuelos.", "de": "Letzten Samstag waren wir bei meinen Großeltern.", "form": "estuvimos", "verb": "estar", "tense": "indef", "person": 3},
+  {"es": "¿Qué hiciste anoche después de la cena?", "de": "Was hast du gestern Abend nach dem Abendessen gemacht?", "form": "hiciste", "verb": "hacer", "tense": "indef", "person": 1},
+  {"es": "Anoche no pude dormir por el ruido del hostal.", "de": "Gestern Nacht konnte ich wegen des Lärms im Hostel nicht schlafen.", "form": "pude", "verb": "poder", "tense": "indef", "person": 0},
+  {"es": "Ayer puse el pasaporte en la mochila.", "de": "Gestern habe ich den Reisepass in den Rucksack gesteckt.", "form": "puse", "verb": "poner", "tense": "indef", "person": 0},
+  {"es": "Mis primos vinieron a visitarnos el mes pasado.", "de": "Meine Cousins sind uns letzten Monat besuchen gekommen.", "form": "vinieron", "verb": "venir", "tense": "indef", "person": 5},
+  {"es": "Ayer el guía dijo que el museo cerró en 2019.", "de": "Gestern hat der Reiseführer gesagt, dass das Museum 2019 geschlossen hat.", "form": "dijo", "verb": "decir", "tense": "indef", "person": 2},
+  {"es": "En 2018 fui a Perú por primera vez.", "de": "2018 bin ich zum ersten Mal nach Peru gefahren.", "form": "fui", "verb": "ir", "tense": "indef", "person": 0},
+  {"es": "El viaje del año pasado fue muy divertido.", "de": "Die Reise letztes Jahr war sehr lustig.", "form": "fue", "verb": "ser", "tense": "indef", "person": 2},
+  {"es": "Anoche vi una película sobre la vida de Frida Kahlo.", "de": "Gestern Abend habe ich einen Film über das Leben von Frida Kahlo gesehen.", "form": "vi", "verb": "ver", "tense": "indef", "person": 0},
+  {"es": "Mis padres me dieron una maleta nueva hace un mes.", "de": "Meine Eltern haben mir vor einem Monat einen neuen Koffer geschenkt.", "form": "dieron", "verb": "dar", "tense": "indef", "person": 5},
+  {"es": "Ayer supe que mi hermana se casó en secreto.", "de": "Gestern habe ich erfahren, dass meine Schwester heimlich geheiratet hat.", "form": "supe", "verb": "saber", "tense": "indef", "person": 0},
+  {"es": "Mi abuelo no quiso emigrar en aquel momento.", "de": "Mein Großvater wollte damals nicht auswandern.", "form": "quiso", "verb": "querer", "tense": "indef", "person": 2},
+  {"es": "Llegué al aeropuerto hace dos horas.", "de": "Ich bin vor zwei Stunden am Flughafen angekommen.", "form": "Llegué", "verb": "llegar", "tense": "indef", "person": 0},
+  {"es": "Empecé a estudiar español hace un año.", "de": "Ich habe vor einem Jahr angefangen, Spanisch zu lernen.", "form": "Empecé", "verb": "empezar", "tense": "indef", "person": 0},
+  {"es": "Anteayer busqué alojamiento en internet durante tres horas.", "de": "Vorgestern habe ich drei Stunden lang im Internet eine Unterkunft gesucht.", "form": "busqué", "verb": "buscar", "tense": "indef", "person": 0},
+  {"es": "Mis abuelos se casaron en 1965.", "de": "Meine Großeltern haben 1965 geheiratet.", "form": "se casaron", "verb": "casarse", "tense": "indef", "person": 5},
+  {"es": "¿Cuándo naciste, en enero o en febrero?", "de": "Wann bist du geboren, im Januar oder im Februar?", "form": "naciste", "verb": "nacer", "tense": "indef", "person": 1},
+  {"es": "Nos mudamos a Medellín a finales de 2021.", "de": "Wir sind Ende 2021 nach Medellín gezogen.", "form": "Nos mudamos", "verb": "mudarse", "tense": "indef", "person": 3},
+  {"es": "¿Cuánto tiempo estuviste en Cartagena el mes pasado?", "de": "Wie lange warst du letzten Monat in Cartagena?", "form": "estuviste", "verb": "estar", "tense": "indef", "person": 1},
+  {"es": "El lunes pasado ustedes hicieron una excursión, ¿verdad?", "de": "Letzten Montag habt ihr einen Ausflug gemacht, oder?", "form": "hicieron", "verb": "hacer", "tense": "indef", "person": 5},
+  {"es": "Viví en Quito desde 2010 hasta 2015.", "de": "Ich habe von 2010 bis 2015 in Quito gelebt.", "form": "desde", "hint": "von (Zeitraum, passt zu hasta)"},
+  {"es": "Me gradué a los veintitrés años.", "de": "Ich habe mit dreiundzwanzig Jahren meinen Abschluss gemacht.", "form": "a", "hint": "mit (Altersangabe: ... los ... años)"},
+  {"es": "Conocí a mi esposo en Lima hace diez años.", "de": "Ich habe meinen Mann vor zehn Jahren in Lima kennengelernt.", "form": "hace", "hint": "vor (+ Zeitraum)"}
+ ],
+ "dialog": {
+  "title": "Montagmorgen im Büro: Wie war dein Wochenende?",
+  "lines": [
+   {"who": "Felipe", "es": "¡Hola, Andrés! ¿Qué hiciste el fin de semana?", "de": "Hallo, Andrés! Was hast du am Wochenende gemacht?"},
+   {"who": "Andrés", "es": "Fui a Cartagena con mi esposa. Salimos el viernes por la tarde.", "de": "Ich bin mit meiner Frau nach Cartagena gefahren. Wir sind am Freitagnachmittag losgefahren."},
+   {"who": "Felipe", "es": "¡Qué bien! ¿Cuánto tiempo estuvieron allá?", "de": "Wie schön! Wie lange wart ihr dort?"},
+   {"who": "Andrés", "es": "Tres días. Volvimos anoche y llegamos a casa muy tarde.", "de": "Drei Tage. Wir sind gestern Abend zurückgekommen und waren sehr spät zu Hause."},
+   {"who": "Felipe", "es": "¿Y dónde se quedaron?", "de": "Und wo habt ihr übernachtet?"},
+   {"who": "Andrés", "es": "En un hostal del centro. El sábado hicimos una excursión en barco.", "de": "In einem Hostel im Zentrum. Am Samstag haben wir einen Ausflug mit dem Schiff gemacht."},
+   {"who": "Felipe", "es": "¿Pudieron ver el castillo de San Felipe?", "de": "Konntet ihr die Burg San Felipe sehen?"},
+   {"who": "Andrés", "es": "Sí, fuimos con un guía. Nos dijo que es del siglo diecisiete.", "de": "Ja, wir sind mit einem Führer hingegangen. Er hat uns gesagt, dass sie aus dem siebzehnten Jahrhundert ist."},
+   {"who": "Felipe", "es": "Mis abuelos también viajaron en barco, pero por otra razón.", "de": "Meine Großeltern sind auch mit dem Schiff gereist, aber aus einem anderen Grund."},
+   {"who": "Andrés", "es": "¿Ah, sí? ¿Adónde fueron?", "de": "Ach ja? Wohin sind sie gefahren?"},
+   {"who": "Felipe", "es": "Emigraron de Italia a Argentina en 1950. El viaje duró tres semanas.", "de": "Sie sind 1950 von Italien nach Argentinien ausgewandert. Die Reise dauerte drei Wochen."},
+   {"who": "Andrés", "es": "¡Qué historia! ¿Y cuándo vinieron a Colombia?", "de": "Was für eine Geschichte! Und wann sind sie nach Kolumbien gekommen?"},
+   {"who": "Felipe", "es": "Dos años después. Mi abuelo encontró trabajo aquí y se quedaron.", "de": "Zwei Jahre später. Mein Großvater hat hier Arbeit gefunden und sie sind geblieben."},
+   {"who": "Andrés", "es": "Entonces tuvieron una vida muy interesante.", "de": "Dann hatten sie ja ein sehr interessantes Leben."}
+  ],
+  "questions": [
+   {"q": "Mit wem war Andrés in Cartagena?", "options": ["Mit seiner Frau", "Mit seinen Großeltern", "Mit Felipe"], "answer": "Mit seiner Frau"},
+   {"q": "Wie lange war Andrés in Cartagena?", "options": ["Zwei Tage", "Drei Tage", "Drei Wochen"], "answer": "Drei Tage"},
+   {"q": "Was hat Andrés am Samstag gemacht?", "options": ["Er ist nach Hause geflogen.", "Er hat ein Museum besucht.", "Er hat einen Ausflug mit dem Schiff gemacht."], "answer": "Er hat einen Ausflug mit dem Schiff gemacht."},
+   {"q": "Wann sind Felipes Großeltern nach Kolumbien gekommen?", "options": ["1950", "Zwei Jahre nach ihrer Ankunft in Argentinien", "Drei Wochen nach ihrer Abreise aus Italien"], "answer": "Zwei Jahre nach ihrer Ankunft in Argentinien"}
+  ]
+ }
+}

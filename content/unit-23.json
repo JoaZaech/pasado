@@ -1,0 +1,174 @@
+{
+ "n": 23,
+ "title": "Medien, Internet und was andere gesagt haben",
+ "es": "Me dijo que...",
+ "level": "B1",
+ "goals": [
+  "Ich kann wiedergeben, was jemand gesagt oder gefragt hat.",
+  "Ich kann Bitten und Aufforderungen anderer weitergeben.",
+  "Ich kann eine Nachricht oder einen Artikel kurz zusammenfassen.",
+  "Ich kann über meine Mediennutzung sprechen und technische Probleme beschreiben."
+ ],
+ "tenses": ["imperf", "plus", "cond", "subj"],
+ "uses": ["comunicacion"],
+ "grammar": [
+  {
+   "title": "Indirekte Rede im Präsens: dice que, pregunta si, dice que vengas",
+   "html": "<p>Mit der indirekten Rede (<b>estilo indirecto</b>) gibst du wieder, was jemand sagt, fragt oder verlangt. Steht das einleitende Verb im Präsens (<b>dice</b>, <b>pregunta</b>, <b>pide</b>), bleibt die Zeit des Originalsatzes erhalten. Anders als im Deutschen gibt es keinen Konjunktiv der indirekten Rede (\"er sagt, er habe ...\"): Aussagen stehen im Indikativ.</p><table><tr><th>Art</th><th>direkt</th><th>indirekt</th></tr><tr><td>Aussage</td><td><i>«Tengo sueño.»</i></td><td><i>Dice <b>que tiene</b> sueño.</i></td></tr><tr><td>Ja/Nein-Frage</td><td><i>«¿Vienes?»</i></td><td><i>Pregunta <b>si</b> vienes.</i></td></tr><tr><td>W-Frage</td><td><i>«¿Dónde vives?»</i></td><td><i>Pregunta <b>dónde</b> vives.</i></td></tr><tr><td>Aufforderung</td><td><i>«¡Ven!»</i></td><td><i>Dice <b>que vengas</b>.</i></td></tr></table><p>Ein Imperativ wird also zu <b>que + presente de subjuntivo</b>. Vergleiche:</p><ul><li><i>Dice que <b>viene</b> mañana.</i> – Er sagt, dass er morgen kommt. (Information)</li><li><i>Dice que <b>vengas</b> mañana.</i> – Er sagt, du sollst morgen kommen. (Aufforderung)</li><li><i>Mi jefa pide que le <b>mandemos</b> el archivo.</i> – Meine Chefin bittet darum, dass wir ihr die Datei schicken.</li><li><i>Quiere saber <b>cuándo</b> empieza el noticiero.</i> – Er möchte wissen, wann die Nachrichten anfangen.</li></ul><p><b>Typische Fehler:</b> Das <b>que</b> darf nie fehlen (<i>dice que está cansado</i>, nicht <i>dice está cansado</i>). \"Ob\" heißt <b>si</b>, nicht <i>que</i>. Fragewörter behalten in der indirekten Frage ihren Akzent (<b>qué, dónde, cuándo, cómo</b>). Und das deutsche \"sollen\" wird nicht mit <i>deber</i> übersetzt, sondern mit dem Subjuntivo.</p>"
+  },
+  {
+   "title": "Zeitverschiebung nach dijo que",
+   "html": "<p>Steht das einleitende Verb in der Vergangenheit (<b>dijo</b>, <b>contó</b>, <b>preguntó</b>, <b>explicó</b>), rückt die Zeit des Originalsatzes normalerweise eine Stufe in die Vergangenheit:</p><table><tr><th>direkt</th><th>nach dijo que</th><th>Beispiel</th></tr><tr><td>presente</td><td><b>imperfecto</b></td><td><i>«Estoy enfermo.» – Dijo que <b>estaba</b> enfermo.</i><br>Er sagte, dass er krank sei.</td></tr><tr><td>perfecto / indefinido</td><td><b>pluscuamperfecto</b></td><td><i>«Perdí el celular.» – Dijo que <b>había perdido</b> el celular.</i><br>Sie sagte, dass sie das Handy verloren habe.</td></tr><tr><td>futuro / ir a</td><td><b>condicional</b> / iba a</td><td><i>«Te llamaré.» – Dijo que me <b>llamaría</b>.</i><br>Er sagte, dass er mich anrufen werde.</td></tr><tr><td>imperfecto</td><td>bleibt</td><td><i>«De niña vivía en Cali.» – Dijo que de niña <b>vivía</b> en Cali.</i><br>Sie sagte, dass sie als Kind in Cali gewohnt habe.</td></tr></table><p>Auch Fragen werden so verschoben:</p><ul><li><i>«¿Tienes la contraseña?» – Me preguntó si <b>tenía</b> la contraseña.</i> – Er fragte mich, ob ich das Passwort habe.</li><li><i>«¿Qué has hecho?» – Me preguntó qué <b>había hecho</b>.</i> – Sie fragte mich, was ich gemacht hatte.</li></ul><p>Ist das Gesagte immer noch gültig, lassen viele Sprecher die Zeit stehen: <i>Dijo que vive en Bogotá.</i> (Er sagte, dass er in Bogotá wohnt.) Mit der Verschiebung liegst du aber immer richtig.</p><p><b>Typische Fehler:</b> Deutsche sagen oft <i>dijo que está ...</i> oder <i>dijo que va a venir</i>, wenn sie von einem alten Gespräch berichten; richtig ist <i>dijo que <b>estaba</b></i> und <i>dijo que <b>iba a</b> venir</i> oder <i><b>vendría</b></i>. Für eine Aufforderung nach <i>dijo que</i> braucht man eine Form, die dieser Kurs noch nicht behandelt. Gib Aufforderungen deshalb vorerst im Präsens weiter: <i>El jefe <b>dice</b> que <b>vengas</b>.</i></p>"
+  },
+  {
+   "title": "Was sich sonst noch ändert: Pronomen, Ort, Zeit und einleitende Verben",
+   "html": "<p>Wer berichtet, spricht aus seiner eigenen Sicht. Deshalb ändern sich wie im Deutschen Personen, Possessiva sowie Orts- und Zeitangaben:</p><ul><li><i>Ana: «<b>Mi</b> hermano <b>me</b> ayuda.» – Ana dijo que <b>su</b> hermano <b>la</b> ayudaba.</i> – Ana sagte, dass ihr Bruder ihr hilft.</li><li><i>«Te espero <b>aquí</b>.» – Dijo que me esperaba <b>allí</b>.</i> – Er sagte, er warte dort auf mich.</li><li><i>«Vuelvo <b>mañana</b>.» – Dijo que volvía <b>al día siguiente</b>.</i> – Sie sagte, sie komme am nächsten Tag zurück.</li></ul><table><tr><th>direkt</th><th>indirekt (später, anderswo)</th></tr><tr><td>hoy</td><td>ese día</td></tr><tr><td>mañana</td><td>al día siguiente</td></tr><tr><td>ayer</td><td>el día anterior</td></tr><tr><td>este, esta</td><td>ese, esa</td></tr><tr><td>aquí</td><td>allí, ahí</td></tr></table><p>Berichtest du noch am selben Tag und am selben Ort, bleiben <i>hoy</i>, <i>mañana</i> und <i>aquí</i> natürlich stehen.</p><p><b>Einleitende Verben:</b> Statt immer <i>decir</i> kannst du genauer sein: <b>contar</b> (erzählen), <b>comentar</b> (anmerken), <b>explicar</b> (erklären), <b>responder</b> (antworten), <b>asegurar</b> (versichern), <b>añadir</b> (hinzufügen), <b>preguntar</b> (fragen). Die Person, zu der man spricht, ist ein indirektes Objekt: <i><b>Le</b> dije que no.</i> Kommt ein <b>lo</b> für das Gesagte dazu, steht es dahinter, und <i>le/les</i> wird zu <b>se</b>: <i><b>Me lo</b> dijo ayer.</i> – Er hat es mir gestern gesagt. <i><b>Se lo</b> conté a mi jefa.</i> – Ich habe es meiner Chefin erzählt.</p><p><b>Typischer Fehler:</b> <i>le lo dije</i> gibt es nicht, es heißt immer <i><b>se lo</b> dije</i>.</p><p><b>Nachrichten zusammenfassen:</b> Hier brauchst du alle Vergangenheitszeiten zusammen: <b>indefinido</b> für das Ereignis, <b>imperfecto</b> für Hintergrund und Umstände, <b>pluscuamperfecto</b> für das, was vorher geschehen war. <i>El artículo <b>contaba</b> que un turista <b>se perdió</b> en la selva porque <b>había salido</b> sin mapa.</i> – Im Artikel stand, dass sich ein Tourist im Urwald verirrte, weil er ohne Karte losgegangen war.</p>"
+  }
+ ],
+ "vocab": [
+  {
+   "topic": "u23-medios",
+   "title": "Presse, Fernsehen und Radio",
+   "kind": "noun",
+   "items": [
+    {"es": "la noticia", "de": "die Nachricht, die Meldung", "ex": "Me dijo que había leído la noticia.", "exDe": "Er sagte mir, dass er die Nachricht gelesen hatte.", "w": "noticia"},
+    {"es": "el periódico", "de": "die Zeitung", "ex": "Mi abuelo lee el periódico todas las mañanas.", "exDe": "Mein Großvater liest jeden Morgen die Zeitung.", "w": "periódico", "alt": "auch: el diario"},
+    {"es": "la revista", "de": "die Zeitschrift", "ex": "Compré una revista para el viaje.", "exDe": "Ich habe eine Zeitschrift für die Reise gekauft.", "w": "revista"},
+    {"es": "el periodista", "de": "der Journalist", "ex": "El periodista preguntó cuándo empezaría la reunión.", "exDe": "Der Journalist fragte, wann die Sitzung anfangen würde.", "w": "periodista"},
+    {"es": "el artículo", "de": "der Artikel", "ex": "Ayer leí un artículo muy interesante sobre Colombia.", "exDe": "Gestern habe ich einen sehr interessanten Artikel über Kolumbien gelesen.", "w": "artículo"},
+    {"es": "el titular", "de": "die Schlagzeile", "ex": "Solo leí el titular, no todo el texto.", "exDe": "Ich habe nur die Schlagzeile gelesen, nicht den ganzen Text.", "w": "titular"},
+    {"es": "la prensa", "de": "die Presse", "ex": "La prensa dice que el ministro va a renunciar.", "exDe": "Die Presse schreibt, dass der Minister zurücktreten wird.", "w": "prensa"},
+    {"es": "la radio", "de": "das Radio, der Rundfunk", "ex": "Lo escuché esta mañana en la radio.", "exDe": "Ich habe es heute Morgen im Radio gehört.", "w": "radio"},
+    {"es": "el canal", "de": "der Sender, der Kanal", "ex": "¿En qué canal pasan el partido?", "exDe": "Auf welchem Sender läuft das Spiel?", "w": "canal"},
+    {"es": "el programa", "de": "die Sendung, das Programm", "ex": "Anoche vimos un programa sobre animales.", "exDe": "Gestern Abend haben wir eine Sendung über Tiere gesehen.", "w": "programa"},
+    {"es": "el noticiero", "de": "die Nachrichtensendung", "ex": "El noticiero empieza a las nueve.", "exDe": "Die Nachrichten fangen um neun an.", "w": "noticiero", "alt": "in Spanien: el telediario"},
+    {"es": "el reportaje", "de": "die Reportage", "ex": "Hicieron un reportaje sobre nuestro barrio.", "exDe": "Sie haben eine Reportage über unser Viertel gemacht.", "w": "reportaje"},
+    {"es": "la publicidad", "de": "die Werbung", "ex": "Hay demasiada publicidad en este canal.", "exDe": "Auf diesem Sender gibt es zu viel Werbung.", "w": "publicidad"},
+    {"es": "el presentador", "de": "der Moderator", "ex": "El presentador anunció que volvería después de la publicidad.", "exDe": "Der Moderator kündigte an, dass er nach der Werbung zurück sein würde.", "w": "presentador"},
+    {"es": "la audiencia", "de": "das Publikum, die Zuschauer", "ex": "El programa perdió mucha audiencia el año pasado.", "exDe": "Die Sendung hat letztes Jahr viele Zuschauer verloren.", "w": "audiencia"},
+    {"es": "el lector", "de": "der Leser", "ex": "Un lector escribió que el artículo era falso.", "exDe": "Ein Leser schrieb, dass der Artikel falsch war.", "w": "lector"},
+    {"es": "la portada", "de": "die Titelseite", "ex": "La foto salió en la portada del periódico.", "exDe": "Das Foto erschien auf der Titelseite der Zeitung.", "w": "portada"},
+    {"es": "el episodio", "de": "die Folge, die Episode", "ex": "No me cuentes el último episodio.", "exDe": "Erzähl mir nicht die letzte Folge.", "w": "episodio", "alt": "auch: el capítulo"},
+    {"es": "el documental", "de": "der Dokumentarfilm", "ex": "Vimos un documental sobre el cambio climático.", "exDe": "Wir haben einen Dokumentarfilm über den Klimawandel gesehen.", "w": "documental"},
+    {"es": "la telenovela", "de": "die Telenovela, die Seifenoper", "ex": "Mi tía veía la telenovela todas las tardes.", "exDe": "Meine Tante sah jeden Nachmittag die Telenovela.", "w": "telenovela"},
+    {"es": "la fuente", "de": "die Quelle", "ex": "La periodista no quiso decir cuál era su fuente.", "exDe": "Die Journalistin wollte nicht sagen, wer ihre Quelle war.", "w": "fuente"},
+    {"es": "el rumor", "de": "das Gerücht", "ex": "Es solo un rumor, nadie lo ha confirmado.", "exDe": "Es ist nur ein Gerücht, niemand hat es bestätigt.", "w": "rumor"},
+    {"es": "el comentario", "de": "der Kommentar", "ex": "Dejé un comentario debajo del artículo.", "exDe": "Ich habe unter dem Artikel einen Kommentar hinterlassen.", "w": "comentario"},
+    {"es": "la información", "de": "die Information", "ex": "Necesito más información antes de decidir.", "exDe": "Ich brauche mehr Informationen, bevor ich mich entscheide.", "w": "información"}
+   ]
+  },
+  {
+   "topic": "u23-digital",
+   "title": "Geräte, Internet und soziale Netzwerke",
+   "kind": "noun",
+   "items": [
+    {"es": "la pantalla", "de": "der Bildschirm, das Display", "ex": "Se me cayó el celular y se rompió la pantalla.", "exDe": "Mir ist das Handy heruntergefallen und das Display ist kaputtgegangen.", "w": "pantalla"},
+    {"es": "el teclado", "de": "die Tastatur", "ex": "Este teclado no tiene la letra ñ.", "exDe": "Diese Tastatur hat den Buchstaben ñ nicht.", "w": "teclado"},
+    {"es": "la laptop", "de": "der Laptop", "ex": "Dejé la laptop en la oficina.", "exDe": "Ich habe den Laptop im Büro gelassen.", "w": "laptop", "alt": "in Spanien: el portátil"},
+    {"es": "la tableta", "de": "das Tablet", "ex": "Mis hijos ven caricaturas en la tableta.", "exDe": "Meine Kinder schauen Zeichentrickfilme auf dem Tablet.", "w": "tableta"},
+    {"es": "la impresora", "de": "der Drucker", "ex": "La impresora no funcionaba y no pude imprimir nada.", "exDe": "Der Drucker funktionierte nicht und ich konnte nichts ausdrucken.", "w": "impresora"},
+    {"es": "el cargador", "de": "das Ladegerät", "ex": "¿Me prestas tu cargador? Olvidé el mío.", "exDe": "Leihst du mir dein Ladegerät? Ich habe meins vergessen.", "w": "cargador"},
+    {"es": "la batería", "de": "der Akku", "ex": "Me dijo que se había quedado sin batería.", "exDe": "Sie sagte mir, dass ihr Akku leer war.", "w": "batería"},
+    {"es": "los audífonos", "de": "die Kopfhörer", "ex": "Perdí mis audífonos en el autobús.", "exDe": "Ich habe meine Kopfhörer im Bus verloren.", "w": "audífonos", "alt": "in Spanien: los auriculares"},
+    {"es": "la cámara", "de": "die Kamera", "ex": "Enciende la cámara, por favor, no te veo.", "exDe": "Schalte bitte die Kamera ein, ich sehe dich nicht.", "w": "cámara"},
+    {"es": "el micrófono", "de": "das Mikrofon", "ex": "Tenías el micrófono apagado y no te oímos.", "exDe": "Du hattest das Mikrofon aus und wir haben dich nicht gehört.", "w": "micrófono"},
+    {"es": "la contraseña", "de": "das Passwort", "ex": "Olvidé mi contraseña otra vez.", "exDe": "Ich habe schon wieder mein Passwort vergessen.", "w": "contraseña"},
+    {"es": "el usuario", "de": "der Benutzer, der Benutzername", "ex": "Primero escribe tu usuario y luego haz clic.", "exDe": "Gib zuerst deinen Benutzernamen ein und klick dann.", "w": "usuario"},
+    {"es": "la aplicación", "de": "die App, die Anwendung", "ex": "Descargué una aplicación para aprender español.", "exDe": "Ich habe eine App zum Spanischlernen heruntergeladen.", "w": "aplicación", "alt": "umgangssprachlich: la app"},
+    {"es": "el archivo", "de": "die Datei", "ex": "No pude abrir el archivo que me mandaste.", "exDe": "Ich konnte die Datei, die du mir geschickt hast, nicht öffnen.", "w": "archivo"},
+    {"es": "la carpeta", "de": "der Ordner", "ex": "Guardé las fotos en una carpeta nueva.", "exDe": "Ich habe die Fotos in einem neuen Ordner gespeichert.", "w": "carpeta"},
+    {"es": "el enlace", "de": "der Link", "ex": "Carlos dice que no abras ese enlace.", "exDe": "Carlos sagt, du sollst diesen Link nicht öffnen.", "w": "enlace", "alt": "umgangssprachlich: el link"},
+    {"es": "la página web", "de": "die Webseite", "ex": "Encontré el horario en la página web.", "exDe": "Ich habe den Fahrplan auf der Webseite gefunden.", "w": "página web"},
+    {"es": "el buscador", "de": "die Suchmaschine", "ex": "Escribí su nombre en el buscador.", "exDe": "Ich habe seinen Namen in die Suchmaschine eingegeben.", "w": "buscador"},
+    {"es": "la red social", "de": "das soziale Netzwerk", "ex": "No uso ninguna red social desde hace un año.", "exDe": "Ich nutze seit einem Jahr kein soziales Netzwerk mehr.", "w": "red social"},
+    {"es": "el perfil", "de": "das Profil", "ex": "Ayer cambió la foto de su perfil.", "exDe": "Gestern hat sie ihr Profilbild geändert.", "w": "perfil"},
+    {"es": "el mensaje", "de": "die Nachricht (Chat, SMS)", "ex": "Te dejé un mensaje, ¿no lo viste?", "exDe": "Ich habe dir eine Nachricht hinterlassen, hast du sie nicht gesehen?", "w": "mensaje"},
+    {"es": "el correo electrónico", "de": "die E-Mail", "ex": "Me pidió mi correo electrónico para mandarme la factura.", "exDe": "Er bat mich um meine E-Mail-Adresse, um mir die Rechnung zu schicken.", "w": "correo electrónico", "alt": "kurz: el correo; umgangssprachlich: el mail"},
+    {"es": "la videollamada", "de": "der Videoanruf", "ex": "El domingo hicimos una videollamada con mis abuelos.", "exDe": "Am Sonntag haben wir einen Videoanruf mit meinen Großeltern gemacht.", "w": "videollamada"},
+    {"es": "la señal", "de": "das Signal, der Empfang", "ex": "Aquí en la montaña no hay señal.", "exDe": "Hier in den Bergen gibt es keinen Empfang.", "w": "señal", "alt": "in Spanien beim Handy: la cobertura"}
+   ]
+  },
+  {
+   "topic": "u23-comunicar",
+   "title": "Verben: Berichten und digital kommunizieren",
+   "kind": "verb",
+   "items": [
+    {"es": "decir", "de": "sagen", "ex": "¿Qué te dijo el médico ayer?", "exDe": "Was hat dir der Arzt gestern gesagt?", "w": "dijo"},
+    {"es": "comentar", "de": "anmerken, erzählen", "ex": "Me comentó que buscaba otro trabajo.", "exDe": "Er erzählte mir, dass er eine andere Arbeit suchte.", "w": "comentó"},
+    {"es": "anunciar", "de": "ankündigen, bekannt geben", "ex": "El gobierno anunció que bajaría los impuestos.", "exDe": "Die Regierung kündigte an, dass sie die Steuern senken würde.", "w": "anunció"},
+    {"es": "informar", "de": "informieren, mitteilen", "ex": "Nos informaron que el vuelo estaba cancelado.", "exDe": "Man teilte uns mit, dass der Flug gestrichen war.", "w": "informaron"},
+    {"es": "publicar", "de": "veröffentlichen", "ex": "El periódico publicó la noticia en la portada.", "exDe": "Die Zeitung veröffentlichte die Nachricht auf der Titelseite.", "w": "publicó"},
+    {"es": "responder", "de": "antworten", "ex": "Le escribí ayer, pero todavía no responde.", "exDe": "Ich habe ihm gestern geschrieben, aber er antwortet noch nicht.", "w": "responde"},
+    {"es": "asegurar", "de": "versichern, zusichern", "ex": "Me aseguró que había mandado el paquete.", "exDe": "Sie versicherte mir, dass sie das Paket abgeschickt hatte.", "w": "aseguró"},
+    {"es": "admitir", "de": "zugeben", "ex": "Admitió que no había leído el correo.", "exDe": "Er gab zu, dass er die E-Mail nicht gelesen hatte.", "w": "Admitió"},
+    {"es": "sugerir", "de": "vorschlagen, nahelegen", "ex": "Te sugiero que cambies la contraseña.", "exDe": "Ich schlage dir vor, das Passwort zu ändern.", "w": "sugiero"},
+    {"es": "advertir", "de": "warnen, hinweisen", "ex": "Te advierto que la película es muy larga.", "exDe": "Ich warne dich: Der Film ist sehr lang.", "w": "advierto"},
+    {"es": "insistir", "de": "darauf bestehen", "ex": "Mi mamá insiste en que la llame cada domingo.", "exDe": "Meine Mutter besteht darauf, dass ich sie jeden Sonntag anrufe.", "w": "insiste"},
+    {"es": "repetir", "de": "wiederholen", "ex": "¿Puedes repetir la pregunta, por favor?", "exDe": "Kannst du die Frage bitte wiederholen?", "w": "repetir"},
+    {"es": "aclarar", "de": "klarstellen, klären", "ex": "El jefe aclaró que la reunión era el martes.", "exDe": "Der Chef stellte klar, dass die Besprechung am Dienstag war.", "w": "aclaró"},
+    {"es": "resumir", "de": "zusammenfassen", "ex": "¿Me puedes resumir el artículo en dos frases?", "exDe": "Kannst du mir den Artikel in zwei Sätzen zusammenfassen?", "w": "resumir"},
+    {"es": "mencionar", "de": "erwähnen", "ex": "No mencionó que tenía novio.", "exDe": "Sie erwähnte nicht, dass sie einen Freund hatte.", "w": "mencionó"},
+    {"es": "descargar", "de": "herunterladen", "ex": "Ya descargué las fotos del viaje.", "exDe": "Ich habe die Fotos von der Reise schon heruntergeladen.", "w": "descargué", "alt": "umgangssprachlich auch: bajar"},
+    {"es": "borrar", "de": "löschen", "ex": "Borré el mensaje sin querer.", "exDe": "Ich habe die Nachricht aus Versehen gelöscht.", "w": "Borré"},
+    {"es": "instalar", "de": "installieren", "ex": "Todavía no he instalado la aplicación del banco.", "exDe": "Ich habe die App der Bank noch nicht installiert.", "w": "instalado"},
+    {"es": "conectarse", "de": "sich verbinden, online gehen", "ex": "No puedo conectarme al wifi del hotel.", "exDe": "Ich kann mich nicht mit dem WLAN des Hotels verbinden.", "w": "conectarme"},
+    {"es": "compartir", "de": "teilen", "ex": "Compartió el video con todos sus amigos.", "exDe": "Er hat das Video mit all seinen Freunden geteilt.", "w": "Compartió"},
+    {"es": "grabar", "de": "aufnehmen, aufzeichnen", "ex": "Grabamos toda la entrevista con el celular.", "exDe": "Wir haben das ganze Interview mit dem Handy aufgenommen.", "w": "Grabamos"},
+    {"es": "imprimir", "de": "drucken, ausdrucken", "ex": "Tengo que imprimir los boletos antes de salir.", "exDe": "Ich muss die Tickets ausdrucken, bevor ich losgehe.", "w": "imprimir"},
+    {"es": "encender", "de": "einschalten, anmachen", "ex": "Enciende la computadora y abre el correo.", "exDe": "Schalte den Computer ein und öffne die E-Mails.", "w": "Enciende", "alt": "in Lateinamerika auch: prender"},
+    {"es": "apagar", "de": "ausschalten, ausmachen", "ex": "Apaga el celular durante la película, por favor.", "exDe": "Schalte bitte während des Films das Handy aus.", "w": "Apaga"}
+   ]
+  }
+ ],
+ "sentences": [
+  {"es": "Laura dice que no tiene señal en su casa.", "de": "Laura sagt, dass sie zu Hause keinen Empfang hat.", "form": "tiene", "verb": "tener", "tense": "pres", "person": 2},
+  {"es": "Mi jefe dice que la reunión empieza a las nueve.", "de": "Mein Chef sagt, dass die Besprechung um neun anfängt.", "form": "empieza", "verb": "empezar", "tense": "pres", "person": 2},
+  {"es": "Mi hermana dice que ayer vio a Luis en la tele.", "de": "Meine Schwester sagt, dass sie Luis gestern im Fernsehen gesehen hat.", "form": "vio", "verb": "ver", "tense": "indef", "person": 2},
+  {"es": "Me dijo que estaba muy ocupada con el reportaje.", "de": "Sie sagte mir, dass sie mit der Reportage sehr beschäftigt war.", "form": "estaba", "verb": "estar", "tense": "imperf", "person": 2},
+  {"es": "El periodista respondió que no conocía la fuente.", "de": "Der Journalist antwortete, dass er die Quelle nicht kannte.", "form": "conocía", "verb": "conocer", "tense": "imperf", "person": 2},
+  {"es": "Sofía comentó que quería cambiar de celular.", "de": "Sofía erwähnte, dass sie ein neues Handy wollte.", "form": "quería", "verb": "querer", "tense": "imperf", "person": 2},
+  {"es": "Me explicó que de niña vivía sin televisión.", "de": "Sie erklärte mir, dass sie als Kind ohne Fernsehen lebte.", "form": "vivía", "verb": "vivir", "tense": "imperf", "person": 2},
+  {"es": "Ana me contó que había perdido la contraseña.", "de": "Ana erzählte mir, dass sie das Passwort verloren hatte.", "form": "había perdido", "verb": "perder", "tense": "plus", "person": 2},
+  {"es": "El presentador comentó que el ministro había llegado tarde.", "de": "Der Moderator merkte an, dass der Minister zu spät gekommen war.", "form": "había llegado", "verb": "llegar", "tense": "plus", "person": 2},
+  {"es": "Me aseguraron que ya habían recibido mi correo electrónico.", "de": "Man versicherte mir, dass sie meine E-Mail schon erhalten hatten.", "form": "habían recibido", "verb": "recibir", "tense": "plus", "person": 5},
+  {"es": "Les dije que ya había visto ese documental.", "de": "Ich sagte ihnen, dass ich diesen Dokumentarfilm schon gesehen hatte.", "form": "había visto", "verb": "ver", "tense": "plus", "person": 0},
+  {"es": "Pablo dijo que me llamaría después del noticiero.", "de": "Pablo sagte, dass er mich nach den Nachrichten anrufen würde.", "form": "llamaría", "verb": "llamar", "tense": "cond", "person": 2},
+  {"es": "Nos aseguraron que el técnico vendría esa misma tarde.", "de": "Man versicherte uns, dass der Techniker noch am selben Nachmittag kommen würde.", "form": "vendría", "verb": "venir", "tense": "cond", "person": 2},
+  {"es": "Dijiste que me ayudarías con la impresora.", "de": "Du hast gesagt, dass du mir mit dem Drucker helfen würdest.", "form": "ayudarías", "verb": "ayudar", "tense": "cond", "person": 1},
+  {"es": "Anunciaron que el programa terminaría en diciembre.", "de": "Sie kündigten an, dass die Sendung im Dezember enden würde.", "form": "terminaría", "verb": "terminar", "tense": "cond", "person": 2},
+  {"es": "Mi mamá dice que vengas a cenar el domingo.", "de": "Meine Mutter sagt, du sollst am Sonntag zum Abendessen kommen.", "form": "vengas", "verb": "venir", "tense": "subj", "person": 1},
+  {"es": "La jefa pide que escribamos un resumen del artículo.", "de": "Die Chefin bittet darum, dass wir eine Zusammenfassung des Artikels schreiben.", "form": "escribamos", "verb": "escribir", "tense": "subj", "person": 3},
+  {"es": "Dile a Marta que me llame cuando pueda.", "de": "Sag Marta, sie soll mich anrufen, wenn sie kann.", "form": "llame", "verb": "llamar", "tense": "subj", "person": 2},
+  {"es": "La profesora dice que leamos la noticia en voz alta.", "de": "Die Lehrerin sagt, wir sollen die Nachricht laut vorlesen.", "form": "leamos", "verb": "leer", "tense": "subj", "person": 3},
+  {"es": "El técnico me dice que no abra ese enlace.", "de": "Der Techniker sagt mir, ich soll diesen Link nicht öffnen.", "form": "abra", "verb": "abrir", "tense": "subj", "person": 0},
+  {"es": "Me preguntó si tenía la contraseña del wifi.", "de": "Er fragte mich, ob ich das WLAN-Passwort hatte.", "form": "si", "hint": "ob (indirekte Ja/Nein-Frage)"},
+  {"es": "Quiere saber dónde guardaste el archivo.", "de": "Sie möchte wissen, wo du die Datei gespeichert hast.", "form": "dónde", "hint": "wo (indirekte Frage)"},
+  {"es": "Ya se lo conté a mi jefa ayer.", "de": "Ich habe es meiner Chefin schon gestern erzählt.", "form": "se lo", "hint": "es ihr (indirektes + direktes Objekt)"},
+  {"es": "El lunes dijo que volvería al día siguiente.", "de": "Am Montag sagte er, dass er am nächsten Tag zurückkommen würde.", "form": "al día siguiente", "hint": "«mañana» in der indirekten Rede der Vergangenheit"}
+ ],
+ "dialog": {
+  "title": "Was hat der Chef gesagt?",
+  "lines": [
+   {"who": "Valentina", "es": "Cata, no pude ir a la reunión. ¿Qué dijo el jefe?", "de": "Cata, ich konnte nicht zur Besprechung kommen. Was hat der Chef gesagt?"},
+   {"who": "Catalina", "es": "Dijo que el cliente había aceptado el proyecto.", "de": "Er sagte, dass der Kunde das Projekt angenommen hatte."},
+   {"who": "Valentina", "es": "¡Qué bien! ¿Y preguntó por mí?", "de": "Wie schön! Und hat er nach mir gefragt?"},
+   {"who": "Catalina", "es": "Sí, me preguntó si ya habías terminado el informe.", "de": "Ja, er fragte mich, ob du den Bericht schon fertig hattest."},
+   {"who": "Valentina", "es": "¿Y qué le respondiste?", "de": "Und was hast du ihm geantwortet?"},
+   {"who": "Catalina", "es": "Le aseguré que lo tendrías listo mañana.", "de": "Ich habe ihm versichert, dass du ihn morgen fertig haben würdest."},
+   {"who": "Valentina", "es": "Gracias. Oye, no pude abrir el correo que mandó. ¿Qué decía?", "de": "Danke. Du, ich konnte die Mail, die er geschickt hat, nicht öffnen. Was stand drin?"},
+   {"who": "Catalina", "es": "Decía que la próxima semana trabajaríamos desde la casa.", "de": "Darin stand, dass wir nächste Woche von zu Hause arbeiten würden."},
+   {"who": "Valentina", "es": "¿En serio? ¿Explicó por qué?", "de": "Im Ernst? Hat er erklärt, warum?"},
+   {"who": "Catalina", "es": "Sí, comentó que iban a instalar computadoras nuevas en la oficina.", "de": "Ja, er merkte an, dass sie im Büro neue Computer installieren würden."},
+   {"who": "Valentina", "es": "¿Y pide que hagamos algo antes?", "de": "Und bittet er darum, dass wir vorher etwas tun?"},
+   {"who": "Catalina", "es": "Pide que descarguemos los archivos y que cambiemos la contraseña hoy.", "de": "Er bittet darum, dass wir heute die Dateien herunterladen und das Passwort ändern."},
+   {"who": "Valentina", "es": "Listo. ¿Me mandas el correo otra vez, por favor?", "de": "Alles klar. Schickst du mir die Mail bitte noch einmal?"},
+   {"who": "Catalina", "es": "Claro, ya te lo mando.", "de": "Klar, ich schicke sie dir gleich."}
+  ],
+  "questions": [
+   {"q": "Was hat der Chef über den Kunden gesagt?", "options": ["Er hatte das Projekt angenommen.", "Er hatte das Projekt abgelehnt.", "Er hatte die Besprechung abgesagt."], "answer": "Er hatte das Projekt angenommen."},
+   {"q": "Was wollte der Chef über Valentina wissen?", "options": ["Warum sie krank war.", "Ob sie den Bericht schon fertig hatte.", "Wann sie in den Urlaub fährt."], "answer": "Ob sie den Bericht schon fertig hatte."},
+   {"q": "Was stand in der E-Mail?", "options": ["Dass das Büro in ein anderes Gebäude umzieht.", "Dass es nächste Woche eine weitere Besprechung gibt.", "Dass alle nächste Woche von zu Hause arbeiten würden."], "answer": "Dass alle nächste Woche von zu Hause arbeiten würden."},
+   {"q": "Was verlangt der Chef für heute?", "options": ["Die neuen Computer installieren.", "Die Dateien herunterladen und das Passwort ändern.", "Den Kunden anrufen."], "answer": "Die Dateien herunterladen und das Passwort ändern."}
+  ]
+ }
+}
