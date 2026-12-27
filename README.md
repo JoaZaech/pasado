@@ -13,6 +13,7 @@ Spanisch lernen von A2 zu B1, als installierbare Web-App (PWA). Jeden Tag ein pa
 
 ## Auf dem Weg zur B1-Prüfung
 
+- **Kernpfad**: Der Kurs führt durch rund 65 Karten pro Lektion (30 Wörter, 10 bis 14 Verbformen, 20 Sätze, bis zu 6 Entscheidungsübungen). Die übrigen Wörter und Sätze einer Lektion sind freiwillig und über die Gruppen der Lektion erreichbar; im Kurs kommen sie erst nach Lektion 24.
 - **Überspringen**: „Kenne ich schon" bei jeder neuen Karte, „Das kann ich schon" für eine ganze Lektion. Übersprungene Karten kommen in den nächsten Wochen zur Kontrolle wieder.
 - **Grammatik in der Tageslektion**: Vor neuen Karten einer Lektion kommt ihre nächste ungelesene Erklärung.
 - **Prüfungstraining** (in jeder Lektion ab 5): ein Lesetext mit Fragen, eine Schreibaufgabe mit Muster und Selbstkontrolle, ein Monolog mit Uhr und Musterantwort, im Format des DELE B1 (`content/exam/`).

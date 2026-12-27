@@ -6,7 +6,7 @@ import { toast } from "sonner"
 import DATA from "@/data/data.js"
 import { Fit, Conj, Core } from "@/lib/logic"
 import type {
-  CardState, CItem, CtxEntry, ExKind, Feedback, Group, Item, QueueEntry, SentEntry, Session, SItem, Store, Task, Tense, Tile, Unit, VItem, VocabEntry,
+  CardState, CItem, CtxEntry, KItem, ExKind, Feedback, Group, Item, QueueEntry, SentEntry, Session, SItem, Store, Task, Tense, Tile, Unit, VItem, VocabEntry,
 } from "@/lib/types"
 
 export const { VERBS, TENSES, PRONOUNS, conjugate, isIrregular } = Conj
@@ -168,11 +168,16 @@ export const NEW_ORDER = (() => {
   for (const u of UNITS) {
     const from = out.length
     for (const t of u.tenses) if (!active.includes(t)) active.push(t)
-    const own = roundRobin(u.tenses.map(t => kq[t].splice(0, 12)))
-    const older = roundRobin(active.filter(t => !u.tenses.includes(t)).map(t => kq[t].splice(0, 6)))
-    const drills = cq.filter(id => drillUnit(ITEMS.get(id) as CItem) <= u.n).slice(0, 8)
+    // The core path: about 70 cards a unit, so the course can be finished in months, not years. What is left
+    // of the unit's words and sentences stays optional and comes after the last unit (see below).
+    const take = (t: Tense, n: number) => kq[t].slice(0, n)
+    const forms = roundRobin(u.tenses.map(t => take(t, 12))).slice(0, 10)
+      .concat(roundRobin(active.filter(t => !u.tenses.includes(t)).map(t => take(t, 6))).slice(0, 4))
+    for (const id of forms) { const q = kq[(ITEMS.get(id) as KItem).tense]; q.splice(q.indexOf(id), 1) }
+    const drills = cq.filter(id => drillUnit(ITEMS.get(id) as CItem) <= u.n).slice(0, 6)
     for (const id of drills) cq.splice(cq.indexOf(id), 1)
-    mix(roundRobin(u.vgs.map(g => g.ids)), own.concat(older).slice(0, 40), (u.sg ? u.sg.ids : []).concat(fq.splice(0, 3)), drills)
+    const words = roundRobin(u.vgs.map(g => g.ids)).filter(id => !used.has(id)).slice(0, 30)
+    mix(words, forms, (u.sg ? u.sg.ids : []).filter(id => !used.has(id)).slice(0, 17).concat(fq.splice(0, 3)), drills)
     u.cards = out.slice(from)
   }
   mix(roundRobin(GROUPS.filter(g => g.k === "v").map(g => g.ids)).filter(id => !used.has(id)),

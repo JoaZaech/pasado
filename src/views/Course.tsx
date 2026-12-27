@@ -119,6 +119,7 @@ export function UnitView() {
   const kg = u.tenses.map(t => group("k:" + t)).filter(g => !!g)
   const [sure, setSure] = useState(false)
   const fresh = u.cards.filter(id => !state(id)).length
+  const extra = u.ids.filter(id => !u.cards.includes(id)).length
   return (
     <>
       <TopBar title={`Lektion ${u.n}`} right={<Badge variant="secondary" className="mr-2">{u.level}</Badge>} />
@@ -134,6 +135,7 @@ export function UnitView() {
         <ul className="flex list-disc flex-col gap-1 pl-5 text-sm text-muted-foreground">
           {u.goals.map(g => <li key={g}>{g}</li>)}
         </ul>
+        {extra > 0 && <p className="text-sm text-muted-foreground" data-core="">Der Kurs führt dich durch die {u.cards.length} wichtigsten Karten dieser Lektion. Weitere {extra} Wörter und Sätze sind freiwillig: Tipp unten auf eine Gruppe, um sie zu üben.</p>}
         <Button data-a="unitMix" className="h-12 w-full text-base" onClick={() => actions.unitMix(u.n)}>Lektion lernen</Button>
         {fresh > 0 && (
           <Button variant="outline" data-a="skipUnit" className="h-auto min-h-11 w-full py-2 whitespace-normal" onClick={() => (sure ? (actions.skipUnit(u.n), setSure(false)) : setSure(true))}>
